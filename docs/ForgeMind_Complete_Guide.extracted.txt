@@ -1,0 +1,2695 @@
+FORGEMIND
+
+Complete Product &
+Technical Guide
+
+From one reference image to a budget-aware cosplay plan,
+then onto a 3D model you can dress, compare and save.
+
+What is inside
+
+Part 1 · Overview and how the three source documents fit together
+Part 2 · The AI Project Planning journey (10 screens)
+Part 3 · The Outfit Wearing journey (10 screens, 5 proposed)
+Part 4 · The 3D Wardrobe Visualization technical guide, expanded
+Part 5 · Connecting product and technology; reference tables; open points
+
+Every screen is shown as an image and also described in plain words, with all on-screen text written out, so the document
+can be read, searched, or read aloud without looking at the pictures. Prepared October 31, 2026.
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+CONTENTS
+
+Table of contents
+
+Table of contents
+
+Overview
+
+2
+
+4
+
+1.1 What this document is
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 4
+
+1.2 The product in one paragraph
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 4
+
+1.3 The five navigation tabs
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 4
+
+1.4 Status at a glance
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 5
+
+AI Project Planning journey
+
+6
+
+2.1 The journey in one narrated paragraph
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 6
+
+Start with a clear brief
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 7
+
+See the AI think
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8
+
+Turn pixels into parts
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 9
+
+Fine-tune every detail
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10
+
+Preview the whole look
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 11
+
+A plan that knows the deadline
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 12
+
+Keep every peso accountable
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 13
+
+Catch overruns early
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 15
+
+Shop with smarter search terms
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 16
+
+Everything, ready to share
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 17
+
+Outfit Wearing journey
+
+18
+
+3.1 The journey in one narrated paragraph
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 18
+
+Pick the look to wear
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 20
+
+Your wardrobe, slot by slot
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 21
+
+Tap to wear
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 22
+
+Say what to wear
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 23
+
+Change the color
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 24
+
+See what's missing
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 25
+
+Compare two looks
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 26
+
+Check every angle
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 27
+
+Save and undo looks
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 28
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 2
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+What you see, and what you don't
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 29
+
+3D Wardrobe Visualization – Technical Guide
+
+30
+
+4.1 App concept overview
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 30
+
+4.2 Existing solutions and market context
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 30
+
+4.3 Technical approach – look-only on the existing 3D model
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 31
+
+4.4 Recommended AI models and tools
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+
+4.5 Practical end-to-end pipeline
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 32
+
+4.6 Accuracy considerations (look-only)
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 33
+
+4.7 Suggested technology stack
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 33
+
+4.8 Suggested development roadmap
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 34
+
+4.9 Summary of all key decisions
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 34
+
+Connecting product and technology
+
+35
+
+5.1 Which technical layer powers which screen
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 35
+
+5.2 Design tension to resolve: colored shapes versus try-on realism
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 35
+
+5.3 Consistency notes found across the three documents
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 36
+
+5.4 Glossary
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 37
+
+5.5 Suggested next steps
+
+ .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 37
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 3
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+PART 1
+
+Overview
+
+What ForgeMind is, what the three source documents cover, and how to read this guide.
+
+1.1 What this document is
+
+This guide merges three source files into one reference and expands them so that nothing depends on the
+pictures alone. Each screen from the two slide decks is reproduced as an image and then explained in
+words: what is on it, what the user does, what the app is doing, and how the screen connects to the one
+before and after it. Every label, number and button on each screen is also transcribed word for word, so a
+reader (or a screen reader, or someone listening) gets the full information without seeing the artwork.
+
+Source file
+
+What it contains
+
+ForgeMind AI Planning (10
+screens + overview flow)
+
+The planning journey: brief, AI analysis, component
+breakdown, editing, 3D preview, task plan, budget,
+overrun alert, shopping, summary.
+
+ForgeMind Outfit Wearing
+(10 screens + overview flow)
+
+The 3D wardrobe journey: pick a look, open the
+wardrobe, tap to wear, voice/text commands, colors,
+ghost pieces, compare, angles, saved looks, limits of the
+preview. Five screens carry a PROPOSED FEATURE
+badge.
+
+Where it appears
+here
+
+Part 2
+
+Part 3
+
+3D Wardrobe Visualization
+App – Complete Technical
+Guide (6 pages, dated
+October 27, 2026)
+
+Concept, market context, look-only technical approach,
+AI models and tools, pipeline, accuracy, technology
+stack, roadmap and key decisions.
+
+Part 4
+
+A note on conventions. Text taken directly from the sources is reproduced as written. Where this guide adds
+an explanation or an implication that the sources only hint at, it is written as plain explanation or placed in
+a highlighted Note box. Arithmetic that was worked out here (for example, totals of the amounts shown on
+screen) is labelled as such.
+
+1.2 The product in one paragraph
+
+ForgeMind is a mobile app for cosplayers. The user describes a character and a costume, uploads a
+reference image, and says how experienced they are, how much money they have and when the costume
+is needed. The AI scans the image, breaks the costume into components (wig, top, gloves, bottom, shoes,
+accessory), estimates costs, builds a dated task list and a budget, warns when the plan goes over budget,
+and writes search terms for shopping. On top of that, a 3D mannequin lets the user preview the whole look,
+wear the items they already own, see ghost versions of the pieces they are missing, compare two looks,
+check every angle and save looks per project. Prices are in Philippine pesos (₱), the sample deadline is a
+convention called Cosplay Matsuri, and shopping paths point to Shopee, Lazada, TikTok Shop and Facebook
+as well as an in-app ForgeMind Marketplace.
+
+1.3 The five navigation tabs
+
+Every main screen carries the same bottom navigation bar with five tabs. The highlighted tab shows where
+the user is:
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 4
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+Tab
+
+Home
+
+Screens in this guide that highlight it
+
+Planning: Step 1 (New Project), Step 6 (AI Project Plan), Step 10 (Plan Summary). Wearing:
+Steps 1, 3, 4, 5, 6, 7, 8, 9, 10.
+
+Characters
+
+Planning: Step 2 (Analyzing reference), Step 3 (Component breakdown).
+
+My Items
+
+Planning: Step 5 (3D Outfit Preview), Step 7 (Budget Tracker). Wearing: Step 2 (Your
+wardrobe).
+
+Marketplace
+
+Planning: Step 9 (Smart Shopping).
+
+Profile
+
+Never highlighted in the supplied screens.
+
+Two Planning screens show no navigation bar at all: Step 4 (the edit sheet slides up over the page) and Step 8 (the budget
+warning is a pop-up over a dimmed Budget Tracker).
+
+1.4 Status at a glance
+
+The Planning deck presents its ten screens as the designed journey. The Wearing deck labels five of its
+screens PROPOSED FEATURE (shown with an amber badge) and the rest as designed. The table below
+lists them together:
+
+Wearing
+step
+
+Feature
+
+Status in deck
+
+Pick the look to wear (variants)
+
+Badge on the slide, but not marked on the
+overview flow – see Part 5
+
+Your wardrobe, slot by slot
+
+Tap to wear
+
+Designed
+
+Designed
+
+Say what to wear (assistant command)
+
+PROPOSED
+
+Change the color
+
+See what's missing (ghost pieces)
+
+Compare two looks
+
+Check every angle
+
+Save and undo looks
+
+10
+
+What you see, and what you don't
+
+Designed
+
+PROPOSED
+
+PROPOSED
+
+Designed
+
+PROPOSED
+
+Designed
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 5
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+PART 2
+
+AI Project Planning journey
+
+Ten screens that turn one reference image into a practical, budget-aware cosplay plan.
+The running example is Gojo Satoru – Season 2 Uniform, with a budget of ₱5,000.
+
+2.1 The journey in one narrated paragraph
+
+You open ForgeMind and start a new project: you name the character, add a reference picture, choose your
+skill level, set a budget and pick the date you need the costume. You tap Analyze with AI and watch the app
+scan the picture, marking where it thinks the wig, top, bottom, gloves and shoes are. It then shows six
+detected components with a confidence percentage each, and you can edit any of them, for example
+changing the wig's colors, style, material, notes and whether you own it, plan to buy it or plan to make it.
+Next you preview the whole look on a 3D mannequin. The app builds a dated task plan with difficulty
+ratings and a countdown, and a budget tracker that compares your budget, the AI's estimates and what you
+have actually spent. If you go over budget, a warning names the expensive item and suggests a cheaper
+swap. The shopping screen turns each component into search keywords and a price range, and the final
+summary gathers readiness, spending, component status and a visual preview so you can share or save the
+plan.
+
+The overview flow slide summarises this as one connected workflow with ten decisions made clear:
+Upload (add brief) → Analyze (scan image) → Breakdown (review parts) → Edit (refine specs) → 3D Preview
+(test look) → Plan (build tasks) → Budget (track spend) → Alert (resolve risk) → Shopping (find items) →
+Summary (share plan).
+
+Overview flow from the Planning deck. Steps 1–7 and 10 are purple, step 8 (Alert) is amber because it flags risk, and step
+9 (Shopping) is green.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 6
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 01 · AI PROJECT PLANNING
+
+Start with a clear brief
+
+Set your character, reference, skill level, budget, and deadline—then let ForgeMind turn the
+details into an actionable build plan.
+
+AT A GLANCE
+
+Screen
+
+New Project
+
+Navigation
+tab
+
+Home
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+Five inputs define the whole plan: character, reference image,
+skill level, budget, target date.
+
+(cid:127) Skill level is a three-way choice, with Intermediate selected in
+
+the example.
+
+(cid:127) One primary action: Analyze with AI →.
+
+EVERY WORD ON THE SCREEN
+› Heading: New Project
+› Field label: Character name – value: Gojo Satoru – Season 2 Uniform
+› A reference picture of the character (white spiky hair, black blindfold, high
+
+black collar)
+
+› Label: Skill level – options: Beginner, Intermediate (selected), Advanced
+› Label: Budget – value: ₱5,000
+› Label: Target date – value: Oct 31, 2025
+› Button: Analyze with AI →
+› Bottom bar: Home (active), Characters, My Items, Marketplace, Profile
+
+The screen, walked through in words
+
+This is where every project begins. The top of the screen asks for the character name, and in the example
+the user has typed Gojo Satoru – Season 2 Uniform; naming the outfit as well as the character matters
+because a character can have several outfits (the Wearing journey later lists Season 2 Uniform, Casual
+Streetwear, Unsealed Past and Vol 0 Outfit). Directly under the name sits the reference picture, a clear
+image of the character wearing the outfit, which is what the AI will analyse next.
+
+Below the picture the user tells the app about themselves and their constraints. Skill level is a
+three-button choice (Beginner, Intermediate, Advanced); the highlighted purple button is the current
+choice, here Intermediate. Budget is the amount the user is willing to spend, here ₱5,000, and Target
+date is when the costume must be ready, here October 31, 2025. The screen's own tagline says these
+details are turned into an actionable build plan, and the later screens show exactly where each one is used:
+the budget feeds the Budget Tracker and the overrun warning, the target date drives the countdown and
+task due dates, and the difficulty labels on tasks (Easy, Medium, Hard) are the natural place where skill
+level shows up.
+
+The single large purple button, Analyze with AI →, starts the analysis. Nothing else on the screen
+competes with it, so the path forward is unambiguous.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 7
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 02 · AI PROJECT PLANNING
+
+See the AI think
+
+ForgeMind scans the reference in real time and maps every visible costume zone before
+planning starts.
+
+AT A GLANCE
+
+Screen
+
+Analyzing reference
+
+Navigation
+tab
+
+Characters
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) A live scan: boxes and a scan line move over the reference
+
+image.
+
+(cid:127) A status line lists what is being detected, in order: wig, top,
+
+bottom, gloves, shoes.
+
+(cid:127) A progress bar (about three-quarters full in the example) and a
+
+red Cancel link.
+
+EVERY WORD ON THE SCREEN
+› Heading: Analyzing reference
+› A full-length photo of the character with dashed pink and teal boxes and
+
+one horizontal teal scan line
+
+› Status text: Detecting wig… top… bottom… gloves… shoes
+› A purple progress bar
+› Red link: Cancel
+› Bottom bar: Characters active
+
+The screen, walked through in words
+
+While the AI works, the screen shows its thinking instead of a blank spinner. The reference photo now fills
+the top of the card, and dashed rectangles appear over distinct regions of the body: one around the head
+and hair, one around the upper body, one around the legs and one around the feet, alternating pink and
+teal. A solid teal line crosses the image like a scanner passing over the figure. Together they communicate
+that the app is mapping every visible costume zone before any planning starts.
+
+Underneath, a text line announces the current work: Detecting wig… top… bottom… gloves… shoes. The
+wording is a list of the zone types the AI is looking for. A progress bar below it is filled about three-quarters
+of the way in the example, so the user can see roughly how far along the scan is. A red Cancel link lets the
+user abandon the analysis at any time.
+
+This step matters for trust: the user sees why the AI will later propose certain components, because the
+zones are drawn on their own image. It also sets up the next screen, where the detected zones become a
+list of components.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 8
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 03 · AI PROJECT PLANNING
+
+Turn pixels into parts
+
+Review six detected components with confidence, color, style, and one-tap editing before
+confirming the build.
+
+AT A GLANCE
+
+Screen
+
+Component breakdown
+
+Navigation
+tab
+
+Characters
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) Six components detected, each with a color, a style and a
+
+confidence percentage.
+
+(cid:127) Highest confidence: Accessory (Blindfold) 98%. Lowest: Shoes
+
+87%.
+
+(cid:127) Each row has a pencil (✎) to edit; Confirm components locks
+
+the list in.
+
+EVERY WORD ON THE SCREEN
+› Heading: Component breakdown
+› A character reference sheet: three full-body views (front, side, back),
+close-ups of hair, gloves, belt and boots, and a column of five color
+swatches
+
+› 1 Wig – White · Spiky – 92% ✎ (highlighted row)
+› 2 Top – Black · High collar – 96% ✎
+› 3 Gloves – Black · Fitted – 89% ✎
+› 4 Bottom – Black · Straight – 94% ✎
+› 5 Shoes – Black · Combat – 87% ✎
+› 6 Accessory – Blindfold – 98% ✎
+› Button: Confirm components
+
+The screen, walked through in words
+
+The analysis result arrives as a tidy list of six numbered components. Each row gives the component type,
+its main color and style, a confidence percentage and a pencil icon. Read aloud, the list is: the wig is white
+and spiky (92% confident); the top is black with a high collar (96%); the gloves are black and fitted (89%);
+the bottom is black and straight (94%); the shoes are black combat boots (87%); and the accessory is a
+blindfold (98%).
+
+Above the list is a reference sheet showing the character from the front, the side and the back, with
+close-up details and a palette of five color dots. It anchors the list visually so the user can check each line
+against the artwork. The confidence number is the AI telling the user how sure it is. In practice the user
+should look first at the lowest numbers, shoes at 87% and gloves at 89%, because those are the most likely
+to need correcting.
+
+The first row (Wig) is highlighted, indicating the current selection. Tapping a pencil opens the editor (next
+screen). When the list looks right, Confirm components accepts the breakdown and moves the project
+forward.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 9
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 04 · AI PROJECT PLANNING
+
+Fine-tune every detail
+
+Adjust the wig's target colors, silhouette, material, notes, and sourcing status in a focused
+bottom-sheet editor.
+
+AT A GLANCE
+
+Screen
+
+Navigation
+tab
+
+Edit component · Wig (bottom sheet over a dimmed
+page)
+
+None visible (sheet covers the bar)
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) Edits name, target colors, style, material, notes and sourcing for
+
+one component.
+
+(cid:127) Sourcing has three states: Own it, Buy it (selected), Make it.
+
+Includes Delete component and + Add missed component
+for fixing the AI's list.
+
+EVERY WORD ON THE SCREEN
+› Sheet title: Edit component · Wig
+› Name: Wig
+› Target colors: four swatches – white (selected), light grey, mid grey,
+
+near-black
+
+› Style: Spiky (selected), Long, Bob
+› Material: Heat-resistant synthetic ▾ (dropdown)
+› Notes: Keep volume high at crown
+› Sourcing: Own it, Buy it (selected), Make it
+› Buttons: Save, Delete component
+› Link: + Add missed component
+
+The screen, walked through in words
+
+Tapping a pencil on the previous screen slides this editor up from the bottom, leaving the page behind it
+dimmed so the user stays focused on one component. The title says which one: Edit component · Wig.
+
+The fields go from broad to specific. Name is the label. Target colors is a row of swatches (white, light
+grey, mid grey and near-black), with white currently selected, so the user can say which colors the final wig
+should match. Style is a three-way choice (Spiky, Long, Bob) describing the silhouette; Spiky is chosen.
+Material is a dropdown, currently Heat-resistant synthetic, which is the typical material for styled cosplay
+wigs. Notes is free text; the example says Keep volume high at crown, a reminder that is useful later when
+the user is styling the wig.
+
+The last choice is the most important one downstream: Own it / Buy it / Make it. This sourcing status
+decides what happens in the rest of the app. Items marked Own it cost ₱0 in the Budget Tracker and appear
+as Owned in the summary; items marked Buy it generate shopping searches; items marked Make it
+generate crafting tasks such as dyeing. At the bottom, Save stores the edit, Delete component removes
+a wrongly detected one, and + Add missed component lets the user add something the AI overlooked,
+such as an ear cuff or a prop.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 10
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 05 · AI PROJECT PLANNING
+
+Preview the whole look
+
+Toggle layers, compare angles, and test the full silhouette on a 3D mannequin before
+spending a peso.
+
+AT A GLANCE
+
+Screen
+
+3D Outfit Preview
+
+Navigation
+tab
+
+My Items
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) A 3D mannequin wears the full costume; body type can be
+
+switched between Male and Female.
+
+(cid:127) Angle controls: Front, Side, Back. Layer controls: Wig, Top,
+
+Bottom, Gloves, Shoes.
+
+(cid:127) A footnote lists what the 3D model cannot show yet: Ear cuff and
+
+Prop accessory.
+
+EVERY WORD ON THE SCREEN
+› Heading: 3D Outfit Preview
+› Toggle: Male · Female
+› A standing 3D figure with white spiky hair, blindfold, black high-collar
+
+jacket, black gloves, black trousers and black boots on a soft purple studio
+background
+
+› Angle buttons: Front, Side, Back
+› Layer toggles: Wig, Top, Bottom, Gloves, Shoes
+› Buttons: Wear full costume, Remove all
+› Footnote: Not shown in 3D yet • Ear cuff • Prop accessory
+
+The screen, walked through in words
+
+Before the user spends anything, this screen shows what the finished costume will look like on a 3D figure.
+At the top the user chooses a Male or Female body type. The mannequin stands in the centre of a soft
+purple studio, wearing the full costume.
+
+Under the picture, Front / Side / Back switch the viewing angle, and the five layer names (Wig, Top,
+Bottom, Gloves, Shoes) are toggles that show or hide each layer, so the user can judge each piece alone
+or in combination. Wear full costume puts every layer on at once; Remove all strips the mannequin back
+to the base body.
+
+The last line is an honest limit: Not shown in 3D yet: Ear cuff, Prop accessory. The 3D model covers five
+slots only, and anything else still lives in the checklist and budget but not on the mannequin. The Wearing
+journey (Part 3) builds directly on this screen.
+
+Note
+The mannequin in this render also appears to wear the blindfold, while the Wearing deck lists the blindfold
+as not shown in 3D yet. See Part 5, consistency notes.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 11
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 06 · AI PROJECT PLANNING
+
+A plan that knows the deadline
+
+Tasks, due dates, difficulty, readiness, and countdown stay in one view—so the next best
+action is always clear.
+
+AT A GLANCE
+
+Screen
+
+AI Project Plan
+
+Navigation
+tab
+
+Home
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) A countdown (42 days until Cosplay Matsuri) and a progress
+
+bar sit at the top.
+
+Tasks are grouped by component and show status, due date and
+difficulty.
+
+(cid:127) Completed tasks are tinted green.
+
+EVERY WORD ON THE SCREEN
+› Heading: AI Project Plan
+› A circular indicator at the top right (empty in the mock-up)
+› A progress bar, teal portion filled a little over half
+› Countdown text: 42 days until Cosplay Matsuri
+› Group WIG: Style wig – Pending · Sep 22 · Medium
+› Group GLOVES: Buy gloves – Done · Sep 18 · Easy (green row)
+› Group TOP: Dye top – Pending · Oct 02 · Hard
+› Group SHOES: Break in shoes – Pending · Oct 12 · Easy
+
+The screen, walked through in words
+
+This is the project's home view. The title AI Project Plan sits at the top left with a large ring at the right, an
+empty placeholder in the mock-up that suggests a readiness gauge. Below it, a bar shows overall progress
+and a green line reads 42 days until Cosplay Matsuri, the live countdown to the target date.
+
+The rest of the screen is a task list grouped by component. Each task card shows three things after its
+name: the status (Pending or Done), the due date and the difficulty (Easy, Medium or Hard). Read aloud:
+Style the wig is pending, due September 22, medium difficulty; Buy gloves is done, was due September 18,
+easy (shown with a mint-green background); Dye the top is pending, due October 2, hard; Break in shoes is
+pending, due October 12, easy.
+
+The tasks are ordered by due date, so the first pending one is the next best action. The deck's phrase for
+this is that the plan always makes the next best action clear.
+
+Worked check
+Counting back 42 days from October 31 gives September 19. That fits the screen: the gloves task due
+September 18 is already done and the wig task due September 22 is next.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 12
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 07 · AI PROJECT PLANNING
+
+Keep every peso accountable
+
+Compare budget, AI estimates, and actual spend—including the components you already
+own.
+
+AT A GLANCE
+
+Screen
+
+Budget Tracker
+
+Navigation
+tab
+
+My Items
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+Three headline numbers: ₱5,000 budget, ₱4,200 estimate,
+₱1,800 spent.
+
+(cid:127) A segmented bar: purple (spent), teal (estimated), grey
+
+(unallocated).
+
+(cid:127) Owned items show Own it ₱0 and a green Owned label.
+
+EVERY WORD ON THE SCREEN
+› Heading: Budget Tracker
+› ₱5,000 budget · ₱4,200 estimate · ₱1,800 spent
+› A three-colour bar: purple, teal and grey sections
+› Wig – ₱1,200 – AI estimate
+› Top – ₱1,500 – AI estimate
+› Pants – Own it ₱0 – Owned
+› Gloves – ₱650 – AI estimate
+› Shoes – Own it ₱0 – Owned
+› Blindfold – ₱250 – AI estimate
+› Button: + Add expense
+
+The screen, walked through in words
+
+The budget screen answers three questions at once. At the top, three figures in purple: the user's budget
+(₱5,000), the AI's total estimate for the build (₱4,200) and the amount already spent (₱1,800). The
+horizontal bar below makes the same comparison visually, with a purple section for money spent, a teal
+section for the further money the plan expects to spend and a grey remainder.
+
+The list shows each component with its source of the number. Wig is ₱1,200 and Top is ₱1,500, both
+labelled AI estimate. Pants and Shoes are marked Own it ₱0 with a green Owned label, which is the sourcing
+choice from the editor in action. Gloves are ₱650 and Blindfold ₱250, again AI estimates. + Add expense
+records a real purchase, which is how the 'spent' figure grows.
+
+The deck's point is that the tracker is honest about components the user already owns: they appear in the
+list with a zero cost rather than disappearing, so the user sees the whole costume and not just the shopping
+list.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 13
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+Arithmetic note
+The five priced lines add up to ₱3,600 (1,200 + 1,500 + 650 + 250, with the two owned items at ₱0),
+whereas the headline estimate reads ₱4,200. The difference of ₱600 is not explained on the screen.
+Headroom against the budget is ₱800 (5,000 − 4,200).
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 14
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 08 · AI PROJECT PLANNING
+
+Catch overruns early
+
+A clear warning identifies the costly item and offers a practical swap before the plan goes off
+track.
+
+AT A GLANCE
+
+Screen
+
+Navigation
+tab
+
+Budget exceeded (pop-up over a dimmed Budget
+Tracker)
+
+None visible (modal)
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+The pop-up states the overrun: ₱650 over the ₱5,000 budget.
+
+It names the item causing it: Leather gloves +₱650.
+
+It suggests a swap that saves about ₱400 and offers three
+actions.
+
+EVERY WORD ON THE SCREEN
+› Page behind: Budget Tracker (dimmed)
+› An amber circle with an exclamation mark
+› Heading: Budget exceeded
+› Text: You're ₱650 over your ₱5,000 budget.
+› Amber highlight: Leather gloves +₱650
+› Green suggestion: Swap leather gloves for fabric gloves to save
+
+~₱400
+
+› Buttons: Adjust budget, See cheaper options
+› Small link: Ignore
+
+The screen, walked through in words
+
+When a change pushes the total past the budget, the Budget Tracker is dimmed and a card appears in front
+of it. The amber exclamation mark signals a warning rather than an error. The heading says Budget
+exceeded, and the sentence beneath states the situation plainly: the user is ₱650 over the ₱5,000 budget.
+
+The card then does what a generic warning would not: it names the culprit. An amber strip reads Leather
+gloves +₱650, and a green line proposes a practical fix, to swap leather gloves for fabric gloves and save
+about ₱400.
+
+Three ways forward are offered. Adjust budget (the primary purple button) lets the user raise the limit.
+See cheaper options (the lavender button) opens alternatives. Ignore (a small grey link) dismisses the
+warning. The user stays in control; the app only makes the risk visible early.
+
+Arithmetic note
+The suggested saving (about ₱400) is smaller than the overrun (₱650), so the swap alone would leave the
+plan roughly ₱250 over budget. The user would still need to adjust the budget or find a further saving.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 15
+
+(cid:127)
+(cid:127)
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 09 · AI PROJECT PLANNING
+
+Shop with smarter search terms
+
+Detected specs become targeted keywords, price expectations, and direct paths to trusted
+marketplace options.
+
+AT A GLANCE
+
+Screen
+
+Smart Shopping
+
+Navigation
+tab
+
+Marketplace
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) Each component to buy gets a ready-made search phrase, a
+
+spec line and a price range.
+
+(cid:127) A Check ForgeMind Marketplace button sits under each.
+
+Four outside shopping channels are listed at the bottom.
+
+EVERY WORD ON THE SCREEN
+› Heading: Smart Shopping
+› Gloves ▾ – search phrase: black cosplay gloves – Black · fitted · fabric –
+
+₱250–₱650 estimate – button: Check ForgeMind Marketplace
+
+› Wig ▾ – search phrase: white short spiky cosplay wig – White · short ·
+
+synthetic – ₱900–₱1,400 estimate – button: Check ForgeMind Marketplace
+› Shoes ▾ – search phrase: black combat boots – Black · ankle · faux leather –
+
+₱1,200–₱2,000 estimate – button: Check ForgeMind Marketplace
+
+› Channels: Shopee, Lazada, TikTok Shop, Facebook
+
+The screen, walked through in words
+
+Shopping for cosplay pieces is often a search-term problem, so this screen does the translation. Each
+component the user needs to buy is a collapsible card. Inside, a lavender pill shows the exact phrase to
+search, the next line condenses the specs into three words, and the last line is a price estimate.
+
+Read aloud: for gloves, search black cosplay gloves (black, fitted, fabric; ₱250 to ₱650). For the wig, search
+white short spiky cosplay wig (white, short, synthetic; ₱900 to ₱1,400). For shoes, search black combat
+boots (black, ankle, faux leather; ₱1,200 to ₱2,000). Each card has a teal Check ForgeMind Marketplace
+button that opens listings inside the app's own Marketplace tab.
+
+At the bottom, four outside channels are listed, Shopee, Lazada, TikTok Shop and Facebook, the
+places where the same search phrases can be reused.
+
+Note
+In the mock-up the teal button overlaps the price line on each card, so the estimate is partly hidden. The
+shoes appear here even though shoes are marked Owned elsewhere in the plan. See Part 5.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 16
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 10 · AI PROJECT PLANNING
+
+Everything, ready to share
+
+The final plan brings readiness, spend, component status, and a visual preview together in
+one confident handoff.
+
+AT A GLANCE
+
+Screen
+
+Plan Summary
+
+Navigation
+tab
+
+Home
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) Headline: 58% ready, Budget ₱5,000, Spent ₱1,800.
+
+Per-component status: Owned (green ✓), To buy, To make.
+
+Two actions: Share plan and Save project.
+
+EVERY WORD ON THE SCREEN
+› Heading: Plan Summary
+› Two pictures: a close-up portrait of the character with the blindfold, and the
+
+full 3D outfit preview
+
+› Large purple text: 58% ready
+› Right of it: Budget ₱5,000, Spent ₱1,800
+› ✓ Pants – Owned
+› ✓ Shoes – Owned
+› ○ Wig – To buy
+› ○ Top – To make
+› ○ Gloves – To buy
+› ✓ Blindfold – Owned
+› Buttons: Share plan, Save project
+
+The screen, walked through in words
+
+The final screen collects the whole project on one page. Two pictures at the top show the inspiration (the
+character close-up) and the planned result (the 3D mannequin). Next to a large 58% ready figure the
+budget (₱5,000) and money spent (₱1,800) are restated.
+
+The checklist gives each component a status. Three are done and shown in mint green with a check mark:
+Pants (Owned), Shoes (Owned) and Blindfold (Owned). Three are still open with an empty circle: Wig
+(To buy), Top (To make) and Gloves (To buy). These words come straight from the Own it / Buy it /
+Make it choice in the component editor.
+
+Share plan sends the summary to someone else, such as a friend, a seamstress or a group chat, and Save
+project stores it in the app. This is the handoff the deck describes.
+
+Note
+Three of six components are owned (50%) while the screen reads 58% ready. The sources do not say how
+readiness is weighted, for example by task completion or cost. See Part 5.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 17
+
+(cid:127)
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+PART 3
+
+Outfit Wearing journey
+
+Ten screens that take the 3D mannequin from a plain base to a fully dressed look built
+from the items the user already owns. Five screens are marked PROPOSED FEATURE.
+
+3.1 The journey in one narrated paragraph
+
+The user opens the project for Gojo Satoru – Season 2 Uniform and picks which outfit variant to work on.
+They open their wardrobe, where every item they own is filed into the slot it belongs to (wig, top, bottom,
+gloves, shoes). Tapping an item makes the mannequin wear it instantly and tapping again takes it off.
+Instead of tapping, the user could type or speak a command such as Put on my red wig instead of the silver
+one, and the assistant changes the outfit only after they confirm. They can change the color of any piece,
+with the character's target colors suggested first. Slots they do not yet own appear as faint ghost pieces so
+they can judge the whole look before buying, and they can compare what they have today with what they
+would have after one purchase. They check the outfit from the front, side and back on a male or female
+body, save several looks per project and undo a swap they did not like. A final screen explains what the
+preview does and does not show.
+
+The overview flow slide, From wardrobe to wearing, reads: 1 Pick variant → 2 Open wardrobe → 3 Tap to
+wear → 4 Say a command (PROPOSED) → 5 Change color → 6 See missing (PROPOSED) → 7 Compare looks
+(PROPOSED) → 8 Check angles → 9 Save look (PROPOSED) → 10 Share plan. Its closing line is ONE MODEL ·
+MANY LOOKS · YOU CHOOSE EVERY CHANGE.
+
+Overview flow from the Wearing deck. Amber boxes are the proposed features.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 18
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+A promise repeated on every screen
+Every Wearing screen carries the same footnote: 3D pieces are simple colored shapes, not exact
+replicas of your items. The preview is for planning silhouette and color, not for judging fabric or exact fit
+(Step 10 spells this out).
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 19
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 01 · OUTFIT WEARING
+
+Pick the look to wear
+
+Swapping variants changes the target colors of every slot, your own items stay in your
+wardrobe.
+
+AT A GLANCE
+
+Screen
+
+Variant picker on the project's 3D view
+
+Navigation
+tab
+
+Home
+
+Status
+
+PROPOSED FEATURE – not yet built
+
+KEY POINTS
+
+Four outfit variants for one character, shown as chips across the
+top.
+
+(cid:127) Changing the variant changes the target colors of every slot, but
+
+never touches the user's own items.
+
+The mannequin shows the chosen variant's colors.
+
+EVERY WORD ON THE SCREEN
+› Project title: Gojo Satoru – Season 2 Uniform
+› Variant chips: Season 2 Uniform (selected), Casual Streetwear, Unsealed
+
+Past, Vol 0 Outfit
+
+› A plain grey faceless mannequin with white short hair, black long-sleeve top,
+
+black trousers and black shoes on a lavender studio background
+
+› Footnote: 3D pieces are simple colored shapes, not exact replicas of
+
+your items.
+
+› Bottom bar: Home (active), Characters, My Items, Marketplace, Profile
+
+The screen, walked through in words
+
+A character often has more than one outfit, so the screen begins with a row of variant chips under the
+project title. In the example, Gojo has four: Season 2 Uniform (currently selected, in purple), Casual
+Streetwear, Unsealed Past and Vol 0 Outfit.
+
+The caption explains the rule behind the chips: switching variant changes the target colors for every slot,
+that is, what each slot should look like for that outfit. It does not change what the user owns. Their jacket,
+trousers, boots and wigs stay in the wardrobe regardless of which variant is selected; the app simply
+re-checks how well those items match the new targets.
+
+The mannequin in the middle shows the selected variant on a neutral grey body: a white short wig, a fitted
+black long-sleeve top, black straight trousers and black shoes. It is deliberately stylised (the footnote says
+so), because its job is to show color and silhouette.
+
+Note
+This slide carries the PROPOSED FEATURE badge, but the overview flow does not mark step 1 as proposed.
+See Part 5.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 20
+
+(cid:127)
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 02 · OUTFIT WEARING
+
+Your wardrobe, slot by slot
+
+Every owned item lands in the slot it belongs to.
+
+AT A GLANCE
+
+Screen
+
+Your wardrobe
+
+Navigation
+tab
+
+My Items
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) Owned items are filed under five slots: Wig, Top, Bottom, Gloves,
+
+Shoes.
+
+Two wigs are owned (red and silver) but only one can occupy the
+Wig slot at a time.
+
+(cid:127) Blindfold, Ear cuff and Prop accessory are owned/tracked but not
+
+shown in 3D yet.
+
+EVERY WORD ON THE SCREEN
+› Heading: Your wardrobe
+› A grey viewing area (the 3D view is still empty or loading in the mock-up)
+› Subheading: Your Items
+› Black jacket (top) – Owned
+› Black dress pants (bottom) – Owned
+› Black combat boots (shoes) – Owned
+› Red cosplay wig (wig) – Owned
+› Silver wig (wig) – Owned
+› Note: Not shown in 3D yet: Blindfold, Ear cuff, Prop accessory
+› Slot chips: Wig, Top (highlighted), Bottom (highlighted), Gloves, Shoes
+› Footnote: 3D pieces are simple colored shapes, not exact replicas of your items.
+
+The screen, walked through in words
+
+The wardrobe screen lists everything the user owns as a grid of green-outlined cards, each saying what the
+item is, which slot it belongs to in brackets, and the word Owned. Read aloud: a black jacket (top), black
+dress pants (bottom), black combat boots (shoes), a red cosplay wig (wig) and a silver wig (wig). There are
+no owned gloves yet, which is why the Gloves slot later shows as a missing piece.
+
+Because slots are exclusive, the two wigs compete for the single Wig slot; wearing one replaces the other. A
+short note under the cards lists items the app tracks but cannot yet draw on the mannequin: Blindfold, Ear
+cuff and Prop accessory. Below that, five slot chips (Wig, Top, Bottom, Gloves, Shoes) act as a filter or
+legend, and in the mock-up Top and Bottom are highlighted. The large grey rectangle at the top is the 3D
+viewing area, shown here as an empty placeholder.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 21
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 03 · OUTFIT WEARING
+
+Tap to wear
+
+Tap an owned item and the model wears it instantly; tap again to take it off.
+
+AT A GLANCE
+
+Screen
+
+Tap an item to wear it
+
+Navigation
+tab
+
+Home
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) Wearing is a single tap; taking off is a second tap on the same item.
+
+The picture compares before (bald mannequin) and after (silver wig
+on).
+
+(cid:127) A confirmation banner states what changed.
+
+EVERY WORD ON THE SCREEN
+› Heading: Tap an item to wear it
+› A split image: left, a mannequin with a black tee and black trousers and no hair;
+
+right, the same mannequin with a silver bob wig
+
+› Selected item card: Silver wig · Selected
+› Dark banner: Silver wig is now on your Wig slot
+› Footnote: 3D pieces are simple colored shapes, not exact replicas of your items.
+
+The screen, walked through in words
+
+This is the heart of the wardrobe experience. The user taps an item in their wardrobe and the mannequin
+wears it immediately, with no menus and no confirmation step. The screen shows the effect as a
+side-by-side: the left mannequin is without a wig and the right one wears a silver bob.
+
+Under the picture the chosen item is outlined in purple and labelled Silver wig · Selected. A dark banner
+confirms in words: Silver wig is now on your Wig slot. Tapping the same item again takes it off. Because
+each slot holds one item, tapping the red wig next would replace the silver wig automatically.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 22
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 04 · OUTFIT WEARING
+
+Say what to wear
+
+Type or speak a command; the assistant only changes the outfit after you confirm.
+
+AT A GLANCE
+
+Screen
+
+Assistant outfit command
+
+Navigation
+tab
+
+Home
+
+Status
+
+PROPOSED FEATURE – not yet built
+
+KEY POINTS
+
+(cid:127) Natural-language command, typed or spoken.
+
+The assistant repeats what it understood in a structured form.
+
+(cid:127) Nothing changes until you tap Confirm.
+
+EVERY WORD ON THE SCREEN
+› Heading: Assistant outfit command
+› A mannequin in a black long-sleeve top and trousers with no wig
+› Input line: ◉ Put on my red wig instead of the silver one
+› Interpretation card: I understood: swap Wig → Red cosplay wig
+› Buttons: Confirm, Cancel
+› Reassurance: Nothing changes until you tap Confirm.
+› Footnote: 3D pieces are simple colored shapes, not exact replicas of your items.
+
+The screen, walked through in words
+
+For users who prefer words to taps, this proposed screen accepts a command. The circular mark at the start
+of the input line suggests voice input; the example command is Put on my red wig instead of the silver one.
+
+The assistant does not act straight away. It first translates the sentence into a precise action, shown in a
+lavender card: I understood: swap Wig → Red cosplay wig. The user then chooses Confirm or Cancel. A
+line beneath states the safety rule plainly: Nothing changes until you tap Confirm. This keeps the user in
+control and guards against the assistant misunderstanding, for example picking the wrong wig.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 23
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 05 · OUTFIT WEARING
+
+Change the color
+
+Pick any color; the character's target colors are suggested first.
+
+AT A GLANCE
+
+Screen
+
+Customize outfit
+
+Navigation
+tab
+
+Home
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) Eight color swatches for the selected piece (the Top in the
+
+example).
+
+The character's own colors are shown separately as suggestions.
+
+(cid:127) A green confirmation appears when the choice matches the
+
+character.
+
+EVERY WORD ON THE SCREEN
+› Heading: Customize outfit
+› A mannequin in a black short-sleeve top and grey trousers
+› Label: Top color
+› Eight swatches: white, light grey, grey, black (selected), red, blue, purple, pink
+› Label: Character colors – two dots: black and grey
+› Green banner: ✓ Matches character color
+› Footnote: 3D pieces are simple colored shapes, not exact replicas of your items.
+
+The screen, walked through in words
+
+Here the user recolors a piece. The label says which slot is being edited, Top color, and a row of eight
+swatches follows: white, light grey, grey, black, red, blue, purple and pink. Black is selected and has a
+purple ring around it.
+
+The guidance comes from the character: a smaller row labelled Character colors shows black and grey, the
+colors the character actually wears. When the chosen swatch is one of them, a green banner confirms ✓
+Matches character color. The rule on the slide is that any color can be picked, but the character's target
+colors are suggested first, so the user is nudged toward accuracy without being restricted.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 24
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 06 · OUTFIT WEARING
+
+See what's missing
+
+Slots you don't have yet appear as ghost pieces so you can judge the whole look before
+buying.
+
+AT A GLANCE
+
+Screen
+
+Missing pieces preview
+
+Navigation
+tab
+
+Home
+
+Status
+
+PROPOSED FEATURE – not yet built
+
+KEY POINTS
+
+(cid:127) Unowned slots are shown as faint ghost pieces beside the
+
+mannequin.
+
+(cid:127) Each missing piece links to an action: find it or mark it to make.
+
+(cid:127) Helps decide whether a purchase is worth it.
+
+EVERY WORD ON THE SCREEN
+› Heading: Missing pieces preview
+› A mannequin with white spiky hair, black high-collar top, black trousers, dark
+gloves and boots, with faint ghost pictures of a spiky wig (left) and a pair of
+gloves (right)
+
+› Green-outlined card: Wig – White · Spiky – Not owned / Find in
+
+Marketplace
+
+› Purple-outlined card: Gloves – Black · Fitted – Not owned / Mark as make
+
+it
+
+› Footnote: 3D pieces are simple colored shapes, not exact replicas of your items.
+
+The screen, walked through in words
+
+Most previews only show what you have. This proposed screen shows what you lack. Pieces the user does
+not own appear as translucent ghost items floating beside the mannequin, in the example a white spiky wig
+on the left and black fitted gloves on the right, so the whole look can be judged before any money is spent.
+
+Beneath the picture, each missing piece has its own card with a next step. The wig card says Wig – White ·
+Spiky – Not owned and offers Find in Marketplace (it links to shopping). The gloves card says Gloves – Black
+· Fitted – Not owned and offers Mark as make it (it changes the sourcing status so the item becomes a
+crafting task).
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 25
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 07 · OUTFIT WEARING
+
+Compare two looks
+
+Compare what you have today with what you could have after one purchase.
+
+AT A GLANCE
+
+Screen
+
+Compare looks
+
+Navigation
+tab
+
+Home
+
+Status
+
+PROPOSED FEATURE – not yet built
+
+KEY POINTS
+
+Two mannequins side by side: Look A (owned only) and Look B (with
+white wig).
+
+(cid:127) Each look reports how many of the five slots are filled and a
+
+percentage.
+
+(cid:127) Choose with Use Look B or Keep Look A.
+
+EVERY WORD ON THE SCREEN
+› Heading: Compare looks
+› Two mannequins in black tops and trousers; the right one also wears a white
+
+wig
+
+› Left caption: Look A – Owned items only / 3 of 5 slots · 60%
+› Right caption: Look B – With white wig / 4 of 5 slots · 80%
+› Buttons: Use Look B, Keep Look A
+› Footnote: 3D pieces are simple colored shapes, not exact replicas of your items.
+
+The screen, walked through in words
+
+This proposed screen turns a buying decision into a picture. Two mannequins stand next to each other.
+Look A is what the user can wear today, using owned items only: three of five slots filled, 60%. Look B is
+the same look after adding one purchase, the white wig: four of five slots, 80%.
+
+The numbers make the value of the purchase concrete: one wig lifts completeness from 60% to 80%. The
+two buttons at the bottom decide what happens next: Use Look B (primary, purple) adopts the
+hypothetical look, while Keep Look A stays with what the user has.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 26
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 08 · OUTFIT WEARING
+
+Check every angle
+
+Switch body type and angle; your outfit stays on the model.
+
+AT A GLANCE
+
+Screen
+
+View outfit
+
+Navigation
+tab
+
+Home
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) Body type: Male or Female.
+
+(cid:127) Angles: Front, Side, Back, plus free rotation.
+
+(cid:127) Gestures: Drag to rotate · Pinch to zoom.
+
+EVERY WORD ON THE SCREEN
+› Heading: View outfit
+› Toggle: Male · Female
+› A side view of a mannequin with white short hair, black short-sleeve top, black
+
+trousers and black shoes
+
+› Angle buttons: Front, Side, Back
+› Hint: Drag to rotate · Pinch to zoom
+› Footnote: 3D pieces are simple colored shapes, not exact replicas of your items.
+
+The screen, walked through in words
+
+Costumes are judged from every side, so this screen is about viewpoint. A segmented control at the top
+switches between a Male and a Female body. The mannequin is shown from the side in the example, with
+the white wig, black top, black trousers and black shoes in profile.
+
+Under the picture, Front, Side and Back jump to the standard angles, and the hint Drag to rotate · Pinch
+to zoom says the user can also turn and zoom freely with their fingers. The slide's rule is that the outfit
+stays on the model when body type or angle changes, so the user never has to dress the mannequin again.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 27
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 09 · OUTFIT WEARING
+
+Save and undo looks
+
+Keep several outfits per project and step back after a swap you didn't like.
+
+AT A GLANCE
+
+Screen
+
+Saved looks
+
+Navigation
+tab
+
+Home
+
+Status
+
+PROPOSED FEATURE – not yet built
+
+KEY POINTS
+
+(cid:127) Several named looks per project: Con day look, Photoshoot look,
+
+Budget look.
+
+(cid:127) Actions: Save current look, Undo, Remove all.
+
+Looks are saved per project.
+
+EVERY WORD ON THE SCREEN
+› Heading: Saved looks
+› A mannequin with white wavy hair, black fitted top, black wide trousers and
+
+black gloves
+
+› Look chips: Con day look (selected), Photoshoot look, Budget look
+› Buttons: Save current look, Undo, Remove all
+› Note: Saved per project.
+› Footnote: 3D pieces are simple colored shapes, not exact replicas of your items.
+
+The screen, walked through in words
+
+The same character is rarely worn the same way twice, so this proposed screen lets the user keep several
+outfits in one project. The three chips in the example name different purposes: a Con day look for the
+convention, a Photoshoot look and a Budget look built to a lower cost. Con day look is selected and
+displayed on the mannequin.
+
+Save current look stores whatever the mannequin is wearing. Undo steps back after a swap the user did
+not like, and Remove all (in red) strips the mannequin. A line beneath confirms scope: Saved per project,
+so a look belongs to the character project it was created in.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 28
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+STEP 10 · OUTFIT WEARING
+
+What you see, and what you don't
+
+The preview is for planning the silhouette and colors, not for judging fabric or exact fit.
+
+AT A GLANCE
+
+Screen
+
+About the 3D preview
+
+Navigation
+tab
+
+Home
+
+Status
+
+Designed screen
+
+KEY POINTS
+
+(cid:127) Shown in 3D: Wig, Top, Bottom, Gloves, Shoes.
+
+(cid:127) Not shown yet: Blindfold, Ear cuff, Prop accessory, Belt.
+
+The checklist and budget still count every item.
+
+EVERY WORD ON THE SCREEN
+› Heading: About the 3D preview
+› A mannequin in the middle with small product tiles around it: a wig and a top
+
+and trousers on the left, gloves and shoes on the right
+› ○ Shown in 3D: Wig, Top, Bottom, Gloves, Shoes
+› ○ Not shown yet: Blindfold, Ear cuff, Prop accessory, Belt
+› ○ Pieces are simple colored shapes, not exact replicas.
+› Green box: The checklist and budget still count every item, even the
+
+ones not shown in 3D.
+
+The screen, walked through in words
+
+The closing screen sets expectations. The picture shows the mannequin surrounded by the five piece types
+the preview can draw: wig, top, bottom, gloves and shoes. Three statements follow. First, what is shown in
+3D: Wig, Top, Bottom, Gloves and Shoes. Second, what is not shown yet: Blindfold, Ear cuff, Prop accessory
+and Belt. Third, a reminder that pieces are simple colored shapes and not exact replicas of the user's items.
+
+The green box at the bottom prevents a misunderstanding: the lack of a 3D model for an item does not
+remove it from the plan. The checklist and budget still count every item, even the ones not shown
+in 3D. The purpose of the preview is planning silhouette and color, not judging fabric or exact fit.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 29
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+PART 4
+
+3D Wardrobe Visualization –
+Technical Guide
+
+How to build the experience described in Parts 2 and 3. The guide was prepared on
+October 27, 2026 and focuses on adding proper garments and accessories to a 3D model
+the team already has, in a look-only way with no physics.
+
+4.1 App concept overview
+
+The application lets users see the clothes, wigs and accessories they already own on a personalised 3D
+model of themselves. Users upload photos of their real items, and the system places the visual appearance
+of those items onto the 3D model so the user can rotate it and inspect complete looks.
+
+Critical design decision: no physics. Cloth simulation (drape, folds, stretch, gravity) is intentionally
+excluded. The system concentrates only on the visual look: color, pattern, style, proportion and correct
+placement. In plain terms, the model is dressed like a paper doll that can be turned in 3D rather than like
+fabric falling on a body. This keeps the solution practical, quicker to build and faster on mobile devices,
+while still delivering a convincing experience.
+
+Starting point (confirmed)
+
+The team already has a 3D model of the user that includes hair.
+
+The model currently lacks proper garments.
+
+The main work is therefore clothing this existing model and supporting accessories and optional wigs.
+
+Full photo-to-avatar generation from scratch is not required for the body itself.
+
+Core value proposition
+
+(cid:127) Users see their real wardrobe on a 3D version of themselves, not on generic fashion models.
+
+(cid:127) Rapid outfit experimentation without physically trying items on.
+
+(cid:127) Support for garments, wigs and hairstyles, hats, glasses, jewelry, bags and shoes.
+
+Interactive rotation, so the full look can be inspected from any angle.
+
+(cid:127) Clean separation between body, hair/wigs, garments and accessories for easy swapping.
+
+4.2 Existing solutions and market context
+
+Several apps already cover parts of digital wardrobe management and virtual try-on, but most remain 2D or
+offer limited 3D. Understanding them helps position a differentiated product.
+
+App / service
+
+Focus
+
+3D support
+
+Notes
+
+Closet DJ, Pureple,
+GetWardrobe, Wardrowbe
+
+Digital closet and outfit
+planning
+
+Mostly 2D
+
+Strong inventory features; try-on is
+secondary or absent.
+
+FASHN AI
+
+High-quality virtual try-on
+(API)
+
+2D →
+multi-view
+
+Excellent garment fidelity;
+commonly used as a backend.
+
+AR try-on apps
+
+Live camera overlay
+
+Limited 3D
+
+Good for accessories; less accurate
+for full outfits.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 30
+
+(cid:127)
+(cid:127)
+(cid:127)
+(cid:127)
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+App / service
+
+Focus
+
+3D support
+
+Notes
+
+Fashion e-commerce
+VTON
+
+Catalog garments on a
+user photo
+
+Usually 2D
+
+Optimised for product sales, not a
+personal wardrobe.
+
+Opportunity. Few consumer apps combine a true personal 3D avatar (one the user already owns) with the
+user's own digitised wardrobe, including garments, optional wigs and accessories, under a practical
+look-only pipeline. That is the niche the proposed app targets.
+
+4.3 Technical approach – look-only on the existing 3D model
+
+Because the model with hair already exists, the architecture is simpler. Three pillars remain: (1) prepare
+the existing model for clothing and optional wig swaps, (2) digitise the user's real items, and (3) place the
+visual look of those items onto the model without physics.
+
+4.3.1 Preparing the existing 3D model
+
+The current model already contains hair. For maximum flexibility with wigs, prepare two versions:
+
+(cid:127) Version A – Original (haired): keep as an optional preset so users who do not want to change hair
+
+can still try garments and accessories on their current look.
+
+(cid:127) Version B – Bald or very short neutral base (strongly recommended): clean scalp geometry
+
+with clear attachment points (top of head / hairline). This becomes the primary base when users want
+to try different wigs. Existing hair would otherwise clip, float or blend poorly with new wigs.
+
+Industry practice for character creators and virtual try-on systems that support hair swapping is to start
+from a bald or very short base plus separate hair/wig assets. This gives the cleanest results even with a
+look-only (non-physics) approach.
+
+4.3.2 Digitising user items (garments, wigs, accessories)
+
+Users photograph their own clothes, wigs, hats, bags, jewelry and so on. AI performs background removal,
+categorisation and attribute extraction so each item becomes a clean visual asset ready for placement.
+
+(cid:127) Best results come from well-lit, front-facing photos with minimal wrinkles and plain backgrounds.
+
+(cid:127) Multiple angles help for structured accessories and wigs.
+
+(cid:127) Category and attributes (color, pattern, type) can be extracted with CLIP, Vision Transformers or
+
+modern vision-language models (VLMs).
+
+4.3.3 Visual placement of garments (no physics)
+
+Items are placed using category-aware rules and high-quality image generation or compositing. The goal is
+correct style, color, pattern and position on the body, not real fabric behaviour. Three practical techniques
+are described:
+
+(cid:127) Hybrid multi-view approach (recommended starting point). Render the existing 3D model
+from several fixed camera angles (front, three-quarter, side, back). Feed those renders plus the
+user's garment photo into a strong virtual try-on model. Display the resulting multi-view images as an
+interactive, rotatable experience. This currently gives the best visual quality with the least
+engineering risk.
+
+(cid:127) Texture / UV projection. Project the cleaned garment image onto the corresponding UV regions of
+the torso, legs and so on. This is truly 3D, but quality depends on clean UVs and good alignment.
+
+(cid:127) Simple layered 3D assets. Basic garment meshes that roughly match body regions, with the user's
+
+photo applied as texture. This works better for structured items than for soft clothing.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 31
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+4.3.4 Wigs – simulation versus look-only
+
+Because the overall system deliberately avoids physics, wigs are treated exactly like garments: the visual
+look (style, color, volume, length) is transferred onto the bald/neutral base. Strand-level hair simulation,
+gravity or cloth-like physics for hair are not attempted.
+
+(cid:127) Use the bald (or very short) version of the model as the base for any wig placement.
+
+(cid:127) Apply the wig look through a strong try-on / hair-swap model or through simple texture and shape
+
+projection.
+
+(cid:127) Specialised hair-swap or face-to-model tools can improve quality, but the principle remains look-only.
+
+(cid:127) Keep the original haired model available as a non-wig option.
+
+4.3.5 Accessories
+
+Hats, glasses, earrings, necklaces, bags and shoes are generally easier than soft garments because they
+can use fixed attachment points on the skeleton of the existing 3D model. They can be placed with
+category-aware rules or simple 3D overlays. A high-quality try-on model that already supports accessories
+(for example a FASHN-class model) can also handle many of them in the multi-view pipeline.
+
+4.4 Recommended AI models and tools
+
+The stack prioritises the visual fidelity of garments, wigs and accessories on top of the 3D model that
+already exists.
+
+Component
+
+Recommended options
+
+Role in your setup
+
+Existing 3D model
+
+Current model (haired) plus a bald/short
+version
+
+Primary body. The bald version enables
+clean wig swaps.
+
+Garment look transfer
+
+FASHN Try-On (Max / v1.6); strong
+diffusion or FLUX-based VTON models
+
+Transfer the exact color, pattern and style
+of the user's clothes onto the body.
+
+Wigs and hair
+
+Hair-swap / face-to-model tools plus
+FASHN Face-to-Model or multi-image
+editors
+
+Apply the wig look onto the bald base.
+Avoid physics simulation.
+
+Accessories
+
+FASHN (supports shoes, bags, hats,
+jewelry) or fixed 3D attachment points
+
+Hats, glasses, bags, jewelry, shoes.
+
+Item understanding
+
+CLIP, Vision Transformers, modern VLMs
+
+Category, color and pattern extraction from
+user photos.
+
+3D viewer
+
+Three.js / React Three Fiber / Babylon.js
+
+Interactive rotation and multi-angle display.
+
+Why FASHN-class models matter. Leading virtual try-on systems achieve high garment fidelity,
+preserving logos, patterns and fabric appearance, while keeping identity. When rendered from multiple
+consistent camera angles onto the existing 3D model, the result feels convincingly three-dimensional
+without real-time cloth physics.
+
+4.5 Practical end-to-end pipeline
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 32
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+Step
+
+What happens
+
+Details
+
+1 – Prepare the 3D
+model (one-time)
+
+Create the two
+bases
+
+2 – Item digitisation
+
+Photograph, clean,
+classify, store
+
+3 – Outfit assembly
+and visualisation
+
+Select, place,
+render
+
+Keep the haired model as an “Original Hair” preset. Create a bald
+or very short neutral version with a clean scalp and clear
+attachment points; it becomes the default base for wig
+experiments and often for general clothing. Ensure reasonable
+UVs and topology if texture projection is planned later.
+
+The user photographs each garment, wig or accessory. The
+system removes the background, categorises the item, extracts
+attributes and stores a clean visual asset in the user's digital
+wardrobe.
+
+The user selects items (or receives suggestions). If a wig is
+selected, switch to the bald base and apply the wig look; if none,
+use the original haired model (or bald plus default short hair).
+Apply garment looks through multi-view try-on (recommended)
+or texture projection. Place accessories through attachment
+points or the same try-on pipeline. Generate multiple angles so
+the model can be rotated interactively.
+
+4 – Interaction and
+saving
+
+Rotate, swap, save
+
+The user rotates the view, swaps individual pieces (wig, top,
+bottom, accessories) and can save complete looks.
+
+4.6 Accuracy considerations (look-only)
+
+Because physics is omitted, “accuracy” means visual correctness of appearance and placement, not
+precise real-world size or fit prediction under fabric behaviour.
+
+(cid:127) High-quality, well-lit, front-facing item photos produce the best transfer results.
+
+(cid:127) Consistent lighting and camera style across the generated views keep the 3D experience coherent.
+
+(cid:127) Wigs look significantly cleaner on a bald/neutral base than when forced over existing long hair.
+
+(cid:127) Accessories with rigid geometry (glasses, structured bags, jewelry) are usually more reliable than
+
+soft, flowing garments.
+
+The hybrid path (the real 3D model plus multi-view high-fidelity try-on) currently offers the best
+balance of realism and engineering effort.
+
+Providing basic body measurements (if available) can still help scale and proportion even when the
+model already exists.
+
+4.7 Suggested technology stack
+
+Layer
+
+Suggested technologies
+
+3D model source
+
+Existing model (haired) plus a prepared bald/short version
+
+Frontend / 3D viewer
+
+React (or React Native) with React Three Fiber / Three.js / Babylon.js
+
+Backend / API
+
+Python (FastAPI or similar) or Node, for orchestration of AI calls
+
+Garment / wig look transfer
+
+FASHN API or equivalent high-quality VTON / hair-swap models; multi-view
+rendering
+
+Item processing
+
+Background removal plus CLIP / VLM for categorisation and attributes
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 33
+
+(cid:127)
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+Layer
+
+Storage
+
+Mobile
+
+Suggested technologies
+
+Object storage for images and meshes; a database for wardrobe metadata and
+saved looks
+
+Progressive web app or native shell; heavy generation offloaded to the server
+
+4.8 Suggested development roadmap
+
+Phase
+
+Goal
+
+Scope
+
+Phase 1 – MVP
+
+Fastest usable
+product
+
+Phase 2 – Clean base
++ better clothing
+
+Quality and
+reliability
+
+Use the existing 3D model (the haired version is fine).
+Multi-view virtual try-on of user garments on renders of the
+model. Basic digital wardrobe (upload, categorise, save outfits).
+Support tops, bottoms and dresses; early accessory
+experiments.
+
+Create the bald / neutral short-hair version of the model.
+Improve multi-view consistency and garment fidelity. Add more
+reliable accessory placement through attachment points.
+
+Phase 3 – Full look
+coverage (wigs +
+polish)
+
+Completeness
+
+Robust wig support on the bald base (look-only transfer). The
+original haired model stays available as a preset. Outfit
+suggestions based on the user's digitised inventory.
+Performance and UX polish for mobile devices.
+
+4.9 Summary of all key decisions
+
+The app visualises the user's own attire (garments, optional wigs, accessories) on a 3D model.
+
+(cid:127) A 3D model that includes hair already exists, so full photo-to-body generation is not required.
+
+Physics-based cloth and hair simulation is deliberately omitted; only the visual look matters.
+
+For clean wig support, prepare a bald or very short neutral version of the model as the primary base,
+and keep the original haired model as an optional “current hair” preset.
+
+(cid:127) Recommended clothing method: hybrid multi-view try-on (a strong VTON model such as a
+
+FASHN-class model) driven by renders of the existing 3D model.
+
+(cid:127) Accessories use fixed attachment points or the same try-on pipeline.
+
+(cid:127) Wigs are look-only assets applied to the bald base, with no strand simulation.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 34
+
+(cid:127)
+(cid:127)
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+PART 5
+
+Connecting product and technology
+
+How the screens in Parts 2 and 3 map onto the technical guide in Part 4, plus reference
+tables, a glossary and the open points found while compiling the three documents.
+
+5.1 Which technical layer powers which screen
+
+The slide decks describe what the user sees; the technical guide describes how it could be produced. The
+table below links them. The links are interpretive: the sources do not state them in these exact words.
+
+Screen / feature
+
+Technical idea from the guide
+
+Planning 2–3: scan the reference and detect
+components with confidence scores
+
+Item-understanding layer: CLIP, Vision Transformers or modern
+VLMs for category, color and pattern extraction.
+
+Planning 5 and Wearing 8: 3D mannequin,
+Male/Female, Front/Side/Back, rotate and
+zoom
+
+3D viewer (Three.js / React Three Fiber / Babylon.js) plus
+multi-angle display; fixed camera angles in the multi-view
+approach.
+
+Wearing 2: wardrobe slots
+
+Digital wardrobe: clean visual assets with category and
+attributes, stored in object storage with metadata in a database.
+
+Wearing 3: tap to wear / tap to remove
+
+Outfit assembly (pipeline step 3): swap individual pieces and
+re-render or re-composite.
+
+Wearing 3 and 9: wigs, silver and red wigs,
+wig slot
+
+Bald/neutral base model with clean attachment points; wig
+treated as a look-only asset; haired model kept as the “current
+hair” preset.
+
+Wearing 5: recolor a piece
+
+Look-only treatment: color is a visual attribute, so recoloring
+needs no physics. Implementation (texture tint versus
+regenerated render) is not specified in the sources.
+
+Wearing 6: ghost pieces for unowned slots
+
+Placement of simple 3D assets or overlays at fixed attachment
+points or body regions.
+
+Wearing 4: assistant commands
+
+Not covered in the technical guide; it would sit in the backend
+orchestration layer. Marked PROPOSED.
+
+Wearing 9: save looks per project
+
+Interaction and saving (pipeline step 4); database for wardrobe
+metadata and saved looks.
+
+Wearing 10 and every footnote: “simple
+colored shapes, not exact replicas”
+
+Accuracy considerations: look-only means visual correctness, not
+real-world fit or fabric behaviour.
+
+Planning 7–9: budget, overrun alert, search
+keywords
+
+Product logic outside the 3D guide; the guide does not cover it.
+
+5.2 Design tension to resolve: colored shapes versus try-on
+realism
+
+The two decks and the guide describe two different levels of visual fidelity for the 3D view, and the team
+should choose deliberately between them.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 35
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+(cid:127) Wearing deck: every screen says the 3D pieces are simple colored shapes, not exact replicas of the
+
+user's items, and the preview is for silhouette and color only.
+
+(cid:127) Technical guide: the recommended approach is a high-fidelity try-on model that transfers the exact
+color, pattern and style of the user's real garment photo onto renders of the 3D model, preserving
+logos and fabric appearance.
+
+These can coexist as phases: the colored-shape version matches the guide's “simple layered 3D
+assets” option and a faster first release, while the try-on approach matches the recommended hybrid
+route. The footnote wording would need to change once photo-faithful transfer is live.
+
+5.3 Consistency notes found across the three documents
+
+The screens use sample data, and a few details do not line up with each other. None are errors in the
+technical guide; they are points to settle before build or before the deck is presented.
+
+#
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+Observation
+
+Where
+
+Headline estimate ₱4,200 does not equal the sum of the listed lines (₱3,600).
+
+Planning 7
+
+The overrun alert says ₱650 over ₱5,000, yet the tracker shows an estimate of
+₱4,200 (₱800 under). The alert scenario (adding leather gloves) is not reconciled
+with the tracker.
+
+Planning 7 and 8
+
+The suggested glove swap saves about ₱400, which would not clear a ₱650 overrun
+by itself.
+
+Planning 8
+
+Blindfold is priced at ₱250 (AI estimate) in the tracker but marked Owned in the
+summary.
+
+Planning 7 and 10
+
+Gloves are Done (“Buy gloves”) in the plan but To buy in the summary; they also
+appear in Smart Shopping with a ₱250–₱650 range.
+
+Planning 6, 9, 10
+
+Shoes are Owned in the tracker and summary but still appear in Smart Shopping
+with a ₱1,200–₱2,000 range.
+
+Planning 7, 9, 10
+
+58% ready, while 3 of 6 components are owned (50%). The readiness formula is not
+stated.
+
+Planning 10
+
+The target date is October 31, 2025 in the brief, and the plan shows “42 days until
+Cosplay Matsuri”. The date shown on the mock-up is one year before this guide's
+preparation date.
+
+Planning 1, 6
+
+The 3D preview render shows a blindfold, while the Wearing deck lists the blindfold
+as not shown in 3D. The Planning deck lists only Ear cuff and Prop accessory as not
+shown; the Wearing deck adds Blindfold, and Step 10 also adds Belt.
+
+Planning 5; Wearing
+2, 10
+
+10
+
+The reference sheet on the breakdown screen shows a long-coat design, whereas
+the detected components describe a high-collar jacket and straight trousers.
+
+Planning 3
+
+11 Wearing Step 1 carries a PROPOSED FEATURE badge on the slide but is not
+
+Wearing 1, 10, flow
+
+highlighted as proposed on the overview flow. The flow labels step 10 “Share plan”,
+while slide 10 is “What you see, and what you don't”.
+
+12
+
+On the shopping cards the teal button covers part of the price line.
+
+Planning 9
+
+13
+
+The same screens use “Pants” (tracker, summary) and “Bottom” (breakdown, 3D
+layers).
+
+Planning 3, 5, 7, 10
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 36
+
+(cid:127)
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+5.4 Glossary
+
+Term
+
+Component
+
+Slot
+
+Meaning in this guide
+
+One part of a costume detected or added by the user: wig, top, gloves, bottom,
+shoes, accessory.
+
+A place on the 3D mannequin that holds exactly one item: Wig, Top, Bottom,
+Gloves, Shoes.
+
+Own it / Buy it / Make it
+
+The three sourcing statuses for a component. They drive cost (Own it = ₱0),
+shopping searches and crafting tasks.
+
+Target colors
+
+The colors a slot should have to match the character or outfit variant.
+
+Variant
+
+An alternative outfit for the same character (e.g. Season 2 Uniform, Casual
+Streetwear).
+
+Ghost piece
+
+A translucent preview of a piece the user does not own yet.
+
+Look
+
+Confidence
+
+Look-only
+
+A saved combination of items on the mannequin.
+
+The AI's percentage certainty that a detected component is correct.
+
+Showing the visual appearance of items without simulating cloth or hair physics.
+
+Bald / neutral base
+
+A version of the 3D model with no hair (or very short hair) and clear head
+attachment points, used for clean wig swaps.
+
+VTON
+
+Virtual try-on: AI that places a garment's appearance onto a person or model
+image.
+
+Multi-view
+
+Rendering the model from several fixed camera angles so the result can be rotated.
+
+UV projection
+
+Mapping a flat image onto a 3D surface using its UV coordinates.
+
+CLIP / VLM
+
+Image-understanding models used to classify items and extract color, pattern and
+type.
+
+Cosplay Matsuri
+
+The event named in the countdown (“42 days until Cosplay Matsuri”).
+
+5.5 Suggested next steps
+
+(cid:127) Decide the first-release visual standard for the 3D view (colored shapes or photo-faithful try-on) and
+
+update the footnote wording to match.
+
+(cid:127) Create the bald/neutral base and attachment points; this unblocks wig swapping, ghost pieces and
+
+the wig screens in Wearing 3, 6 and 7.
+
+(cid:127) Define the readiness percentage and the budget estimate formula, then update the sample numbers
+
+so the tracker, alert and summary agree.
+
+(cid:127) Remove owned items from Smart Shopping and make plan and summary statuses match (gloves,
+
+blindfold, shoes).
+
+(cid:127) Confirm which Wearing features move from proposed to committed (assistant commands, ghost
+pieces, compare looks, saved looks, and the variant picker) and mark them consistently on the
+overview flow.
+
+(cid:127) Extend 3D coverage to the items now listed as not shown (blindfold, ear cuff, prop accessory, belt) as
+
+accessory attachment points mature, following Phase 2 of the roadmap.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 37
+
+ForgeMind  ·  Complete Product & Technical Guide
+
+Visual + verbal walkthrough
+
+One connected workflow · ten decisions made clear. One model · many looks · you choose every
+change.
+
+Compiled from: ForgeMind AI Planning · ForgeMind Outfit Wearing · 3D Wardrobe Visualization App Guide
+
+Page 38
+
+

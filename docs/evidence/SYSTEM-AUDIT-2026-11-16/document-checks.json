@@ -1,0 +1,52 @@
+{
+  "files": 44,
+  "unique_byte_contents": 32,
+  "duplicate_extra_copies": 12,
+  "duplicate_groups": [
+    [
+      "D01",
+      "D44"
+    ],
+    [
+      "D02",
+      "D25"
+    ],
+    [
+      "D03",
+      "D26"
+    ],
+    [
+      "D04",
+      "D27"
+    ],
+    [
+      "D05",
+      "D28"
+    ],
+    [
+      "D08",
+      "D14"
+    ],
+    [
+      "D10",
+      "D21"
+    ],
+    [
+      "D12",
+      "D13",
+      "D15",
+      "D23"
+    ],
+    [
+      "D22",
+      "D36"
+    ],
+    [
+      "D24",
+      "D38"
+    ]
+  ],
+  "all_original_document_hashes_unchanged": true,
+  "extraction_errors": [],
+  "pdf_visual_limit": "D09 vector-outline text is not recoverable through pypdf; six pages not visually accepted. Other PDF diagrams/layout not exhaustively visually reviewed."
+}

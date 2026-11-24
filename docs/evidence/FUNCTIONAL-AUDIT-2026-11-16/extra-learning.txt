@@ -1,0 +1,21 @@
+PASS curated catalog has unique IDs, uses, cues, cost and craft notes
+PASS illustration fur and pants receive catalog-only ranked reasons at Low
+PASS empty cues do not invent observed evidence; photo cues remain uncalibrated
+PASS material inputs reject hallucinated slots/cues, duplicate IDs and extra fields
+PASS corrections require exact confirmation and versioned labels-only consent
+PASS malformed/oversized snapshots and ownership IDs are rejected
+PASS snapshots are independent and retain original versus corrected values
+PASS export excludes other users, expired records and unconfirmed output
+PASS every route requires a session before material reads or correction writes
+PASS materials endpoint returns drafts, handles invalid input without writes
+PASS policy states retention, no photo storage and no automatic training
+PASS unexpected correction fields return 400 with zero writes
+PASS unconfirmed requests cause zero writes; valid confirmed request persists once
+PASS other account cannot export or delete owner labels
+PASS export is parseable NDJSON with only confirmed labels and no owner identity
+PASS store failures return sanitized 503 without echoing submitted data
+PASS owner can delete one or all labels; invalid IDs do not delete anything
+PASS retention startup sweep physically removes expired labels
+Passed: 18
+
+

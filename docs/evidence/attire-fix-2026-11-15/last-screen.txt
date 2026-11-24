@@ -1,0 +1,130 @@
+
+ForgeMind
+MY WORKSPACE
+My projects
+From your next idea to convention ready.
+
+1
+Projects
+1
+In progress
+0
+Completed
+
+All
+Active
+Completed
+Restore saved projects
+
+Planning
+TEST ONLY four-core flow
+Character not chosen
+
+2026-12-20
+
+₱3,000
+Readiness
+0%
+0/1 tasks complete
+Open project
+
+
+Plan your budget, character, materials and build in one connected workspace. You decide what to keep.
+Reference components
+Step 03 · Component breakdown
+Reference components
+Check pieces
+See on model
+Help improve
+Optional
+AI Costume Overview
+A highly stylized, abstract geometric costume consisting of flat, rectangular blocks. It features a medium blue upper body piece, a black lower body piece, and flat black foot bases. The design lacks visible organic shapes, limbs, arms, or detailed facial features, suggesting a minimalist or avant-garde reinterpretation of a humanoid character. The color palette is limited to a primary blue, a high-contrast black, and a neutral tan.
+Style: Minimalist, Abstract, Geometric · Colors: Medium Blue, Black, Tan, Beige
+Layering: Top layer (blue square) appears to overlap or sit directly above the bottom layer (black rectangle), which in turn rests on the flat black foot bases.
+Distinctive features: Sharp, straight 90-degree edges on all components.; Lack of visible arms or hands.; Uniform color saturation without visible texture or patterns.; Flat, board-like silhouette.
+Uncertain: Absence of arms and hands.; No visible fasteners to attach the blue top to the black bottom.; Material surface texture (whether it is drawn as leather, felt, or a smooth shield).; Head structure/hair is non-existent.
+Questions: Is the blue square intended to be a 3D box (armor) or a flat 2D garment coat?; Does the character have arms, or is the armless look an intentional design choice?; What is the intended texture surface (e.g., leather-like, matte fabric, or rough wood)?
+Show boxes
+1. TEST ONLY white coat
+Not sure
+about White
+Plan: Make
+Category: top · Missing
+Material: Not specified
+Project tools: Sewing kit
+Review costs in Budget planning. No price is assumed here.
+No description added.
+Details
+⌄
+Edit component
+2. Abstract Upper Body Block
+Looks right
+No target colors
+Plan: Buy
+Category: top · Missing
+Material: Not specified
+Project tools: Sewing kit
+Review costs in Budget planning. No price is assumed here.
+A large, solid medium-blue square or rectangle with sharp edges, serving as the main torso component.
+Reported colors: Medium Blue
+Uncertainty: Ambiguity between a front-facing panel and a 3D box silhouette.
+Suggested construction: Cutting square panels; Gluing edges (EVA cement); Sprite or frame assembly to hide joints
+Suggested tools: Ruler, Utility knife, EVA Foam cement, Acrylic paints, Small brush
+Details
+⌄
+Edit component
+3. Abstract Lower Body Panel
+Looks right
+about Black
+Plan: Buy
+Category: bottom · Missing
+Material: Not specified
+Project tools: Sewing kit
+Review costs in Budget planning. No price is assumed here.
+A tall, vertical black rectangle that tapers visually or connects the blue upper block to the feet.
+Reported colors: Black
+Uncertainty: Unclear if it is a single piece or two separate legs connected at the hip.
+Suggested construction: Straight-cut sewing; Internal boning or taping for rigidity
+Suggested tools: Sewing machine, Black thread, Ruler
+Details
+⌄
+Edit component
+4. Block Foot Bases
+Probably right
+about Black
+Plan: Buy
+Category: shoes · Missing
+Material: Not specified
+Project tools: Sewing kit
+Review costs in Budget planning. No price is assumed here.
+Two flat, elongated black rectangles positioned horizontally at the base of the figure.
+Reported colors: Black
+Uncertainty: Wearability and foot placement method are not visible.
+Suggested construction: Wrapping existing shoes; Cutting flat soles
+Suggested tools: Scissors, Contact cement
+Details
+⌄
+Edit component
+Confirm components
+Add missed piece
+SAVE TO MY PROJECT
+
+
+Home
+
+
+Projects
+
+
+Plan
+
+
+Market
+
+
+You
+
+Add selected proposals for review?
+Add these as new draft pieces without changing existing components or their IDs. Similar pieces can be excluded above or removed in review. Your list will be unlocked; edit names, materials and notes, then explicitly confirm the whole list. Tasks and expenses are not changed.
+Cancel
+Add to draft review

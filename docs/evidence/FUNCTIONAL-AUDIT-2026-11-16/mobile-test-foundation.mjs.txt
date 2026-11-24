@@ -1,0 +1,63 @@
+(node:27312) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/src/utils/planningBriefs.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ connected save creates separate IDs, reopens, edits same brief and preserves project/tasks/event (6.3393ms)
+✔ failed brief and project writes are retryable without duplicate briefs (2.8508ms)
+✔ missing/foreign brief and project identities fail without overwriting the project (1.3914ms)
+✔ MAKE to BUY retains two completed tasks, archives affected unfinished tasks and keeps other work (2.8245ms)
+✔ proposal rejection changes no tasks; acceptance is scoped; stale/tampered proposals fail (1.5079ms)
+✔ shared context assembles owned sources, excludes foreign rows and keeps unknowns explicit (2.0735ms)
+✔ add expense and set total remain distinct, exact and immutable (1.6261ms)
+✔ component allocation supports repeated types, owned items, tool/shipping costs and no invented prices (0.8961ms)
+✔ component sync preserves recorded costs, refuses ambiguous legacy conversion and adapter keeps UUID separate (2.3042ms)
+✖ repository preserves history, rejects repeated expense versions and recovers owner-scoped creation (1.5628ms)
+✖ actual router separates operations, validates amounts and enforces versions before writes (2.6025ms)
+✔ lost budget response blocks replay and reload recovers creation without another write (1.3527ms)
+✔ existing sourcing values and Bottom label; confirmed review only (0.5196ms)
+✔ fixed price ranges, owned zero, known and unknown materials (0.4679ms)
+✔ generated tasks use existing Task fields, stable IDs, lead times, difficulty and due ordering (0.4978ms)
+✔ regeneration preserves manual tasks, other projects and user-controlled completion (0.7054ms)
+✔ local fallback covers ALTER and COMMISSION and preserves unrelated work on approach changes (0.4935ms)
+✔ countdown uses Manila calendar date; past, today, leap dates, missing and invalid dates (0.321ms)
+✔ single readiness formula: average components, owned=1, task fraction, no tasks=0, rounded (0.5322ms)
+✔ budget estimates include accessories and owned zero, preserve manual budget/expenses on regeneration (0.5202ms)
+✔ budget edges: zero, unset, empty/all owned, spent greater than estimate, alternatives remaining (0.2289ms)
+✔ expense validation rejects empty names, zero, negatives, NaN, infinity; uses existing actual_amount (0.213ms)
+✔ shopping phrases use closed vocabulary, exclude owned, unknown material is explicit, Bottom label (0.3151ms)
+✔ event aggregate uses same component formula and preserves opt-in privacy threshold (0.44ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 22
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1678.0093
+
+✖ failing tests:
+
+test at scripts\test-foundation.mjs:153:1
+✖ repository preserves history, rejects repeated expense versions and recovers owner-scoped creation (1.5628ms)
+  Error: Unexpected SQL in fixture
+      at Object.query (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-foundation.mjs:148:11)
+      at assertProjectNotDeleted (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\src\planning\projectDeletion.ts:7:23)
+      at C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\src\planning\repository.ts:68:73
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-foundation.mjs:150:113
+
+test at scripts\test-foundation.mjs:166:1
+✖ actual router separates operations, validates amounts and enforces versions before writes (2.6025ms)
+  TypeError: res.on is not a function
+      at Layer.handle (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\src\planning\router.ts:116:13)
+      at request (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-foundation.mjs:169:88)
+      at TestContext.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-foundation.mjs:170:23)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+

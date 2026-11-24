@@ -1,0 +1,34 @@
+=== JPEG Dimension Reading ===
+=== PNG Dimension Reading ===
+=== EXIF Orientation Parsing ===
+=== EXIF Orientation Application ===
+=== Deterministic Resize ===
+  Golden hash (100x100 -> 50x50): 7ec7f3235d2270e1878982704c7c76bceec147247aac4c5b5db5f6bda83b04b7
+=== Golden Tests (SHA-256 hashes) ===
+  Golden hash (JPEG 64x64 red): 0d6fec348423d65383a7856a656ad2f5769206ed24015a5a0dd3fdc44633c781
+  Golden hash (PNG 80x80 blue): 3d0b6a59830f584627ec9d8144bc997ecd819ed29888fef19e9acb2a975e2ff0
+  Golden hash (JPEG 48x32 rotated 90° CW): d59f488947c5b01d46fe94a803d5b3a0e296e7cfbfe7c761f1a0bd577de2402e
+✓ Read JPEG dimensions
+✓ Reject oversized JPEG dimensions (decompression bomb guard)
+✓ Read PNG dimensions
+✓ EXIF orientation 1 (normal)
+✓ EXIF orientation 6 (rotate 90° CW)
+✓ EXIF orientation 3 (rotate 180°)
+✓ EXIF orientation 8 (rotate 270° CW)
+✓ No EXIF returns 1
+✓ Truncated EXIF returns 1
+✓ Garbage bytes return 1
+✓ Apply orientation 6 (90° CW)
+✓ Apply orientation 1 (no change)
+✓ Resize 100x100 to 50x50 (determinism)
+✓ Resize non-square preserves aspect ratio
+✓ No resize if already smaller
+✓ Golden: JPEG decode 64x64 red
+✓ Golden: PNG decode 80x80 blue
+✓ Golden: Rotated JPEG with orientation 6
+=== Summary ===
+Passed: 18
+Failed: 0
+ALL TESTS PASSED
+
+

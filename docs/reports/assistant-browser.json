@@ -1,0 +1,53 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "buttonAboveTabs": true,
+      "applyUndo": true,
+      "wigApplyUndo": true,
+      "discardDraft": true,
+      "feedbackOffNoRequest": true,
+      "sendVisible": true,
+      "reducedViewport440": true,
+      "voiceInstructionsEditable": true
+    },
+    {
+      "width": 360,
+      "buttonAboveTabs": true,
+      "applyUndo": true,
+      "wigApplyUndo": true,
+      "discardDraft": true,
+      "feedbackOffNoRequest": true,
+      "sendVisible": true,
+      "reducedViewport440": true,
+      "voiceInstructionsEditable": true
+    },
+    {
+      "width": 390,
+      "buttonAboveTabs": true,
+      "applyUndo": true,
+      "wigApplyUndo": true,
+      "discardDraft": true,
+      "feedbackOffNoRequest": true,
+      "sendVisible": true,
+      "reducedViewport440": true,
+      "voiceInstructionsEditable": true
+    },
+    {
+      "consentNoSendsNothing": true,
+      "perSendConsent": true,
+      "fakeProviderOnly": true,
+      "feedbackOptIn": true,
+      "delete": true
+    },
+    {
+      "threeAttemptCap": true,
+      "dashboardButton": true,
+      "profileNoButton": true
+    },
+    {
+      "signedOutNoButton": true
+    }
+  ],
+  "errors": []
+}

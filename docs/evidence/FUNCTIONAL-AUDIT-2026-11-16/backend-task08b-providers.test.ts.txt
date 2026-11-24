@@ -1,0 +1,58 @@
+✔ gemini: structured output, semantic validator and bounded provider payload (4.431ms)
+✔ gemini: rejects not-json (0.6651ms)
+✔ gemini: rejects {} (0.5798ms)
+✔ gemini: rejects {"answer":42} (0.4252ms)
+✔ gemini: rejects {"answer":"ok","extra":true} (0.8357ms)
+✔ gemini: semantic validation cannot be bypassed by valid schema (1.1737ms)
+✔ gemini: missing credential sends nothing (0.2941ms)
+✔ gemini: HTTP 401 is redacted without reading error bodies (0.518ms)
+✔ gemini: HTTP 403 is redacted without reading error bodies (0.7577ms)
+✔ gemini: HTTP 404 is redacted without reading error bodies (0.5807ms)
+✔ gemini: HTTP 429 is redacted without reading error bodies (0.6895ms)
+✔ gemini: HTTP 503 is redacted without reading error bodies (0.3272ms)
+✔ gemini: network exceptions never leak credentials (1.2327ms)
+[groq-response-validation] {"operation":"resource_explanation","stage":"json","format":"json_schema"}
+[groq-response-validation] {"operation":"resource_explanation","stage":"schema","format":"json_schema"}
+[groq-response-validation] {"operation":"resource_explanation","stage":"schema","format":"json_schema"}
+[groq-response-validation] {"operation":"resource_explanation","stage":"schema","format":"json_schema"}
+[groq-response-validation] {"operation":"resource_explanation","stage":"contract","format":"json_schema"}
+✔ gemini: hard timeout aborts a nonresponsive transport (11.8322ms)
+✔ gemini: cancellation before send and during body read (0.7527ms)
+✔ gemini: streaming byte cap stops oversized response before JSON parsing (19.7522ms)
+✔ gemini: request/text caps and unsupported schema fail closed (8.8838ms)
+✔ gemini: refusals, truncation and tool calls fail (0.6778ms)
+✔ gemini: process attempt ceiling and busy guard prevent dispatch (1.042ms)
+✔ gemini: cancellation interrupts a pending stream and discards late output (0.8035ms)
+✔ groq: structured output, semantic validator and bounded provider payload (1.0948ms)
+✔ groq: rejects not-json (0.6427ms)
+✔ groq: rejects {} (0.562ms)
+✔ groq: rejects {"answer":42} (0.3853ms)
+✔ groq: rejects {"answer":"ok","extra":true} (0.4238ms)
+✔ groq: semantic validation cannot be bypassed by valid schema (0.4891ms)
+✔ groq: missing credential sends nothing (0.0981ms)
+✔ groq: HTTP 401 is redacted without reading error bodies (0.2987ms)
+✔ groq: HTTP 403 is redacted without reading error bodies (0.2549ms)
+✔ groq: HTTP 404 is redacted without reading error bodies (0.2077ms)
+✔ groq: HTTP 429 is redacted without reading error bodies (0.1615ms)
+✔ groq: HTTP 503 is redacted without reading error bodies (0.2287ms)
+✔ groq: network exceptions never leak credentials (0.2175ms)
+✔ groq: hard timeout aborts a nonresponsive transport (11.5107ms)
+✔ groq: cancellation before send and during body read (0.5833ms)
+✔ groq: streaming byte cap stops oversized response before JSON parsing (0.683ms)
+✔ groq: request/text caps and unsupported schema fail closed (9.5261ms)
+✔ groq: refusals, truncation and tool calls fail (0.58ms)
+✔ groq: process attempt ceiling and busy guard prevent dispatch (0.16ms)
+✔ groq: cancellation interrupts a pending stream and discards late output (0.486ms)
+✔ Gemini default; Groq disabled for application, even when explicitly enabled; invalid configuration closed (1.1402ms)
+✔ Groq invalid model never dispatches, no implicit model switch (0.5327ms)
+✔ costume schema translation preserves independent contract, repeated pieces and null costs (3.8922ms)
+ℹ tests 43
+ℹ suites 0
+ℹ pass 43
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 900.8987
+
+

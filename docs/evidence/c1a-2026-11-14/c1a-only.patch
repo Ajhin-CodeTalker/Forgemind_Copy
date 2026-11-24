@@ -1,0 +1,645 @@
+--- a/src/types/planningBrief.ts
++++ b/src/types/planningBrief.ts
+@@ -23,6 +23,8 @@
+ }
+ 
+ export interface PlanningBrief extends PlanningBriefInput {
++  /** Read-only recovery information; never saved as a replacement image. */
++  reference_issue?: { kind: 'missing' | 'unreadable' | 'malformed' | 'decode_failed'; brief_id: string; project_id?: string; reference_key: string };
+   brief_id: string;
+   status: BriefStatus;
+   created_at: string;
+--- a/src/types/referenceExtraction.ts
++++ b/src/types/referenceExtraction.ts
+@@ -45,6 +45,8 @@
+   material: string | null; thickness_mm: number | null; quantity: number | null; unit: string | null; reason: string;
+ }
+ export interface ReferenceReview {
++  /** Explicit manual review tied to the unavailable image's unchanged storage key. */
++  manualReferenceKey?: string;
+   costumeAnalysisHistory?: { at: string; referenceImage: string; analysis: CostumeAnalysis }[];
+   previousReferenceImages?: string[];
+   resultReferenceImage?: string;
+--- a/src/utils/planningBriefs.ts
++++ b/src/utils/planningBriefs.ts
+@@ -53,21 +53,22 @@
+   removeItem?(key: string): Promise<void>;
+ }
+ 
+-type StoredBrief = Omit<PlanningBrief, 'reference_image'> & { reference_key: string };
++type StoredBrief = Omit<PlanningBrief, 'reference_image'> & { reference_key: string; previous_reference_keys?: string[] };
+ 
+ /** Separate from legacy seeded projects until analysis produces a confirmed plan. */
+ export class PlanningBriefRepository {
+   private writes = new Map<string, Promise<unknown>>();
+   private storage: BriefStorage;
+-
+-  constructor(storage: BriefStorage) { this.storage = storage; }
++  private decodeImage?: (uri: string) => Promise<void>;
++
++  constructor(storage: BriefStorage, decodeImage?: (uri: string) => Promise<void>) { this.storage = storage; this.decodeImage = decodeImage; }
+ 
+   private key(account: string): string {
+     if (!account.trim()) throw new Error('Sign in to save a project brief.');
+     return `@forgemind:planning-briefs:v1:${account.trim().toLowerCase()}`;
+   }
+ 
+-  private async records(account: string): Promise<StoredBrief[]> {
++  private async records(account: string, selectedId?: string): Promise<StoredBrief[]> {
+     const key = this.key(account);
+     const raw = await this.storage.getItem(key);
+     if (!raw) return [];
+@@ -77,14 +78,15 @@
+       throw new Error('Saved project briefs could not be read.');
+     }
+     const ids = new Set<string>();
+-    const needsMigration = stored.briefs.some((b: any) => b.status === 'brief');
+-    const migratedBriefs = needsMigration ? stored.briefs.map((brief: any) => {
++    const selected = selectedId === undefined ? stored.briefs : stored.briefs.filter((b: any) => b?.brief_id === selectedId);
++    const needsMigration = selected.some((b: any) => b?.status === 'brief');
++    const migratedBriefs = needsMigration ? selected.map((brief: any) => {
+       // FLOW-2 migration: 'brief' → 'brief_saved', keep character_name/reference as hints
+       if (brief.status === 'brief') {
+         return { ...brief, status: 'brief_saved' };
+       }
+       return brief;
+-    }) : stored.briefs;
++    }) : selected;
+ 
+     for (const brief of migratedBriefs) {
+       if (!brief || typeof brief.brief_id !== 'string' || !brief.brief_id || ids.has(brief.brief_id) ||
+@@ -100,23 +102,40 @@
+       ids.add(brief.brief_id);
+     }
+ 
+-    // Save migrated data back (idempotent - safe to run multiple times)
+-    if (needsMigration) {
+-      await this.storage.setItem(key, JSON.stringify({ version: 1, briefs: migratedBriefs }));
+-    }
++    // Reads never rewrite the index, including legacy statuses or damaged records.
+ 
+     return [...migratedBriefs].sort((a, b) => b.updated_at.localeCompare(a.updated_at));
+   }
+ 
+   async list(account: string): Promise<PlanningBrief[]> {
+     const records = await this.records(account);
+-    return Promise.all(records.map(async ({ reference_key, ...brief }) => {
+-      const reference_image = await this.storage.getItem(reference_key);
+-      if (reference_image === null || reference_image === '' && brief.reference_mode !== 'manual') throw new Error('A saved reference image could not be read.');
+-      const result = { ...brief, reference_image };
+-      validatePlanningBrief(result); // Past deadlines remain readable.
+-      return result;
+-    }));
++    return Promise.all(records.map(record => this.readImage(record)));
++  }
++
++  /** Validate/read only the selected record; never touch unrelated image entries. */
++  async get(account: string, briefId: string): Promise<PlanningBrief | null> {
++    const record = (await this.records(account, briefId))[0];
++    return record ? this.readImage(record) : null;
++  }
++
++  private async readImage({ reference_key, previous_reference_keys: _previous, ...brief }: StoredBrief): Promise<PlanningBrief> {
++    const unavailable = (kind: NonNullable<PlanningBrief['reference_issue']>['kind']): PlanningBrief => ({
++      ...brief, reference_image: '', reference_issue: { kind, brief_id: brief.brief_id, project_id: brief.project_id, reference_key },
++    });
++    let image: string | null;
++    try { image = await this.storage.getItem(reference_key); } catch { return unavailable('unreadable'); }
++    if (image === null || image === '' && brief.reference_mode !== 'manual') return unavailable('missing');
++    if (image === '' && brief.reference_mode === 'manual') return { ...brief, reference_image: '' };
++    try {
++      validatePlanningBrief({ ...brief, reference_image: image });
++      const [header, base64] = image.split(',');
++      const signature = header === 'data:image/jpeg;base64' ? base64.startsWith('/9j/')
++        : header === 'data:image/png;base64' ? base64.startsWith('iVBORw0KGgo')
++        : base64.startsWith('UklGR') && atob(base64.slice(0, 24)).slice(8, 12) === 'WEBP';
++      if (!signature) return unavailable('malformed');
++    } catch { return unavailable('malformed'); }
++    try { await this.decodeImage?.(image); } catch { return unavailable('decode_failed'); }
++    return { ...brief, reference_image: image };
+   }
+ 
+   delete(account: string, briefId: string): Promise<void> {
+@@ -179,17 +198,20 @@
+       // Images get their own bounded entries; the list remains small on Android.
+       // Commit the list last so a failed image write never changes a saved brief.
+       if (!reuseImage) await this.storage.setItem(reference_key, input.reference_image);
+-      const { reference_image: _image, ...fields } = brief;
++      const { reference_image: _image, reference_issue: _issue, ...fields } = brief;
+       try {
+         await this.storage.setItem(key, JSON.stringify({
+           version: 1,
+-          briefs: [{ ...fields, reference_key }, ...briefs.filter(candidate => candidate.brief_id !== brief.brief_id)],
++          briefs: [{ ...fields, reference_key,
++            ...(previous && !reuseImage ? { previous_reference_keys: [...new Set([...(previous.previous_reference_keys ?? []), previous.reference_key])] }
++              : previous?.previous_reference_keys ? { previous_reference_keys: previous.previous_reference_keys } : {}),
++          }, ...briefs.filter(candidate => candidate.brief_id !== brief.brief_id)],
+         }));
+       } catch (error) {
+         if (!reuseImage) await this.storage.removeItem?.(reference_key).catch(() => undefined);
+         throw error;
+       }
+-      if (previous && !reuseImage) await this.storage.removeItem?.(previous.reference_key).catch(() => undefined);
++      // Keep replaced reference entries for recovery/provenance. No damaged bytes are deleted.
+       return brief;
+     });
+     this.writes.set(key, write);
+--- a/src/utils/sharedProjectContext.ts
++++ b/src/utils/sharedProjectContext.ts
+@@ -5,6 +5,7 @@
+ import type { BudgetPlan } from './budgetGuidance';
+ import type { AiChoice } from './localAiConsent';
+ import { matchComponentResources } from './componentResources';
++import { referenceReviewCurrent } from './referenceRecovery';
+ 
+ export interface SharedProjectSources {
+   selectedCharacter?: { character_id: string; name: string; variant_name?: string; source: 'catalog' | 'custom' } | null;
+@@ -19,7 +20,7 @@
+   if (s.selectedCharacter && s.selectedCharacter.character_id !== (s.project.custom_character_id || s.project.character_id)) throw new Error('Character belongs to another project selection.');
+   if (s.brief && (s.brief.brief_id !== s.project.reference_brief_id || s.brief.project_id && s.brief.project_id !== s.project.project_id)) throw new Error('Project and brief links disagree.');
+   if (s.review && s.review.briefId !== s.project.reference_brief_id) throw new Error('Components belong to another brief.');
+-  const currentReference = !s.review || !s.brief || s.review.referenceImage === s.brief.reference_image;
++  const currentReference = referenceReviewCurrent(s.brief, s.review);
+   if (s.budget?.plan.owner_user_id && s.budget.plan.owner_user_id !== s.backendUserId) throw new Error('Budget belongs to another account.');
+   if (s.budget?.plan.project_id && s.budget.plan.project_id !== s.project.backend_project_id) throw new Error('Budget belongs to another backend project.');
+   const inventory = s.inventory.filter(i => i.user_id === s.backendUserId || i.user_id.toLowerCase() === s.account.toLowerCase());
+@@ -36,7 +37,7 @@
+     preferences: s.brief?.preferences ?? [], resources: s.brief?.available_resources ?? (s.project.owned_items ? [s.project.owned_items] : []),
+     tools: s.brief?.available_tools ?? [], event: s.event,
+     reference: { brief_id: s.project.reference_brief_id ?? null, image: s.brief?.reference_image || null, local_consent: s.consent, hosted_consent: 'required_per_send' },
+-    review: s.review, detected_components: currentReference ? s.review?.result?.components ?? [] : [], confirmed_components: s.review?.confirmed && currentReference ? s.review.components : [],
++    review: s.review && !currentReference ? { ...s.review, confirmed: false } : s.review, detected_components: currentReference ? s.review?.result?.components ?? [] : [], confirmed_components: s.review?.confirmed && currentReference ? s.review.components : [],
+     component_corrections: s.review?.components.map(c => ({ component_id: c.id, corrections: c.userCorrections })) ?? [],
+     inventory, inventory_loaded: s.inventoryLoaded, inventory_offline: s.inventoryOffline,
+     quantities: null, missing_resources: null,
+--- a/src/utils/referenceReviews.ts
++++ b/src/utils/referenceReviews.ts
+@@ -45,6 +45,7 @@
+   if (review.result) validateResult(review.result);
+   if (review.previousReferenceImages && (!Array.isArray(review.previousReferenceImages) || review.previousReferenceImages.some(x => typeof x !== 'string'))) throw Error('Unreadable reference history.');
+   if (review.resultReferenceImage !== undefined && typeof review.resultReferenceImage !== 'string') throw Error('Unreadable analysis reference.');
++  if (review.manualReferenceKey !== undefined && (typeof review.manualReferenceKey !== 'string' || !review.manualReferenceKey || review.manualReferenceKey.length > 1000 || review.referenceImage !== '')) throw Error('Unreadable manual reference decision.');
+   if (review.costumeAnalysisHistory) {
+     if (!Array.isArray(review.costumeAnalysisHistory) || review.costumeAnalysisHistory.length > 16) throw Error('Too many saved analyses. Preserve history before adding more.');
+     for (const item of review.costumeAnalysisHistory) {
+--- a/src/services/PlanningBriefService.ts
++++ b/src/services/PlanningBriefService.ts
+@@ -1,4 +1,9 @@
+ import AsyncStorage from '@react-native-async-storage/async-storage';
+ import { PlanningBriefRepository } from '../utils/planningBriefs';
++import { Image } from 'react-native';
+ 
+-export const planningBriefs = new PlanningBriefRepository(AsyncStorage);
++export const planningBriefs = new PlanningBriefRepository(AsyncStorage, uri => new Promise<void>((resolve, reject) => {
++  const timeout = setTimeout(() => reject(new Error('Reference decoder unavailable')), 5000);
++  Image.getSize(uri, (width, height) => { clearTimeout(timeout); width > 0 && height > 0 ? resolve() : reject(new Error('Invalid image')); },
++    () => { clearTimeout(timeout); reject(new Error('Reference image cannot be decoded')); });
++}));
+--- a/src/hooks/useProjectContext.ts
++++ b/src/hooks/useProjectContext.ts
+@@ -23,30 +23,39 @@
+   const { user } = useUser(), projects = useProjects(), inventory = useOwnedAttire(), events = useEvents();
+   const project = projects.projects.find(p => p.project_id === projectId);
+   const [revision, setRevision] = useState(0);
++  const [referenceLoading, setReferenceLoading] = useState(true);
+   const [prepared,setPrepared]=useState<{revision:string;local:ReturnType<typeof prepareProjectRecommendations>;materials:MaterialSuggestions|null;budget:{proposal_only:true;state:{budget_total:number;contingency:number;slots:Record<string,SlotBudget>}}|null;errors:string[]}|null>(null);
+   const [loaded, setLoaded] = useState<{ account: string; id: string; context: SharedProjectContext | null; error: string }>();
+   useFocusEffect(useCallback(() => {
+     let active = true;
+     const account = user?.email;
+     if (!account || !project || !projects.isLoaded) return;
++    setReferenceLoading(true);
+     // Keep the current project's panels mounted while refreshing derived data.
+     // The account/id check below prevents showing a previous project's context.
+     void (async () => {
+       try {
+-        const brief = project.reference_brief_id ? (await planningBriefs.list(account)).find(b => b.brief_id === project.reference_brief_id) ?? null : null;
+-        const review = project.reference_brief_id ? await referenceReviews.load(account, project.reference_brief_id) : null;
+-        const consent = await localAiConsent.read(account);
++        const sourceErrors: string[] = [];
++        const safeRead = async <T,>(read: () => Promise<T>, fallback: T, message: string): Promise<T> => {
++          try { return await read(); } catch { sourceErrors.push(message); return fallback; }
++        };
++        const brief = project.reference_brief_id ? await safeRead(() => planningBriefs.get(account, project.reference_brief_id!), null,
++          `Brief ${project.reference_brief_id} for project ${project.project_id} is unreadable. Retry or repair the brief; saved financial data remains separate.`) : null;
++        const review = project.reference_brief_id ? await safeRead(() => referenceReviews.load(account, project.reference_brief_id!), null,
++          'Saved components are unavailable. Retry component loading before creating or updating allocations.') : null;
++        const consent = await safeRead(() => localAiConsent.read(account), null, 'Consent preferences unavailable. No image processing is authorized.');
+         const budget = createBudgetGuidance(account, project.project_id); await budget.load();
+         const character = project.character_id ? getCharacterById(project.character_id) : undefined;
+         const context = assembleProjectContext({ account, backendUserId: user.user_id, project, brief, review, consent,
+           selectedCharacter: project.custom_character_id && project.custom_character_name ? { character_id: project.custom_character_id, name: project.custom_character_name, source: 'custom' }
+             : character ? { character_id: character.character_id, name: character.character_name, variant_name: getVariantById(project.variant_id)?.variant_name, source: 'catalog' } : null,
+-          sourceErrors: budget.error ? [`Budget unavailable: ${budget.error}. No server spending total is assumed.`] : [],
++          sourceErrors: [...sourceErrors, ...(budget.error ? [`Budget unavailable: ${budget.error}. No server spending total is assumed.`] : [])],
+           inventory: inventory.items, inventoryLoaded: inventory.isLoaded, inventoryOffline: inventory.isOffline,
+           budget: budget.current, localBudget: projects.budgetItems, tasks: projects.tasks,
+           event: project.linked_event_id ? events.getEventById(project.linked_event_id) ?? null : null });
+         if (active) setLoaded({ account, id: project.project_id, context, error: '' });
+       } catch (error) { if (active) setLoaded({ account, id: project.project_id, context: null, error: (error as Error).message }); }
++      finally { if (active) setReferenceLoading(false); }
+     })();
+     return () => { active = false; };
+   }, [user?.email, user?.user_id, project, projects.isLoaded, projects.tasks, projects.budgetItems, projects.getReviewForProject, inventory.items, inventory.isLoaded, inventory.isOffline, events.events, revision]));
+@@ -68,5 +77,5 @@
+       errors:[materials.status==='rejected'?'Approved material recommendations are unavailable.':null,budget.status==='rejected'?'Budget draft unavailable; verify the project budget and connection.':null,sync.status==='rejected'?String(sync.reason?.message??'Project synchronization unavailable.'):null].filter((v):v is string=>!!v)});});
+     return()=>{active=false;};
+   },[context?.revision]);
+-  return { context, recommendations:prepared?.revision===context?.revision?prepared:null, error: current?.error ?? '', loading: !!project && !current, reload: () => setRevision(n => n + 1) };
++  return { context, recommendations:prepared?.revision===context?.revision?prepared:null, error: current?.error ?? '', referenceLoading, loading: !!project && !current, reload: () => setRevision(n => n + 1) };
+ }
+--- a/src/components/BudgetGuidancePanel.tsx
++++ b/src/components/BudgetGuidancePanel.tsx
+@@ -13,11 +13,12 @@
+ import type { SharedProjectContext } from '../utils/sharedProjectContext';
+ import { Collapsible } from './reference/Collapsible';
+ import { currentBudgetAssessment } from '../utils/currentBudgetAssessment';
++import { referenceReviewCurrent } from '../utils/referenceRecovery';
+ 
+ const labels: Record<BudgetOption['kind'], string> = { rebalance: 'Rebalance', raise_total: 'Raise total', cheaper_material: 'Cheaper option', accept_overspend: 'Accept overspend' };
+ const money = (value: number) => `PHP ${toPesos(value).toFixed(2)}`;
+ 
+-export function BudgetGuidancePanel({ account, project, shared, onChanged }: { account: string; project: Project; shared?: SharedProjectContext | null; onChanged?: () => void }) {
++export function BudgetGuidancePanel({ account, project, shared, referenceLoading = false, onChanged, onReplaceReference, onReviewComponents }: { account: string; project: Project; shared?: SharedProjectContext | null; referenceLoading?: boolean; onChanged?: () => void; onReplaceReference?: () => void; onReviewComponents?: () => void }) {
+   const { themeColors: c } = useTheme();
+   const controller = useMemo(() => createBudgetGuidance(account, project.project_id), [account, project.project_id]);
+   const [, render] = useState(0);
+@@ -63,7 +64,7 @@
+     return () => { active = false; };
+   }, [controller, account, project.reference_brief_id, project.project_id]);
+   const current = controller.current;
+-  const activeReview = shared === undefined ? review : shared?.review && shared.review.referenceImage === shared.reference.image ? shared.review : null;
++  const activeReview = referenceLoading ? null : shared === undefined ? review : shared && referenceReviewCurrent(shared.briefing, shared.review) ? shared.review : null;
+   const reviewRevision=JSON.stringify(activeReview);
+   useEffect(()=>{setAssessment(null);setReasoning(null);},[reviewRevision]);
+   const parts = Object.entries(current?.state.slots ?? {});
+@@ -94,6 +95,13 @@
+     controller.propose({ path: `/${current.plan.id}/accept`, body: { expected_version: current.version, kind: option.kind, ...(option.kind === 'accept_overspend' ? { slot_id: chosen } : {}) }, title: `${labels[option.kind]}${option.kind === 'accept_overspend' ? ` for ${chosen}` : ''}` }); refresh();
+   };
+   const confirm = async () => {
++    try {
++    if (controller.pending?.path === '/' || controller.pending?.path.endsWith('/components')) {
++      if (referenceLoading || !activeReview?.confirmed || JSON.stringify(controller.pending.body.components) !== JSON.stringify(planInput(project, activeReview).components)) {
++        controller.cancel(); fail(new Error('Components changed or are still loading. Review the current components before saving allocations.')); return;
++      }
++    }
++    } catch (error) { controller.cancel(); fail(error); return; }
+     const task = controller.confirm(); refresh(); await task;
+     setProposal(null); refresh();
+     if (!controller.error) { setInputs({}); setCostName(''); onChanged?.(); }
+@@ -105,10 +113,22 @@
+     <Text style={{ color: c.textSecondary }}>typical guidance — ceilings use weighted budget rules, not price quotes. Costs remain unknown until you record spending.</Text>
+     {!current ? <Text style={{ color: c.text }}>Project budget: {typeof project.stated_budget === 'number' && Number.isFinite(project.stated_budget) ? `PHP ${project.stated_budget.toFixed(2)}` : 'unknown'}</Text> : null}
+     <Text style={{ color: c.textSecondary }}>{reviewNote || 'Allocations are suggestions for each confirmed component, not market prices. Owned means no new purchase, not verified inventory assignment.'}</Text>
++    {shared?.briefing?.reference_issue ? <View style={{ gap: 8 }}>
++      <Text accessibilityRole="alert" style={{ color: c.error }}>Reference image unavailable ({shared.briefing.reference_issue.kind}) for {project.project_name}. Brief: {shared.briefing.brief_id}. Saved financial data remains available; previous image metadata is preserved.</Text>
++      <Button title="Replace reference image" onPress={() => onReplaceReference?.()} disabled={!onReplaceReference} />
++      <Button title="Continue manually" onPress={() => onReviewComponents?.()} disabled={!onReviewComponents} />
++      <Button title="Retry image loading" onPress={() => onChanged?.()} disabled={!onChanged} />
++    </View> : null}
++    {shared && !activeReview?.confirmed ? <>
++      <Text style={{ color: c.textSecondary }}>Review and confirm this project's current components before creating or updating allocations. Existing financial data can still be reloaded and edited.</Text>
++      <Button title="Review changed project components" onPress={() => onReviewComponents?.()} disabled={!onReviewComponents} />
++    </> : null}
++    {shared?.warnings.filter(w => w.includes('unavailable') || w.includes('unreadable')).map(w => <Text key={w} accessibilityRole="alert" style={{ color: c.error }}>{w}</Text>)}
+     {project.stated_skill_level === 'expert' ? <Text style={{ color: c.textSecondary }}>Expert uses the backend advanced skill bucket.</Text> : null}
+     {controller.error ? <Text accessibilityRole="alert" style={{ color: c.error }}>{controller.error}</Text> : null}
+     {controller.message ? <Text accessibilityLiveRegion="polite" style={{ color: c.text }}>{controller.message}</Text> : null}
+-    {loading ? <Text style={{ color: c.text }}>Loading budget guidance…</Text> : !current ? <Button sentenceCase title="Save to my project" disabled={!!controller.error || controller.busy || shared === null} onPress={prepareCreate} /> : <>
++    {referenceLoading ? <Text style={{ color: c.textSecondary }}>Checking the saved reference and component confirmations. Existing financial records remain available.</Text> : null}
++    {loading ? <Text style={{ color: c.text }}>Loading budget guidance…</Text> : !current ? <Button sentenceCase title="Save to my project" disabled={!!controller.error || controller.busy || shared === null || referenceLoading} onPress={prepareCreate} /> : <>
+       <Text style={{ color: c.text }}>Plan total: {money(current.state.budget_total)}. Changes affect this guidance plan; the original project brief stays as entered.</Text>
+       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
+         {[['Total budget', current.state.budget_total], ['Actual spending', parts.reduce((n, [, s]) => n + s.spent, 0)], ['Remaining budget', current.state.budget_total - parts.reduce((n, [, s]) => n + s.spent, 0)], ['Unallocated reserve', current.state.contingency ?? 0]].map(([label, amount]) => <View key={label} style={{ flexGrow: 1, flexBasis: 130, padding: 16, borderRadius: 16, backgroundColor: c.card }}><Text style={{ color: c.textSecondary }}>{label}</Text><Text style={{ color: c.text, fontSize: 20, fontWeight: '700' }}>PHP {(Number(amount) / 100).toFixed(2)}</Text></View>)}
+--- a/src/screens/cosplayer/ProjectPlanningScreen.tsx
++++ b/src/screens/cosplayer/ProjectPlanningScreen.tsx
+@@ -46,7 +46,9 @@
+     </View>
+     {shared.error?<Text accessibilityRole="alert" style={{color:c.error}}>{shared.error}</Text>:null}
+     {tool==='context'&&project ? <ProjectFoundationPanel key={project.project_id} context={shared.context} error={shared.error} reload={shared.reload} /> : null}
+-    {tool==='budget'&&project && user?.email && planningCapabilities.budgetPlanning ? <BudgetGuidancePanel key={`${user.email}:${project.project_id}`} account={user.email} project={project} shared={shared.context} onChanged={shared.reload} /> : null}
++    {tool==='budget'&&project && user?.email && planningCapabilities.budgetPlanning ? <BudgetGuidancePanel key={`${user.email}:${project.project_id}`} account={user.email} project={project} shared={shared.context} referenceLoading={shared.referenceLoading} onChanged={shared.reload}
++      onReplaceReference={()=>navigation?.navigate('PlanningBrief',{projectId:project.project_id})}
++      onReviewComponents={()=>navigation?.navigate('ReferenceReview',{projectId:project.project_id})} /> : null}
+     {tool==='character'&&shared.context?<CharacterRecommendationsPanel key={project?.project_id} context={shared.context} onBrief={()=>navigation?.navigate('PlanningBrief',{projectId:project?.project_id})} onReview={()=>navigation?.navigate('ReferenceReview',{projectId:project?.project_id})}/>:null}
+     {tool==='attire'&&shared.context?<MaterialsPlanningPanel key={project?.project_id} context={shared.context} onBrief={()=>navigation?.navigate('PlanningBrief',{projectId:project?.project_id})} onReview={()=>navigation?.navigate('ReferenceReview',{projectId:project?.project_id})} reload={shared.reload}/>:null}
+     {tool==='build'&&shared.context?<DynamicPlanPanel key={project?.project_id} context={shared.context} reload={shared.reload}/>:null}
+--- a/src/screens/cosplayer/PlanningBriefScreen.tsx
++++ b/src/screens/cosplayer/PlanningBriefScreen.tsx
+@@ -64,11 +64,12 @@
+         if (projectId && !project) throw new Error('This project could not be found for your account.');
+         const linkedId = briefId ?? project?.reference_brief_id;
+         if (linkedId) {
+-          const brief = (await planningBriefs.list(account)).find(item => item.brief_id === linkedId);
++          const brief = await planningBriefs.get(account, linkedId);
+           if (!brief) throw new Error('This project brief could not be found.');
+           if (brief.project_id && project && brief.project_id !== project.project_id) throw new Error('This brief links to another project.');
+           if (!active) return;
+           applyBrief(brief);
++          if (brief.reference_issue) setError(`Reference image unavailable (${brief.reference_issue.kind}) for brief ${brief.brief_id}. Choose a replacement or explicitly save a manual brief. Existing reference metadata is preserved.`);
+         } else if (project && active) {
+           setName(project.custom_character_name || project.project_name); setReference(project.reference_image ?? '');
+           setSkill(project.stated_skill_level); setBudget(String(project.stated_budget ?? '')); setDate(project.target_completion_date ?? '');
+--- a/src/screens/cosplayer/ReferenceReviewScreen.tsx
++++ b/src/screens/cosplayer/ReferenceReviewScreen.tsx
+@@ -25,6 +25,7 @@
+ import { FrameworkLearningPanel } from '../../components/FrameworkLearningPanel';
+ import { SOURCE_LABELS } from '../../utils/componentPlanning';
+ import { CostumePieceDetails, CostumeOverview } from '../../components/CostumeAnalysisDetails';
++import { manualReferenceDraft, referenceReviewCurrent } from '../../utils/referenceRecovery';
+ 
+ function EditSheet({ visible, onClose, children }: { visible: boolean; onClose: () => void; children: React.ReactNode }) {
+   return <Modal visible={visible} onRequestClose={onClose} animationType="slide">{children}</Modal>;
+@@ -42,6 +43,7 @@
+   const [brief, setBrief] = useState<PlanningBrief>();
+   const [review, setReview] = useState<ReferenceReview>();
+   const [stage, setStage] = useState('loading');
++  const [referenceRetry, setReferenceRetry] = useState(0);
+   const [error, setError] = useState('');
+   const [busy, setBusy] = useState(false);
+   const [editing, setEditing] = useState<ReviewedComponent>();
+@@ -66,15 +68,20 @@
+     void (async () => {
+       try {
+         if (!account) throw new Error('Sign in to analyze a saved brief.');
+-        const found = linkedBriefId ? (await planningBriefs.list(account)).find(b => b.brief_id === linkedBriefId) : undefined;
++        const found = linkedBriefId ? await planningBriefs.get(account, linkedBriefId) : undefined;
+         if (!active || !alive.current) return;
+         if (!found) { await beginConsent(); return; }
+         const saved = await referenceReviews.load(account, briefId);
+         if (!active || !alive.current) return;
+         setBrief(found);
+-        if (saved && saved.referenceImage !== found.reference_image) {
++        if (found.reference_issue && !referenceReviewCurrent(found, saved)) {
++          setReview(saved ?? newReview(briefId, '', null));
++          setError(`Reference image unavailable (${found.reference_issue.kind}) for brief ${found.brief_id}. Previous confirmations are not applied. Continue manually to review and confirm components; the image record is preserved.`);
++          setStage('failed'); return;
++        }
++        if (saved && !referenceReviewCurrent(found, saved)) {
+           setMessage('Reference changed. Previous components and their source image are retained. Review and explicitly save or confirm the updated list.');
+-          setReview({ ...saved, confirmed: false, referenceImage: found.reference_image,
++          setReview({ ...saved, confirmed: false, referenceImage: found.reference_image, manualReferenceKey: undefined,
+             resultReferenceImage: saved.resultReferenceImage ?? saved.referenceImage,
+             previousReferenceImages: [...new Set([...(saved.previousReferenceImages ?? []), saved.referenceImage])] });
+           setStage('done'); return;
+@@ -85,11 +92,11 @@
+       } catch (e) { if (active && alive.current) { setError((e as Error).message); setStage('failed'); } }
+     })();
+     return () => { active = false; alive.current = false; requestId.current++; consentSession.current?.close(); controller.current?.abort(); };
+-  }, [account, briefId, linkedBriefId]);
++  }, [account, briefId, linkedBriefId, referenceRetry]);
+ 
+   const enterManual = () => {
+     consentSession.current?.close(); setConsentVisible(false); setError('');
+-    setReview(newReview(briefId, brief?.reference_image ?? referenceImage ?? '', null)); setStage('done');
++    setReview(brief?.reference_issue ? manualReferenceDraft(brief, review ?? newReview(briefId, '', null)) : newReview(briefId, brief?.reference_image ?? referenceImage ?? '', null)); setStage('done');
+   };
+   const missingBrief = () => {
+     if (!alive.current) return;
+@@ -170,7 +177,7 @@
+       {working ? <><ActivityIndicator color={c.primary} /><Button sentenceCase title="Cancel" variant="secondary" onPress={() => { requestId.current++; controller.current?.abort(); onCancel(); }} /></> : null}
+       {error ? <Text accessibilityRole="alert" style={[styles.body, { color: c.error }]}>{error}</Text> : null}
+       {message ? <Text accessibilityLiveRegion="polite" style={[styles.body, { color: c.success }]}>{message}</Text> : null}
+-      {stage === 'failed' ? <><Button sentenceCase title={CONSENT_TEXT.local.retry} onPress={() => { void beginConsent(brief).catch(e => { if (alive.current) setError((e as Error).message); }); }} /><Button sentenceCase variant="secondary" title="Enter pieces manually" onPress={enterManual} /></> : null}
++      {stage === 'failed' ? <>{brief?.reference_issue ? <Button title="Retry image loading" onPress={() => { setError(''); setStage('loading'); setReferenceRetry(n => n + 1); }} /> : <Button sentenceCase title={CONSENT_TEXT.local.retry} onPress={() => { void beginConsent(brief).catch(e => { if (alive.current) setError((e as Error).message); }); }} />}<Button sentenceCase variant="secondary" title={brief?.reference_issue ? 'Continue manually' : 'Enter pieces manually'} onPress={enterManual} /></> : null}
+       {stage === 'done' && review ? <>
+         <View style={[styles.section, { display: activeTab === 'pieces' ? 'flex' : 'none' }]}>
+           {review.costumeAnalysisHistory?.length && review.costumeAnalysisHistory[review.costumeAnalysisHistory.length - 1].referenceImage === review.referenceImage ? <CostumeOverview analysis={review.costumeAnalysisHistory[review.costumeAnalysisHistory.length - 1].analysis} /> : null}
+--- a/src/contexts/ProjectsContext.tsx
++++ b/src/contexts/ProjectsContext.tsx
+@@ -6,6 +6,7 @@
+ 
+ import React, { createContext, useContext, useEffect, useState, useRef, ReactNode } from 'react';
+ import AsyncStorage from '@react-native-async-storage/async-storage';
++import { referenceReviewCurrent } from '../utils/referenceRecovery';
+ import { validateTaskGraph, deleteTask as deleteTaskPure, moveTaskEarlier as moveTaskEarlierPure } from '../utils/dynamicPlanning';
+ import { Project, Task, BudgetLineItem, ProjectStatus, TaskStatus, BudgetCategory } from '../types/projects';
+ import { ProjectMilestone } from '../types/milestones';
+@@ -245,9 +246,9 @@
+       const snapshot = JSON.parse(raw);
+       const project: Project | undefined = snapshot.projects.find((p: Project) => p.project_id === projectId && p.user_id === account);
+       if (!project?.reference_brief_id) throw new Error('Open Brief and save a linked briefing first.');
+-      const brief = (await planningBriefs.list(account)).find(b => b.brief_id === project.reference_brief_id);
++      const brief = await planningBriefs.get(account, project.reference_brief_id);
+       const review = await referenceReviews.load(account, project.reference_brief_id);
+-      if (!brief || brief.project_id && brief.project_id !== projectId || !review?.confirmed || !review.components.length) throw new Error('Confirm and save your costume components first.');
++      if (!brief || brief.project_id && brief.project_id !== projectId || !review?.confirmed || !review.components.length || !referenceReviewCurrent(brief, review)) throw new Error('Review and confirm the current costume components first.');
+       snapshot.projects = setReferenceBriefPure(snapshot.projects, projectId, brief.brief_id, account);
+       await AsyncStorage.setItem(key, JSON.stringify(snapshot));
+       if (activeAccount.current === account) setProjects(snapshot.projects);
+--- a/scripts/test-planning-briefs.mjs
++++ b/scripts/test-planning-briefs.mjs
+@@ -172,7 +172,7 @@
+   await assert.rejects(repository.save('alice', saved, '2026-11-01', saved.brief_id), /today or later/);
+ });
+ 
+-test('FLOW-2: migrates old status="brief" to "brief_saved"', async () => {
++test('FLOW-2: reads old status="brief" as "brief_saved" without rewriting the index', async () => {
+   const storage = memoryStorage();
+   const key = '@forgemind:planning-briefs:v1:alice';
+   // Simulate old data with status='brief'
+@@ -200,9 +200,9 @@
+   assert.equal(briefs[0].status, 'brief_saved');
+   assert.equal(briefs[0].character_name, 'Hinata'); // Kept as hint
+ 
+-  // Verify migration persisted
++  // C1-A: reads preserve legacy metadata; explicit save can normalize the status.
+   const stored = JSON.parse(storage.values.get(key));
+-  assert.equal(stored.briefs[0].status, 'brief_saved');
++  assert.equal(stored.briefs[0].status, 'brief');
+ });
+ 
+ test('FLOW-2: migration is idempotent - safe to run twice', async () => {
+@@ -268,11 +268,11 @@
+   const index = storage.values.get('@forgemind:planning-briefs:v1:alice');
+   assert.equal(index.includes('data:image'), false);
+   failIndex = true;
+-  await assert.rejects(repository.save('alice', input({ reference_image: 'data:image/png;base64,AAAA', budget: 2000 }), today, first.brief_id), /List commit failed/);
++  await assert.rejects(repository.save('alice', input({ reference_image: 'data:image/png;base64,iVBORw0KGgo=', budget: 2000 }), today, first.brief_id), /List commit failed/);
+   assert.deepEqual(await repository.list('alice'), [first]);
+   assert.equal(storage.values.size, 2); // Failed replacement image was removed.
+   failIndex = false;
+-  const updated = await repository.save('alice', input({ reference_image: 'data:image/png;base64,AAAA' }), today, first.brief_id);
++  const updated = await repository.save('alice', input({ reference_image: 'data:image/png;base64,iVBORw0KGgo=' }), today, first.brief_id);
+   assert.equal((await repository.list('alice'))[0].reference_image, updated.reference_image);
+-  assert.equal(storage.values.size, 2); // Superseded image was removed.
+-});
++  assert.equal(storage.values.size, 3); // C1-A preserves the superseded reference for recovery.
++});
+--- /dev/null
++++ b/src/utils/referenceRecovery.ts
+@@ -0,0 +1,16 @@
++import type { PlanningBrief } from '../types/planningBrief';
++import type { ReferenceReview } from '../types/referenceExtraction';
++
++/** Missing pixels never establish that an old confirmation applies to this reference. */
++export function referenceReviewCurrent(brief: PlanningBrief | null, review: ReferenceReview | null): boolean {
++  if (!brief || !review || brief.brief_id !== review.briefId) return false;
++  if (brief.reference_issue) return review.referenceImage === '' && review.manualReferenceKey === brief.reference_issue.reference_key;
++  return review.referenceImage === brief.reference_image;
++}
++
++/** A draft only: the user must review and explicitly confirm before Budget can use it. */
++export function manualReferenceDraft(brief: PlanningBrief, review: ReferenceReview): ReferenceReview {
++  return { ...review, confirmed: false, referenceImage: '', manualReferenceKey: brief.reference_issue?.reference_key,
++    resultReferenceImage: review.resultReferenceImage ?? review.referenceImage,
++    previousReferenceImages: [...new Set([...(review.previousReferenceImages ?? []), review.referenceImage].filter(Boolean))] };
++}
+--- /dev/null
++++ b/scripts/test-c1a-reference.mjs
+@@ -0,0 +1,38 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import loader from './load-production.cjs';
++const {load}=loader;
++const {PlanningBriefRepository}=load('src/utils/planningBriefs.ts');
++const {referenceReviewCurrent,manualReferenceDraft}=load('src/utils/referenceRecovery.ts');
++const {assembleProjectContext}=load('src/utils/sharedProjectContext.ts');
++const {BudgetGuidance}=load('src/utils/budgetGuidance.ts');
++const {planInput}=load('src/utils/budgetAdapter.ts');
++const {ReferenceReviewRepository,newReview,newComponent}=load('src/utils/referenceReviews.ts');
++const engine=load('../forgemind-backend/src/planning/engine/index.ts');
++const account='c1a@example.test',today='2026-11-14';
++const input=(extra={})=>({character_name:'Synthetic costume',reference_image:'data:image/png;base64,iVBORw0KGgo=',skill_level:'beginner',budget:5000,target_date:'2026-12-20',...extra});
++const memory=()=>({values:new Map(),async getItem(k){return this.values.get(k)??null},async setItem(k,v){this.values.set(k,v)},async removeItem(k){this.values.delete(k)}});
++const indexKey='@forgemind:planning-briefs:v1:'+account;
++const imageKey=(s,id)=>JSON.parse(s.values.get(indexKey)).briefs.find(b=>b.brief_id===id).reference_key;
++const project={project_id:'project-c1a',user_id:account,reference_brief_id:'brief',stated_budget:5000,stated_skill_level:'beginner',target_completion_date:'2026-12-20'};
++function review(brief){const r=newReview(brief.brief_id,brief.reference_image,null);r.components=[newComponent('top')];r.components[0].value.name='User reviewed coat';r.confirmed=true;return r;}
++function context(brief,r){return assembleProjectContext({account,project:{...project,reference_brief_id:brief.brief_id},brief,review:r,inventory:[],inventoryLoaded:true,inventoryOffline:false,budget:null,localBudget:[],tasks:[],consent:null,event:null});}
++function network(){let current=null,writes=0,fail=false,conflict=false;const id='11111111-1111-4111-8111-111111111111';return {get current(){return current},get writes(){return writes},set fail(v){fail=v},set conflict(v){conflict=v},request:async(path,method='GET',body)=>{
++ if(fail)throw Error('Backend unavailable');if(method==='GET')return structuredClone(current);
++ if(conflict||body.expected_version!==undefined&&body.expected_version!==current.version)throw Error('version conflict. Reload the plan before trying again.');
++ writes++;if(path==='/'){if(current){writes--;return structuredClone(current)}const state=engine.buildComponentState(engine.money(body.budget_total),{...body.resources,owned:[]},body.components);state.ledger_version=1;current={plan:{id},version:1,state};}
++ else{const state=engine.recordSpend(current.state,body.slot_id,body.amount);state.ledger_version=current.version+1;current={...current,version:current.version+1,state};}
++ return structuredClone(current);
++ }};}
++test('1 unrelated missing image does not block active read or account list; reads preserve bytes/index',async()=>{const s=memory(),repo=new PlanningBriefRepository(s);const a=await repo.save(account,input(),today),b=await repo.save(account,input(),today),otherKey=imageKey(s,b.brief_id);s.values.delete(otherKey);const before=new Map(s.values),reads=[];const isolated=new PlanningBriefRepository({...s,async getItem(k){reads.push(k);return s.getItem(k)}});assert.equal((await isolated.get(account,a.brief_id)).reference_issue,undefined);assert.ok(!reads.includes(otherKey),'selected read never reads another reference');const list=await repo.list(account);assert.equal(list.find(x=>x.brief_id===b.brief_id).reference_issue.kind,'missing');assert.deepEqual(s.values,before);});
++test('2 active missing image identifies exact reference and invalidates old confirmation without mutation',async()=>{const s=memory(),repo=new PlanningBriefRepository(s),b=await repo.save(account,input(),today),r=review(b),key=imageKey(s,b.brief_id);s.values.delete(key);const before=new Map(s.values),found=await repo.get(account,b.brief_id);assert.equal(found.reference_issue.reference_key,key);assert.equal(found.reference_issue.brief_id,b.brief_id);assert.equal(context(found,r).confirmed_components.length,0);assert.equal(r.confirmed,true);assert.deepEqual(s.values,before);});
++test('3 valid manual brief and confirmed pieces are usable with no image',async()=>{const s=memory(),repo=new PlanningBriefRepository(s),b=await repo.save(account,input({reference_image:'',reference_mode:'manual'}),today);assert.equal((await repo.get(account,b.brief_id)).reference_issue,undefined);assert.equal(context(b,review(b)).confirmed_components.length,1);});
++test('4 changed image excludes stale confirmation and unavailable manual decision is tied to exact key',()=>{const b={...input(),brief_id:'brief'},r=review(b);assert.equal(context({...b,reference_image:'new-reference'},r).confirmed_components.length,0);const missing={...b,reference_image:'',reference_issue:{kind:'missing',brief_id:'brief',reference_key:'old-key'}};const draft=manualReferenceDraft(missing,r);assert.equal(draft.confirmed,false);draft.confirmed=true;assert.equal(context(missing,draft).confirmed_components.length,1);assert.equal(referenceReviewCurrent({...missing,reference_issue:{...missing.reference_issue,reference_key:'changed-key'}},draft),false);});
++test('5 malformed and undecodable images become recoverable states, original bytes retained',async()=>{for(const kind of ['malformed','decode_failed']){const s=memory(),repo=new PlanningBriefRepository(s,async()=>{if(kind==='decode_failed')throw Error('decoder failure')});const b=await repo.save(account,input(),today);if(kind==='malformed')s.values.set(imageKey(s,b.brief_id),'blob:expired');const before=new Map(s.values);assert.equal((await repo.get(account,b.brief_id)).reference_issue.kind,kind);assert.deepEqual(s.values,before);}});
++test('6 local image read failure is isolated; index failure is explicit; no writes or record loss',async()=>{const s=memory(),repo=new PlanningBriefRepository(s),b=await repo.save(account,input(),today),key=imageKey(s,b.brief_id);const before=new Map(s.values),broken=new PlanningBriefRepository({...s,async getItem(k){if(k===key)throw Error('storage unavailable');return s.getItem(k)}});assert.equal((await broken.get(account,b.brief_id)).reference_issue.kind,'unreadable');const inaccessible=new PlanningBriefRepository({...s,async getItem(){throw Error('index unavailable')}});await assert.rejects(inaccessible.get(account,b.brief_id),/index unavailable/);assert.deepEqual(s.values,before);});
++test('7 backend failure never displays false save success and requires reload',async()=>{const n=network(),c=new BudgetGuidance(memory(),n.request,account,'p');n.fail=true;c.propose({path:'/',body:{},title:'Create'});await c.confirm();assert.equal(c.current,null);assert.equal(c.message,'');assert.equal(c.needsReload,true);assert.equal(n.writes,0);});
++test('8 manual Budget creation uses only reviewed components and exact centavos',async()=>{const b={...input({reference_image:'',reference_mode:'manual'}),brief_id:'brief'},r=review(b),n=network(),c=new BudgetGuidance(memory(),n.request,account,'p');const body=planInput(project,r);assert.equal(body.budget_total,500000);assert.equal(body.components.length,1);c.propose({path:'/',body,title:'Create'});await c.confirm();assert.equal(c.current.state.budget_total,500000);assert.equal(c.current.state.slots['component:'+r.components[0].id].planned,null);assert.equal(n.writes,1);});
++test('9 save/reload and new-device link recovery preserve exact saved financial state',async()=>{const s=memory(),n=network(),c=new BudgetGuidance(s,n.request,account,'p');c.propose({path:'/',body:planInput(project,review({...input(),brief_id:'brief'})),title:'Create'});await c.confirm();const reopened=new BudgetGuidance(s,n.request,account,'p');await reopened.load();assert.deepEqual(reopened.current,c.current);const emptyClient=new BudgetGuidance(memory(),n.request,account,'p');await emptyClient.load();assert.deepEqual(emptyClient.current,c.current);assert.equal(n.writes,1);});
++test('10 repeated confirmation cannot create duplicate records',async()=>{const n=network(),c=new BudgetGuidance(memory(),n.request,account,'p');c.propose({path:'/',body:planInput(project,review({...input(),brief_id:'brief'})),title:'Create'});await Promise.all([c.confirm(),c.confirm(),c.confirm()]);assert.equal(n.writes,1);});
++test('11 stale version conflict preserves saved state and blocks blind retry',async()=>{const n=network(),c=new BudgetGuidance(memory(),n.request,account,'p');c.propose({path:'/',body:planInput(project,review({...input(),brief_id:'brief'})),title:'Create'});await c.confirm();const before=structuredClone(n.current);n.conflict=true;c.propose({path:'/id/spend',body:{expected_version:0},title:'Spend'});await c.confirm();assert.equal(c.needsReload,true);assert.equal(c.message,'');assert.deepEqual(n.current,before);assert.equal(n.writes,1);});
++test('12 manual recovery confirmation persists separately; replacement retains damaged reference archive',async()=>{const s=memory(),repo=new PlanningBriefRepository(s),reviews=new ReferenceReviewRepository(s),b=await repo.save(account,input(),today),key=imageKey(s,b.brief_id);s.values.set(key,'damaged-original');const found=await repo.get(account,b.brief_id),draft=manualReferenceDraft(found,review(b));draft.confirmed=true;await reviews.save(account,draft);assert.equal(referenceReviewCurrent(found,await reviews.load(account,b.brief_id)),true);await repo.save(account,input({reference_image:'',reference_mode:'manual'}),today,b.brief_id);assert.equal(s.values.get(key),'damaged-original');assert.ok(JSON.parse(s.values.get(indexKey)).briefs[0].previous_reference_keys.includes(key));});
+--- /dev/null
++++ b/scripts/c1a-browser.cjs
+@@ -0,0 +1,63 @@
++const fs=require('fs'),path=require('path'),assert=require('assert/strict'),{fork}=require('child_process');
++const {chromium}=require('C:/Users/Alord/AppData/Local/npm-cache/_npx/e41f203b7505f1fb/node_modules/playwright-core');
++const out=path.resolve('../docs/evidence/c1a-2026-11-14'),checks=[],traces=[],errors=[];
++const child=fork(path.resolve('scripts/c1a-authenticated-server.cjs'),[],{stdio:['pipe','pipe','pipe','ipc']});
++child.stdout.on('data',d=>process.stdout.write(d));child.stderr.on('data',d=>process.stderr.write(d));
++const grant=new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('isolated auth startup timeout')),30000);child.once('message',g=>{clearTimeout(timer);resolve(g)});child.once('exit',code=>{clearTimeout(timer);reject(Error('isolated auth startup exit '+code))});});
++const check=(name,value)=>{assert.ok(value,name);checks.push({name,passed:true});console.log('PASS '+name)};
++(async()=>{let browser,page;try{
++ const {base,user,token}=await grant;browser=await chromium.launch({headless:true});const context=await browser.newContext({viewport:{width:390,height:900}});page=await context.newPage();page.setDefaultTimeout(20000);page.on('pageerror',e=>errors.push(e.message));
++ await page.route('**/*',async route=>{const req=route.request(),url=new URL(req.url());
++  if(url.port==='8081'&&req.method()==='GET'||['blob:','data:'].includes(url.protocol))return route.continue();
++  if(url.pathname==='/health'||url.pathname.startsWith('/planning')||url.pathname.startsWith('/auth/')){const response=await route.fetch({url:base+url.pathname+url.search});traces.push({method:req.method(),path:url.pathname,status:response.status()});return route.fulfill({response});}
++  return route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'isolated_nonplanning_service'})});
++ });
++ await page.addInitScript(({user,token})=>{if(location.hostname!=='localhost'||localStorage.getItem('c1a-seeded'))return;localStorage.setItem('c1a-seeded','true');const account=user.email;
++  localStorage.setItem('@forgemind:session_token',token);localStorage.setItem('@forgemind:active_session',JSON.stringify(user));localStorage.setItem('@forgemind:data_consent',JSON.stringify({accepted:true,timestamp:'2026-11-14'}));
++  const project=(id,brief)=>({project_id:id,user_id:account,project_name:id==='c1a-manual'?'C1-A healthy manual project':'C1-A damaged reference project',character_id:'',variant_id:'',reference_brief_id:brief,stated_budget:5000,stated_skill_level:'beginner',start_date:'2026-11-14',target_completion_date:'2026-12-20',status:'planning',created_at:'2026-11-14',updated_at:'2026-11-14',opted_in_readiness_sharing:false});
++  localStorage.setItem('@forgemind:projects:v1:'+encodeURIComponent(account),JSON.stringify({version:1,projects:[project('c1a-manual','manual-brief'),project('c1a-damaged','damaged-brief')],tasks:[],budgetItems:[],milestones:[]}));
++  const key='@forgemind:planning-briefs:v1:'+account,brief=(id,p,manual)=>({brief_id:id,project_id:p,character_name:'Synthetic coat',reference_mode:manual?'manual':undefined,reference_key:key+':image:'+id,skill_level:'beginner',budget:5000,target_date:'2026-12-20',status:'look_confirmed',created_at:'2026-11-14',updated_at:'2026-11-14'});
++  localStorage.setItem(key,JSON.stringify({version:1,briefs:[brief('manual-brief','c1a-manual',true),brief('damaged-brief','c1a-damaged',false),brief('unrelated-broken','other-project',false)]}));localStorage.setItem(key+':image:manual-brief','');
++  const piece={id:'coat',source:'user',originalAI:null,userCorrections:[],value:{type:'top',name:'Reviewed synthetic coat',colors:['#000000'],style:'',material:'',notes:'',plan:'make'}};
++  for(const id of ['manual-brief','damaged-brief'])localStorage.setItem('@forgemind:reference:v1:'+encodeURIComponent(account)+':'+id,JSON.stringify({version:1,briefId:id,referenceImage:id==='manual-brief'?'':'data:image/png;base64,iVBORw0KGgo=',confirmed:true,result:null,components:[piece],deletedComponents:[]}));
++ },{user,token});
++ const open=async id=>{await page.goto('http://localhost:8081/projects/'+id+'/planning?view=full',{waitUntil:'domcontentloaded',timeout:120000});await page.getByText('Budget guidance',{exact:true}).waitFor({timeout:120000});};
++ const confirmBudget=async()=>{await page.getByRole('button',{name:'Save to my project',exact:true}).first().click();await page.getByRole('button',{name:'Save to my project',exact:true}).last().evaluate(el=>{el.click();el.click();el.click()});await page.getByText('Total budget',{exact:true}).waitFor();};
++ await open('c1a-damaged');await page.getByText(/Reference image unavailable \(missing\) for C1-A damaged/).waitFor();check('active damaged reference has recovery controls',await page.getByRole('button',{name:'Retry image loading',exact:true}).isVisible());await page.screenshot({path:out+'/reference-unavailable-mobile.png',fullPage:true});
++ // Creating an allocation from the old image confirmation must fail without writes.
++ await page.getByRole('button',{name:'Save to my project',exact:true}).click();await page.getByText('Confirm costume components before creating allocations.',{exact:true}).waitFor();check('stale confirmation cannot create Budget',(await (await fetch(base+'/c1a-proof')).json()).plans===0);
++ await open('c1a-manual');await page.getByRole('button',{name:'Save to my project',exact:true}).waitFor();
++ await page.getByRole('button',{name:'Save to my project',exact:true}).click();
++ const setConfirmed=value=>page.evaluate(value=>{const a=JSON.parse(localStorage.getItem('@forgemind:active_session')).email,k='@forgemind:reference:v1:'+encodeURIComponent(a)+':manual-brief',r=JSON.parse(localStorage.getItem(k));r.confirmed=value;localStorage.setItem(k,JSON.stringify(r))},value);
++ await setConfirmed(false);await page.getByRole('button',{name:'Reload guidance',exact:true}).evaluate(el=>el.click());
++ await page.getByText("Review and confirm this project's current components before creating or updating allocations. Existing financial data can still be reloaded and edited.",{exact:true}).waitFor();
++ await page.getByText('Checking the saved reference and component confirmations. Existing financial records remain available.',{exact:true}).waitFor({state:'hidden'});
++ await page.getByRole('button',{name:'Save to my project',exact:true}).last().click();await page.getByText('Components changed or are still loading. Review the current components before saving allocations.',{exact:true}).first().waitFor();check('confirmation rechecks components changed while allocation modal was open',(await (await fetch(base+'/c1a-proof')).json()).plans===0);
++ await setConfirmed(true);await page.getByRole('button',{name:'Reload guidance',exact:true}).click();await page.getByText('Checking the saved reference and component confirmations. Existing financial records remain available.',{exact:true}).waitFor({state:'hidden'});
++ await confirmBudget();check('healthy manual Budget ignores both unrelated missing images',true);await page.screenshot({path:out+'/manual-budget-saved-mobile.png',fullPage:true});
++ const proof=await (await fetch(base+'/c1a-proof')).json();check('real PostgreSQL has exactly one financial creation',proof.plans===1&&proof.versions.join(',')==='1');
++ await page.reload({waitUntil:'domcontentloaded'});await page.getByText('Total budget',{exact:true}).waitFor();check('authenticated page reload reads persisted Budget',true);
++ await open('c1a-damaged');await page.getByRole('button',{name:'Continue manually',exact:true}).click();await page.getByRole('heading',{name:'Reference components',exact:true}).waitFor();await page.getByRole('button',{name:'Continue manually',exact:true}).click();
++ await page.getByRole('button',{name:'Confirm components',exact:true}).click();await page.getByRole('button',{name:'Confirm components',exact:true}).last().click();await page.getByText('Components confirmed and saved.',{exact:true}).waitFor();
++ check('manual recovery requires explicit component confirmation',await page.evaluate(()=>{const a=JSON.parse(localStorage.getItem('@forgemind:active_session')).email,r=JSON.parse(localStorage.getItem('@forgemind:reference:v1:'+encodeURIComponent(a)+':damaged-brief'));return r.confirmed&&r.referenceImage===''&&!!r.manualReferenceKey}));
++ await page.screenshot({path:out+'/manual-components-confirmed.png',fullPage:true});
++ await open('c1a-damaged');await confirmBudget();check('recovered manual Budget can be created without reference bytes',true);
++ // Actual expense UI, then SQL proof, followed by true browser reload.
++ await page.getByRole('button',{name:/Reviewed synthetic coat.*ceiling/}).click();await page.getByLabel('Amount for Reviewed synthetic coat in pesos',{exact:true}).fill('123.45');await page.getByRole('button',{name:'Add expense',exact:true}).click();await page.getByRole('button',{name:'Save to my project',exact:true}).last().evaluate(el=>{el.click();el.click()});await page.getByText('Change accepted and saved.',{exact:true}).waitFor();
++ const expenseProof=await (await fetch(base+'/c1a-proof')).json();check('authenticated expense persists exact 12345 centavos once',expenseProof.plans===2&&expenseProof.versions.length===3&&expenseProof.totals.some(t=>t.spent===12345));
++ const planId=await page.evaluate(account=>localStorage.getItem('@forgemind:budget:v1:'+encodeURIComponent(account)+':c1a-damaged'),user.email);
++ const stale=await fetch(base+'/planning/'+planId+'/add_expense',{method:'POST',headers:{Authorization:'Bearer '+token,'content-type':'application/json'},body:JSON.stringify({expected_version:1,slot_id:'component:coat',amount:99})});check('real authenticated stale version returns 409 without ledger change',stale.status===409&&JSON.stringify(await (await fetch(base+'/c1a-proof')).json())===JSON.stringify(expenseProof));
++ check('real server rejects missing authentication',(await fetch(base+'/planning/'+planId)).status===401);
++ const retry=await fetch(base+'/planning/',{method:'POST',headers:{Authorization:'Bearer '+token,'content-type':'application/json'},body:JSON.stringify({budget_total:500000,currency:'PHP',resources:{skill:'beginner',deadline:'2026-12-20',local_project_id:'c1a-damaged'},components:[{id:'coat',label:'Reviewed synthetic coat',type:'top',owned:false}]})});check('real server idempotent creation retry returns existing plan',retry.status===201&&(await retry.json()).plan.id===planId&&JSON.stringify(await (await fetch(base+'/c1a-proof')).json())===JSON.stringify(expenseProof));
++ await page.reload({waitUntil:'domcontentloaded'});await page.getByText('PHP 123.45',{exact:true}).first().waitFor();check('expense survives browser reload',true);
++ await page.setViewportSize({width:1366,height:900});await page.getByText('Total budget',{exact:true}).waitFor();await page.screenshot({path:out+'/recovered-budget-desktop.png',fullPage:true});
++ await page.getByRole('button',{name:'Replace reference image',exact:true}).click();await page.getByText(/Reference image unavailable \(missing\) for brief damaged-brief/).waitFor();await page.screenshot({path:out+'/replace-reference-form.png',fullPage:true});check('replacement form opens despite damaged reference',true);
++ // Invalid image bytes with a valid PNG signature exercise the real RN-web decoder.
++ await page.evaluate(()=>{const a=JSON.parse(localStorage.getItem('@forgemind:active_session')).email;localStorage.setItem('@forgemind:planning-briefs:v1:'+a+':image:damaged-brief','data:image/png;base64,iVBORw0KGgo=')});
++ await open('c1a-damaged');await page.getByText(/Reference image unavailable \(decode_failed\) for C1-A damaged/).waitFor();check('real decoder failure preserves manually confirmed Budget',await page.getByText('PHP 123.45',{exact:true}).first().isVisible());await page.screenshot({path:out+'/decode-failure-budget.png',fullPage:true});
++ const beforeRetry=await (await fetch(base+'/c1a-proof')).json();await page.getByRole('button',{name:'Retry image loading',exact:true}).click();await page.getByText(/Reference image unavailable \(decode_failed\)/).waitFor();check('retry loading never creates another financial record',JSON.stringify(await (await fetch(base+'/c1a-proof')).json())===JSON.stringify(beforeRetry));
++ await page.route('**/planning/**',r=>r.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'planning_unavailable'})}));await page.getByRole('button',{name:'Reload guidance',exact:true}).click();await page.getByText('planning unavailable',{exact:false}).first().waitFor();await page.screenshot({path:out+'/financial-reload-failure.png',fullPage:true});check('financial failure offers reload and no false save success',!(await page.locator('body').innerText()).includes('Change accepted and saved.'));
++ check('no browser runtime errors',errors.length===0);check('no duplicate create requests',traces.filter(t=>t.method==='POST'&&t.path==='/planning/').length===2);
++ fs.writeFileSync(out+'/authenticated-browser-proof.json',JSON.stringify({synthetic_real_login:true,temporary_postgresql:true,checks,traces,expenseProof,errors},null,2));
++ }finally{if(page)fs.writeFileSync(out+'/browser-last-screen.txt',await page.locator('body').innerText());if(browser)await browser.close();if(child.exitCode===null){child.stdin.write('stop\n');await new Promise(resolve=>child.once('exit',resolve));}fs.writeFileSync(out+'/browser-results.json',JSON.stringify({checks,traces,errors},null,2));}
++})().catch(e=>{console.error(e.message);process.exitCode=1});
+--- /dev/null
++++ b/scripts/c1a-authenticated-server.cjs
+@@ -0,0 +1,48 @@
++// Test-only real PostgreSQL / production-auth HTTP server. All writes are in
++// pg_temp behind one outer ROLLBACK. No public account or permission changes.
++const fs=require('fs'),path=require('path'),crypto=require('crypto'),{createRequire}=require('module');
++const backend=path.resolve('../forgemind-backend'),br=createRequire(path.join(backend,'package.json'));
++br('dotenv').config({path:path.join(backend,'.env'),quiet:true});
++const {load,mock}=require('./load-production.cjs');
++const {config}=load(path.join(backend,'src/config.ts'));
++const out=path.resolve('../docs/evidence/c1a-2026-11-14');
++async function fingerprints(c){const result={};const tables=(await c.query("SELECT tablename FROM pg_tables WHERE schemaname='public' ORDER BY tablename")).rows;for(const {tablename}of tables){const rows=(await c.query('SELECT to_jsonb(t)::text AS row FROM public."'+tablename.replaceAll('"','""')+'" t ORDER BY to_jsonb(t)::text')).rows;result[tablename]=crypto.createHash('sha256').update(JSON.stringify(rows)).digest('hex');}return result;}
++(async()=>{
++ if(config.nodeEnv!=='development'||!['127.0.0.1','localhost','::1'].includes(config.db.host)||!config.db.database.endsWith('_dev'))throw Error('local_dev_required');
++ const pool=new (br('pg').Pool)({...config.db,ssl:false}),client=await pool.connect();let server,closing=false;const before=await fingerprints(client);
++ await client.query('BEGIN');
++ for(const table of ['users','sessions','marketplace_user_status','projects','planning_plans','planning_ledger','project_tombstones']){
++  await client.query('CREATE TEMP TABLE "'+table+'" (LIKE public."'+table+'" INCLUDING DEFAULTS INCLUDING CONSTRAINTS) ON COMMIT DROP');
++ }
++ // The production repository uses row locking; temporary tables still exercise
++ // PostgreSQL BIGINT/JSONB and real versioned writes, without public triggers.
++ const owner=crypto.randomUUID(),other=crypto.randomUUID();const password=crypto.randomBytes(24).toString('base64url');
++ const {hashPassword}=load(path.join(backend,'src/auth/crypto.ts'));const hash=await hashPassword(password);
++ await client.query("INSERT INTO users(user_id,email,display_name,password_hash,is_cosplayer,is_organizer,data_consent_given,base_body_selection) VALUES($1,'c1a-owner@example.test','C1-A synthetic owner',$2,true,false,true,'female'),($3,'c1a-other@example.test','C1-A synthetic other',$2,true,false,true,'female')",[owner,hash,other]);
++ let queue=Promise.resolve();const serial=fn=>{const job=queue.then(fn);queue=job.catch(()=>{});return job};
++ const query=(sql,args)=>serial(async()=>(await client.query(sql,args)).rows);
++ const transaction=fn=>serial(async()=>{await client.query('SAVEPOINT operation');try{const value=await fn(client);await client.query('RELEASE SAVEPOINT operation');return value;}catch(e){await client.query('ROLLBACK TO SAVEPOINT operation');await client.query('RELEASE SAVEPOINT operation');throw e;}});
++ mock(path.join(backend,'src/db.ts'),{query,withTransaction:transaction,pool});
++ const express=br('express'),app=express();app.use(express.json());
++ app.use('/auth',load(path.join(backend,'src/auth/router.ts')).authRouter);
++ const {createPlanningRouter}=load(path.join(backend,'src/planning/router.ts'));
++ const {createPlanningRepository}=load(path.join(backend,'src/planning/repository.ts'));
++ app.use('/planning',createPlanningRouter({store:createPlanningRepository(transaction)}));
++ app.get('/health',(_req,res)=>res.json({status:'ok',db:'ok',aiProvider:'unknown'}));
++ // Test diagnostics expose only safe counts/totals, never tokens/hashes/passwords.
++ app.get('/c1a-proof',async(_req,res)=>{const rows=await query('SELECT after_state,version FROM planning_ledger ORDER BY version');res.json({plans:(await query('SELECT count(*)::int AS n FROM planning_plans'))[0].n,versions:rows.map(r=>Number(r.version)),totals:rows.map(r=>({budget:r.after_state.budget_total,spent:Object.values(r.after_state.slots).reduce((n,s)=>n+s.spent,0)}))});});
++ app.use((_req,res)=>res.status(503).json({error:'isolated_nonplanning_service'}));
++ app.use((err,_req,res,_next)=>{console.error('Test HTTP error',err.code??err.message);res.status(500).json({error:'test_server_error'});});
++ server=app.listen(0,'127.0.0.1',async()=>{
++  const base='http://127.0.0.1:'+server.address().port;
++  // Real /auth/login bcrypt + SQL session issuance. Synthetic credentials stay
++  // in memory; IPC transfers the grant without printing or writing it to disk.
++  const login=await fetch(base+'/auth/login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:'c1a-owner@example.test',password})});
++  const grant=await login.json();if(login.status!==200||!grant.session_token)throw Error('synthetic_login_failed');
++  process.send?.({base,user:grant.user,token:grant.session_token});
++  fs.writeFileSync(path.join(out,'authenticated-server.json'),JSON.stringify({base,temporary_tables:true,real_auth_login_status:login.status,public_tables_before:before},null,2));
++  console.log('C1A_READY '+base);
++ });
++ const close=async()=>{if(closing)return;closing=true;if(server){server.closeAllConnections();await new Promise(r=>server.close(r));}await queue;const proof=(await client.query('SELECT after_state,version FROM planning_ledger ORDER BY version')).rows;await client.query('ROLLBACK');const after=await fingerprints(client);fs.writeFileSync(path.join(out,'database-preservation.json'),JSON.stringify({outer_rollback:true,public_tables_checked:Object.keys(before).length,unchanged:Object.keys(before).every(t=>before[t]===after[t]),changed:Object.keys(before).filter(t=>before[t]!==after[t]),synthetic_ledger:proof.map(r=>({version:Number(r.version),budget:r.after_state.budget_total,spent:Object.values(r.after_state.slots).reduce((n,s)=>n+s.spent,0)}))},null,2));client.release();await pool.end();process.exit(0);};
++ process.on('SIGINT',close);process.on('SIGTERM',close);process.stdin.on('data',data=>{if(data.toString().includes('stop'))void close()});
++})().catch(e=>{console.error('C1-A test server failed:',e.code??e.message,e.table??'',e.column??'');process.exit(1)});

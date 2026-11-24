@@ -1,0 +1,33 @@
+diff --git a/docs/evidence/UI-FIX-1/backup/src/components/MaterialsPlanningPanel.tsx.before b/forgemind-mobile/src/components/MaterialsPlanningPanel.tsx
+index d8055c1..e556ae3 100644
+--- a/docs/evidence/UI-FIX-1/backup/src/components/MaterialsPlanningPanel.tsx.before
++++ b/forgemind-mobile/src/components/MaterialsPlanningPanel.tsx
+@@ -19,17 +19,21 @@ export function MaterialsPlanningPanel({ context, onReview, onBrief, reload }: {
+   const [choice,setChoice] = useState<{ component:string; material:string; revision:string } | null>(null);
+   return <View style={{gap:12}}>
+     <MaterialCatalogReviewPanel onChanged={()=>{setResult(null);reload();}}/>
+-    <Text style={{color:c.text,fontSize:22,fontWeight:'700'}}>From reference to materials</Text>
++    <Text style={{color:c.text,fontSize:18,fontWeight:'700'}}>From reference to materials</Text>
+     {context.reference.image?<Image source={{uri:context.reference.image}} accessibilityLabel="Saved costume reference" style={{width:'100%',height:180,borderRadius:16}} resizeMode="contain" />:<Text style={{color:c.textSecondary}}>No reference image. Manual components remain available.</Text>}
+-    <CostumeIntelligencePanel context={context} reload={reload} onReview={onReview}/>
+-    <Button sentenceCase fullWidth title="Choose or replace reference" variant="secondary" onPress={onBrief}/>
+-    <Text style={{color:c.textSecondary}}>Image analysis uses the existing consent and review flow. Suggestions are visual approximations, not exact physical material identification. The current detector has six broad categories; add armor, belts and props by name as separate accessory pieces.</Text>
++    <CostumeIntelligencePanel context={context} reload={reload} onReview={onReview} onBrief={onBrief}/>
+     <Button sentenceCase title="Recommend approved catalog materials" disabled={busy||!context.review?.confirmed} onPress={()=>{setBusy(true);setError('');void frameworkLearning.materials(materialPiecesFromReview(context.review!)).then(data=>setResult({data,revision:context.revision})).catch(e=>setError(e.message)).finally(()=>setBusy(false));}}/>
+     {result?.revision===context.revision&&result.data.pieces.every(p=>!p.suggestions.length)?<Text style={{color:c.textSecondary}}>No approved materials match these pieces. Draft entries need authorized review before recommendation.</Text>:null}
+-    {context.confirmed_components.map((piece,index)=><Collapsible key={piece.id} title={`${piece.value.name} · ${piece.costumeAI?.confidence??piece.originalAI?.band??'manual'} confidence`}>
++    {context.confirmed_components.map((piece,index)=><Collapsible key={piece.id} title={piece.value.name}>
+       {piece.costumeAI?<CostumePieceDetails piece={piece.costumeAI}/>:null}
+-      <Text style={{color:c.text}}>User-confirmed material: {piece.value.material||'not selected'}. Colors: {piece.value.colors.map(hex=>getColorName(undefined,hex)).join(', ')||'unknown'} · Material: {piece.value.material||'not selected'}</Text>
+-      <Text style={{color:c.textSecondary}}>Tools available: {context.tools.join(', ')||'unknown'} · Quantity / unit / verified price: unknown</Text>
++      <Text style={{color:c.textSecondary,alignSelf:'flex-start',padding:8,borderRadius:12,backgroundColor:c.background}}>{({low:'Low',medium:'Medium',high:'High'} as Record<string,string>)[piece.costumeAI?.confidence??piece.originalAI?.band??'']??'Unknown'} confidence</Text>
++      <View style={{gap:10}}>
++        <Text style={{color:c.textSecondary}}>Colors: {piece.value.colors.map(hex=>getColorName(undefined,hex)).join(', ')||'Unknown'}</Text>
++        <Text style={{color:c.textSecondary}}>Material: {piece.value.material||'not chosen yet'}</Text>
++        <Text style={{color:c.textSecondary}}>Tools: {context.tools.join(', ')||'Unknown'}</Text>
++        <Text style={{color:c.textSecondary}}>Quantity: Unknown</Text>
++        <Text style={{color:c.textSecondary}}>Price: Unknown</Text>
++      </View>
+       {result?.revision===context.revision?result.data.pieces.find(p=>p.id===`piece-${index}`)?.suggestions.map(option=><View key={option.material_id} style={{gap:8,padding:12,borderColor:c.border,borderWidth:1,borderRadius:12}}>
+         <Text style={{color:c.text,fontWeight:'700'}}>{option.name} · {option.confidence} suggestion confidence</Text>
+         <Text style={{color:c.textSecondary}}>{option.reason} {option.craft_note}</Text>

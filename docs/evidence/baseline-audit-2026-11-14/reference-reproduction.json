@@ -1,0 +1,7 @@
+{
+  "kind": "EXECUTED isolated in-memory reproduction; no real project data changed",
+  "expected_error": "A saved reference image could not be read.",
+  "actual_error": "A saved reference image could not be read.",
+  "unrelated_manual_brief_present": true,
+  "all_list_loading_failed": true
+}

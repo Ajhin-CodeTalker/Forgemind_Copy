@@ -1,0 +1,22 @@
+✔ 1 unrelated missing image does not block active read or account list; reads preserve bytes/index (35.557ms)
+✔ 2 active missing image identifies exact reference and invalidates old confirmation without mutation (2.6293ms)
+✔ 3 valid manual brief and confirmed pieces are usable with no image (1.1236ms)
+✔ 4 changed image excludes stale confirmation and unavailable manual decision is tied to exact key (0.5887ms)
+✔ 5 malformed and undecodable images become recoverable states, original bytes retained (0.8635ms)
+✔ 6 local image read failure is isolated; index failure is explicit; no writes or record loss (1.1639ms)
+✔ 7 backend failure never displays false save success and requires reload (0.7114ms)
+✔ 8 manual Budget creation uses only reviewed components and exact centavos (3.3467ms)
+✔ 9 save/reload and new-device link recovery preserve exact saved financial state (2.1557ms)
+✔ 10 repeated confirmation cannot create duplicate records (0.7459ms)
+✔ 11 stale version conflict preserves saved state and blocks blind retry (1.489ms)
+✔ 12 manual recovery confirmation persists separately; replacement retains damaged reference archive (2.038ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3437.749
+
+

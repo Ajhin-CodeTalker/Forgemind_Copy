@@ -1,0 +1,34 @@
+
+DEPARTMENT OF COMPUTER STUDIES CONCEPT CHECKLIST FORM
+FORGEMIND: AN AI-ASSISTED MOBILE APPLICATION FOR COSPLAY PROJECT PLANNING, RESOURCE MANAGEMENT, MARKETPLACE TRADING,
+AND EVENT COORDINATION
+
+SCOPE
+LIMITATION
+
+1. ForgeMind is an AI-assisted mobile application supporting cosplayers across project planning, attire visualization, resource and budget management, progress tracking, and marketplace trading, and supporting event organizers across logistics tracking, commitment coordination, and contest classification. The system operates through three roles, cosplayers, event organizers, and the Holder, ForgeMind's sole administrative role, with no separate admin role existing alongside it; the Holder verifies marketplace participant identity before any listing, trade, commission, or chat use, keeping identity judgment entirely human. Attire visualization matches items a user logs by photo, typed
+
+1. The study is limited in the following respects: suggestion quality across every module depends on the volume and quality of logged data, particularly early in deployment; the accuracy of attire-variant matching depends on how completely the reference library covers a character's canon, fan-inspired, and user-original variants, and a genuinely new variant may initially surface only as a loose match until it is named and confirmed; identity verification remains a Holder-only,
+non-automated process; the 3D visualization relies on a self-selected size-slider approximation rather than a true body scan or measurement, so it remains an estimate of fit, not an exact prediction; garment deformation quality across the full size range depends on how well each asset's skin weights are tuned, and may need refinement at the range's extremes as more garments are added; voice-input accuracy depends on the underlying
+speech-recognition service, with
+
+
+text, or English/Taglish voice input against a character reference that stores multiple named style variants per character (canon, fan-art-inspired, and fully user-original alike, since cosplay variants are not limited to what a series ever officially depicted), using a tiered exact, close, or loose match rating, and supports searching by owned item, target character, or variant; results render on a base body deformed by a continuous size slider the user sets themselves, covering the full body-size range including plus-size as a first-class part of that range, never a scan, measurement, or photographic likeness of the user. The marketplace is scoped to items and services relevant to the cosplay community broadly rather than a single narrow item type, and every listing is automatically screened against a defined
+permitted-category list at the
+point of posting, with anything outside that scope blocked before it goes public
+transcribed text always shown to the user for confirmation before saving; the automated listing screen judges only whether an item falls within the cosplay community's permitted scope, not its authenticity, condition, legal ownership, or safety, and may occasionally misclassify an unusual but legitimate item, which the Holder appeal path exists to correct; marketplace chat is
+transaction-scoped, never analyzed by the AI, and does not substitute for the structured offer required for pricing computations; and, except for the listing-block action, every system output is a suggestion rather than a final decision, including any proposed new style variant. The system does not process payments, arrange shipping, mediate disputes, track live location, provide general event discovery, resolve external logistics failures beyond notification, judge attendee behavior, or generate captions or social content on a user's behalf. The study's evaluation is limited to the system's usefulness and accuracy as a decision-support tool, not to its performance as a fully autonomous platform
+
+
+and a Holder appeal path available for disputed blocks; a transaction-scoped chat between verified parties operates alongside a required structured offer log for any pricing data the
+system computes on.
+
+
+Prepared by:
+
+SHANDARA MAE DOLENZO MARC LAURENCE ESPOSO RAGE GABRIELLE LAUREL ALORD JHINROY SOMERA
+Researchers Reviewed by: STEPHEN BACOLOR
+ALVINA E. RAMALLOSA
+
+ELY ROSE L. PANGANIBAN
+Panelists

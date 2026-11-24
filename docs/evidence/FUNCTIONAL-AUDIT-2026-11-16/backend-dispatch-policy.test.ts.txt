@@ -1,0 +1,15 @@
+✔ strict defaults and malformed flags fail closed (2.3632ms)
+✔ unknown billing cannot be enabled by flags; paid approval and fallback stay independent (0.6934ms)
+✔ all live construction paths block before fetch, even with configured credentials and permissive flags (6.6455ms)
+✔ offline purpose requires an injected transport for either provider (0.3391ms)
+✔ injected mock output still passes the existing validation path (1.247ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 878.6659
+
+

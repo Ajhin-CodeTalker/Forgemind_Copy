@@ -1,0 +1,14 @@
+✔ specific names, multiple layers and props survive the existing contract (4.7099ms)
+✔ head-to-toe instruction keeps absence, skin and hair distinct from clothing evidence (0.3428ms)
+✔ partly hidden low-confidence pieces remain valid without fabricated material/quantity (0.6056ms)
+✔ fake vision preserves all named pieces without changing image bytes or using a real key (4.8761ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 596.1596
+
+

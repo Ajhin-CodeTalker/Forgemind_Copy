@@ -1,0 +1,93 @@
+✔ build Groq notice names Groq only and discloses US processing (1.3227ms)
+✔ build Gemini wording is preserved (0.1928ms)
+✔ budget Groq notice names Groq only and discloses US processing (0.1745ms)
+✔ budget Gemini wording is preserved (0.1382ms)
+✔ build unknown gates popup and confirm without guessing provider (0.2715ms)
+✔ budget unknown gates popup and confirm without guessing provider (0.2129ms)
+✖ protected button is byte-identical to starting working file (1.417ms)
+✖ protected manualLocal is byte-identical to starting working file (0.2073ms)
+✔ protected buildRequest is byte-identical to starting working file (0.1298ms)
+✖ protected budgetConfirm is byte-identical to starting working file (0.2731ms)
+✔ invalid and timed out plans explain the local fallback without saving tasks (0.1776ms)
+✔ both decline handlers only close consent (0.143ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 9
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 434.4167
+
+✖ failing tests:
+
+test at scripts\test-planning-popup.cjs:13:87
+✖ protected button is byte-identical to starting working file (1.417ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + '89abcc0389b56dcfa18d7acca6d4e122004624a1c73d2c5dc1a3d05d3927580e'
+  - '52f60b06ec033738f0f2fbc04100ab686563777863eaf13edb4cb029bcfde8fb'
+  
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-planning-popup.cjs:13:167)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '89abcc0389b56dcfa18d7acca6d4e122004624a1c73d2c5dc1a3d05d3927580e',
+    expected: '52f60b06ec033738f0f2fbc04100ab686563777863eaf13edb4cb029bcfde8fb',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at scripts\test-planning-popup.cjs:13:87
+✖ protected manualLocal is byte-identical to starting working file (0.2073ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + '03bb42e541b0dabf550b23cdca24aa7b355f6f52017786beaa6528dc8a807ca6'
+  - 'ead1018d7f765108d2164310dfe257adc267a1203cc14265a7059be46fd7a9ea'
+  
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-planning-popup.cjs:13:167)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '03bb42e541b0dabf550b23cdca24aa7b355f6f52017786beaa6528dc8a807ca6',
+    expected: 'ead1018d7f765108d2164310dfe257adc267a1203cc14265a7059be46fd7a9ea',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at scripts\test-planning-popup.cjs:13:87
+✖ protected budgetConfirm is byte-identical to starting working file (0.2731ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + '1e010fe494b37a6950bbcb873c4ffbad646452c9402ffb7c08eaa02756206052'
+  - '90f3f0f26955481bef67dee2315e325689545a89c05c6d6a2cb515041447ccef'
+  
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-planning-popup.cjs:13:167)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '1e010fe494b37a6950bbcb873c4ffbad646452c9402ffb7c08eaa02756206052',
+    expected: '90f3f0f26955481bef67dee2315e325689545a89c05c6d6a2cb515041447ccef',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+

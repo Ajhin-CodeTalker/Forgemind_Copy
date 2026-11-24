@@ -1,0 +1,41 @@
+{
+  "id": "FEAT-005",
+  "type": "docs",
+  "description": "Write comprehensive investigation report documenting all root causes, findings, and implemented fixes",
+  "status": "pending",
+  "steps": [
+    "Create investigation report markdown file at docs/reports/marketplace-repair-2025-01-25/investigation-report.md",
+    "Section 1 - Executive Summary: summarize 6 known issues (404 errors, React Native Web errors, FK mismatch, filter timing, trade photos, image persistence)",
+    "Section 2 - Database Schema Analysis: document structured_offers, owned_attire, listings, listing_photos tables, migration 039 status (NOT APPLIED), FK relationships",
+    "Section 3 - Root Cause Analysis: for each of 6 issues, explain what is broken, why it is broken, where in the code, and impact on user experience",
+    "Section 4 - Image Storage System Analysis: explain /inventory/photos/ private route vs /uploads/owned-items/ legacy, CrossPlatformImage auth handling, data URI vs HTTP URL vs blob: URL handling",
+    "Section 5 - Current Filter Logic and Timing: explain line ~555 CreateListingScreen filter application before isLoaded check causes items to be hidden during load",
+    "Section 6 - React Native Web Error Sources: explain bare text nodes inside <View> components violate React Native Web constraints",
+    "Section 7 - Trade Workflow Image Persistence: explain how completeOfferInternal transfers owned_attire rows with photo_urls intact, verify no photo loss",
+    "Section 8 - Implementation Plan: reference FEAT-001 through FEAT-004, explain execution order (DB first, then backend validation, then frontend UX)",
+    "Section 9 - Risk Assessment: migration 039 low risk (no existing violations), photo fixes medium risk (must not break existing working photos), trade fix high risk (affects ownership transfer transaction)",
+    "Section 10 - Verification Strategy: manual testing checklist, database queries, browser console checks, end-to-end trade flow test",
+    "Appendix A - Database Query Results: show actual query results from investigation (inventory item count, photo_urls examples, offers with offered_item_id)",
+    "Appendix B - Console Log Examples: show actual browser console logs from investigation (404s, React Native warnings, OwnedAttireContext photo logs)",
+    "Save report and update FEAT-005 findings with report file path"
+  ],
+  "acceptance_criteria": [
+    "Investigation report file exists at docs/reports/marketplace-repair-2025-01-25/investigation-report.md",
+    "Report is comprehensive (10 sections + 2 appendices, minimum 3000 words)",
+    "All 6 known issues have root cause explanations with code line numbers and file paths",
+    "Database schema section includes actual table DDL snippets and FK constraint details",
+    "Implementation plan clearly sequences FEAT-001 → FEAT-002 → FEAT-003 → FEAT-004",
+    "Risk assessment identifies specific risks per change with mitigation strategies",
+    "Verification strategy includes copy-paste-ready database queries and test steps"
+  ],
+  "verification": [
+    "Check file exists: test -f 'docs/reports/marketplace-repair-2025-01-25/investigation-report.md'",
+    "Check word count: wc -w investigation-report.md -- expect >= 3000",
+    "Check sections: grep '^## ' investigation-report.md | wc -l -- expect >= 12",
+    "Check code references: grep -c 'forgemind-mobile/src' investigation-report.md -- expect >= 10",
+    "Check database references: grep -c 'structured_offers\\|owned_attire\\|migration' investigation-report.md -- expect >= 15",
+    "Manual review: read report and confirm all 6 known issues are documented with root causes"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

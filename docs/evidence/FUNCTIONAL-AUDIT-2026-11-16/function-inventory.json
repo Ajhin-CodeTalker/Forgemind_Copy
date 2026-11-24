@@ -1,0 +1,562 @@
+{
+  "screens": [
+    {
+      "file": "forgemind-mobile\\src\\screens\\auth\\LoginScreen.tsx",
+      "screen": "LoginScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\auth\\RegisterScreen.tsx",
+      "screen": "RegisterScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\About3DPreviewScreen.tsx",
+      "screen": "About3DPreviewScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\AllBriefsScreen.tsx",
+      "screen": "AllBriefsScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\AllProjectsScreen.tsx",
+      "screen": "AllProjectsScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\CalendarBrowseScreen.tsx",
+      "screen": "CalendarBrowseScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\CharacterBrowseScreen.tsx",
+      "screen": "CharacterBrowseScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ChatListScreen.tsx",
+      "screen": "ChatListScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ChatThreadScreen.tsx",
+      "screen": "ChatThreadScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\CommissionProgressScreen.tsx",
+      "screen": "CommissionProgressScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ContestsListScreen.tsx",
+      "screen": "ContestsListScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\CosplayDiaryScreen.tsx",
+      "screen": "CosplayDiaryScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\CreateCharacterScreen.tsx",
+      "screen": "CreateCharacterScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\CreateInviteMeetupScreen.tsx",
+      "screen": "CreateInviteMeetupScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\CreateListingScreen.tsx",
+      "screen": "CreateListingScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\CreateProjectScreen.tsx",
+      "screen": "CreateProjectScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\EntryMethodScreen.tsx",
+      "screen": "EntryMethodScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\EventMeetupsScreen.tsx",
+      "screen": "EventMeetupsScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\InviteMeetupDetailScreen.tsx",
+      "screen": "InviteMeetupDetailScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\InviteMeetupsHomeScreen.tsx",
+      "screen": "InviteMeetupsHomeScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ItemConfirmationScreen.tsx",
+      "screen": "ItemConfirmationScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\JoinInviteMeetupScreen.tsx",
+      "screen": "JoinInviteMeetupScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ListingDetailScreen.tsx",
+      "screen": "ListingDetailScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\MakeOfferScreen.tsx",
+      "screen": "MakeOfferScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\MarketplaceRegistrationScreen.tsx",
+      "screen": "MarketplaceRegistrationScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\MarketplaceScreen.tsx",
+      "screen": "MarketplaceScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\MatchResultsScreen.tsx",
+      "screen": "MatchResultsScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\NewBriefScreen.tsx",
+      "screen": "NewBriefScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\OfferDetailScreen.tsx",
+      "screen": "OfferDetailScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\OfferLogScreen.tsx",
+      "screen": "OfferLogScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\OwnedItemDashboard.tsx",
+      "screen": "OwnedItemDashboard",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\OwnedItemDetail.tsx",
+      "screen": "OwnedItemDetail",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\PhotoEntryScreen.tsx",
+      "screen": "PhotoEntryScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\PlanningBriefScreen.tsx",
+      "screen": "PlanningBriefScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\PortfolioManagementScreen.tsx",
+      "screen": "PortfolioManagementScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ProjectChooserScreen.tsx",
+      "screen": "ProjectChooserScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ProjectDashboardScreen.tsx",
+      "screen": "ProjectDashboardScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ProjectPlanning2DScreen.tsx",
+      "screen": "ProjectPlanning2DScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ProjectPlanningScreen.tsx",
+      "screen": "ProjectPlanningScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ProjectsScreen.tsx",
+      "screen": "ProjectsScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ReferenceReviewProjectScreen.tsx",
+      "screen": "ReferenceReviewProjectScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\ReferenceReviewScreen.tsx",
+      "screen": "ReferenceReviewScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\TextEntryScreen.tsx",
+      "screen": "TextEntryScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\VariantListScreen.tsx",
+      "screen": "VariantListScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\cosplayer\\VoiceEntryScreen.tsx",
+      "screen": "VoiceEntryScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\dev\\HeadOrganizerRegistrationScreen.tsx",
+      "screen": "HeadOrganizerRegistrationScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\dev\\StaffRegistrationScreen.tsx",
+      "screen": "StaffRegistrationScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\holder\\HolderReviewQueueScreen.tsx",
+      "screen": "HolderReviewQueueScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\onboarding\\AccountCreationScreen.tsx",
+      "screen": "AccountCreationScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\onboarding\\RoleSelectionScreen.tsx",
+      "screen": "RoleSelectionScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\onboarding\\WelcomeScreen.tsx",
+      "screen": "WelcomeScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\AddLogisticsEntryScreen.tsx",
+      "screen": "AddLogisticsEntryScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\CalendarApprovalScreen.tsx",
+      "screen": "CalendarApprovalScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\CalendarManageScreen.tsx",
+      "screen": "CalendarManageScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\ContestManageScreen.tsx",
+      "screen": "ContestManageScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\CreateEventScreen.tsx",
+      "screen": "CreateEventScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\EventDetailScreen.tsx",
+      "screen": "EventDetailScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\EventLogisticsScreen.tsx",
+      "screen": "EventLogisticsScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\EventsScreen.tsx",
+      "screen": "EventsScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\GroupMeetupScreen.tsx",
+      "screen": "GroupMeetupScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\LogisticsEntryDetailScreen.tsx",
+      "screen": "LogisticsEntryDetailScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\LogisticsHomeScreen.tsx",
+      "screen": "LogisticsHomeScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\ManageStaffScreen.tsx",
+      "screen": "ManageStaffScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\MeetupsScreen.tsx",
+      "screen": "MeetupsScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\RequestOrganizerAccessScreen.tsx",
+      "screen": "RequestOrganizerAccessScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\VerifyCosplayersScreen.tsx",
+      "screen": "VerifyCosplayersScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\organizer\\VerifyStaffScreen.tsx",
+      "screen": "VerifyStaffScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\Preview3DTestScreen.tsx",
+      "screen": "Preview3DTestScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\shared\\AppearanceHubScreen.tsx",
+      "screen": "AppearanceHubScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\shared\\ComponentShowcaseScreen.tsx",
+      "screen": "ComponentShowcaseScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\shared\\DiagnosticsScreen.tsx",
+      "screen": "DiagnosticsScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\shared\\PolicyViewerScreen.tsx",
+      "screen": "PolicyViewerScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\shared\\ProfileScreen.tsx",
+      "screen": "ProfileScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\shared\\ShareableCardScreen.tsx",
+      "screen": "ShareableCardScreen",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    },
+    {
+      "file": "forgemind-mobile\\src\\screens\\testing\\FE-5-5-PhoneFrameTest.tsx",
+      "screen": "FE-5-5-PhoneFrameTest",
+      "status": "REVIEWED source inventory; full interactive acceptance UNVERIFIED"
+    }
+  ],
+  "routes": [
+    {
+      "file": "forgemind-backend\\src\\ai\\costumeRouter.ts",
+      "method": "POST",
+      "path": "/costume-analysis",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\ai\\photoRouter.ts",
+      "method": "POST",
+      "path": "/fromphoto",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\inventory\\photosRouter.ts",
+      "method": "POST",
+      "path": "/photos",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\learning\\router.ts",
+      "method": "GET",
+      "path": "/materials/catalog",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\learning\\router.ts",
+      "method": "POST",
+      "path": "/materials",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\learning\\router.ts",
+      "method": "GET",
+      "path": "/corrections/policy",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\learning\\router.ts",
+      "method": "POST",
+      "path": "/corrections",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\learning\\router.ts",
+      "method": "GET",
+      "path": "/corrections/export",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\learning\\router.ts",
+      "method": "DELETE",
+      "path": "/corrections/:id",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\learning\\router.ts",
+      "method": "DELETE",
+      "path": "/corrections",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\marketplace\\photosRouter.ts",
+      "method": "POST",
+      "path": "/photos",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\marketplace\\photosRouter.ts",
+      "method": "DELETE",
+      "path": "/photos/:photo_id",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/build-proposal",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/preview",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "GET",
+      "path": "/linked/:localId",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "GET",
+      "path": "/:id",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "GET",
+      "path": "/:id/history",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "GET",
+      "path": "/:id/feasibility",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/:id/analyze",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "GET",
+      "path": "/:id/rebalance",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/:id/${operation}",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/:id/${operation}",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/:id/cheaper_quote",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/:id/project_cost",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/:id/components",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/:id/${kind}",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/:id/accept",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "POST",
+      "path": "/:id/undo",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    },
+    {
+      "file": "forgemind-backend\\src\\planning\\router.ts",
+      "method": "DELETE",
+      "path": "/:id",
+      "status": "REVIEWED declaration; live persistence UNVERIFIED"
+    }
+  ],
+  "note": "Static inventory, router paths relative to mounts; regex may omit dynamically registered routes. Not behavioral test coverage."
+}

@@ -1,0 +1,184 @@
+diff --git a/docs/evidence/UI-FIX-1/backup/src/screens/cosplayer/OwnedItemDashboard.tsx.before b/forgemind-mobile/src/screens/cosplayer/OwnedItemDashboard.tsx
+index c367c26..69c7eeb 100644
+--- a/docs/evidence/UI-FIX-1/backup/src/screens/cosplayer/OwnedItemDashboard.tsx.before
++++ b/forgemind-mobile/src/screens/cosplayer/OwnedItemDashboard.tsx
+@@ -5,14 +5,14 @@
+  */
+ 
+ import React, { useMemo, useState } from 'react';
+-import { View, Text, StyleSheet, FlatList, TouchableOpacity, ScrollView, Platform } from 'react-native';
++import { View, Text, StyleSheet, FlatList, TouchableOpacity, ScrollView, ActivityIndicator } from 'react-native';
+ import { Ionicons } from '@expo/vector-icons';
+ import { Button } from '../../components';
+ import { CrossPlatformImage } from '../../components/CrossPlatformImage';
+ import { colors, typography, spacing, borderRadius } from '../../theme';
+ import { useOwnedAttire } from '../../contexts/OwnedAttireContext';
+ import { OwnedAttire, AttireCategory, AvailabilityStatus } from '../../types/owned-attire';
+-import { getOwnedItemPhotoUri, hasUsablePhoto } from '../../utils/photoUtils';
++import { getOwnedItemPhotoUri } from '../../utils/photoUtils';
+ import { ownedItemLabel } from '../../utils/itemIdentity';
+ 
+ interface OwnedItemDashboardProps {
+@@ -36,29 +36,7 @@ const entryLabel = (method: OwnedAttire['entry_method']): string =>
+   method === 'photo' ? 'Photo' : method === 'text' ? 'Text' : 'Voice';
+ 
+ export const OwnedItemDashboard: React.FC<OwnedItemDashboardProps> = ({ onAddItem, onOpenItem }) => {
+-  const { items, isLoaded } = useOwnedAttire();
+-
+-  console.log(`[OwnedItemDashboard] Render - isLoaded: ${isLoaded}, items.length: ${items.length}`);
+-  
+-  // Log photo data for debugging
+-  React.useEffect(() => {
+-    if (isLoaded && items.length > 0) {
+-      const itemsWithPhotos = items.filter(item => item.photo_urls && item.photo_urls.length > 0);
+-      console.log(`[OwnedItemDashboard] Items with photos: ${itemsWithPhotos.length}/${items.length}`);
+-      
+-      if (itemsWithPhotos.length > 0) {
+-        const sample = itemsWithPhotos[0];
+-        console.log(`[OwnedItemDashboard] Sample item photo:`, {
+-          attire_id: sample.attire_id,
+-          original_text: sample.original_input_text,
+-          photo_urls_length: sample.photo_urls.length,
+-          first_photo_type: typeof sample.photo_urls[0],
+-          first_photo_is_null: sample.photo_urls[0] === null,
+-          first_photo_preview: sample.photo_urls[0]?.substring(0, 100),
+-        });
+-      }
+-    }
+-  }, [isLoaded, items]);
++  const { items, isLoaded, isOffline } = useOwnedAttire();
+ 
+   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
+   const [typeFilter, setTypeFilter] = useState<'all' | AttireCategory>('all');
+@@ -107,21 +85,22 @@ export const OwnedItemDashboard: React.FC<OwnedItemDashboardProps> = ({ onAddIte
+     statusFilter !== 'all' || typeFilter !== 'all' || colorFilter !== 'all';
+ 
+   const renderItem = ({ item }: { item: OwnedAttire }) => {
+-    const photoUri = getOwnedItemPhotoUri(item.photo_urls?.[0]);
++    const photoUri = item.photo_urls?.map(getOwnedItemPhotoUri).find((uri): uri is string => !!uri) ?? null;
+     
+     return (
+       <TouchableOpacity style={styles.itemCard} activeOpacity={0.7} onPress={() => onOpenItem(item.attire_id)}>
+         <View style={styles.thumbWrap}>
+           <CrossPlatformImage
++            key={photoUri ?? item.attire_id}
+             uri={photoUri}
+             style={styles.thumbImage}
+             resizeMode="cover"
+-            fallbackIcon={<Ionicons name="shirt-outline" size={28} color={colors.primary} />}
++            fallbackIcon={item.photo_urls?.some(uri => !!uri) ? <Text style={{...typography.caption,fontSize:10,color:colors.textSecondary,textAlign:'center'}}>Photo unavailable</Text> : <Ionicons name="shirt-outline" size={28} color={colors.primary} />}
+           />
+         </View>
+         <View style={styles.itemBody}>
+           <View style={styles.itemTopRow}>
+-            <Text style={styles.itemTitle} numberOfLines={1}>
++            <Text style={styles.itemTitle} numberOfLines={2}>
+               {ownedItemLabel(item)}
+             </Text>
+             <View
+@@ -149,7 +128,7 @@ export const OwnedItemDashboard: React.FC<OwnedItemDashboardProps> = ({ onAddIte
+   return (
+     <View style={styles.container}>
+       {!isLoaded ? null : (
+-        <ScrollView style={styles.filtersWrap} horizontal showsHorizontalScrollIndicator={false}>
++        <View style={styles.filtersWrap}><ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{flexDirection:'row'}}>
+           <View style={styles.filtersRow}>
+             {STATUS_FILTERS.map((f) => (
+               <TouchableOpacity
+@@ -185,15 +164,16 @@ export const OwnedItemDashboard: React.FC<OwnedItemDashboardProps> = ({ onAddIte
+               </TouchableOpacity>
+             ))}
+           </View>
+-        </ScrollView>
++        </ScrollView></View>
+       )}
+ 
++      {isOffline ? <Text style={{...typography.caption,color:colors.textSecondary,paddingHorizontal:spacing.lg}}>Showing saved items. The inventory service is unavailable.</Text> : null}
+       <View style={styles.headerRow}>
+         <Text style={styles.headerTitle}>My Inventory</Text>
+         <Text style={styles.headerCount}>{filtered.length} item(s)</Text>
+       </View>
+ 
+-      {clearFilters && (
++      {clearFilters ? (
+         <TouchableOpacity style={styles.clearRow} onPress={() => {
+           setStatusFilter('all');
+           setTypeFilter('all');
+@@ -202,7 +182,7 @@ export const OwnedItemDashboard: React.FC<OwnedItemDashboardProps> = ({ onAddIte
+           <Ionicons name="close-circle" size={16} color={colors.primary} />
+           <Text style={styles.clearText}>Clear filters</Text>
+         </TouchableOpacity>
+-      )}
++      ) : null}
+ 
+       {filtered.length === 0 ? (
+         <View style={styles.emptyState}>
+@@ -219,11 +199,11 @@ export const OwnedItemDashboard: React.FC<OwnedItemDashboardProps> = ({ onAddIte
+               ? 'Try clearing filters or log a new item.'
+               : 'Log your first piece of attire to start building your inventory.'}
+           </Text>
+-          {!clearFilters && (
++          {!clearFilters ? (
+             <View style={styles.emptyButton}>
+-              <Button title="Log an Owned Item" variant="primary" onPress={onAddItem} />
++              <Button sentenceCase title="Log an owned item" variant="primary" onPress={onAddItem} />
+             </View>
+-          )}
++          ) : null}
+         </View>
+       ) : (
+         <>
+@@ -234,7 +214,7 @@ export const OwnedItemDashboard: React.FC<OwnedItemDashboardProps> = ({ onAddIte
+             contentContainerStyle={styles.listContent}
+           />
+           <View style={styles.addButtonWrap}>
+-            <Button title="Log an Owned Item" variant="primary" fullWidth onPress={onAddItem} />
++            <Button sentenceCase title="Log an owned item" variant="primary" fullWidth onPress={onAddItem} />
+           </View>
+         </>
+       )}
+@@ -248,7 +228,9 @@ const styles = StyleSheet.create({
+     backgroundColor: colors.backgroundLight,
+   },
+   filtersWrap: {
+-    flexGrow: 0,
++    height: 64,
++    overflow: 'hidden',
++    marginBottom: spacing.sm,
+     borderBottomWidth: 1,
+     borderBottomColor: colors.border,
+   },
+@@ -259,6 +241,8 @@ const styles = StyleSheet.create({
+     paddingVertical: spacing.sm,
+   },
+   chip: {
++    minHeight: 44,
++    justifyContent: 'center',
+     paddingVertical: spacing.xs,
+     paddingHorizontal: spacing.md,
+     borderRadius: borderRadius.full,
+@@ -310,6 +294,7 @@ const styles = StyleSheet.create({
+     paddingBottom: spacing.xxl,
+   },
+   itemCard: {
++    height: 136,
+     flexDirection: 'row',
+     backgroundColor: colors.backgroundLight,
+     borderRadius: borderRadius.lg,
+@@ -333,6 +318,7 @@ const styles = StyleSheet.create({
+     height: '100%',
+   },
+   itemBody: {
++    minWidth: 0,
+     flex: 1,
+     justifyContent: 'center',
+   },
+@@ -359,6 +345,8 @@ const styles = StyleSheet.create({
+     marginTop: 2,
+   },
+   itemFooter: {
++    flexWrap: 'wrap',
++    gap: 4,
+     flexDirection: 'row',
+     alignItems: 'center',
+     justifyContent: 'space-between',

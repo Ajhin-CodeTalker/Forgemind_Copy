@@ -1,0 +1,31 @@
+{
+  "synthetic_only": true,
+  "source": "Preserved initial command output; see initial-live-command-output.json",
+  "results": [
+    {
+      "core": "budget_explanation",
+      "status": "available",
+      "attempts": 1,
+      "model": "openai/gpt-oss-120b",
+      "valid_explanation": true,
+      "usage": {
+        "total_tokens": 376,
+        "estimated_cost": null,
+        "cost_status": "unconfigured"
+      }
+    },
+    {
+      "core": "build_proposal",
+      "status": "available",
+      "attempts": 1,
+      "task_count": 4
+    },
+    {
+      "core": "costume_analysis",
+      "status": "invalid_response",
+      "reason": "invalid_response",
+      "attempts": 1,
+      "component_count": 0
+    }
+  ]
+}

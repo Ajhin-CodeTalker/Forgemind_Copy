@@ -1,0 +1,13 @@
+✔ C3-A: Slice 1 refusal survives both adapters without any fetch (5.2122ms)
+✔ C3-A: missing configuration and throttling retain distinct reasons (0.3629ms)
+✔ C3-A: loopback HTTP preserves failure contracts, timeout, duplicate guard and successful output (399.6155ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1498.9565
+
+

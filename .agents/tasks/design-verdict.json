@@ -1,0 +1,115 @@
+{
+  "verdict": "CHANGES_REQUESTED",
+  "findings": [
+    {
+      "severity": "HIGH",
+      "id": "HIGH-1",
+      "title": "structured_offers Table Missing Critical Columns Referenced in Design",
+      "location": "Section 1.1, Section 3.1.1, Section 3.1.2",
+      "description": "Design assumes columns named 'message' and 'commission_scope' but actual schema has 'offer_notes' and 'commission_description'. Trade offers use text columns (trade_offered_item) not UUID FK (offered_item_id).",
+      "fix": "Update all references: commission_scope → commission_description, offered_item_id → trade_offered_item. Verify column names against migration 007 schema."
+    },
+    {
+      "severity": "HIGH",
+      "id": "HIGH-2",
+      "title": "owned_attire.availability_status Constraint Conflict",
+      "location": "Section 3.1.3, Section 3.2, Section 5.2",
+      "description": "Design allows 'committed' items to be traded, but 'committed' semantically means 'project-locked'. Need explicit policy: can committed items be sold? If yes, what happens to project link after ownership transfer?",
+      "fix": "Choose policy: (A) Only 'free' items tradeable, OR (B) Document why committed items can be sold and how project commitment is handled post-transfer. Update accept endpoint validation accordingly."
+    },
+    {
+      "severity": "HIGH",
+      "id": "HIGH-3",
+      "title": "Item Linking Path Incorrect for Offer Flow",
+      "location": "Section 1.3, Section 3.1.3, Section 3.2",
+      "description": "Accept endpoint receives offer_id as path param, but SQL examples assume $1 is listing_id. Correct path: structured_offers (offer_id) → listings (listing_id) → owned_attire (item_id). First join is missing.",
+      "fix": "Rewrite Section 3.1.3 step 2 to query: SELECT o.*, l.item_id FROM structured_offers o JOIN listings l ON l.listing_id = o.listing_id WHERE o.offer_id = $1. Then query owned_attire WHERE attire_id = l.item_id."
+    },
+    {
+      "severity": "HIGH",
+      "id": "HIGH-4",
+      "title": "No Mechanism to Set owned_attire_id Referenced in State Diagram",
+      "location": "Section 2.1 (state diagram), Section 3.1.3",
+      "description": "State diagram transition comment says 'set owned_attire_id' but structured_offers has no such column. Migration 026 doesn't add it. Either remove from diagram or add column to migration.",
+      "fix": "Option A (recommended): Remove 'set owned_attire_id' from state diagram - item already linked via listings.item_id. Option B: Add column to migration 026 and set in accept endpoint."
+    },
+    {
+      "severity": "HIGH",
+      "id": "HIGH-5",
+      "title": "Status Enum Extension Missing 'completed' Usage Rules",
+      "location": "Section 1.2, Section 2.2",
+      "description": "Migration adds 'completed' status but design doesn't clarify: Do commission offers use it? What happens to existing 'accepted' offers post-migration? When to use 'accepted' vs 'completed'?",
+      "fix": "Add explicit rules: 'accepted' = legacy terminal state + commission terminal state. 'completed' = new terminal state for purchase/trade after dual confirmation. 'awaiting_confirmation' = purchase/trade intermediate state only. Document backward compatibility for existing accepted offers."
+    },
+    {
+      "severity": "HIGH",
+      "id": "HIGH-6",
+      "title": "completeOfferInternal Parameter List Inconsistent With Data Flow",
+      "location": "Section 3.2, Section 3.1.1, Section 3.1.2",
+      "description": "Function signature requires attireId but confirm endpoints query l.item_id which can be NULL for commission listings. No null check before calling completeOfferInternal (should be impossible but needs defensive coding).",
+      "fix": "Add defensive check in confirm endpoints: if (!offer.item_id) { throw new Error('no_inventory_item'); } before calling completeOfferInternal."
+    },
+    {
+      "severity": "MEDIUM",
+      "id": "MEDIUM-1",
+      "title": "Cascade Deletion Policy Incomplete for Edge Case",
+      "location": "Section 5.3, Section 5.4",
+      "description": "CASCADE deletion (listing or user deleted) removes offers in awaiting_confirmation without warning. Other party sees 404. No notification, no status transition to 'withdrawn'. Acceptable for MVP but jarring UX.",
+      "fix": "Document as 'acceptable for MVP'. Future enhancement: BEFORE DELETE triggers to transition offers to 'withdrawn' status before cascade, preserving audit trail."
+    },
+    {
+      "severity": "MEDIUM",
+      "id": "MEDIUM-2",
+      "title": "Incomplete Migration 025 Conflict Resolution",
+      "location": "Section 9 (Dependencies MEDIUM-5 note)",
+      "description": "Design says Migration 025 conflicts with Migration 021 over app_settings table, but Migration 025 uses CREATE TABLE IF NOT EXISTS. Need to verify if actual conflict exists and document resolution.",
+      "fix": "Check Migration 021 content. If it creates app_settings, document that Migration 025's IF NOT EXISTS is no-op. If not, document that Migration 025 creates it first time. Update Section 9 with actual resolution."
+    },
+    {
+      "severity": "MEDIUM",
+      "id": "MEDIUM-3",
+      "title": "Audit Event Entity Type Not Constrained",
+      "location": "Section 3.1.1, Section 3.2 step 8",
+      "description": "Design uses entity_type='offer' but doesn't verify this is valid. Migration 010 shows no CHECK constraint on entity_type (any string valid). Should document this explicitly.",
+      "fix": "Add note to Section 3.1.1: 'Audit Events use entity_type=offer (no constraint). Action values extended in migration 026 Section 1.2.'"
+    },
+    {
+      "severity": "NIT",
+      "id": "NIT-1",
+      "title": "TypeScript Interface Comment Ambiguity",
+      "location": "Section 4.1",
+      "description": "Comment says 'Buyer confirmation' for proposer_confirmed_at. Technically correct for marketplace but may confuse developers working on unified trade/offer system.",
+      "fix": "Clarify comment: 'proposer_confirmed_at: string | null; // Offer proposer (buyer) confirmation'"
+    },
+    {
+      "severity": "NIT",
+      "id": "NIT-2",
+      "title": "Incomplete Error Format Example",
+      "location": "Section 4.4",
+      "description": "formatConfirmError includes 'already_confirmed' case but no endpoint returns this code. Endpoints use idempotent 200 responses instead.",
+      "fix": "Remove 'already_confirmed' case from formatConfirmError function."
+    },
+    {
+      "severity": "NIT",
+      "id": "NIT-3",
+      "title": "Section Numbering Inconsistency",
+      "location": "Section 5.6 appears twice",
+      "description": "Two sections labeled 5.6: 'Confirmation Window Timeout' and 'Simultaneous Withdrawal and Confirmation'.",
+      "fix": "Renumber second 5.6 to 5.7."
+    }
+  ],
+  "reviewDoc": "c:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\.agents\\tasks\\design-review.md",
+  "summary": {
+    "totalFindings": 12,
+    "highCount": 6,
+    "mediumCount": 3,
+    "nitCount": 3,
+    "criticalIssues": [
+      "Column name mismatches (HIGH-1)",
+      "Incorrect SQL query paths (HIGH-3)",
+      "Undefined status value usage (HIGH-5)",
+      "Missing schema column referenced in state machine (HIGH-4)"
+    ],
+    "verdict_reason": "Design contains critical schema assumption errors that would cause immediate implementation failure. Column names don't match actual database (message vs offer_notes, commission_scope vs commission_description). Query paths assume wrong parameters (listing_id when receiving offer_id). Status value usage unclear (accepted vs completed). After fixing HIGH findings, design will be implementable."
+  }
+}

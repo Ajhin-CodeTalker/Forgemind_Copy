@@ -1,0 +1,38 @@
+[
+  {
+    "name": "health",
+    "exit": 0
+  },
+  {
+    "name": "image_processing",
+    "exit": 0
+  },
+  {
+    "name": "outfit_extractor",
+    "exit": 0
+  },
+  {
+    "name": "gemini_adapter",
+    "exit": 0
+  },
+  {
+    "name": "vlm",
+    "exit": 0
+  },
+  {
+    "name": "photo_route",
+    "exit": 0
+  },
+  {
+    "name": "photo_resolver",
+    "exit": 0
+  },
+  {
+    "name": "outfit_resolver",
+    "exit": 0
+  },
+  {
+    "name": "learning",
+    "exit": 0
+  }
+]

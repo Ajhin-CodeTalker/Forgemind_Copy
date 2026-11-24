@@ -1,0 +1,13 @@
+✔ ProposalHistoryPanel component exports (197.7679ms)
+✔ ProposalHistoryPanel receives correct props (0.3951ms)
+✔ History refresh state updates on decision (1.914ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 845.3397
+
+

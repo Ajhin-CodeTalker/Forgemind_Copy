@@ -1,0 +1,88 @@
+﻿=== S2 Luck Voltia Smoke Test ===
+Ground truth (from JSON costume_requirements.primary_colors):
+  wig: [Silver (#c0c0c0), Light Gray (#e8e8e8)]
+  top: [Black (#000000), Gray (#808080)]
+  bottom: [Black (#000000), Dark Gray (#2c2c2c)]
+  shoes: [Black (#000000), Dark Gray (#4a4a4a)]
+
+
+≡ƒô╕ luck-voltia_reference_1.jpg
+   Dimensions: 278x676 ΓåÆ 210x512
+   wig     Γ£ù  extracted=Tan             gt=[Silver OR Light Gray]
+   top     Γ£ù  extracted=Silver          gt=[Black OR Gray]
+   bottom  Γ£ù  extracted=Light Gray      gt=[Black OR Dark Gray]
+   shoes   Γ£ù  extracted=Silver          gt=[Black OR Dark Gray]
+
+≡ƒô╕ luck-voltia_reference_2.jpg
+   Dimensions: 800x1200 ΓåÆ 341x512
+   wig     Γ£ù  extracted=none            gt=[Silver OR Light Gray]
+   top     Γ£ù  extracted=Light Gray      gt=[Black OR Gray]
+   bottom  Γ£ù  extracted=Light Gray      gt=[Black OR Dark Gray]
+   shoes   Γ£ù  extracted=Tan             gt=[Black OR Dark Gray]
+
+≡ƒô╕ luck-voltia_reference_3.jpg
+   Dimensions: 642x644 ΓåÆ 510x511
+   wig     Γ£ù  extracted=Gray            gt=[Silver OR Light Gray]
+   top     Γ£ô  extracted=Gray            gt=[Black OR Gray]
+   bottom  Γ£ù  extracted=Gray            gt=[Black OR Dark Gray]
+   shoes   Γ£ù  extracted=Gray            gt=[Black OR Dark Gray]
+
+≡ƒô╕ luck-voltia_reference_4.jpg
+   Dimensions: 720x1596 ΓåÆ 230x512
+   wig     Γ£ù  extracted=Tan             gt=[Silver OR Light Gray]
+   top     Γ£ù  extracted=Light Gray      gt=[Black OR Gray]
+   bottom  Γ£ù  extracted=Light Gray      gt=[Black OR Dark Gray]
+   shoes   Γ£ù  extracted=Silver          gt=[Black OR Dark Gray]
+
+≡ƒô╕ luck-voltia_reference_5.jpg
+   Dimensions: 561x1205 ΓåÆ 238x512
+   wig     Γ£ô  extracted=Light Gray      gt=[Silver OR Light Gray]
+   top     Γ£ô  extracted=Gray            gt=[Black OR Gray]
+   bottom  Γ£ù  extracted=Light Gray      gt=[Black OR Dark Gray]
+   shoes   Γ£ù  extracted=Light Gray      gt=[Black OR Dark Gray]
+
+≡ƒô╕ luck-voltia_reference_6.jpg
+   Dimensions: 1182x1200 ΓåÆ 504x512
+   wig     Γ£ù  extracted=Black           gt=[Silver OR Light Gray]
+   top     Γ£ù  extracted=Dark Gray       gt=[Black OR Gray]
+   bottom  Γ£ô  extracted=Dark Gray       gt=[Black OR Dark Gray]
+   shoes   Γ£ù  extracted=Gray            gt=[Black OR Dark Gray]
+
+=== Overall Match Rate ===
+4/24 slots matched (16.7%)
+
+=== Per-Slot Summary ===
+wig    : 1/6 (16.7%)
+top    : 2/6 (33.3%)
+bottom : 1/6 (16.7%)
+shoes  : 0/6 (0.0%)
+
+=== Failures ===
+luck-voltia_reference_1.jpg:
+  wig: got Tan, expected [Silver OR Light Gray]
+  top: got Silver, expected [Black OR Gray]
+  bottom: got Light Gray, expected [Black OR Dark Gray]
+  shoes: got Silver, expected [Black OR Dark Gray]
+luck-voltia_reference_2.jpg:
+  wig: got none, expected [Silver OR Light Gray]
+  top: got Light Gray, expected [Black OR Gray]
+  bottom: got Light Gray, expected [Black OR Dark Gray]
+  shoes: got Tan, expected [Black OR Dark Gray]
+luck-voltia_reference_3.jpg:
+  wig: got Gray, expected [Silver OR Light Gray]
+  bottom: got Gray, expected [Black OR Dark Gray]
+  shoes: got Gray, expected [Black OR Dark Gray]
+luck-voltia_reference_4.jpg:
+  wig: got Tan, expected [Silver OR Light Gray]
+  top: got Light Gray, expected [Black OR Gray]
+  bottom: got Light Gray, expected [Black OR Dark Gray]
+  shoes: got Silver, expected [Black OR Dark Gray]
+luck-voltia_reference_5.jpg:
+  bottom: got Light Gray, expected [Black OR Dark Gray]
+  shoes: got Light Gray, expected [Black OR Dark Gray]
+luck-voltia_reference_6.jpg:
+  wig: got Black, expected [Silver OR Light Gray]
+  top: got Dark Gray, expected [Black OR Gray]
+  shoes: got Gray, expected [Black OR Dark Gray]
+
+=== Smoke Test Complete ===

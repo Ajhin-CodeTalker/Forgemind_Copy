@@ -1,0 +1,48 @@
+
+--- Idempotency: runs twice with same result ---
+PASS  First run: success
+PASS  First run: briefs checked
+PASS  First run: already migrated
+PASS  First run: projects created
+PASS  First run: no errors
+[Counts] First run: checked=2, created=2
+PASS  Second run: success
+PASS  Second run: briefs checked
+PASS  Second run: already migrated
+PASS  Second run: projects created
+[Counts] Second run: checked=2, created=0
+
+--- No briefs lost during migration ---
+PASS  Brief count unchanged
+PASS  All 3 briefs present
+[Counts] Before=3, After=3
+
+--- Character name and reference image kept as hints ---
+PASS  Project name from character_name
+PASS  reference_brief_id set
+PASS  Brief character_name preserved
+PASS  Brief reference_image preserved
+[Preserved] Character name and reference image kept
+
+--- Original briefs NOT deleted (marked migrated) ---
+PASS  Brief still exists
+PASS  Brief ID unchanged
+PASS  Brief has project_id
+PASS  project_id not empty
+[Preserved] Brief NOT deleted, marked with project_id
+
+================================
+passed: 19
+failed: 0
+================================
+✔ scripts\test-migration.mjs (107.88ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 127.9399
+
+

@@ -1,0 +1,24 @@
+✔ C3-A credential missing (1.7591ms)
+✔ C3-A credential blank (0.2332ms)
+✔ C3-A credential updated (0.2928ms)
+✔ C3-A credential old precedence (0.1363ms)
+✔ C3-A credential blank old fallback (0.1414ms)
+✔ C3-A availability unregistered is safe before send (0.143ms)
+✔ C3-A availability disabled is safe before send (0.1426ms)
+✔ C3-A availability production is safe before send (0.1751ms)
+✔ C3-A availability text model is safe before send (0.1422ms)
+✔ C3-A availability unverified model is safe before send (0.1741ms)
+✔ C3-A availability owner confirmed free development is safe before send (0.1177ms)
+✔ C3-A alias reaches protected application transport without a fetch (2.7148ms)
+✔ C3-A unsupported vision never invokes even an injected transport (0.5174ms)
+✔ C3-A separate Flask categorization outage returns controlled 503 using mocks only (1923.6372ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2552.5574
+
+

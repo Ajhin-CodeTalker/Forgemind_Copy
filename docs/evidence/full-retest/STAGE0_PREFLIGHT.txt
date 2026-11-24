@@ -1,0 +1,68 @@
+STAGE 0: PREFLIGHT - FULL RE-TEST
+Executed: November 3, 2026
+========================================
+
+BRANCHES:
+- forgemind-mobile: task/wig-template
+- forgemind-ai: task/brief-to-wear
+- DISCREPANCY: Work is split across two branches
+
+REPOSITORY STATUS:
+forgemind-mobile (task/wig-template):
+  Last 5 commits:
+    bcc812e (HEAD -> task/wig-template) docs(wigs): record WIG-APP-WIRING delivery and limitations
+    b061212 test(wigs): record web runtime visual and regression evidence
+    9158f89 test(wigs): cover every ready asset failure and source integrity
+    e55247f data(wigs): label located Luck references as unverified drafts
+    b9e7f7a test(wigs): verify live selection motion and failure fallback
+  
+  Dirty files:
+    M docs/evidence/extraction/cancel-unchanged.png
+    M docs/evidence/extraction/manual-component-saved.png
+    M docs/evidence/extraction/unreachable.png
+    M docs/evidence/extraction/web-results.json
+    D tools/diag_offshoulder.mjs
+  
+  Untracked: 60+ files in docs/evidence/, docs/changes/, tools/diag1/, tools/diag2/, wearing-evidence/
+  
+  Remote: https://github.com/SenpoAhJin/Forge_Mind.git
+
+forgemind-ai (task/brief-to-wear):
+  Last 5 commits:
+    bebb894 (HEAD -> task/brief-to-wear) Test configurable reference launcher without loading models
+    c6e04e3 Preserve pre-existing extraction mask-shape tests before BTW-FINISH
+    e823de0 Add conservative mask color guards and preserve failed real-photo checkpoint
+    a1b806f Add read-only census and duplicate-disjoint character split allocator
+    2f0477e Document measured runtime, human labels and warned fallback startup
+  
+  Dirty files:
+    M ai_config.json
+    M src/api.py
+    ?? docs/evidence/audit-review/
+    ?? garment_catalog/
+    ?? src/transcriber.py
+  
+  Remote: https://github.com/SenpoAhJin/ForgeMind-AI.git
+
+TOOL VERSIONS:
+- Node: v24.19.0
+- Python: NOT AVAILABLE via 'python' command (Microsoft Store alias)
+- Blender: 5.2.2 LTS (build date: 2026-09-15)
+
+PYTHON VENV PATHS:
+- forgemind-ai/.venv/Scripts/python.exe: EXISTS (TRUE)
+- ../forgemind-ai/venv/Scripts/python.exe: DOES NOT EXIST (FALSE)
+- DISCREPANCY: EXTRACT-DIAG report mentions both paths; only .venv exists
+
+PORTS:
+- 8097: FREE (False = not listening)
+- 5055: FREE (False = not listening)
+
+PUSH STATUS:
+- NOT CHECKED (no remote comparison performed to avoid modifying working tree)
+
+NOTES:
+- Pre-existing dirty files match expected list from ground rules
+- tools/diag_offshoulder.mjs is marked deleted as expected
+- tools/diag1 and tools/diag2 are untracked as expected
+- No switch attempted due to uncommitted changes

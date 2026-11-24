@@ -1,0 +1,52 @@
+{
+  "at": "2026-11-15T14:43:15.126Z",
+  "backend": {
+    "status": "ok",
+    "db": "ok",
+    "vlmKeyConfigured": true,
+    "vlmEnabled": true,
+    "aiProvider": "groq",
+    "photoProvider": "gemini",
+    "aiCostumeAnalysis": {
+      "provider": "groq",
+      "credentialConfigured": true,
+      "billing": "free",
+      "mode": "online",
+      "canAnalyze": true,
+      "state": "available",
+      "modelCompatibility": "documented",
+      "eligibilityEvidence": "owner-confirmed-free-plan-paid-disabled"
+    }
+  },
+  "local": {
+    "model_status": {
+      "pose": {
+        "loaded": true,
+        "reason": null
+      },
+      "segmentation": {
+        "loaded": true,
+        "reason": null
+      },
+      "style": {
+        "loaded": true,
+        "reason": null
+      }
+    },
+    "models": {
+      "pose": "MediaPipe pose_landmarker_lite float16",
+      "segmentation": "mattmdjaga/segformer_b2_clothes",
+      "style": "openai/clip-vit-base-patch32"
+    },
+    "pose_loaded": true,
+    "schema_version": 1,
+    "segmentation_loaded": true,
+    "style_loaded": true,
+    "warnings": []
+  },
+  "matcher": {
+    "service": "forgemind-ai",
+    "status": "healthy",
+    "version": "1.0.0"
+  }
+}

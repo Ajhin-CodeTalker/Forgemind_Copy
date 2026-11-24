@@ -1,0 +1,20 @@
+✔ client and server validation contracts remain byte-identical (2.0983ms)
+✔ client rejects malformed, missing, overlong, extra-ID and financial material output (1.5143ms)
+✔ explicit add-only draft preserves confirmed values, IDs, deleted history and repeated categories; material alternatives append corrections (3.4066ms)
+✔ analysis history and source metadata persist in the existing account/brief repository; stale writes refuse and errors retain prior state (4.4419ms)
+✔ empty/excluded and duplicate selection cannot create an empty or duplicate acceptance (0.9218ms)
+✔ changed references exclude old confirmed requirements without deleting their source records (40.9465ms)
+✔ confirmed resource candidates exclude foreign commitments and preserve unknown fit/quantity (14.2923ms)
+✔ android: hosted client refuses missing consent, aborted request and invalid image before send; valid request is authenticated and independently validated (62.624ms)
+✔ ios: hosted client refuses missing consent, aborted request and invalid image before send; valid request is authenticated and independently validated (19.933ms)
+✔ web: hosted client refuses missing consent, aborted request and invalid image before send; valid request is authenticated and independently validated (22.4258ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 911.5934
+
+

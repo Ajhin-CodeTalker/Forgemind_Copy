@@ -1,0 +1,14 @@
+✔ Groq planning works without any Gemini key or enable flag (5.778ms)
+✔ budget explanations use the selected Groq provider independently (1.3426ms)
+✔ missing selected credentials, disabled and invalid providers cannot send (0.2697ms)
+✔ declining consent makes no Groq request (0.2409ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 663.8519
+
+

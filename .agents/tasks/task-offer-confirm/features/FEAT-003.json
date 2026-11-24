@@ -1,0 +1,32 @@
+{
+  "id": "FEAT-003",
+  "type": "feat",
+  "description": "Mobile UI implementation: Extend OfferStatus type and Offer interface to include confirmation timestamps. Add confirmBuyer() and confirmSeller() API functions. Update OffersContext with confirmation methods. Add confirmation status card and buttons to OfferDetailScreen showing both parties' confirmation state with checkmarks. Allow withdrawal during awaiting_confirmation. Update formatOfferStatus utility.",
+  "status": "pending",
+  "steps": [
+    "Update forgemind-mobile/src/types/offers.ts: Extend OfferStatus type to include 'awaiting_confirmation' | 'completed'. Add proposer_confirmed_at?: string | null and recipient_confirmed_at?: string | null to Offer interface",
+    "Update forgemind-mobile/src/services/OffersApi.ts: Add proposer_confirmed_at and recipient_confirmed_at to ServerOffer interface. Update mapServerOffer() to map these fields (serverOffer.proposer_confirmed_at ?? undefined). Add confirmBuyer(offerId: string) function calling POST /marketplace/offers/:id/confirm-buyer with auth token. Add confirmSeller(offerId: string) function calling POST /marketplace/offers/:id/confirm-seller",
+    "Update forgemind-mobile/src/contexts/OffersContext.tsx: Add confirmBuyer and confirmSeller to OffersContextType interface. Implement confirmBuyer() method: call OffersApi.confirmBuyer, on success update sentOffers array replacing matched offer, return { success: true, offer }. Implement confirmSeller() method: call OffersApi.confirmSeller, on success update receivedOffers array, return result. Add both methods to context provider value",
+    "Update forgemind-mobile/src/screens/cosplayer/OfferDetailScreen.tsx: Import confirmBuyer and confirmSeller from useOffers(). Add state: confirmBuyerVisible, confirmSellerVisible. Compute: isAwaitingConfirmation, buyerConfirmed, sellerConfirmed, canBuyerConfirm, canSellerConfirm. Add handleBuyerConfirm and handleSellerConfirm handlers (call confirm method, show success modal with different messages for partial vs full completion). Insert confirmation status card after Parties section showing two columns (Buyer/Seller) with checkmark-circle icons (green if confirmed, gray outline if not) and confirmation timestamps. Replace actions section: pending offers show Accept/Decline (existing), awaiting_confirmation shows 'Confirm Deal' button for buyer or 'Confirm Transfer' button for seller (whoever hasn't confirmed), plus 'Withdraw from Deal' tertiary button below. Add ConfirmationModal for buyer and seller confirms. Add styles: confirmationCard, confirmationExplainer, confirmationRow, partyConfirmation, partyLabel, confirmedAt, withdrawRow",
+    "Update forgemind-mobile/src/utils/formatStatus.ts: Add case 'awaiting_confirmation': return 'Awaiting Confirmation' and case 'completed': return 'Completed' to formatOfferStatus() function"
+  ],
+  "acceptance_criteria": [
+    "Mobile TypeScript types include new status values and confirmation timestamp fields",
+    "OffersApi.confirmBuyer() and confirmSeller() call correct backend endpoints with authentication",
+    "OffersContext provides confirmBuyer and confirmSeller methods that update local state optimistically",
+    "OfferDetailScreen shows confirmation status card when status='awaiting_confirmation' with visual indicators (checkmarks) for each party's confirmation state",
+    "Buyer sees 'Confirm Deal' button when awaiting confirmation and buyer not yet confirmed",
+    "Seller sees 'Confirm Transfer' button when awaiting confirmation and seller not yet confirmed",
+    "Either party sees 'Withdraw from Deal' button during awaiting_confirmation status",
+    "Success modals show different messages: 'Waiting for [other party] to confirm' vs 'Deal Complete! 🎉 Ownership has been transferred'",
+    "formatOfferStatus() returns correct labels for all status values including 'Awaiting Confirmation' and 'Completed'"
+  ],
+  "verification": [
+    "cd forgemind-mobile && npm start (start Expo dev server)",
+    "Manual testing: Navigate to an offer in 'awaiting_confirmation' status in the app. Verify confirmation status card displays with two columns showing buyer/seller confirmation state. Tap 'Confirm Deal' as buyer → verify checkmark appears next to Buyer. Tap 'Confirm Transfer' as seller → verify both checkmarks appear and success modal shows 'Deal Complete! 🎉'. Verify offer status changes to 'Completed'",
+    "Test withdrawal: Start confirmation flow, have one party confirm, then other party taps 'Withdraw from Deal' → verify offer status changes to 'Withdrawn'",
+    "Test commission offer: Create and accept commission offer → verify no confirmation buttons appear, status stays 'Accepted'"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

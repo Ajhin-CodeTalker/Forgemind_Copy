@@ -1,0 +1,26 @@
+[
+  {
+    "split": "train",
+    "file": "instances_attributes_train2020.json",
+    "source": "https://s3.amazonaws.com/ifashionist-dataset/annotations/instances_attributes_train2020.json",
+    "bytes": 542193045,
+    "sha256": "f6af94fb8712bd8170a49c857e842e1227e6806c4f33f32340db0c849133e006",
+    "categories": 46,
+    "attributes": 294,
+    "images": 45623,
+    "annotations": 333401,
+    "json_parsed": true
+  },
+  {
+    "split": "val",
+    "file": "instances_attributes_val2020.json",
+    "source": "https://s3.amazonaws.com/ifashionist-dataset/annotations/instances_attributes_val2020.json",
+    "bytes": 14533475,
+    "sha256": "f831f415edad12d52acde8b138fe7ebd1592b57bf0dcd6a3b63ba8cabd208223",
+    "categories": 46,
+    "attributes": 294,
+    "images": 1158,
+    "annotations": 8781,
+    "json_parsed": true
+  }
+]

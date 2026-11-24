@@ -1,0 +1,298 @@
+[
+  {
+    "file": "forgemind-backend/src/auth/validation.ts",
+    "sha256": "44ae86fe6faa021adecf0a1d56b34bfcc2789c7ab7a82527336fd923d8ab5694",
+    "lines": [
+      {
+        "line": 35,
+        "text": "const ORGANIZER_ROLES = ['head', 'staff'] as const;"
+      },
+      {
+        "line": 46,
+        "text": "export type OrganizerRole = (typeof ORGANIZER_ROLES)[number];"
+      },
+      {
+        "line": 130,
+        "text": "const role = readEnum(raw, 'organizer_role', ORGANIZER_ROLES);"
+      },
+      {
+        "line": 140,
+        "text": "return { ok: false, message: `organizer_role must be one of: ${ORGANIZER_ROLES.join(', ')}` };"
+      },
+      {
+        "line": 207,
+        "text": "export function validateRegisterInput(body: unknown): ValidationResult<RegisterInput> {"
+      },
+      {
+        "line": 270,
+        "text": "organizer: checked.value,"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-backend/src/auth/router.ts",
+    "sha256": "4d88dfa1f0055d05b7786b202952c22d6008c69321c10d577b5bf3f8d2929b35",
+    "lines": [
+      {
+        "line": 112,
+        "text": "'/register',"
+      },
+      {
+        "line": 146,
+        "text": "`INSERT INTO users ("
+      },
+      {
+        "line": 159,
+        "text": "organizer.organizer_role,"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-backend/src/users/router.ts",
+    "sha256": "d63cdee24b927b9123db0a03c3ce6c134e77fa604ed18d0cf6a28bce0c320d33",
+    "lines": [
+      {
+        "line": 101,
+        "text": "if (user!.organizer_role !== 'head') {"
+      },
+      {
+        "line": 239,
+        "text": "'/:id/verification',"
+      },
+      {
+        "line": 250,
+        "text": "if (user!.organizer_role !== 'head') {"
+      },
+      {
+        "line": 337,
+        "text": "if (user!.organizer_role !== 'head') {"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-mobile/src/contexts/EventsContext.tsx",
+    "sha256": "d1395b439b705ede2be5e7f2b1c8427e00153916920a5b1d0a46d11f05183ca3",
+    "lines": [
+      {
+        "line": 14,
+        "text": "const STORAGE_KEY = '@forgemind:events';"
+      },
+      {
+        "line": 102,
+        "text": "const persistEvents = async (updatedEvents: Event[]) => {"
+      },
+      {
+        "line": 107,
+        "text": "console.error('[EventsContext] Failed to persist events:', error);"
+      },
+      {
+        "line": 267,
+        "text": "await persistEvents(updated);"
+      },
+      {
+        "line": 269,
+        "text": "return { success: true, eventId };"
+      },
+      {
+        "line": 328,
+        "text": "await persistEvents(updated);"
+      },
+      {
+        "line": 329,
+        "text": "return { success: true };"
+      },
+      {
+        "line": 414,
+        "text": "return { success: true };"
+      },
+      {
+        "line": 444,
+        "text": "await persistEvents(updated);"
+      },
+      {
+        "line": 445,
+        "text": "return { success: true };"
+      },
+      {
+        "line": 506,
+        "text": "await persistEvents(updated);"
+      },
+      {
+        "line": 507,
+        "text": "return { success: true };"
+      },
+      {
+        "line": 547,
+        "text": "await persistEvents(updated);"
+      },
+      {
+        "line": 548,
+        "text": "return { success: true };"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-mobile/src/contexts/LogisticsContext.tsx",
+    "sha256": "32f9cd09b7c6631ee93c89f1abdf1f6890dd7acd6fc66eea24627f10bd6a5c10",
+    "lines": [
+      {
+        "line": 22,
+        "text": "const STORAGE_KEY = '@forgemind:logistics_entries';"
+      },
+      {
+        "line": 102,
+        "text": "const persist = async (data: LogisticsEntry[]) => {"
+      },
+      {
+        "line": 106,
+        "text": "console.error('[LogisticsContext] Persist error:', error);"
+      },
+      {
+        "line": 196,
+        "text": "await persist(updated);"
+      },
+      {
+        "line": 198,
+        "text": "return { success: true, entry };"
+      },
+      {
+        "line": 333,
+        "text": "await persist(updated);"
+      },
+      {
+        "line": 378,
+        "text": "await persist(updated);"
+      },
+      {
+        "line": 418,
+        "text": "await persist(updated);"
+      },
+      {
+        "line": 451,
+        "text": "await persist(updated);"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-mobile/src/contexts/ContestContext.tsx",
+    "sha256": "4210acc98035b722b032fc8d4d476e1496beb10a5ed7d2401e8d5558bc74b810",
+    "lines": [
+      {
+        "line": 13,
+        "text": "const STORAGE_KEY = '@forgemind:contest';"
+      },
+      {
+        "line": 75,
+        "text": "const persist = async (newCriteria: ContestCriterion[], newOptIns: ContestOptIn[]) => {"
+      },
+      {
+        "line": 80,
+        "text": "console.error('Failed to persist contest data:', error);"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-mobile/src/contexts/CommitmentLogContext.tsx",
+    "sha256": "23f2c7d25f1af249245aca1eee391173830c6aa36f8af692f77d86bd89fae80b",
+    "lines": [
+      {
+        "line": 11,
+        "text": "const STORAGE_KEY = '@forgemind:commitment_log';"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-mobile/src/services/OrganizerService.ts",
+    "sha256": "f8c3f4e2d214ab40b88a8158ce080fec7de8c0cc89404ec542c0db475df1bde7",
+    "lines": [
+      {
+        "line": 4,
+        "text": "* Mock implementation using AsyncStorage - will be replaced with real API in BE-1"
+      },
+      {
+        "line": 11,
+        "text": "const STORAGE_KEY_ACCESS_REQUESTS = '@forgemind_organizer_access_requests';"
+      },
+      {
+        "line": 12,
+        "text": "const STORAGE_KEY_STAFF_MEMBERS = '@forgemind_event_staff_members';"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-mobile/src/screens/cosplayer/VoiceEntryScreen.tsx",
+    "sha256": "2ac03d31d0de2300542f091981d21faa9f39a3332f0899955e9a9b703d69f8f7",
+    "lines": [
+      {
+        "line": 256,
+        "text": "const response = await fetch(`${API_BASE_URL}/api/ai/transcribe`, {"
+      },
+      {
+        "line": 259,
+        "text": "credentials: 'include',"
+      },
+      {
+        "line": 308,
+        "text": "const transcribeResponse = await fetch(`${API_BASE_URL}/api/ai/transcribe`, {"
+      },
+      {
+        "line": 311,
+        "text": "credentials: 'include',"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-backend/src/learning/materialCatalog.ts",
+    "sha256": "d7c3976fa212b6de7270452364facaa3fc1fc5436727e5ef27f14cda7e65ce60",
+    "lines": [
+      {
+        "line": 18,
+        "text": "!!(await client.query('SELECT user_id FROM materials_catalog_reviewers WHERE user_id=$1 FOR SHARE',[owner])).rows.length;"
+      },
+      {
+        "line": 23,
+        "text": "const rows=await client.query(`SELECT material_id,record,status,version FROM materials_catalog ${review?'':\"WHERE status='approved'\"} ORDER BY material_id`);"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-backend/src/ai/providerConfig.ts",
+    "sha256": "503614de83e1153fa8d0d6a8fc2171c7711acd32041c102a9ff7bfa5165aac70",
+    "lines": [
+      {
+        "line": 5,
+        "text": "// Block Groq in production regardless of flags"
+      },
+      {
+        "line": 6,
+        "text": "if(provider==='groq'&&env.NODE_ENV==='production')throw Error('groq_disabled_in_production');"
+      },
+      {
+        "line": 8,
+        "text": "if(provider==='groq'&&purpose==='application'&&env.FORGEMIND_GROQ_ENABLED!=='true')throw Error('groq_disabled');"
+      },
+      {
+        "line": 9,
+        "text": "if(provider==='groq'&&purpose==='offline-test'&&env.FORGEMIND_GROQ_ENABLED!=='true')throw Error('groq_disabled');"
+      }
+    ]
+  },
+  {
+    "file": "forgemind-backend/src/index.ts",
+    "sha256": "ab3d27c0e6cccff68aaeefb8bcbebc85fbc9279c82428c40771652574934b205",
+    "lines": [
+      {
+        "line": 125,
+        "text": "app.use('/calendar', calendarRouter);"
+      },
+      {
+        "line": 131,
+        "text": "app.use('/users', usersRouter);"
+      },
+      {
+        "line": 202,
+        "text": "app.use('/uploads', express.static(path.join(process.cwd(), 'uploads'), {"
+      }
+    ]
+  }
+]

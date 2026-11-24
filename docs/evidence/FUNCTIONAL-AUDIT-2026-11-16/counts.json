@@ -1,0 +1,570 @@
+[
+  {
+    "file": "backend-attire-specificity.test.ts.txt",
+    "nodeTests": 4,
+    "nodePass": 4,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-build-piece-contract.test.ts.txt",
+    "nodeTests": 2,
+    "nodePass": 2,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-c3a-groq-availability.test.ts.txt",
+    "nodeTests": 14,
+    "nodePass": 14,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-c3a-reliability.test.ts.txt",
+    "nodeTests": 3,
+    "nodePass": 3,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-cheaper-quote.test.ts.txt",
+    "nodeTests": 1,
+    "nodePass": 1,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-dispatch-policy.test.ts.txt",
+    "nodeTests": 5,
+    "nodePass": 5,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-expenses.test.ts.txt",
+    "nodeTests": 3,
+    "nodePass": 3,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-final-vision-remediation.test.ts.txt",
+    "nodeTests": 7,
+    "nodePass": 7,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-flow1-validation.test.ts.txt",
+    "nodeTests": 1,
+    "nodePass": 1,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-four-core-provider-regression.test.ts.txt",
+    "nodeTests": 4,
+    "nodePass": 4,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-free-tier-eligibility.test.ts.txt",
+    "nodeTests": 8,
+    "nodePass": 8,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-marketplace-rules.test.ts.txt",
+    "nodeTests": 18,
+    "nodePass": 18,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-moderation-data.test.ts.txt",
+    "nodeTests": 8,
+    "nodePass": 8,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-moderation.test.ts.txt",
+    "nodeTests": 7,
+    "nodePass": 7,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-nov13-vision-regression.test.ts.txt",
+    "nodeTests": 3,
+    "nodePass": 3,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-planning-engine.test.ts.txt",
+    "nodeTests": 50,
+    "nodePass": 50,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-project-context-error.test.ts.txt",
+    "nodeTests": 1,
+    "nodePass": 1,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-task-c1-consent-guard.test.ts.txt",
+    "nodeTests": 3,
+    "nodePass": 3,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-task-g1-groq-vision.test.ts.txt",
+    "nodeTests": 7,
+    "nodePass": 7,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-task06-build-provider.test.ts.txt",
+    "nodeTests": 5,
+    "nodePass": 5,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-task06-core1.test.ts.txt",
+    "nodeTests": 17,
+    "nodePass": 17,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-task07-costume.test.ts.txt",
+    "nodeTests": 5,
+    "nodePass": 5,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-task08b-providers.test.ts.txt",
+    "nodeTests": 43,
+    "nodePass": 43,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "backend-types.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "extra-gemini_adapter.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 12,
+    "customFail": 0
+  },
+  {
+    "file": "extra-health.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 36,
+    "customFail": 0
+  },
+  {
+    "file": "extra-image_processing.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 18,
+    "customFail": 0
+  },
+  {
+    "file": "extra-learning.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 18,
+    "customFail": 0
+  },
+  {
+    "file": "extra-mobile-test-framework-learning.ts.txt",
+    "nodeTests": 1,
+    "nodePass": 1,
+    "nodeFail": 0,
+    "customPass": 12,
+    "customFail": 0
+  },
+  {
+    "file": "extra-mobile-test-outfit-photo.ts.txt",
+    "nodeTests": 1,
+    "nodePass": 1,
+    "nodeFail": 0,
+    "customPass": 23,
+    "customFail": 0
+  },
+  {
+    "file": "extra-mobile-test-photo-consent.ts.txt",
+    "nodeTests": 1,
+    "nodePass": 0,
+    "nodeFail": 1,
+    "customPass": 6,
+    "customFail": 1
+  },
+  {
+    "file": "extra-outfit_extractor.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 9,
+    "customFail": 0
+  },
+  {
+    "file": "extra-outfit_resolver.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 55,
+    "customFail": 0
+  },
+  {
+    "file": "extra-photo_resolver.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 26,
+    "customFail": 0
+  },
+  {
+    "file": "extra-photo_route.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 55,
+    "customFail": 0
+  },
+  {
+    "file": "extra-vlm.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 125,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-pure.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 183,
+    "customFail": 1
+  },
+  {
+    "file": "mobile-test-acceptance-gaps.mjs.txt",
+    "nodeTests": 5,
+    "nodePass": 5,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-budget-guidance.mjs.txt",
+    "nodeTests": 11,
+    "nodePass": 11,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-c1a-reference.mjs.txt",
+    "nodeTests": 12,
+    "nodePass": 12,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-c3a-reliability.cjs.txt",
+    "nodeTests": 20,
+    "nodePass": 4,
+    "nodeFail": 16,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-completion-regressions.mjs.txt",
+    "nodeTests": 10,
+    "nodePass": 9,
+    "nodeFail": 1,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-component-planning.mjs.txt",
+    "nodeTests": 12,
+    "nodePass": 12,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-costume-analysis.mjs.txt",
+    "nodeTests": 10,
+    "nodePass": 10,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-costume-coverage.mjs.txt",
+    "nodeTests": 3,
+    "nodePass": 3,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-deletion-request.mjs.txt",
+    "nodeTests": 6,
+    "nodePass": 6,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-event-link.mjs.txt",
+    "nodeTests": 1,
+    "nodePass": 1,
+    "nodeFail": 0,
+    "customPass": 7,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-extraction-port.cjs.txt",
+    "nodeTests": 1,
+    "nodePass": 1,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-final-ranking-evidence.mjs.txt",
+    "nodeTests": 3,
+    "nodePass": 3,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-five-approaches.mjs.txt",
+    "nodeTests": 7,
+    "nodePass": 7,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-flow2b.mjs.txt",
+    "nodeTests": 1,
+    "nodePass": 1,
+    "nodeFail": 0,
+    "customPass": 33,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-foundation-ui.mjs.txt",
+    "nodeTests": 5,
+    "nodePass": 4,
+    "nodeFail": 1,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-foundation.mjs.txt",
+    "nodeTests": 24,
+    "nodePass": 22,
+    "nodeFail": 2,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-history-ui.mjs.txt",
+    "nodeTests": 3,
+    "nodePass": 3,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-local-ai-consent.mjs.txt",
+    "nodeTests": 24,
+    "nodePass": 24,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-migration.mjs.txt",
+    "nodeTests": 1,
+    "nodePass": 1,
+    "nodeFail": 0,
+    "customPass": 19,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-nov13-vision.mjs.txt",
+    "nodeTests": 1,
+    "nodePass": 1,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-own-verification.mjs.txt",
+    "nodeTests": 5,
+    "nodePass": 5,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-planning-briefs.mjs.txt",
+    "nodeTests": 16,
+    "nodePass": 16,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-planning-popup.cjs.txt",
+    "nodeTests": 12,
+    "nodePass": 9,
+    "nodeFail": 3,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-project-deletion.mjs.txt",
+    "nodeTests": 6,
+    "nodePass": 6,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-project-workflow.mjs.txt",
+    "nodeTests": 7,
+    "nodePass": 7,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-proposal-history.mjs.txt",
+    "nodeTests": 4,
+    "nodePass": 4,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-provider-discovery.cjs.txt",
+    "nodeTests": 4,
+    "nodePass": 4,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-reference-reviews.mjs.txt",
+    "nodeTests": 5,
+    "nodePass": 5,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-saved-looks.mjs.txt",
+    "nodeTests": 5,
+    "nodePass": 5,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-selective-replanning.mjs.txt",
+    "nodeTests": 3,
+    "nodePass": 3,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-task06-feasibility.mjs.txt",
+    "nodeTests": 5,
+    "nodePass": 5,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-test-web-linking.mjs.txt",
+    "nodeTests": 20,
+    "nodePass": 17,
+    "nodeFail": 3,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "mobile-types.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  },
+  {
+    "file": "python-safe-tests.txt",
+    "nodeTests": 0,
+    "nodePass": 0,
+    "nodeFail": 0,
+    "customPass": 0,
+    "customFail": 0
+  }
+]

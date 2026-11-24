@@ -1,0 +1,25 @@
+PASS ticked box and Send produce the consent object
+PASS unticked box gives no consent
+PASS not agreed gives no consent
+PASS neither ticked nor agreed gives no consent
+PASS values that are not exactly true give no consent
+PASS the consent object is accepted by the upload service guard
+FAIL the safety wording still says drawn art and no real people: Cannot read properties of undefined (reading 'includes')
+Passed: 6
+Failed: 1
+✖ scripts\test-photo-consent.ts (327.7448ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 353.4728
+
+✖ failing tests:
+
+test at scripts\test-photo-consent.ts:1:1
+✖ scripts\test-photo-consent.ts (327.7448ms)
+  'test failed'
+

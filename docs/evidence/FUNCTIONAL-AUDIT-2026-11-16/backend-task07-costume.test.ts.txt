@@ -1,0 +1,15 @@
+✔ complete arbitrary/repeated pieces validate without assigning model IDs or financial facts (4.1219ms)
+✔ no costume and uncertain outcomes do not invent a compulsory outfit (0.4878ms)
+✔ existing Gemini adapter receives the dedicated system instruction, schema, bounded image and minimal context (5.3235ms)
+✔ disabled provider does not contact network; blocked, truncated, malformed and hallucinated financial responses fail (8.2547ms)
+✔ HTTP route enforces authentication/consent/attestation/decoding/context/rate/timeout before returning validated proposals (320.0984ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1876.3844
+
+

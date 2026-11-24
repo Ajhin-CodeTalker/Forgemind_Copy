@@ -1,0 +1,11 @@
+{
+  "source": "Preserved summaries printed by the initial runtime-repair-live.ts --run-confirmed-free command in this session; no response content or credentials retained.",
+  "synthetic_only": true,
+  "results": [
+    {"core":"budget_explanation","status":"available","attempts":1,"model":"openai/gpt-oss-120b","valid_explanation":true,"usage":{"total_tokens":376,"estimated_cost":null,"cost_status":"unconfigured"}},
+    {"core":"build_proposal","status":"available","attempts":1,"task_count":4},
+    {"core":"costume_analysis","status":"invalid_response","reason":"invalid_response","attempts":1,"component_count":0}
+  ],
+  "subsequent_bounded_vision_diagnostic": {"status":"fallback_to_manual","reason":"rate_limited","http_status":429,"attempts":1},
+  "further_live_requests_stopped": true
+}

@@ -1,0 +1,7 @@
+{
+  "task_id": "task-offer-confirm",
+  "task_description": "Implement two-party confirmation flow for marketplace purchase and trade offers, modeled after the existing trade system dual-confirmation pattern",
+  "status": "pending",
+  "feature_order": ["FEAT-001", "FEAT-002", "FEAT-003"],
+  "blocked_reason": null
+}

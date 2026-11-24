@@ -1,0 +1,58 @@
+PASS missing attestation
+PASS false attestation
+PASS wrong-case attestation
+PASS missing consent
+PASS false consent
+PASS bad body
+PASS missing body
+PASS missing file
+PASS false PNG signature
+PASS MIME/signature mismatch
+PASS WebP explicitly unsupported by existing decoder
+PASS oversize
+PASS small dimensions
+PASS truncated PNG
+PASS missing key is generic 503 after image checks
+PASS default production transport remains disabled
+PASS injected transport cannot bypass disabled flag
+PASS cap reached returns service_busy without transport
+PASS busy process returns service_busy without transport
+PASS exact request shape uses original PNG and guarded prompt with no schema field
+PASS blocked returns vlm_invalid_response
+PASS blocked-rating returns vlm_invalid_response
+PASS no-candidates returns vlm_invalid_response
+PASS no-parts returns vlm_invalid_response
+PASS bad-finish returns vlm_invalid_response
+PASS missing-finish returns vlm_invalid_response
+PASS bad-envelope-json returns vlm_invalid_response
+PASS marker returns vlm_invalid_response
+PASS validator-reject returns vlm_invalid_response
+PASS diagnostics retain only allowlisted provider metadata and counts
+PASS untrusted finish and block values never enter diagnostics
+PASS validator diagnostic names slot without its value
+PASS validator diagnostic names pieceName without its value
+PASS validator diagnostic names type without its value
+PASS validator diagnostic names length without its value
+PASS validator diagnostic names sleeve without its value
+PASS validator diagnostic names neckline without its value
+PASS validator diagnostic names fit without its value
+PASS validator diagnostic names colorWords without its value
+PASS validator diagnostic names modelConfidence without its value
+PASS safe success log counts dropped box: not_object
+PASS safe success log counts dropped box: bad_keys
+PASS safe success log counts dropped box: not_number
+PASS safe success log counts dropped box: out_of_range
+PASS safe success log counts dropped box: non_positive_size
+PASS safe success log counts dropped box: overflow
+PASS one reason per dropped box and count survives a later validator rejection
+PASS thought-only part rejected without logging its text
+PASS mock success response has all nine projected slots
+PASS valid JPEG decoded offline
+PASS female body preserved and blocked top not placed
+PASS invalid model JSON rejected without retry
+PASS 503 exhaustion returns service_busy
+PASS other 4xx not retried
+PASS transport exception sanitized
+Passed: 55
+
+

@@ -1,0 +1,301 @@
+variant_slug,variant_name,component,item_id,item_name,color_similarity,keyword_overlap,category_match,slot_match,estimated_score,label,labeler_id,label_source,review_status,review_notes,split_group
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,bottom,bottom_002,Blue Jeans,0.156,0.2,0.0,1.0,0.15,,,,needs_human_review,,gojo-satoru_vol0-outfit
+makima_casual-business,Makima - Casual Business Look,accessory,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,makima_casual-business
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,wig,wig_002,Silver Short Wig,0.89,0.571,1.0,1.0,0.837,,,,needs_human_review,,gojo-satoru_season-2-uniform
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,top,acc_001,Black Bulls Belt,0.437,0.0,0.0,0.0,0.306,,,,needs_human_review,,spiderman_classic-suit
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,footwear,foot_001,Black Knee-High Boots,0.531,0.6,0.0,1.0,0.492,,,,needs_human_review,,asta_black-bulls-uniform
+makima_public-safety-suit,Makima - Public Safety Division Suit,footwear,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,makima_public-safety-suit
+veira_scholar-robes,Veira - Scholar Robes,accessory,bottom_004,Khaki Cargo Shorts,0.707,0.0,0.0,0.0,0.495,,,,needs_human_review,,veira_scholar-robes
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,wig,acc_003,Red Scarf,0.759,0.0,0.0,0.0,0.531,,,,needs_human_review,,zelda_totk-gown
+makima_public-safety-suit,Makima - Public Safety Division Suit,accessory,bottom_002,Blue Jeans,0.321,0.0,0.0,0.0,0.225,,,,needs_human_review,,makima_public-safety-suit
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,top,bottom_002,Blue Jeans,0.646,0.0,0.0,0.0,0.452,,,,needs_human_review,,raiden_default-outfit
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,footwear,wig_001,White Spiky Wig,1.0,0.143,0.0,0.0,0.729,,,,needs_human_review,,oc_cyberpunk-street
+zelda_royal-gown,Zelda - Royal Coronation Gown,footwear,top_005,Blue T-Shirt,0.336,0.0,0.0,0.0,0.235,,,,needs_human_review,,zelda_royal-gown
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,wig,bottom_002,Blue Jeans,0.242,0.0,0.0,0.0,0.169,,,,needs_human_review,,gojo-satoru_casual-streetwear
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,top,acc_002,Silver Necklace,0.532,0.0,0.0,0.0,0.373,,,,needs_human_review,,raiden_default-outfit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,footwear,bottom_003,Black Dress Pants,1.0,0.5,0.0,0.0,0.8,,,,needs_human_review,,gojo-satoru_season-2-uniform
+makima_casual-business,Makima - Casual Business Look,accessory,wig_003,Black Long Wig,1.0,0.0,0.0,0.0,0.7,,,,needs_human_review,,makima_casual-business
+makima_public-safety-suit,Makima - Public Safety Division Suit,accessory,top_004,Red Hoodie,0.843,0.2,0.0,0.0,0.63,,,,needs_human_review,,makima_public-safety-suit
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,footwear,bottom_004,Khaki Cargo Shorts,0.707,0.0,0.0,0.0,0.495,,,,needs_human_review,,zelda_totk-gown
+makima_halloween,Makima - Halloween Variant,top,wig_004,Pink Bob Wig,0.672,0.0,0.0,0.0,0.471,,,,needs_human_review,,makima_halloween
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,top,wig_003,Black Long Wig,1.0,0.143,0.0,0.0,0.729,,,,needs_human_review,,asta_black-bulls-uniform
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,bottom,acc_001,Black Bulls Belt,0.228,0.0,0.0,0.0,0.16,,,,needs_human_review,,spiderman_classic-suit
+veira_emerald-armor,Veira - Emerald Armor Design,footwear,bottom_002,Blue Jeans,0.182,0.0,0.0,0.0,0.128,,,,needs_human_review,,veira_emerald-armor
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,footwear,foot_001,Black Knee-High Boots,0.531,0.5,0.0,1.0,0.472,,,,needs_human_review,,zelda_totk-gown
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,accessory,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,spiderman_classic-suit
+makima_public-safety-suit,Makima - Public Safety Division Suit,accessory,wig_004,Pink Bob Wig,0.672,0.0,0.0,0.0,0.471,,,,needs_human_review,,makima_public-safety-suit
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,footwear,wig_003,Black Long Wig,0.553,0.2,0.0,0.0,0.427,,,,needs_human_review,,gojo-satoru_casual-streetwear
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,wig,bottom_002,Blue Jeans,0.242,0.0,0.0,0.0,0.169,,,,needs_human_review,,gojo-satoru_unsealed-past
+makima_public-safety-suit,Makima - Public Safety Division Suit,wig,top_004,Red Hoodie,0.761,0.167,0.0,0.0,0.566,,,,needs_human_review,,makima_public-safety-suit
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,wig,wig_002,Silver Short Wig,0.916,0.667,1.0,1.0,0.874,,,,needs_human_review,,gojo-satoru_casual-streetwear
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),bottom,wig_001,White Spiky Wig,1.0,0.143,0.0,0.0,0.729,,,,needs_human_review,,zelda_traveling-dress
+veira_scholar-robes,Veira - Scholar Robes,footwear,foot_003,Brown Sandals,1.0,0.4,0.0,1.0,0.78,,,,needs_human_review,,veira_scholar-robes
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,bottom,bottom_001,Black Combat Pants,1.0,1.0,0.0,1.0,0.9,,,,needs_human_review,,asta_black-bulls-uniform
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,wig,acc_004,Gold Watch,0.761,0.0,0.0,0.0,0.533,,,,needs_human_review,,spiderman_classic-suit
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,top,top_005,Blue T-Shirt,0.229,0.0,0.0,1.0,0.16,,,,needs_human_review,,oc_cyberpunk-street
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,wig,wig_004,Pink Bob Wig,0.578,0.0,1.0,1.0,0.504,,,,needs_human_review,,raiden_default-outfit
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,accessory,wig_005,Red Wavy Wig,0.225,0.0,0.0,0.0,0.158,,,,needs_human_review,,oc_cyberpunk-street
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,bottom,bottom_002,Blue Jeans,0.12,0.0,0.0,1.0,0.084,,,,needs_human_review,,oc_cyberpunk-street
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),footwear,bottom_004,Khaki Cargo Shorts,0.707,0.0,0.0,0.0,0.495,,,,needs_human_review,,zelda_traveling-dress
+makima_halloween,Makima - Halloween Variant,footwear,wig_003,Black Long Wig,1.0,0.25,0.0,0.0,0.75,,,,needs_human_review,,makima_halloween
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,top,top_006,Green Combat Vest,0.35,0.0,0.0,1.0,0.245,,,,needs_human_review,,gojo-satoru_unsealed-past
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,top,top_002,White Button Shirt,1.0,0.6,0.0,1.0,0.82,,,,needs_human_review,,gojo-satoru_unsealed-past
+makima_casual-business,Makima - Casual Business Look,wig,wig_005,Red Wavy Wig,0.767,0.167,1.0,1.0,0.67,,,,needs_human_review,,makima_casual-business
+makima_casual-business,Makima - Casual Business Look,top,top_003,Black High-Collar Jacket,0.553,0.167,0.0,1.0,0.42,,,,needs_human_review,,makima_casual-business
+zelda_royal-gown,Zelda - Royal Coronation Gown,footwear,bottom_002,Blue Jeans,0.242,0.0,0.0,0.0,0.169,,,,needs_human_review,,zelda_royal-gown
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,top,acc_002,Silver Necklace,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,gojo-satoru_season-2-uniform
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,wig,bottom_002,Blue Jeans,0.862,0.0,0.0,0.0,0.604,,,,needs_human_review,,oc_cyberpunk-street
+makima_public-safety-suit,Makima - Public Safety Division Suit,accessory,top_005,Blue T-Shirt,0.398,0.0,0.0,0.0,0.279,,,,needs_human_review,,makima_public-safety-suit
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,top,bottom_004,Khaki Cargo Shorts,0.605,0.0,0.0,0.0,0.424,,,,needs_human_review,,luck-voltia_black-bulls
+zelda_royal-gown,Zelda - Royal Coronation Gown,accessory,wig_006,Blonde Ponytail Wig,0.86,0.0,0.0,0.0,0.602,,,,needs_human_review,,zelda_royal-gown
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),footwear,foot_003,Brown Sandals,1.0,0.2,0.0,1.0,0.74,,,,needs_human_review,,zelda_traveling-dress
+zelda_royal-gown,Zelda - Royal Coronation Gown,footwear,top_002,White Button Shirt,1.0,0.4,0.0,0.0,0.78,,,,needs_human_review,,zelda_royal-gown
+makima_casual-business,Makima - Casual Business Look,accessory,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,makima_casual-business
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,wig,wig_001,White Spiky Wig,0.777,0.333,1.0,1.0,0.711,,,,needs_human_review,,asta_black-bulls-uniform
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),wig,wig_002,Silver Short Wig,0.613,0.0,1.0,1.0,0.529,,,,needs_human_review,,zelda_traveling-dress
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,top,foot_002,White Sneakers,1.0,0.4,0.0,0.0,0.78,,,,needs_human_review,,gojo-satoru_unsealed-past
+makima_public-safety-suit,Makima - Public Safety Division Suit,bottom,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,makima_public-safety-suit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,top,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,gojo-satoru_season-2-uniform
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,footwear,acc_002,Silver Necklace,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,gojo-satoru_season-2-uniform
+veira_emerald-armor,Veira - Emerald Armor Design,wig,foot_003,Brown Sandals,0.802,0.2,0.0,0.0,0.601,,,,needs_human_review,,veira_emerald-armor
+veira_emerald-armor,Veira - Emerald Armor Design,bottom,bottom_002,Blue Jeans,0.142,0.0,0.0,1.0,0.1,,,,needs_human_review,,veira_emerald-armor
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,accessory,wig_002,Silver Short Wig,1.0,0.0,0.0,0.0,0.7,,,,needs_human_review,,asta_black-bulls-uniform
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,accessory,bottom_004,Khaki Cargo Shorts,0.605,0.0,0.0,0.0,0.424,,,,needs_human_review,,spiderman_classic-suit
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,footwear,foot_003,Brown Sandals,0.492,0.0,0.0,1.0,0.345,,,,needs_human_review,,raiden_default-outfit
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,bottom,top_005,Blue T-Shirt,0.266,0.167,0.0,0.0,0.219,,,,needs_human_review,,gojo-satoru_unsealed-past
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,footwear,bottom_002,Blue Jeans,0.12,0.25,0.0,0.0,0.134,,,,needs_human_review,,gojo-satoru_vol0-outfit
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,accessory,bottom_004,Khaki Cargo Shorts,0.605,0.0,0.0,0.0,0.424,,,,needs_human_review,,gojo-satoru_casual-streetwear
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,accessory,wig_003,Black Long Wig,1.0,0.0,0.0,0.0,0.7,,,,needs_human_review,,spiderman_classic-suit
+veira_emerald-armor,Veira - Emerald Armor Design,wig,top_005,Blue T-Shirt,0.272,0.0,0.0,0.0,0.19,,,,needs_human_review,,veira_emerald-armor
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,wig,wig_001,White Spiky Wig,0.89,0.429,1.0,1.0,0.808,,,,needs_human_review,,luck-voltia_black-bulls
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,bottom,top_002,White Button Shirt,0.502,0.0,0.0,0.0,0.351,,,,needs_human_review,,raiden_default-outfit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,bottom,bottom_003,Black Dress Pants,1.0,0.6,0.0,1.0,0.82,,,,needs_human_review,,gojo-satoru_season-2-uniform
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,bottom,bottom_002,Blue Jeans,0.646,0.0,0.0,1.0,0.452,,,,needs_human_review,,raiden_default-outfit
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,footwear,wig_003,Black Long Wig,1.0,0.25,0.0,0.0,0.75,,,,needs_human_review,,gojo-satoru_vol0-outfit
+makima_public-safety-suit,Makima - Public Safety Division Suit,bottom,bottom_002,Blue Jeans,0.12,0.0,0.0,1.0,0.084,,,,needs_human_review,,makima_public-safety-suit
+makima_casual-business,Makima - Casual Business Look,accessory,bottom_004,Khaki Cargo Shorts,0.605,0.0,0.0,0.0,0.424,,,,needs_human_review,,makima_casual-business
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,top,bottom_003,Black Dress Pants,1.0,0.286,0.0,0.0,0.757,,,,needs_human_review,,gojo-satoru_season-2-uniform
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,wig,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,zelda_totk-gown
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,bottom,bottom_001,Black Combat Pants,1.0,0.833,0.0,1.0,0.867,,,,needs_human_review,,luck-voltia_black-bulls
+zelda_royal-gown,Zelda - Royal Coronation Gown,bottom,top_005,Blue T-Shirt,0.855,0.143,0.0,0.0,0.627,,,,needs_human_review,,zelda_royal-gown
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,accessory,foot_001,Black Knee-High Boots,0.0,0.0,0.0,0.0,0.0,,,,needs_human_review,,oc_cyberpunk-street
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,wig,wig_005,Red Wavy Wig,0.552,0.0,1.0,1.0,0.486,,,,needs_human_review,,gojo-satoru_vol0-outfit
+veira_emerald-armor,Veira - Emerald Armor Design,wig,wig_003,Black Long Wig,0.696,0.2,1.0,1.0,0.627,,,,needs_human_review,,veira_emerald-armor
+makima_halloween,Makima - Halloween Variant,accessory,bottom_002,Blue Jeans,0.248,0.0,0.0,0.0,0.173,,,,needs_human_review,,makima_halloween
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,top,top_005,Blue T-Shirt,0.757,0.0,0.0,1.0,0.53,,,,needs_human_review,,raiden_default-outfit
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,accessory,acc_002,Silver Necklace,0.663,0.0,0.0,1.0,0.464,,,,needs_human_review,,luck-voltia_black-bulls
+zelda_royal-gown,Zelda - Royal Coronation Gown,wig,acc_004,Gold Watch,0.86,0.167,0.0,0.0,0.635,,,,needs_human_review,,zelda_royal-gown
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),accessory,bottom_004,Khaki Cargo Shorts,0.206,0.0,0.0,0.0,0.144,,,,needs_human_review,,zelda_traveling-dress
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,footwear,bottom_001,Black Combat Pants,1.0,0.333,0.0,0.0,0.767,,,,needs_human_review,,luck-voltia_black-bulls
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,top,top_002,White Button Shirt,1.0,0.333,0.0,1.0,0.767,,,,needs_human_review,,zelda_totk-gown
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,wig,foot_002,White Sneakers,0.777,0.0,0.0,0.0,0.544,,,,needs_human_review,,asta_black-bulls-uniform
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,top,top_005,Blue T-Shirt,0.229,0.0,0.0,1.0,0.16,,,,needs_human_review,,gojo-satoru_season-2-uniform
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,top,wig_005,Red Wavy Wig,0.495,0.0,0.0,0.0,0.346,,,,needs_human_review,,raiden_default-outfit
+veira_scholar-robes,Veira - Scholar Robes,bottom,top_002,White Button Shirt,0.696,0.0,0.0,0.0,0.488,,,,needs_human_review,,veira_scholar-robes
+makima_public-safety-suit,Makima - Public Safety Division Suit,top,top_004,Red Hoodie,0.843,0.143,0.0,1.0,0.619,,,,needs_human_review,,makima_public-safety-suit
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,top,top_005,Blue T-Shirt,0.229,0.333,0.0,1.0,0.227,,,,needs_human_review,,gojo-satoru_vol0-outfit
+makima_public-safety-suit,Makima - Public Safety Division Suit,footwear,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,makima_public-safety-suit
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,wig,wig_005,Red Wavy Wig,0.762,0.167,1.0,1.0,0.667,,,,needs_human_review,,spiderman_classic-suit
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,accessory,bottom_004,Khaki Cargo Shorts,0.884,0.0,0.0,0.0,0.619,,,,needs_human_review,,zelda_totk-gown
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,wig,wig_001,White Spiky Wig,0.106,0.143,1.0,1.0,0.202,,,,needs_human_review,,oc_cyberpunk-street
+makima_casual-business,Makima - Casual Business Look,top,wig_003,Black Long Wig,0.553,0.0,0.0,0.0,0.387,,,,needs_human_review,,makima_casual-business
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,footwear,wig_005,Red Wavy Wig,0.553,0.0,0.0,0.0,0.387,,,,needs_human_review,,oc_cyberpunk-street
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,top,acc_002,Silver Necklace,0.709,0.0,0.0,0.0,0.496,,,,needs_human_review,,gojo-satoru_casual-streetwear
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,accessory,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,spiderman_classic-suit
+veira_emerald-armor,Veira - Emerald Armor Design,footwear,top_005,Blue T-Shirt,0.272,0.0,0.0,0.0,0.19,,,,needs_human_review,,veira_emerald-armor
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,bottom,acc_002,Silver Necklace,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,luck-voltia_black-bulls
+veira_scholar-robes,Veira - Scholar Robes,wig,top_005,Blue T-Shirt,0.272,0.0,0.0,0.0,0.19,,,,needs_human_review,,veira_scholar-robes
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,bottom,bottom_003,Black Dress Pants,1.0,0.286,0.0,1.0,0.757,,,,needs_human_review,,oc_cyberpunk-street
+zelda_royal-gown,Zelda - Royal Coronation Gown,top,acc_003,Red Scarf,0.348,0.0,0.0,0.0,0.243,,,,needs_human_review,,zelda_royal-gown
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,accessory,wig_003,Black Long Wig,1.0,0.0,0.0,0.0,0.7,,,,needs_human_review,,gojo-satoru_casual-streetwear
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,footwear,top_005,Blue T-Shirt,0.292,0.0,0.0,0.0,0.204,,,,needs_human_review,,asta_black-bulls-uniform
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),top,bottom_002,Blue Jeans,0.242,0.125,0.0,0.0,0.194,,,,needs_human_review,,zelda_traveling-dress
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,bottom,bottom_002,Blue Jeans,0.156,0.167,0.0,1.0,0.143,,,,needs_human_review,,gojo-satoru_unsealed-past
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,footwear,wig_001,White Spiky Wig,0.41,0.167,0.0,0.0,0.321,,,,needs_human_review,,raiden_default-outfit
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,top,acc_002,Silver Necklace,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,oc_cyberpunk-street
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,bottom,foot_003,Brown Sandals,0.362,0.0,0.0,0.0,0.254,,,,needs_human_review,,spiderman_classic-suit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,bottom,bottom_002,Blue Jeans,0.12,0.0,0.0,1.0,0.084,,,,needs_human_review,,gojo-satoru_season-2-uniform
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,wig,wig_001,White Spiky Wig,0.974,0.5,1.0,1.0,0.882,,,,needs_human_review,,gojo-satoru_vol0-outfit
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,wig,top_005,Blue T-Shirt,0.757,0.0,0.0,0.0,0.53,,,,needs_human_review,,raiden_default-outfit
+makima_casual-business,Makima - Casual Business Look,wig,bottom_002,Blue Jeans,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,makima_casual-business
+makima_casual-business,Makima - Casual Business Look,wig,acc_003,Red Scarf,0.767,0.167,0.0,0.0,0.57,,,,needs_human_review,,makima_casual-business
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,accessory,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,luck-voltia_black-bulls
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,bottom,bottom_002,Blue Jeans,0.242,0.0,0.0,1.0,0.169,,,,needs_human_review,,zelda_totk-gown
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),bottom,top_004,Red Hoodie,0.586,0.0,0.0,0.0,0.41,,,,needs_human_review,,zelda_traveling-dress
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),footwear,bottom_002,Blue Jeans,0.218,0.0,0.0,0.0,0.153,,,,needs_human_review,,zelda_traveling-dress
+veira_emerald-armor,Veira - Emerald Armor Design,bottom,bottom_003,Black Dress Pants,0.954,0.333,0.0,1.0,0.735,,,,needs_human_review,,veira_emerald-armor
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,accessory,bottom_004,Khaki Cargo Shorts,0.605,0.0,0.0,0.0,0.424,,,,needs_human_review,,gojo-satoru_vol0-outfit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,accessory,bottom_002,Blue Jeans,0.242,0.0,0.0,0.0,0.169,,,,needs_human_review,,gojo-satoru_season-2-uniform
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,wig,foot_001,Black Knee-High Boots,0.0,0.0,0.0,0.0,0.0,,,,needs_human_review,,oc_cyberpunk-street
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,wig,bottom_002,Blue Jeans,0.242,0.0,0.0,0.0,0.169,,,,needs_human_review,,gojo-satoru_season-2-uniform
+veira_scholar-robes,Veira - Scholar Robes,wig,wig_003,Black Long Wig,0.696,0.333,1.0,1.0,0.654,,,,needs_human_review,,veira_scholar-robes
+veira_scholar-robes,Veira - Scholar Robes,bottom,top_005,Blue T-Shirt,0.246,0.0,0.0,0.0,0.172,,,,needs_human_review,,veira_scholar-robes
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,accessory,bottom_002,Blue Jeans,0.314,0.0,0.0,0.0,0.22,,,,needs_human_review,,raiden_default-outfit
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,wig,wig_002,Silver Short Wig,0.613,0.0,1.0,1.0,0.529,,,,needs_human_review,,zelda_totk-gown
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,footwear,wig_004,Pink Bob Wig,0.698,0.0,0.0,0.0,0.488,,,,needs_human_review,,spiderman_classic-suit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,accessory,wig_005,Red Wavy Wig,0.553,0.0,0.0,0.0,0.387,,,,needs_human_review,,gojo-satoru_season-2-uniform
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,accessory,bottom_005,Red Skirt,0.225,0.0,0.0,0.0,0.158,,,,needs_human_review,,oc_cyberpunk-street
+veira_emerald-armor,Veira - Emerald Armor Design,top,bottom_001,Black Combat Pants,0.954,0.333,0.0,0.0,0.735,,,,needs_human_review,,veira_emerald-armor
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,bottom,top_002,White Button Shirt,1.0,0.167,0.0,0.0,0.733,,,,needs_human_review,,zelda_totk-gown
+veira_scholar-robes,Veira - Scholar Robes,footwear,top_004,Red Hoodie,0.786,0.0,0.0,0.0,0.55,,,,needs_human_review,,veira_scholar-robes
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,wig,wig_005,Red Wavy Wig,0.539,0.0,1.0,1.0,0.478,,,,needs_human_review,,luck-voltia_black-bulls
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,bottom,bottom_002,Blue Jeans,0.12,0.0,0.0,1.0,0.084,,,,needs_human_review,,luck-voltia_black-bulls
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,footwear,foot_003,Brown Sandals,1.0,0.2,0.0,1.0,0.74,,,,needs_human_review,,asta_black-bulls-uniform
+makima_casual-business,Makima - Casual Business Look,footwear,acc_002,Silver Necklace,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,makima_casual-business
+veira_scholar-robes,Veira - Scholar Robes,footwear,foot_001,Black Knee-High Boots,0.531,0.4,0.0,1.0,0.452,,,,needs_human_review,,veira_scholar-robes
+makima_halloween,Makima - Halloween Variant,footwear,acc_002,Silver Necklace,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,makima_halloween
+veira_scholar-robes,Veira - Scholar Robes,top,top_005,Blue T-Shirt,0.23,0.0,0.0,1.0,0.161,,,,needs_human_review,,veira_scholar-robes
+makima_halloween,Makima - Halloween Variant,bottom,acc_002,Silver Necklace,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,makima_halloween
+makima_halloween,Makima - Halloween Variant,footwear,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,makima_halloween
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,bottom,bottom_003,Black Dress Pants,0.923,0.6,0.0,1.0,0.766,,,,needs_human_review,,gojo-satoru_vol0-outfit
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,footwear,top_004,Red Hoodie,0.786,0.0,0.0,0.0,0.55,,,,needs_human_review,,zelda_totk-gown
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,footwear,top_003,Black High-Collar Jacket,1.0,0.5,0.0,0.0,0.8,,,,needs_human_review,,gojo-satoru_season-2-uniform
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,bottom,foot_002,White Sneakers,0.63,0.167,0.0,0.0,0.474,,,,needs_human_review,,gojo-satoru_unsealed-past
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,bottom,bottom_001,Black Combat Pants,1.0,0.333,0.0,1.0,0.767,,,,needs_human_review,,gojo-satoru_casual-streetwear
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,top,top_003,Black High-Collar Jacket,1.0,0.333,0.0,1.0,0.767,,,,needs_human_review,,gojo-satoru_vol0-outfit
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),bottom,top_002,White Button Shirt,1.0,0.143,0.0,0.0,0.729,,,,needs_human_review,,zelda_traveling-dress
+zelda_royal-gown,Zelda - Royal Coronation Gown,accessory,wig_004,Pink Bob Wig,0.664,0.0,0.0,0.0,0.465,,,,needs_human_review,,zelda_royal-gown
+makima_halloween,Makima - Halloween Variant,bottom,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,makima_halloween
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,wig,bottom_002,Blue Jeans,0.21,0.0,0.0,0.0,0.147,,,,needs_human_review,,asta_black-bulls-uniform
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,bottom,foot_002,White Sneakers,0.63,0.2,0.0,0.0,0.481,,,,needs_human_review,,gojo-satoru_vol0-outfit
+zelda_royal-gown,Zelda - Royal Coronation Gown,bottom,acc_003,Red Scarf,0.348,0.0,0.0,0.0,0.243,,,,needs_human_review,,zelda_royal-gown
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,accessory,top_005,Blue T-Shirt,0.237,0.0,0.0,0.0,0.166,,,,needs_human_review,,raiden_default-outfit
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),wig,acc_003,Red Scarf,0.759,0.0,0.0,0.0,0.531,,,,needs_human_review,,zelda_traveling-dress
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,accessory,top_006,Green Combat Vest,0.622,0.0,0.0,0.0,0.436,,,,needs_human_review,,raiden_default-outfit
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,top,acc_004,Gold Watch,0.307,0.143,0.0,0.0,0.244,,,,needs_human_review,,raiden_default-outfit
+zelda_royal-gown,Zelda - Royal Coronation Gown,footwear,top_003,Black High-Collar Jacket,0.553,0.2,0.0,0.0,0.427,,,,needs_human_review,,zelda_royal-gown
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,bottom,acc_002,Silver Necklace,0.74,0.0,0.0,0.0,0.518,,,,needs_human_review,,gojo-satoru_vol0-outfit
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,accessory,acc_002,Silver Necklace,0.663,0.0,0.0,1.0,0.464,,,,needs_human_review,,gojo-satoru_unsealed-past
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,footwear,bottom_002,Blue Jeans,0.218,0.0,0.0,0.0,0.153,,,,needs_human_review,,zelda_totk-gown
+makima_casual-business,Makima - Casual Business Look,bottom,acc_002,Silver Necklace,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,makima_casual-business
+veira_emerald-armor,Veira - Emerald Armor Design,top,bottom_002,Blue Jeans,0.142,0.0,0.0,0.0,0.1,,,,needs_human_review,,veira_emerald-armor
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,wig,acc_001,Black Bulls Belt,0.0,0.0,0.0,0.0,0.0,,,,needs_human_review,,oc_cyberpunk-street
+makima_public-safety-suit,Makima - Public Safety Division Suit,top,acc_004,Gold Watch,0.691,0.0,0.0,0.0,0.483,,,,needs_human_review,,makima_public-safety-suit
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,wig,acc_003,Red Scarf,0.762,0.0,0.0,0.0,0.533,,,,needs_human_review,,spiderman_classic-suit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,bottom,bottom_001,Black Combat Pants,1.0,0.6,0.0,1.0,0.82,,,,needs_human_review,,gojo-satoru_season-2-uniform
+veira_scholar-robes,Veira - Scholar Robes,wig,foot_003,Brown Sandals,0.802,0.167,0.0,0.0,0.595,,,,needs_human_review,,veira_scholar-robes
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,footwear,wig_006,Blonde Ponytail Wig,0.347,0.0,0.0,0.0,0.243,,,,needs_human_review,,raiden_default-outfit
+makima_casual-business,Makima - Casual Business Look,accessory,acc_001,Black Bulls Belt,1.0,0.25,0.0,1.0,0.75,,,,needs_human_review,,makima_casual-business
+veira_scholar-robes,Veira - Scholar Robes,wig,bottom_003,Black Dress Pants,0.696,0.0,0.0,0.0,0.487,,,,needs_human_review,,veira_scholar-robes
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,top,top_003,Black High-Collar Jacket,1.0,0.25,0.0,1.0,0.75,,,,needs_human_review,,luck-voltia_black-bulls
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,wig,top_005,Blue T-Shirt,0.292,0.0,0.0,0.0,0.204,,,,needs_human_review,,spiderman_classic-suit
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,wig,bottom_002,Blue Jeans,0.242,0.0,0.0,0.0,0.169,,,,needs_human_review,,gojo-satoru_vol0-outfit
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,top,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,oc_cyberpunk-street
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,accessory,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,gojo-satoru_vol0-outfit
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),top,top_003,Black High-Collar Jacket,0.553,0.125,0.0,1.0,0.412,,,,needs_human_review,,zelda_traveling-dress
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),top,top_002,White Button Shirt,1.0,0.25,0.0,1.0,0.75,,,,needs_human_review,,zelda_traveling-dress
+veira_emerald-armor,Veira - Emerald Armor Design,wig,bottom_002,Blue Jeans,0.182,0.0,0.0,0.0,0.128,,,,needs_human_review,,veira_emerald-armor
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),accessory,wig_006,Blonde Ponytail Wig,0.235,0.0,0.0,0.0,0.165,,,,needs_human_review,,zelda_traveling-dress
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,wig,top_005,Blue T-Shirt,0.337,0.0,0.0,0.0,0.236,,,,needs_human_review,,gojo-satoru_unsealed-past
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,bottom,bottom_003,Black Dress Pants,1.0,0.333,0.0,1.0,0.767,,,,needs_human_review,,gojo-satoru_casual-streetwear
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,wig,wig_001,White Spiky Wig,0.974,0.5,1.0,1.0,0.882,,,,needs_human_review,,gojo-satoru_casual-streetwear
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,wig,wig_005,Red Wavy Wig,0.552,0.0,1.0,1.0,0.486,,,,needs_human_review,,gojo-satoru_casual-streetwear
+makima_halloween,Makima - Halloween Variant,footwear,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,makima_halloween
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,top,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,luck-voltia_black-bulls
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,footwear,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,gojo-satoru_season-2-uniform
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,top,bottom_004,Khaki Cargo Shorts,0.605,0.0,0.0,0.0,0.424,,,,needs_human_review,,oc_cyberpunk-street
+makima_halloween,Makima - Halloween Variant,wig,top_004,Red Hoodie,0.761,0.167,0.0,0.0,0.566,,,,needs_human_review,,makima_halloween
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,accessory,top_005,Blue T-Shirt,0.229,0.25,0.0,0.0,0.21,,,,needs_human_review,,gojo-satoru_unsealed-past
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,footwear,wig_002,Silver Short Wig,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,gojo-satoru_vol0-outfit
+zelda_royal-gown,Zelda - Royal Coronation Gown,bottom,acc_004,Gold Watch,0.235,0.0,0.0,0.0,0.165,,,,needs_human_review,,zelda_royal-gown
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,footwear,foot_002,White Sneakers,1.0,0.6,0.0,1.0,0.82,,,,needs_human_review,,gojo-satoru_casual-streetwear
+veira_scholar-robes,Veira - Scholar Robes,bottom,bottom_004,Khaki Cargo Shorts,0.884,0.0,0.0,1.0,0.619,,,,needs_human_review,,veira_scholar-robes
+zelda_royal-gown,Zelda - Royal Coronation Gown,footwear,wig_001,White Spiky Wig,1.0,0.2,0.0,0.0,0.74,,,,needs_human_review,,zelda_royal-gown
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),wig,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,zelda_traveling-dress
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,footwear,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,luck-voltia_black-bulls
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,footwear,top_006,Green Combat Vest,0.41,0.0,0.0,0.0,0.287,,,,needs_human_review,,spiderman_classic-suit
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,accessory,bottom_004,Khaki Cargo Shorts,0.605,0.0,0.0,0.0,0.424,,,,needs_human_review,,luck-voltia_black-bulls
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,wig,top_003,Black High-Collar Jacket,0.776,0.0,0.0,0.0,0.543,,,,needs_human_review,,asta_black-bulls-uniform
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,top,top_001,Black Sleeveless Vest,0.954,0.333,0.0,1.0,0.735,,,,needs_human_review,,gojo-satoru_casual-streetwear
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,footwear,wig_003,Black Long Wig,0.553,0.0,0.0,0.0,0.387,,,,needs_human_review,,oc_cyberpunk-street
+zelda_royal-gown,Zelda - Royal Coronation Gown,top,bottom_005,Red Skirt,0.348,0.0,0.0,0.0,0.243,,,,needs_human_review,,zelda_royal-gown
+veira_scholar-robes,Veira - Scholar Robes,top,bottom_004,Khaki Cargo Shorts,0.897,0.0,0.0,0.0,0.628,,,,needs_human_review,,veira_scholar-robes
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,accessory,wig_006,Blonde Ponytail Wig,1.0,0.0,0.0,0.0,0.7,,,,needs_human_review,,raiden_default-outfit
+zelda_royal-gown,Zelda - Royal Coronation Gown,bottom,bottom_004,Khaki Cargo Shorts,0.206,0.0,0.0,1.0,0.144,,,,needs_human_review,,zelda_royal-gown
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,footwear,bottom_004,Khaki Cargo Shorts,0.637,0.0,0.0,0.0,0.446,,,,needs_human_review,,spiderman_classic-suit
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,accessory,foot_003,Brown Sandals,0.785,0.2,0.0,0.0,0.589,,,,needs_human_review,,zelda_totk-gown
+makima_public-safety-suit,Makima - Public Safety Division Suit,bottom,top_002,White Button Shirt,0.553,0.2,0.0,0.0,0.427,,,,needs_human_review,,makima_public-safety-suit
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,wig,wig_006,Blonde Ponytail Wig,0.502,0.0,1.0,1.0,0.451,,,,needs_human_review,,gojo-satoru_unsealed-past
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),bottom,bottom_002,Blue Jeans,0.242,0.143,0.0,1.0,0.198,,,,needs_human_review,,zelda_traveling-dress
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,accessory,top_001,Black Sleeveless Vest,1.0,0.25,0.0,0.0,0.75,,,,needs_human_review,,gojo-satoru_vol0-outfit
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,top,wig_005,Red Wavy Wig,0.553,0.0,0.0,0.0,0.387,,,,needs_human_review,,gojo-satoru_unsealed-past
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,footwear,acc_002,Silver Necklace,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,gojo-satoru_vol0-outfit
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,bottom,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,luck-voltia_black-bulls
+makima_public-safety-suit,Makima - Public Safety Division Suit,top,foot_003,Brown Sandals,0.89,0.0,0.0,0.0,0.623,,,,needs_human_review,,makima_public-safety-suit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,wig,wig_006,Blonde Ponytail Wig,0.503,0.0,1.0,1.0,0.452,,,,needs_human_review,,gojo-satoru_season-2-uniform
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,footwear,top_001,Black Sleeveless Vest,0.553,0.2,0.0,0.0,0.427,,,,needs_human_review,,gojo-satoru_casual-streetwear
+makima_casual-business,Makima - Casual Business Look,bottom,top_005,Blue T-Shirt,0.229,0.167,0.0,0.0,0.194,,,,needs_human_review,,makima_casual-business
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),accessory,bottom_002,Blue Jeans,0.782,0.143,0.0,0.0,0.576,,,,needs_human_review,,zelda_traveling-dress
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),footwear,foot_001,Black Knee-High Boots,0.531,0.4,0.0,1.0,0.452,,,,needs_human_review,,zelda_traveling-dress
+makima_halloween,Makima - Halloween Variant,bottom,top_003,Black High-Collar Jacket,1.0,0.4,0.0,0.0,0.78,,,,needs_human_review,,makima_halloween
+zelda_royal-gown,Zelda - Royal Coronation Gown,accessory,acc_004,Gold Watch,0.86,0.143,0.0,1.0,0.631,,,,needs_human_review,,zelda_royal-gown
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),wig,acc_004,Gold Watch,0.86,0.2,0.0,0.0,0.642,,,,needs_human_review,,zelda_traveling-dress
+makima_casual-business,Makima - Casual Business Look,top,bottom_002,Blue Jeans,0.242,0.167,0.0,0.0,0.203,,,,needs_human_review,,makima_casual-business
+makima_public-safety-suit,Makima - Public Safety Division Suit,wig,acc_003,Red Scarf,0.767,0.167,0.0,0.0,0.57,,,,needs_human_review,,makima_public-safety-suit
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,bottom,bottom_003,Black Dress Pants,0.923,0.5,0.0,1.0,0.746,,,,needs_human_review,,gojo-satoru_unsealed-past
+veira_scholar-robes,Veira - Scholar Robes,wig,bottom_001,Black Combat Pants,0.696,0.0,0.0,0.0,0.487,,,,needs_human_review,,veira_scholar-robes
+veira_scholar-robes,Veira - Scholar Robes,accessory,top_005,Blue T-Shirt,0.292,0.0,0.0,0.0,0.204,,,,needs_human_review,,veira_scholar-robes
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,accessory,top_001,Black Sleeveless Vest,1.0,0.0,0.0,0.0,0.7,,,,needs_human_review,,spiderman_classic-suit
+makima_halloween,Makima - Halloween Variant,accessory,wig_005,Red Wavy Wig,0.897,0.0,0.0,0.0,0.628,,,,needs_human_review,,makima_halloween
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),top,top_006,Green Combat Vest,0.35,0.0,0.0,1.0,0.245,,,,needs_human_review,,zelda_traveling-dress
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,footwear,bottom_002,Blue Jeans,0.681,0.0,0.0,0.0,0.477,,,,needs_human_review,,raiden_default-outfit
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,top,top_005,Blue T-Shirt,0.229,0.0,0.0,1.0,0.16,,,,needs_human_review,,luck-voltia_black-bulls
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,wig,bottom_002,Blue Jeans,0.218,0.0,0.0,0.0,0.153,,,,needs_human_review,,spiderman_classic-suit
+makima_halloween,Makima - Halloween Variant,wig,wig_005,Red Wavy Wig,0.767,0.167,1.0,1.0,0.67,,,,needs_human_review,,makima_halloween
+veira_emerald-armor,Veira - Emerald Armor Design,bottom,bottom_001,Black Combat Pants,0.954,0.667,0.0,1.0,0.801,,,,needs_human_review,,veira_emerald-armor
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,accessory,wig_001,White Spiky Wig,1.0,0.2,0.0,0.0,0.74,,,,needs_human_review,,gojo-satoru_season-2-uniform
+veira_emerald-armor,Veira - Emerald Armor Design,accessory,bottom_005,Red Skirt,0.364,0.0,0.0,0.0,0.255,,,,needs_human_review,,veira_emerald-armor
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,bottom,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,oc_cyberpunk-street
+makima_halloween,Makima - Halloween Variant,wig,acc_003,Red Scarf,0.767,0.167,0.0,0.0,0.57,,,,needs_human_review,,makima_halloween
+makima_public-safety-suit,Makima - Public Safety Division Suit,top,bottom_004,Khaki Cargo Shorts,0.688,0.0,0.0,0.0,0.482,,,,needs_human_review,,makima_public-safety-suit
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),accessory,acc_003,Red Scarf,0.348,0.0,0.0,1.0,0.243,,,,needs_human_review,,zelda_traveling-dress
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,bottom,acc_004,Gold Watch,0.307,0.0,0.0,0.0,0.215,,,,needs_human_review,,raiden_default-outfit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,top,bottom_004,Khaki Cargo Shorts,0.605,0.0,0.0,0.0,0.424,,,,needs_human_review,,gojo-satoru_season-2-uniform
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,accessory,acc_002,Silver Necklace,0.663,0.0,0.0,1.0,0.464,,,,needs_human_review,,gojo-satoru_vol0-outfit
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,bottom,acc_002,Silver Necklace,0.74,0.0,0.0,0.0,0.518,,,,needs_human_review,,gojo-satoru_unsealed-past
+oc_cyberpunk-street,Nova Cipher - Cyberpunk Street Look,accessory,acc_001,Black Bulls Belt,0.0,0.0,0.0,1.0,0.0,,,,needs_human_review,,oc_cyberpunk-street
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,top,wig_005,Red Wavy Wig,0.91,0.143,0.0,0.0,0.666,,,,needs_human_review,,spiderman_classic-suit
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,top,bottom_002,Blue Jeans,0.142,0.167,0.0,0.0,0.133,,,,needs_human_review,,gojo-satoru_casual-streetwear
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,bottom,bottom_003,Black Dress Pants,1.0,0.5,0.0,1.0,0.8,,,,needs_human_review,,luck-voltia_black-bulls
+makima_casual-business,Makima - Casual Business Look,wig,top_004,Red Hoodie,0.761,0.167,0.0,0.0,0.566,,,,needs_human_review,,makima_casual-business
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,footwear,wig_001,White Spiky Wig,1.0,0.2,0.0,0.0,0.74,,,,needs_human_review,,gojo-satoru_casual-streetwear
+makima_casual-business,Makima - Casual Business Look,footwear,bottom_002,Blue Jeans,0.12,0.2,0.0,0.0,0.124,,,,needs_human_review,,makima_casual-business
+veira_scholar-robes,Veira - Scholar Robes,accessory,bottom_002,Blue Jeans,0.218,0.0,0.0,0.0,0.153,,,,needs_human_review,,veira_scholar-robes
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,wig,acc_004,Gold Watch,0.307,0.0,0.0,0.0,0.215,,,,needs_human_review,,raiden_default-outfit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,bottom,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,gojo-satoru_season-2-uniform
+veira_scholar-robes,Veira - Scholar Robes,bottom,foot_002,White Sneakers,0.696,0.0,0.0,0.0,0.488,,,,needs_human_review,,veira_scholar-robes
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,top,foot_002,White Sneakers,0.598,0.167,0.0,0.0,0.452,,,,needs_human_review,,gojo-satoru_casual-streetwear
+veira_scholar-robes,Veira - Scholar Robes,top,bottom_002,Blue Jeans,0.172,0.0,0.0,0.0,0.121,,,,needs_human_review,,veira_scholar-robes
+zelda_royal-gown,Zelda - Royal Coronation Gown,wig,top_005,Blue T-Shirt,0.229,0.0,0.0,0.0,0.16,,,,needs_human_review,,zelda_royal-gown
+makima_halloween,Makima - Halloween Variant,accessory,bottom_004,Khaki Cargo Shorts,0.647,0.0,0.0,0.0,0.453,,,,needs_human_review,,makima_halloween
+luck-voltia_black-bulls,Luck Voltia - Black Bulls Uniform,accessory,wig_003,Black Long Wig,1.0,0.0,0.0,0.0,0.7,,,,needs_human_review,,luck-voltia_black-bulls
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,bottom,wig_004,Pink Bob Wig,0.414,0.0,0.0,0.0,0.29,,,,needs_human_review,,spiderman_classic-suit
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,footwear,top_004,Red Hoodie,0.786,0.0,0.0,0.0,0.55,,,,needs_human_review,,asta_black-bulls-uniform
+makima_public-safety-suit,Makima - Public Safety Division Suit,top,top_005,Blue T-Shirt,0.398,0.0,0.0,1.0,0.279,,,,needs_human_review,,makima_public-safety-suit
+makima_halloween,Makima - Halloween Variant,accessory,top_005,Blue T-Shirt,0.302,0.0,0.0,0.0,0.211,,,,needs_human_review,,makima_halloween
+zelda_royal-gown,Zelda - Royal Coronation Gown,footwear,bottom_003,Black Dress Pants,0.553,0.2,0.0,0.0,0.427,,,,needs_human_review,,zelda_royal-gown
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,accessory,top_005,Blue T-Shirt,0.336,0.0,0.0,0.0,0.235,,,,needs_human_review,,gojo-satoru_season-2-uniform
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,accessory,wig_003,Black Long Wig,0.663,0.0,0.0,0.0,0.464,,,,needs_human_review,,asta_black-bulls-uniform
+gojo-satoru_casual-streetwear,Gojo Satoru - Casual Streetwear,accessory,bottom_002,Blue Jeans,0.12,0.0,0.0,0.0,0.084,,,,needs_human_review,,gojo-satoru_casual-streetwear
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,wig,top_005,Blue T-Shirt,0.336,0.0,0.0,0.0,0.235,,,,needs_human_review,,gojo-satoru_season-2-uniform
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,top,wig_006,Blonde Ponytail Wig,0.307,0.0,0.0,0.0,0.215,,,,needs_human_review,,raiden_default-outfit
+gojo-satoru_season-2-uniform,Gojo Satoru - Season 2 Teacher Uniform,wig,wig_005,Red Wavy Wig,0.553,0.0,1.0,1.0,0.487,,,,needs_human_review,,gojo-satoru_season-2-uniform
+gojo-satoru_unsealed-past,Gojo Satoru - Unsealed Past Arc,footwear,bottom_002,Blue Jeans,0.12,0.25,0.0,0.0,0.134,,,,needs_human_review,,gojo-satoru_unsealed-past
+veira_scholar-robes,Veira - Scholar Robes,bottom,bottom_002,Blue Jeans,0.184,0.0,0.0,1.0,0.129,,,,needs_human_review,,veira_scholar-robes
+makima_halloween,Makima - Halloween Variant,footwear,foot_001,Black Knee-High Boots,1.0,0.5,0.0,1.0,0.8,,,,needs_human_review,,makima_halloween
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,wig,bottom_002,Blue Jeans,0.289,0.0,0.0,0.0,0.202,,,,needs_human_review,,zelda_totk-gown
+gojo-satoru_vol0-outfit,Gojo Satoru - Vol. 0 / Prequel Outfit,wig,wig_002,Silver Short Wig,0.916,0.667,1.0,1.0,0.874,,,,needs_human_review,,gojo-satoru_vol0-outfit
+raiden_default-outfit,Raiden Shogun - Default Archon Outfit,accessory,bottom_004,Khaki Cargo Shorts,0.646,0.0,0.0,0.0,0.453,,,,needs_human_review,,raiden_default-outfit
+makima_public-safety-suit,Makima - Public Safety Division Suit,footwear,top_003,Black High-Collar Jacket,1.0,0.4,0.0,0.0,0.78,,,,needs_human_review,,makima_public-safety-suit
+makima_casual-business,Makima - Casual Business Look,wig,top_005,Blue T-Shirt,0.275,0.0,0.0,0.0,0.193,,,,needs_human_review,,makima_casual-business
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,top,top_005,Blue T-Shirt,0.336,0.0,0.0,1.0,0.235,,,,needs_human_review,,zelda_totk-gown
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,accessory,bottom_002,Blue Jeans,0.184,0.0,0.0,0.0,0.129,,,,needs_human_review,,zelda_totk-gown
+makima_halloween,Makima - Halloween Variant,bottom,bottom_003,Black Dress Pants,1.0,0.6,0.0,1.0,0.82,,,,needs_human_review,,makima_halloween
+veira_emerald-armor,Veira - Emerald Armor Design,accessory,acc_001,Black Bulls Belt,0.253,0.0,0.0,1.0,0.177,,,,needs_human_review,,veira_emerald-armor
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,bottom,wig_001,White Spiky Wig,1.0,0.167,0.0,0.0,0.733,,,,needs_human_review,,zelda_totk-gown
+zelda_traveling-dress,Zelda - Traveling Dress (BotW),bottom,wig_003,Black Long Wig,0.553,0.0,0.0,0.0,0.387,,,,needs_human_review,,zelda_traveling-dress
+zelda_royal-gown,Zelda - Royal Coronation Gown,accessory,top_004,Red Hoodie,0.739,0.0,0.0,0.0,0.518,,,,needs_human_review,,zelda_royal-gown
+zelda_totk-gown,Zelda - Tears of the Kingdom Gown,bottom,top_004,Red Hoodie,0.586,0.0,0.0,0.0,0.41,,,,needs_human_review,,zelda_totk-gown
+spiderman_classic-suit,Spider-Man - Classic Red and Blue Suit,accessory,acc_002,Silver Necklace,0.663,0.0,0.0,1.0,0.464,,,,needs_human_review,,spiderman_classic-suit
+makima_public-safety-suit,Makima - Public Safety Division Suit,footwear,bottom_003,Black Dress Pants,1.0,0.4,0.0,0.0,0.78,,,,needs_human_review,,makima_public-safety-suit
+asta_black-bulls-uniform,Asta - Black Bulls Uniform,top,top_005,Blue T-Shirt,0.229,0.0,0.0,1.0,0.16,,,,needs_human_review,,asta_black-bulls-uniform

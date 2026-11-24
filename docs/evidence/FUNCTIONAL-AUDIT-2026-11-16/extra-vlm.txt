@@ -1,0 +1,130 @@
+PASS reject null, retry bounded
+PASS reject empty, retry bounded
+PASS reject JSON null, retry bounded
+PASS reject object instead of JSON, retry bounded
+PASS reject array root, retry bounded
+PASS reject truncated, retry bounded
+PASS reject markdown, retry bounded
+PASS reject extra root, retry bounded
+PASS reject missing version, retry bounded
+PASS reject wrong version, retry bounded
+PASS reject null pieces, retry bounded
+PASS reject null piece, retry bounded
+PASS reject unknown slot value, retry bounded
+PASS reject unknown name, retry bounded
+PASS reject unknown type, retry bounded
+PASS reject cross-slot type, retry bounded
+PASS reject unknown length, retry bounded
+PASS reject cross-slot length, retry bounded
+PASS reject unknown sleeve, retry bounded
+PASS reject unknown neckline, retry bounded
+PASS reject unknown fit, retry bounded
+PASS reject unknown color, retry bounded
+PASS reject color id instead of word, retry bounded
+PASS reject no colors, retry bounded
+PASS reject null colors, retry bounded
+PASS reject too many colors, retry bounded
+PASS reject duplicate colors, retry bounded
+PASS reject numeric color, retry bounded
+PASS reject invalid confidence, retry bounded
+PASS reject extra piece, retry bounded
+PASS reject duplicate slots, retry bounded
+PASS reject oversized, retry bounded
+PASS reject too many pieces, retry bounded
+PASS reject wrong-slot sleeve, retry bounded
+PASS reject missing slot, retry bounded
+PASS reject missing pieceName, retry bounded
+PASS reject missing type, retry bounded
+PASS reject missing length, retry bounded
+PASS reject missing sleeve, retry bounded
+PASS reject missing neckline, retry bounded
+PASS reject missing fit, retry bounded
+PASS reject missing colorWords, retry bounded
+PASS reject missing modelConfidence, retry bounded
+PASS drop box negative, keep piece without retry
+PASS drop box too large, keep piece without retry
+PASS drop box overflows, keep piece without retry
+PASS drop box zero, keep piece without retry
+PASS drop box extra, keep piece without retry
+PASS drop box missing, keep piece without retry
+PASS drop box null, keep piece without retry
+PASS drop box nonnumeric, keep piece without retry
+PASS drop infinite box coordinate, keep piece without retry
+PASS drop box array, keep piece without retry
+PASS drop box pixel scale, keep piece without retry
+PASS drop box height zero, keep piece without retry
+PASS drop box vertical overflow, keep piece without retry
+PASS bad box cannot bypass unknown slot value
+PASS bad box cannot bypass unknown name
+PASS bad box cannot bypass unknown type
+PASS bad box cannot bypass cross-slot type
+PASS bad box cannot bypass unknown length
+PASS bad box cannot bypass cross-slot length
+PASS bad box cannot bypass unknown sleeve
+PASS bad box cannot bypass unknown neckline
+PASS bad box cannot bypass unknown fit
+PASS bad box cannot bypass unknown color
+PASS bad box cannot bypass color id instead of word
+PASS bad box cannot bypass no colors
+PASS bad box cannot bypass null colors
+PASS bad box cannot bypass too many colors
+PASS bad box cannot bypass duplicate colors
+PASS bad box cannot bypass numeric color
+PASS bad box cannot bypass invalid confidence
+PASS bad box cannot bypass extra piece
+PASS bad box cannot bypass duplicate slots
+PASS bad box cannot bypass too many pieces
+PASS bad box cannot bypass wrong-slot sleeve
+PASS bad box cannot bypass missing slot
+PASS bad box cannot bypass missing pieceName
+PASS bad box cannot bypass missing type
+PASS bad box cannot bypass missing length
+PASS bad box cannot bypass missing sleeve
+PASS bad box cannot bypass missing neckline
+PASS bad box cannot bypass missing fit
+PASS bad box cannot bypass missing colorWords
+PASS bad box cannot bypass missing modelConfidence
+PASS mapper revalidation drops a bad box without mutating its caller
+PASS valid full-image box retained unchanged and absent box has no drop
+PASS end-to-end shirt match
+PASS end-to-end capri generate
+PASS end-to-end unknown name approximate
+PASS end-to-end unknown type approximate
+PASS end-to-end unknown color approximate
+PASS end-to-end unknown confidence approximate
+PASS end-to-end low confidence approximate
+PASS end-to-end conflict approximate
+PASS boxes side channel and mapper immutability
+PASS unmapped gloves
+PASS unmapped armor
+PASS unmapped unsupported cape/fur-wrap sentinel
+PASS hosted consent rejected (undefined/undefined)
+PASS hosted consent rejected (boolean/false)
+PASS hosted consent rejected (string/true)
+PASS hosted consent rejected (number/1)
+PASS hosted consent rejected (object/null)
+PASS consent true still no hosted implementation/call
+PASS off default and env mode
+PASS invalid mode
+PASS off no calls
+PASS invalid then valid retries once
+PASS valid empty observation
+PASS reject image empty bytes
+PASS reject image oversize bytes
+PASS reject image wrong MIME
+PASS reject image MIME mismatch
+PASS reject image invalid bytes
+PASS reject image null bytes
+PASS reject image truncated PNG
+PASS pixel bomb rejected before decode
+PASS valid JPEG accepted offline
+PASS null request returns structured failure
+PASS adapter cannot mutate caller image
+PASS timeout aborts and does not retry
+PASS provider errors sanitized
+PASS prompt clothing-only and image text isolation
+Passed: 125
+Failed: 0
+ALL TESTS PASSED
+
+

@@ -1,0 +1,14 @@
+✔ Proposal history saves and retrieves decisions (2.1717ms)
+✔ Proposal history preserves account isolation (0.4933ms)
+✔ Proposal history limits to 10 entries (0.9631ms)
+✔ Proposal history handles empty state (0.177ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 463.2689
+
+

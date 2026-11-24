@@ -1,0 +1,2 @@
+dataset,path,slot,present,color,style,annotator
+characters,regression-fixture.png,wig,Y,#FFFFFF,short,synthetic-test

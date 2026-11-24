@@ -1,0 +1,18 @@
+{
+  "forgemind-mobile": [
+    "src\\components\\BudgetGuidancePanel.tsx",
+    "src\\contexts\\ProjectsContext.tsx",
+    "src\\hooks\\useProjectContext.ts",
+    "src\\services\\PlanningBriefService.ts",
+    "src\\types\\planningBrief.ts",
+    "src\\types\\referenceExtraction.ts",
+    "src\\utils\\planningBriefs.ts",
+    "src\\utils\\referenceReviews.ts",
+    "src\\utils\\sharedProjectContext.ts",
+    "src\\screens\\cosplayer\\PlanningBriefScreen.tsx",
+    "src\\screens\\cosplayer\\ProjectPlanningScreen.tsx",
+    "src\\screens\\cosplayer\\ReferenceReviewScreen.tsx"
+  ],
+  "forgemind-backend": [],
+  "forgemind-ai": []
+}

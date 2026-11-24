@@ -1,0 +1,15 @@
+✔ OWN approach accepts owned:true flag (3.0488ms)
+✔ OWN approach validation rejects if not in approaches list (0.4099ms)
+✔ Build advice for OWN pieces should produce verification-only tasks (0.7672ms)
+✔ OWN approach rejects purchasing tasks in mock advice (0.2695ms)
+✔ Five approaches are all valid (0.4711ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 738.4889
+
+

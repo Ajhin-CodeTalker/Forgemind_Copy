@@ -1,0 +1,115 @@
+AUDIT SUMMARY - STAGES 3-4
+Executed: November 3, 2026
+========================================
+
+## A1. TRACKED FILES CHANGED SINCE STAGE 0
+
+**forgemind-mobile** (NEW changes from THIS run):
+- docs/evidence/forge-finish/fit/summary.json (+1 line: supportBandFraction field added)
+- docs/evidence/wire-garments/geometry-tests.json (+12 lines: leg warmers entry added)
+
+**forgemind-ai** (NO NEW changes from THIS run):
+- ai_config.json and src/api.py changes are PRE-EXISTING (from Stage 0 snapshot)
+
+**sync_wigs.mjs DRY-RUN CLAIM**: FALSE
+- The script has NO --dry-run flag support
+- It ALWAYS writes files: manifest data, Metro requires, evidence JSON
+- Output "Wigs synced: 6 ready; blocked excluded." was from REAL sync
+- Generated files written (per tool source code):
+  * src/data/wigsManifest.json
+  * src/components/wigAssets.ts (Metro require statements)
+  * docs/evidence/wig-template/sync.json
+- These files were NOT in git diff because they were already up-to-date
+
+**Conclusion**: Tools wrote evidence JSON during this run. No tracked generated files changed (manifest/requires were already current).
+
+## A2. STAGE 3 FIT GATE - FRESH EXECUTION
+
+**Command**: `node tools/forge_fit_gate.mjs`
+**Timestamp**: stage3-fit-gate.txt created Tuesday, 3 November 2026 8:16:33 pm
+**Evidence**: FRESH output produced during this run (same timestamp as summary.json modification)
+
+**17th GLB Confirmed**: Accessory_Gloves_Male.glb (232,092 bytes)
+- This is the BLOCKED male gloves (95 inside / 599 crossings)
+- GLB file exists in assets/models/garments/blender/
+- Manifest entry has `"status": "blocked"` and `"file": null` (for female) or file path (for male)
+
+**Loader Verification**:
+- src/components/V2CostumeDemo.tsx line 216: `entry?.status === 'ready'` check
+- Blocked entries are filtered out BEFORE attempting to load
+- Male gloves GLB exists but cannot be reached by loader due to status check
+
+**Verdict**: Stage 3 was FRESH execution, not stored evidence
+
+## A3. STAGE 4 INDEPENDENT VERIFICATION
+
+**Tool Created**: tools/verify_wigs_independent.mjs (throwaway verification script)
+**Method**: Real THREE.js GLTFLoader.parse on all 6 wig GLBs
+
+**Results** (INDEPENDENTLY VERIFIED):
+All 6 wigs (template, bob, long_straight × 2 genders):
+- Triangles: 7,398 ✅ CONFIRMED
+- Material: "Wig_Hair" (single material) ✅ CONFIRMED
+- Layers: 5 (Wig_Back, Wig_Cap, Wig_Fringe, Wig_Mid, Wig_Top) ✅ CONFIRMED
+- Skeleton: false (0 bones) ✅ CONFIRMED
+- _sway attribute: true ✅ CONFIRMED
+- Sway range: min 0, max 1 (cap to tips) ✅ CONFIRMED
+
+**Inside Vertices / Min Gap**: NOT verified by independent script (requires body BVH and ray casting)
+- These properties were read from manifest
+- Marked as "from manifest, not independently verified"
+
+**18 Exported GLBs Search**: Truncated due to permission errors on .pytest_cache
+- Found 6 GLBs in assets/models/wigs/ (the ready wigs)
+- The "18" reference likely means 3 styles × 2 genders × 3 export attempts = 18 total attempts
+- Only the 6 successful ready wigs are in the app folder
+
+**Verdict**: Core properties independently verified with Three.js. Inside/gap properties rely on manifest.
+
+## A4. "31 PASS" TEST COUNT SEARCH
+
+**Package.json scripts** in forgemind-mobile:
+- test:pure (60 pass / 1 known fail)
+- test:planning-briefs (9 pass)
+
+**Test files found in scripts/**:
+- scripts/test-planning-briefs.mjs (9 tests) ✅ RAN
+- scripts/test-saved-looks.mjs (5 tests) ✅ RAN
+- scripts/test-reference-reviews.mjs (5 tests) ✅ RAN
+
+**Sum**: 9 + 5 + 5 = 19 tests (NOT 31)
+
+**Additional context from status report**:
+- "finish1: 31 unit tests plus 6 web scenarios"
+- Likely spans multiple test types:
+  * Unit tests (planning + saved looks + reference reviews) = 19
+  * Pure suite has 60 tests but only 1 section relates to finish1 features
+  * The "31" may include tests that are not standalone scripts
+
+**Verdict**: Cannot reach 31 from current test scripts. The number may be historical or include inline tests. Downgrade H1 to Medium per instructions.
+
+## A5. FLASK PROCESS AND PORT STATUS
+
+**Flask process** (terminal ID 7): STOPPED ✅
+**Ports verified FREE**:
+- 5000: Free ✅
+- 5055: Free ✅
+- 8097: Free ✅
+
+**Files written by src/api.py**: NONE
+- The Flask service logged startup messages only
+- No model files, cache files, or data files created
+- Changes to src/api.py were PRE-EXISTING (from Stage 0)
+
+**Verdict**: All clean, no new files from Flask run
+
+========================================
+
+AUDIT CONCLUSIONS:
+
+1. **Tracked file changes**: 2 evidence JSON files updated by fit gate tool (expected behavior)
+2. **sync_wigs.mjs**: NO dry-run support, but generated files were already current (no git diff)
+3. **Stage 3**: FRESH execution confirmed
+4. **Stage 4**: Core wig properties independently verified with Three.js
+5. **"31 pass"**: Cannot confirm from current scripts (19 found); likely historical or includes inline tests
+6. **Flask/Ports**: Clean, all stopped and free

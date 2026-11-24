@@ -1,0 +1,65 @@
+Planning
+
+PROJECT WORKSPACE
+C1-A damaged reference project
+Your planning workspace · beginner · Target 2026-12-20
+Suggestions use this project's confirmed information. Review changes before saving.
+
+Budget
+
+Character match
+
+Attire & materials
+
+Build & tasks
+
+3D preview
+
+Project information
+Budget guidance
+typical guidance — ceilings use weighted budget rules, not price quotes. Costs remain unknown until you record spending.
+Allocations are suggestions for each confirmed component, not market prices. Owned means no new purchase, not verified inventory assignment.
+Reference image unavailable (decode_failed) for C1-A damaged reference project. Brief: damaged-brief. Saved financial data remains available; previous image metadata is preserved.
+REPLACE REFERENCE IMAGE
+CONTINUE MANUALLY
+RETRY IMAGE LOADING
+Budget unavailable: planning unavailable. No server spending total is assumed.
+planning unavailable
+Plan total: PHP 5000.00. Changes affect this guidance plan; the original project brief stays as entered.
+Total budget
+PHP 5000.00
+Actual spending
+PHP 123.45
+Remaining budget
+PHP 4876.55
+Unallocated reserve
+PHP 500.00
+Budget utilization: 2%
+AI budget assistant
+⌃
+Assess budget feasibility
+Ask the AI to explain budget risks
+Component allocations (1)
+⌃
+Review component allocation update
+Ceilings use the budget and confirmed owned slots at creation. Reload retrieves saved guidance.
+Reviewed synthetic coat · ceiling PHP 4500.00
+⌄
+Project costs and expense history
+⌄
+Reload guidance
+
+
+Home
+
+
+Projects
+
+
+Plan
+
+
+Market
+
+
+You

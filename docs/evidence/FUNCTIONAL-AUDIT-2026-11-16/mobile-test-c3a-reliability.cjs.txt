@@ -1,0 +1,151 @@
+✔ C3-A: availability uses uncached local metadata and fails closed on health failure (18.7655ms)
+✔ C3-A: metadata parser fails closed for missing, paid, unknown and forged readiness (0.2282ms)
+✖ C3-A: disabled blocks submission while preserving manual entry and results (74.8889ms)
+✖ C3-A: provider_not_configured blocks submission while preserving manual entry and results (48.3944ms)
+✖ C3-A: provider_not_registered blocks submission while preserving manual entry and results (59.2088ms)
+✖ C3-A: billing_blocked blocks submission while preserving manual entry and results (46.2357ms)
+✖ C3-A: unsupported_capability blocks submission while preserving manual entry and results (40.5652ms)
+✖ C3-A: temporarily_unavailable blocks submission while preserving manual entry and results (44.5036ms)
+✔ C3-A: error contracts distinguish policy, auth, configuration, availability, throttling and timeout (2.6714ms)
+✖ C3-A: duplicate service checks and consent submissions dispatch only once (34.29ms)
+✖ C3-A: service-check cancellation cannot reopen consent after a late response (30.0999ms)
+✖ C3-A: staged progress, manual cancellation and late success preserve saved results (32.5156ms)
+✖ C3-A: blocked failures preserve history, show accurate error and do not suggest futile retry (30.717ms)
+✖ C3-A: retry requires fresh consent and does not erase the prior proposal (28.551ms)
+✖ C3-A: context change suppresses stale success and stale errors (25.7055ms)
+✖ C3-A: rejected provider lookup is caught and safely retryable (33.1969ms)
+✖ C3-A: failed draft save preserves proposal and never reports success (30.3479ms)
+✖ C3-A: changed context during draft validation prevents stale persistence (33.3552ms)
+✖ C3-A: draft persistence requires explicit confirmation and duplicate confirmation writes once (36.4831ms)
+✔ C3-A: multipart transport preserves bearer, URL, timeout, stages and typed HTTP failures (21.7706ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 4
+ℹ fail 16
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2480.6856
+
+✖ failing tests:
+
+test at scripts\test-c3a-reliability.cjs:74:3
+✖ C3-A: disabled blocks submission while preserving manual entry and results (74.8889ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:77:50)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:74:3
+✖ C3-A: provider_not_configured blocks submission while preserving manual entry and results (48.3944ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:77:50)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:74:3
+✖ C3-A: provider_not_registered blocks submission while preserving manual entry and results (59.2088ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:77:50)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:74:3
+✖ C3-A: billing_blocked blocks submission while preserving manual entry and results (46.2357ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:77:50)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:74:3
+✖ C3-A: unsupported_capability blocks submission while preserving manual entry and results (40.5652ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:77:50)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:74:3
+✖ C3-A: temporarily_unavailable blocks submission while preserving manual entry and results (44.5036ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:77:50)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:124:1
+✖ C3-A: duplicate service checks and consent submissions dispatch only once (34.29ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:125:72)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:129:1
+✖ C3-A: service-check cancellation cannot reopen consent after a late response (30.0999ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:130:95)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:132:1
+✖ C3-A: staged progress, manual cancellation and late success preserve saved results (32.5156ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at Object.send (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:115:48)
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:133:33)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:137:1
+✖ C3-A: blocked failures preserve history, show accurate error and do not suggest futile retry (30.717ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at Object.send (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:115:48)
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:138:33)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:140:1
+✖ C3-A: retry requires fresh consent and does not erase the prior proposal (28.551ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at Object.send (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:115:48)
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:141:33)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:145:1
+✖ C3-A: context change suppresses stale success and stale errors (25.7055ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at Object.send (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:115:48)
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:146:68)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:149:1
+✖ C3-A: rejected provider lookup is caught and safely retryable (33.1969ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:150:103)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:152:1
+✖ C3-A: failed draft save preserves proposal and never reports success (30.3479ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at Object.send (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:115:48)
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:153:89)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:157:1
+✖ C3-A: changed context during draft validation prevents stale persistence (33.3552ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at Object.send (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:115:48)
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:158:70)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-c3a-reliability.cjs:162:1
+✖ C3-A: draft persistence requires explicit confirmation and duplicate confirmation writes once (36.4831ms)
+  TypeError: Cannot read properties of undefined (reading 'props')
+      at Object.send (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:115:48)
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\scripts\test-c3a-reliability.cjs:163:33)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+

@@ -1,0 +1,18 @@
+✔ owner confirmation is recorded without inventing project or verified billing evidence (1.8302ms)
+✔ registry and policy are immutable, including organization limits (0.2157ms)
+✔ only the owner-confirmed selected free Groq development scope is available (0.5778ms)
+✔ updated alias cannot inherit original credential project scope (0.1425ms)
+✔ unknown/custom models and other providers remain ineligible (0.27ms)
+✔ paid and unknown dispatch remain blocked with every legacy paid flag enabled (0.5122ms)
+✔ transport blocks malformed destinations, unregistered models and mismatched credentials (0.7699ms)
+✔ approved free model dispatches once through the existing validated transport without paid fallback (0.2453ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 520.3862
+
+

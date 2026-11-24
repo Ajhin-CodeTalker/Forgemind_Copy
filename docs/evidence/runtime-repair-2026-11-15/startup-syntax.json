@@ -1,0 +1,14 @@
+[
+    {
+        "file":  "scripts/start-reference.ps1",
+        "syntax_errors":  0
+    },
+    {
+        "file":  "scripts/start-all.ps1",
+        "syntax_errors":  0
+    },
+    {
+        "file":  "scripts/check-services.ps1",
+        "syntax_errors":  0
+    }
+]

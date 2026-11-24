@@ -1,0 +1,336 @@
+# FORGEMIND --- FIGMA DESIGN BRIEF
+
+Version 2.0 \| Source: User-provided ForgeMind Master System Framework,
+Agent Framework, and Flowcharts
+
+## 1. Product identity
+
+**ForgeMind** is an AI-assisted mobile application for cosplay project
+planning. It helps a cosplayer move from a character idea or reference
+image to an editable plan for budget, materials, construction, and event
+preparation.
+
+**Core principle:** AI suggests. The user decides. ForgeMind updates
+only the affected parts of the project.
+
+Design the actual planning system---not merely an anime-themed
+marketplace.
+
+## 2. Product roles
+
+1.  **Cosplayer:** primary user; creates and manages cosplay projects.
+2.  **Event Organizer:** manages logistics, commitments, and contest
+    classification.
+3.  **Holder:** ForgeMind's sole administrator.
+
+There is no separate Admin role. Holder accounts must not be available
+through public registration. Prioritize the Cosplayer experience and
+four AI components.
+
+## 3. Visual design
+
+Create a polished, modern mobile interface. Use a cosplay/anime-inspired
+but professional visual identity, clear hierarchy, readable typography,
+consistent spacing, rounded cards, restrained gradients, and reusable
+components.
+
+Suggested palette: - Deep charcoal `#171923` - Purple `#7856D8` - Light
+purple `#A78BFA` - Teal `#65C8C5` - Amber `#F5C66B` - Light background
+`#F7F7FB` - White `#FFFFFF`
+
+Workflow semantics: - Purple = user screens/actions - Teal = AI
+actions - Amber = user decisions - Gray = data/storage
+
+Use 390 × 844 px mobile frames and an 8-point spacing system. Use Auto
+Layout, reusable components, variants, and organized layers.
+
+## 4. Main Cosplayer journey
+
+Follow this eight-step flow: 1. Sign In 2. Short Brief: skill, budget,
+deadline, owned items 3. Choose Character or Upload Image 4. AI Reads
+Image 5. Check Pieces 6. See on 3D Model 7. Plan Budget and Materials 8.
+My Projects
+
+Create connected prototype interactions for the full journey.
+
+### Authentication
+
+Create splash, welcome, login, registration, forgot-password, and
+account-verification screens. Registration supports Cosplayer and Event
+Organizer. Do not expose Holder registration publicly.
+
+### Project briefing
+
+Collect character/costume description, total budget, event/completion
+date, skill level, owned clothes and costume pieces, materials, tools,
+preferences, and comfort/mobility considerations when relevant. Use
+Philippine peso formatting (₱) for illustrative money examples.
+
+### Character entry and consent
+
+Allow text entry, image upload, or both. Support multiple references
+where possible, including front, back, side, and detail images.
+
+Before sending an image or text to an external AI service, show the
+required consent screen. Explain what will be processed and why. If the
+user declines, stop external processing and offer manual entry. Reuse
+the existing consent flow; do not create a duplicate consent system.
+
+### Image analysis and piece confirmation
+
+Show analysis progress and detected costume components such as wig, top,
+bottom, footwear, armor, props, accessories, underlayers, and fasteners.
+Display name, description, color, and confidence/uncertainty where
+available. Mark approximations clearly; never claim an uncertain match
+is exact.
+
+Allow the user to confirm, edit, rename, add, or remove each piece. Do
+not proceed to AI planning with an invalid or incomplete project brief.
+Provide manual entry.
+
+### 3D visualization
+
+Show fixed base body models Type A and Type B, owned costume pieces,
+missing pieces, recoloring, and approximated pieces. The model is a
+generic base visualization only.
+
+Strict restrictions: no body scanning, no personalized body likeness, no
+body measurements, no size sliders, and no claim that the model predicts
+actual clothing fit.
+
+## 5. Four connected AI components
+
+All four components share one project context. They must not behave like
+separate assistants with disconnected or stale information.
+
+### Part 1 --- AI Budget Guidance and Adaptive Re-planning
+
+Screens: budget overview, suggested spending ceilings, per-component
+allocation, expense tracking, overspending warning, alternatives, and
+confirmation.
+
+Show total budget, allocated amount, estimated cost, confirmed cost,
+actual spending, and remaining balance separately. Consider owned items
+to avoid unnecessary purchases.
+
+When a component exceeds its suggested ceiling, offer: - Rebalance other
+allocations - Raise total budget - Find a cheaper option - Accept
+overspending
+
+Recalculate only after the user confirms the decision. Unknown prices
+must be labeled Unknown or Estimated. Never invent confirmed prices.
+Backend calculations---not generated AI prose---must determine financial
+totals.
+
+### Part 2 --- AI Character Suggestion and Resource Matching
+
+Screens: character suggestions, variant selection, reasons, resource
+compatibility, owned/missing pieces, reference upload, proposed
+colors/tags, user confirmation, and customization.
+
+Use the user's description, reference, preferences, budget, skills,
+owned items, tools, deadline, comfort, mobility, and costume complexity.
+Explain why a candidate suits the user's resources. If the target
+character is already known, do not force alternatives. Let the user
+continue with their own character.
+
+For an uploaded character, AI may propose colors and tags; the user
+confirms them.
+
+### Part 3 --- AI Attire Analysis and Materials
+
+Screens: reference upload, consent, attire analysis, component details,
+material recommendations, catalog, alternatives, product search, compare
+options, and save selection.
+
+Recommend materials and tools for each confirmed component. Consider
+material type, thickness, flexibility, durability, finish, skill level,
+tools, and safe handling. Example materials include EVA foam, fabric,
+thermoplastics, foam clay, cardboard, PVC, resin, paints, primers, and
+adhesives.
+
+Use catalog-based recommendations. Never invent materials, product
+specifications, prices, sellers, or availability. Show product source,
+price, seller, and availability only when supplied by a real source.
+Support component-specific searches for wigs, fabric, foam, footwear,
+accessories, and other items. Safety advice must not be presented as
+universal; defer to product instructions and appropriate safety
+guidance.
+
+### Part 4 --- Build Approach and Dynamic Task Planning
+
+Screens: planning dashboard, component-level approach cards,
+task-generation state, initial plan, task details,
+edit/reorder/add/delete controls, updated plan, and change summary.
+
+For every confirmed component, recommend one approach: - MAKE - BUY -
+ALTER - COMMISSION
+
+Give a short reason based on budget, skills, time, tools, material
+access, and construction difficulty. The user confirms or changes each
+approach.
+
+Generate a project-specific phased plan, not a fixed template. Relevant
+phases may include research, design, sourcing, mock-up, construction,
+finishing, fitting, testing, repairs, and packing. Include mock-up and
+test-wear tasks when relevant.
+
+Each task may show name, description, priority, estimated duration/cost,
+materials, tools, target date, dependencies, and status. Allow add,
+edit, delete, reorder, reject, and complete actions.
+
+#### Dynamic re-planning rules
+
+When an input or component changes: 1. Identify what changed. 2.
+Identify affected materials and recommendations. 3. Recalculate affected
+budget allocations. 4. Update related tasks and dependencies. 5. Update
+affected dates and readiness. 6. Explain what changed and why. 7. Ask
+the user to review and confirm.
+
+Preserve completed tasks, unrelated tasks, confirmed decisions, and user
+edits. Do not regenerate the whole project for a small change.
+
+Example: If a skirt changes from MAKE to BUY, mark obsolete unfinished
+fabrication tasks, add product-search/purchase tasks, and update related
+cost and schedule. Preserve completed unrelated work.
+
+## 6. Cosplayer project dashboard
+
+The dashboard is the main workspace after recommendations are prepared.
+Include: - Project overview: character, costume goal, references,
+deadline, overall status - AI suggestions: budget, character, materials,
+and build recommendations with accept/edit/reject - Budget: total,
+allocated, spent, remaining, warnings - Costume components: owned,
+missing, selected, purchased, in progress, completed - Materials and
+shopping: recommendations, search results, selected listings, purchase
+status - Build approach: Make/Buy/Alter/Commission per component - Task
+plan: phases, tasks, dates, dependencies, progress, edits - Readiness:
+transparent summary based on confirmed components and tasks
+
+Allow users to record purchases and completed work.
+
+## 7. Marketplace
+
+Create marketplace home, categories, search/filter, listing details,
+create listing, listing preview, category screening, listing status,
+structured offers, offer history, transaction-scoped chat, my listings,
+my offers, and appeals.
+
+Support new, secondhand, handmade, and commissioned cosplay
+items/services where reliable sources exist.
+
+Only verified participants may list, trade, commission, or use
+marketplace chat. Holder manually verifies participant identity.
+
+Every listing is screened against the permitted cosplay category list.
+Out-of-scope listings are automatically blocked before publication.
+Provide an appeal process. Automatic listing block is the specified
+exception to the normal user-confirmation rule.
+
+Transaction rules: - Chat is transaction-scoped. - Use structured offers
+for price computations. - AI must not analyze marketplace chat. - No
+integrated payments. - No shipping arrangements. - No automatic dispute
+mediation.
+
+Do not design these unavailable features.
+
+## 8. Event Organizer
+
+Create a separate role-based experience: - Dashboard - Logistics
+dashboard, records, add, details, status - Commitment dashboard, list,
+add, details, status - Contest classification dashboard, records, add,
+details, edit
+
+Do not add general event discovery, live GPS tracking, or attendee
+behavior judging.
+
+## 9. Holder (sole administrator)
+
+Create Holder dashboard with registered participants,
+pending/verified/rejected verification requests, pending listing
+reviews, blocked listings, and appeals.
+
+Screens: - Verification requests and applicant details - Manual
+approve/reject and verification history - Listing review and
+permitted-category screening - Blocked listings - Appeal
+requests/details/decisions - Moderation history
+
+Identity verification is a manual Holder process. Do not create AI
+identity verification.
+
+## 10. Notifications
+
+Show relevant notifications for project recommendations, budget
+warnings, component/task updates, approaching deadlines, selected
+materials, verification status, blocked listings, appeals, and event
+commitment updates. Include notification list, unread state, details,
+and empty state.
+
+## 11. Role-based bottom navigation
+
+Cosplayer: Home, Projects, Visualizer, Marketplace, Profile. Event
+Organizer: Home, Logistics, Commitments, Classification, Profile.
+Holder: Dashboard, Verification, Moderation, Appeals, Profile.
+
+Keep access and navigation separate by role.
+
+## 12. Prototype scenario
+
+Connect a realistic scenario: 1. Login 2. Start project and enter brief
+3. Consent or manual-entry choice 4. Character entry/upload 5. AI
+analysis 6. Confirm pieces 7. View on fixed 3D base model 8. Review
+budget and material recommendations 9. Confirm Make/Buy/Alter/Commission
+10. Generate and edit task plan 11. Approve plan and view dashboard 12.
+Change one component 13. Review affected-only re-planning 14. Confirm
+changes
+
+Use sample records for demonstration. Label sample prices as
+illustrative, not verified marketplace data.
+
+## 13. Figma file organization
+
+Create these pages: 01 Cover and Brand Identity 02 Design System 03
+Authentication and Onboarding 04 Project Briefing 05 AI Consent and
+Analysis 06 Character Suggestion and 3D Visualizer 07 Budget Guidance 08
+Attire Analysis and Materials 09 Build Approach and Task Planning 10
+Cosplayer Dashboard 11 Marketplace 12 Event Organizer 13 Holder
+Administration 14 Components and Variants 15 Interactive Prototype
+
+Use clear layer names, reusable components, variants, and Auto Layout.
+
+## 14. Non-negotiable rules
+
+1.  AI suggests; user decides.
+2.  Obtain consent before external AI processing.
+3.  Offer manual entry if consent is declined or processing is
+    unavailable.
+4.  Never invent prices, products, sellers, availability,
+    specifications, or test results.
+5.  Label estimates and approximations.
+6.  Use fixed generic base body models only.
+7.  Never create body scanning, body measurements, or personalized
+    likeness.
+8.  Never save important AI decisions without user confirmation.
+9.  Re-plan affected components only.
+10. Preserve completed and unrelated tasks.
+11. Use catalog data for material recommendations.
+12. Do not invent features outside the approved scope.
+13. There is only one administrator role: Holder.
+14. All four AI components share current project context.
+15. Extend existing application foundations; do not assume features are
+    absent or rebuild working systems without inspection.
+
+## 15. Expected output
+
+Produce a complete high-fidelity mobile application design, not only a
+landing page. Include mobile screens, design system, reusable
+components, role-based interfaces, connected navigation, interactive
+prototype, the complete main project journey, all four connected AI
+workflows, and a dynamic re-planning demonstration.
+
+The design should be suitable for thesis presentation, system
+demonstration, usability evaluation, and future React Native + Expo
+development.
+
+**Priority:** Build and refine the Cosplayer journey and four AI
+components first. Supporting modules come after the core workflow.

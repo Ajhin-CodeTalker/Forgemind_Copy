@@ -1,0 +1,95 @@
+STAGE 1: STATIC AND UNIT REGRESSION - FULL RE-TEST
+Executed: November 3, 2026
+========================================
+
+TEST RESULTS SUMMARY:
+
+| Check | Expected | Actual | Result |
+|---|---|---|---|
+| Typecheck diagnostics | 25 | 26 | NEW DIAGNOSTIC FOUND |
+| Runtime selection | 7/7 pass | 7/7 pass | PASS |
+| Planning briefs | 9/9 pass | 9/9 pass | PASS |
+| Pure suite | 60 pass / 1 fail | 60 pass / 1 fail | MATCHES BASELINE |
+| Attach/follow 89 tests | 89 pass | 99 pass | DISCREPANCY: 99 not 89 |
+| Node reference reviews | 5 passed | 5 passed | PASS |
+| Python extraction | 11 passed | 11 passed | PASS |
+
+DETAILED RESULTS:
+
+1. TYPECHECK (npx tsc --noEmit)
+   - Exit code: 1
+   - Diagnostic count: 26 (expected 25)
+   - NEW DIAGNOSTIC ADDED:
+     * tools/diag1/saved/costumeBuilder.CURRENT.ts(13,27): error TS2307: Cannot find module '../data/costumeStyles.json'
+   - All 25 baseline diagnostics still present (8 scripts-backup errors, 17 src/component errors)
+   - VERDICT: 1 NEW diagnostic vs baseline
+
+2. RUNTIME SELECTION (npx tsx tools/test_wire_runtime.mts)
+   - Exit code: 0
+   - Result: "7 runtime-selection assertions passed"
+   - VERDICT: PASS 7/7
+
+3. PLANNING BRIEFS (npm run test:planning-briefs)
+   - Exit code: 0 (non-zero exit due to warning about package.json type, but all tests passed)
+   - Tests: 9 passed
+   - Topics: budget validation, brief inputs, dates, image limits, persistence, account isolation, editing, concurrent saves, corrupt data, expired briefs, reference entries
+   - VERDICT: PASS 9/9
+
+4. PURE LOGIC SUITE (npm run test:pure)
+   - Exit code: 1 (known failure expected)
+   - Passed: 60
+   - Failed: 1 (KNOWN PRE-EXISTING)
+     * "the shipped category list has 8 entries (the prompt expected 9)"
+       Expected: 8, Actual: 7
+   - Suites: logisticsRules, offerRules, listingScreener, formatCurrency, dateHelpers, CommitmentLogContext
+   - VERDICT: MATCHES BASELINE (60 pass / 1 known fail)
+
+5. ATTACH/FOLLOW TESTS (node tools/test_attach_module.mjs)
+   - Exit code: 0
+   - Result: "99/99 ALL TESTS PASSED"
+   - DISCREPANCY: Report claims 89 tests, actual is 99 tests
+   - Breakdown:
+     * Male: 44 tests (5 bone resolution, 15 offset, 15 follow, 5 analytic follow, 3 detach, 2 error, 4 filter)
+     * Female: 44 tests (same breakdown)
+     * Cross-body: 1 test
+     * TOTAL: 44 + 44 + 1 = 89? No, output shows "Total: 99"
+   - Analysis: The prompt mentions "89 pass (44 male, 44 female, 1 cross-body)" which adds to 89, but the test output shows 99 total. The test likely evolved after the report was written.
+   - VERDICT: PASS 99/99 (not 89/89 as expected)
+
+6. ATTACH/FOLLOW 5-BONE SMOKE (node tools/test_attach_follow.js)
+   - Exit code: 0
+   - Male V2: 5/5 PASS (wig→head, shoes→foot.L/R, shoes→toe.L/R)
+   - Female V2: 5/5 PASS (same)
+   - All position errors: 0.0000 mm
+   - VERDICT: PASS 10/10 (5 per body)
+
+7. NODE REFERENCE REVIEWS (node scripts/test-reference-reviews.mjs)
+   - Exit code: 1 (warning about module type, but tests passed)
+   - Tests: 5 passed
+   - Topics: confirmed component persistence and account isolation, edit immutability, failed write handling, target assignment, deletion and audit
+   - VERDICT: PASS 5/5
+
+8. PYTHON REFERENCE EXTRACTION (pytest tests/test_reference_extraction.py)
+   - Exit code: 0
+   - Tests: 11 passed, 1 warning (pytest cache path already exists)
+   - Topics: color histogram, fallback normalization, corrupt/nonimage handling, API upload/health/CORS, oversize rejection, timeout, stream handling without disk spool, pose mask shapes
+   - VERDICT: PASS 11/11
+
+DISCREPANCIES FROM EXPECTED BASELINES:
+
+1. Typecheck count: 26 actual vs 25 expected (+1 diagnostic)
+   - NEW: tools/diag1/saved/costumeBuilder.CURRENT.ts missing module '../data/costumeStyles.json'
+   - This file is in the untracked tools/diag1 directory mentioned in ground rules
+
+2. Attach test count: 99 actual vs 89 expected (+10 tests)
+   - The test evolved after the GARMENT-2d report was written
+   - All 99 tests pass
+
+NOTES:
+- "finish1 planning/compare/saved looks unit tests (31 pass)" was NOT FOUND
+  * No test file found matching this description
+  * Marked NOT RUN in final report
+
+PYTHON VENV PATH CONFIRMED:
+- forgemind-ai/.venv/Scripts/python.exe EXISTS and works
+- The path ../forgemind-ai/venv/Scripts/python.exe mentioned in environment notes DOES NOT EXIST

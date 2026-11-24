@@ -1,0 +1,7 @@
+============================================================
+ForgeMind AI - Matcher Training
+============================================================
+Loading pairs from C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-ai\datasets\labels\pairs_to_label.csv...
+Found 0 labeled pairs
+NOT TRAINED: need at least 100 confirmed human labels with labeler_id and label_source=human. Use the review worksheet.
+Existing models are unchanged. --bootstrap is an explicit experiment only.

@@ -1,0 +1,8 @@
+﻿# MATCH-1A progress
+
+- Step 0 — IN PROGRESS. REVIEWED: both repositories are on task/mkt-ai-1; mobile HEAD 8a240f7177d5406079758ec989a1ad64d3cc192d and backend HEAD 74d3bcf2ae43743106222440c630ab4fb1114d1d. Target: backup and clean task/match-1 branches. Actual: substantial pre-existing changes, including excluded evidence and generated files; backup pending.
+
+- Step 0 — INCOMPLETE. EXECUTED-VERIFIED: status totals mobile 1,004 (assets 78, docs 825, scripts 22, src 35, .codex-female-v3-export 39, other 5); backend 77 (dist 8, docs 3, migrations 2, src 4, uploads 2, .codex-worktrees 1, logs 1, private 49, scripts 6, tests 1). Backup: ../forgemind-backups/match1a-2026-11-22T02-16-15-126Z; 1,003 mobile and 74 backend existing files copied, with status and binary patches; backend nested worktree changes recorded separately. EXECUTED-VERIFIED: no snapshot commits or branches created; original trees remain dirty. UNVERIFIED: backup byte-for-byte completeness and excluded nested worktree repository metadata. Target clean branches not achieved. Tracked generated evidence and build outputs, deleted uploads, excluded untracked material and an existing nested worktree need careful preservation; no removal or stash was attempted.
+- Step 1 — UNVERIFIED: baselines not run; prerequisite housekeeping incomplete.
+- Step 2 — PARTIAL: REVIEWED manifest READY records: 18 garments and 6 wig records. Garments male top 5, bottom 4, shoes 2; female top 1, bottom 4, shoes 2. Wigs 3 each male/female. Manifest status is not device-fit verification. Further audit incomplete.
+- Steps 3–5 — NOT STARTED: no matcher, test, report, changelog, or task commits created.

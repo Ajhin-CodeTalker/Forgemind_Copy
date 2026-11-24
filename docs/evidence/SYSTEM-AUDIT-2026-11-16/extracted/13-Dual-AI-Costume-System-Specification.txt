@@ -1,0 +1,328 @@
+
+--- PAGE 1 ---
+COMPLETE SYSTEM ARCHITECTURE & TECHNICAL SPECIFICATION
+Dual-AI Costume Platform: Image-to-3D Reconstruction &
+Dynamic Project Planner
+End-to-End Feasibility, Free-Tier API Strategy, Material Scanning, Budgeting & Editable Scheduling
+1. Executive Summary
+This specification consolidates our complete technical discovery and architectural blueprint for a dual-AI costume
+creation system. The platform combines two automated pipelines triggered when a user uploads front and back
+outfit reference photos:
+Pipeline A — Zero-Template Image-to-3D Reconstruction: Automatically scans the uploaded front and back
+photos and generates a brand-new, head-to-toe 3D model from scratch using Tripo AI or Hunyuan3D-2mv
+(via Replicate or Hugging Face), eliminating the need for pre-built 3D avatars or mannequins.
+Pipeline B — Multimodal AI Project Planner & Budgeter: Uses Google Gemini 2.5 Flash (free tier) to scan
+the same photos for garments and crafting materials, allocate the user's real budget with contingency reserves,
+and generate a dynamic, database-driven weekly task schedule that adapts around the user's blocked
+calendar dates and manual edits.
+2. Consolidated System Requirements
+Zero-Template Full-Body 3D Creation: The system must not require pre-modeled avatars or Roblox-style
+body templates. Upon photo upload, the AI builds the entire 3D geometry and wraps all clothing textures from
+head to toe automatically.
+Dual-Angle Accuracy (Front & Back): Users upload both a front-facing image and a back-facing image so
+both the 3D mesh generator and the material scanner capture rear garment details without guessing.
+Dynamic Material & Craft Scanning: After scanning the images, the AI detects visible garments, fabrics,
+trims, and props, recommending actionable materials the user can source or upcycle.
+Smart Budget Utilization: The system must accept the user's actual budget, divide it intelligently across core
+materials and contingency buffers, provide budget-saving alternatives, and track estimated vs. actual spending.
+Non-Hardcoded, Editable Weekly Scheduling: Tasks must be dynamically generated based on the user's
+deadline and unavailable dates (prior agendas). Users can edit dates, lock tasks, and reschedule remaining
+work without overwriting manual adjustments.
+100% Free-Tier API Compatibility: All chosen APIs must issue programmatic API keys and free starter
+credits upon signup for live testing and demos without upfront subscription costs.
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+Full-Stack AI Specification: Image-to-3D & Dynamic Costume Planner Page 1 of 7
+
+--- PAGE 2 ---
+3. Pipeline A: Image-to-3D API Evaluation
+Why Meshy Was Ruled Out for Free-Tier API Testing
+Meshy's Free plan does not permit creating or using external API keys—even across multiple accounts.
+Programmatic API access strictly requires a paid Pro subscription ($20/month base, or $10 for the first month
+with a new-user promo) plus credit packs. Free accounts are restricted to browser-only testing inside
+Meshy's web playground. 
+3D Platform / Model Free Tier & API Key Front + Back Multi-View Support Output & Best Fit
+Tripo AI API
+multiview-to-model
+Free API Key
+Starter credits on signup
+(~30 credits per textured
+model).
+Yes. Accepts an array with
+explicit front  and back
+image tokens without forcing side
+profiles.
+GLB, FBX, OBJ, USDZ
+Best all-in-one production &
+demo API with optional
+auto-rigging.
+Replicate
+tencent/
+hunyuan3d-2mv
+Free API Token
+Free trial credits on
+signup; simple REST
+endpoint.
+Yes. Accepts front_image
+and back_image  directly while
+keeping side views optional.
+GLB
+Fastest single-call REST
+integration for multi-view
+meshes.
+fal.ai
+hunyuan3d/v2/multi-
+view
+Free API Key
+Starter credits included
+for new developer
+accounts.
+3 Views Required
+Requires front , back , and 
+left  image URLs.
+GLB
+High-speed serverless
+inference if a 3rd angle is
+collected.
+Hugging Face Spaces
+(ZeroGPU Gradio API)
+100% Free
+Free Read token via 
+@gradio/client .
+Yes. Public Hunyuan3D-2mv
+spaces accept front and back
+photos.
+GLB, OBJ
+Unlimited zero-cost backup;
+subject to public queue
+times.
+Key 3D Architecture Note: Unified Mesh vs. Roblox-Style Templates
+Unlike template-based systems (such as Roblox Layered Clothing or TextureFast, which wrap textures onto a
+fixed mannequin), Tripo AI and Hunyuan3D-2mv sculpt a single solid 3D statue combining the person and
+their outfit from scratch. If future versions require swapping garments onto different avatars, an automated
+rigging or mesh-segmentation post-processing step will be required. 
+Full-Stack AI Specification: Image-to-3D & Dynamic Costume Planner Page 2 of 7
+
+--- PAGE 3 ---
+4. Pipeline B: Dynamic AI Costume Planner, Material Scanner & Budgeter
+To prevent rigid, hardcoded templates (e.g., static if/else  rules for clothing types), your backend passes the
+uploaded front and back images alongside the user's budget, target deadline, and busy dates into a multimodal
+Vision-Language Model (VLM) that enforces a strict JSON schema.
+4.1 Free-Tier Multimodal AI Comparison
+AI Provider & Model Free Tier & API Key Role in the Costume Planning Pipeline
+Google AI Studio
+gemini-2.5-flash
+Free API Key
+Generous daily free quota;
+no credit card required.
+Primary Recommended Engine. Reads both front and back
+images simultaneously, identifies garments and craft
+materials, and enforces strict JSON output schemas for tasks
+and budgets.
+Groq Cloud
+llama-4-scout
+Free API Key
+Daily free token allowance
+with ultra-low latency.
+Fast Secondary Option. Ideal for sub-second task
+rescheduling and budget recalculation when users edit their
+calendar.
+OpenRouter
+Free :free  Vision Models
+Free API Key
+Unified OpenAI-compatible
+endpoint.
+Model Agnostic Fallback. Lets you swap underlying free
+vision models without changing backend SDK code.
+4.2 Practical Budgeting Strategy for Real User Value
+Instead of displaying a single static price estimate, structure the AI output and frontend UI around four practical
+budgeting mechanisms:
+Automatic Contingency Buffer (10%–15%): Instruct the AI to immediately reserve 10% to 15% of the user's
+total budget for hidden crafting costs (thread, zippers, glue, interfacing, and fabric miscuts) before allocating
+funds to primary fabrics.
+Three-Tier Sourcing Recommendations: For each scanned garment component, have the AI generate
+estimated costs across three realistic tiers: Thrift / Upcycle Alteration, Standard Local Fabric Market, and 
+Specialty / Online Prop Materials.
+Core Structure vs. Optional Detail Tagging: Tag every material item as either Core Structure  (base shirt,
+pants, skirt, armor shell) or Optional Detail  (decorative pins, trims, secondary accessories). If a user
+overspends on core fabrics, the UI automatically highlights optional items to cut or DIY.
+Estimated vs. Actual Spend Live Tracker: Store both ai_estimated_cost  (baseline) and 
+user_actual_spent  (editable input) in your database. Render a live budget progress bar that shifts from
+green to amber at 80% utilization and red if the user exceeds their budget limit.
+4.3 Non-Hardcoded, Editable Weekly Task Scheduling
+To ensure the schedule adapts dynamically to real-world interruptions (school, work, or prior events):
+Calendar Conflict Injection: Collect the user's start_date , deadline_date , and an array of 
+blocked_dates  (prior agendas) in the UI and pass them directly in the Gemini prompt so no tasks are
+scheduled on busy days.
+Database-Backed Task Locking: Save every generated task as a row in your database with an is_locked
+boolean flag. Whenever a user manually drags a task to a new date, edits its description, or marks it complete,
+set is_locked = true .
+• 
+• 
+• 
+• 
+• 
+• 
+Full-Stack AI Specification: Image-to-3D & Dynamic Costume Planner Page 3 of 7
+
+--- PAGE 4 ---
+Smart Rescheduling Endpoint: If a user adds a new blocked date mid-project, send only the is_locked =
+false  tasks and the updated blocked dates back to Gemini to redistribute remaining work around the conflict
+without touching user-customized tasks.
+• 
+Full-Stack AI Specification: Image-to-3D & Dynamic Costume Planner Page 4 of 7
+
+--- PAGE 5 ---
+5. Dual-AI End-to-End System Architecture
+Figure 1: Parallel Dual-AI Architecture executing 3D Model Generation (3A) and Dynamic Material/Budget/Schedule Planning
+(3B) from a single Front + Back photo upload.
+6. Implementation Blueprints (Free-Tier Ready)
+6.1 Gemini 2.5 Flash Material Scanner, Budgeter & Task Planner (Node.js)
+This handler sends the user's front and back photos, budget, and blocked agenda dates to Gemini 2.5 Flash
+using responseMimeType: "application/json"  to generate a non-hardcoded, editable project plan:
+1. Frontend Capture
+• Front + Back Photos
+• Target Budget (₱ / $)
+• Project Deadline
+• Blocked Agenda Dates
+A-Pose Silhouette Guide
+Client Resize (1024px)
+2. Backend API
+• SHA-256 Image Hash
+• Credit Cache Lookup
+• Parallel AI Dispatch
+Zero-Hardcode Logic
+JSON Schema Enforced
+3A. 3D Reconstruction API
+Tripo AI / Hunyuan3D-2mv
+• Builds Head-to-Toe Mesh
+• Maps Front & Back Textures
+Output: Textured .GLB File
+3B. Gemini 2.5 Flash API
+Multimodal Vision + JSON
+• Scans Garments & Fabrics
+• Splits Budget + 15% Buffer
+• Schedules Around Busy Dates
+Output: Structured Plan JSON
+4. Storage & Interactive UI
+• Save .GLB to Cloud/Disk
+• 360° <model-viewer>
+• Editable Task Board
+• Live Budget Tracker
+Dynamic Re-Sync
+Locked edits preserved on
+calendar updates
+Full-Stack AI Specification: Image-to-3D & Dynamic Costume Planner Page 5 of 7
+
+--- PAGE 6 ---
+import { GoogleGenAI, Type } from "@google/genai";
+import fs from "fs";
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+export async function generateCostumePlan({ frontPath, backPath, budget, currency, 
+deadline, blockedDates }) {
+  const frontImg = { inlineData: { data: fs.readFileSync(frontPath).toString("base64"), 
+mimeType: "image/jpeg" } };
+  const backImg  = { inlineData: { data: fs.readFileSync(backPath).toString("base64"), 
+mimeType: "image/jpeg" } };
+  const prompt = `Analyze the front and back outfit images. Identify all garments, 
+accessories, and footwear from head to toe.
+  Create a realistic DIY/cosplay crafting and sourcing plan within a total budget of $
+{budget} ${currency} by ${deadline}.
+  Reserve 12% of the budget as a contingency buffer. Avoid scheduling tasks on these 
+blocked dates: ${JSON.stringify(blockedDates)}.`;
+  const response = await ai.models.generateContent({
+    model: "gemini-2.5-flash",
+    contents: [frontImg, backImg, prompt],
+    config: {
+      responseMimeType: "application/json",
+      responseSchema: {
+        type: Type.OBJECT,
+        properties: {
+          detected_components: { type: Type.ARRAY, items: { type: Type.STRING } },
+          budget_breakdown: {
+            type: Type.OBJECT,
+            properties: {
+              total_budget: { type: Type.NUMBER },
+              materials_allocation: { type: Type.NUMBER },
+              contingency_buffer: { type: Type.NUMBER }
+            }
+          },
+          materials: {
+            type: Type.ARRAY,
+            items: {
+              type: Type.OBJECT,
+              properties: {
+                name: { type: Type.STRING },
+                priority: { type: Type.STRING, description: "Core Structure or Optional 
+Detail" },
+                estimated_cost: { type: Type.NUMBER },
+                thrift_alternative: { type: Type.STRING }
+              }
+            }
+          },
+          weekly_tasks: {
+            type: Type.ARRAY,
+            items: {
+              type: Type.OBJECT,
+              properties: {
+                week_number: { type: Type.INTEGER },
+                scheduled_date: { type: Type.STRING, description: "YYYY-MM-DD skipping 
+blocked dates" },
+                title: { type: Type.STRING },
+                estimated_hours: { type: Type.NUMBER }
+Full-Stack AI Specification: Image-to-3D & Dynamic Costume Planner Page 6 of 7
+
+--- PAGE 7 ---
+              }
+            }
+          }
+        }
+      }
+    }
+  });
+  return JSON.parse(response.text);
+}
+6.2 Multi-View Image-to-3D Reconstruction via Replicate (Python / FastAPI)
+Runs concurrently with Pipeline B to convert the same front and back photos into a downloadable head-to-toe
+.glb  3D file using Replicate's free trial credits:
+import os, hashlib, base64, requests, replicate
+def to_data_uri(path: str) -> str:
+    with open(path, "rb") as f:
+        return f"data:image/jpeg;base64,{base64.b64encode(f.read()).decode()}"
+def generate_3d_avatar(front_path: str, back_path: str) -> str:
+    # 1. Hash check to preserve free API credits during repeated demo tests
+    h = hashlib.sha256(open(front_path, "rb").read() + open(back_path, 
+"rb").read()).hexdigest()
+    cached_file = f"storage/models/{h}.glb"
+    if os.path.exists(cached_file):
+        return cached_file
+    # 2. Call Hunyuan3D-2mv with Front & Back images
+    output = replicate.run(
+        "tencent/hunyuan3d-2mv",
+        input={"front_image": to_data_uri(front_path), "back_image": 
+to_data_uri(back_path)}
+    )
+    # 3. Save .glb permanently before temporary API link expires
+    os.makedirs("storage/models", exist_ok=True)
+    with open(cached_file, "wb") as f:
+        f.write(requests.get(output["mesh"]).content)
+    return cached_file
+7. Summary of Free-Tier Credit Protection & Risk Mitigations
+SHA-256 Deduplication Cache: Always hash the uploaded front and back images before invoking either the
+3D API or Gemini API. Repeated uploads during presentations or QA testing will serve cached .glb  and
+JSON plans instantly at zero credit cost.
+Client-Side Image Compression: Resize user photos to 1024×1024  JPEG on the frontend before uploading
+to reduce latency and stay within base64 payload limits.
+A-Pose Capture Overlay: Display a transparent standing silhouette guide on the upload screen so users keep
+their arms slightly away from their torso and match camera distance across both shots, preventing limb-to-torso
+fusion in the 3D mesh.
+• 
+• 
+• 
+Full-Stack AI Specification: Image-to-3D & Dynamic Costume Planner Page 7 of 7

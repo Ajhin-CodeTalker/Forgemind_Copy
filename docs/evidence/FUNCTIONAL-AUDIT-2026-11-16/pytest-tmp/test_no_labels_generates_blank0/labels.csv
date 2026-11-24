@@ -1,0 +1,7 @@
+dataset,path,slot,present,color,style,annotator
+characters,synthetic-test.png,wig,,,,
+characters,synthetic-test.png,top,,,,
+characters,synthetic-test.png,gloves,,,,
+characters,synthetic-test.png,bottom,,,,
+characters,synthetic-test.png,shoes,,,,
+characters,synthetic-test.png,accessory,,,,

@@ -1,0 +1,5 @@
+﻿# Additional characters used in extraction tuning/demos: one name per line.
+# Gojo and Luck (including short aliases) are always dev-only in the checker.
+# Add every other known tuned character here BEFORE preparing a test pool.
+gojo satoru - jujutsu kaisen
+luck voltia - black clover

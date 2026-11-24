@@ -1,0 +1,13 @@
+✔ expense add edit delete keeps exact centavos, other costs and original state (4.5937ms)
+✔ unknown IDs, invalid prices, overflow and inconsistent manual corrections fail without mutation (0.8653ms)
+✔ legacy snapshots without expense detail remain valid and retain unitemized spending (1.181ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 566.6951
+
+

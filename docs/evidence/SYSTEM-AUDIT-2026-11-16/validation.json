@@ -1,0 +1,16 @@
+{
+  "document_files": 44,
+  "distinct_hashes": 32,
+  "all_original_documents_unchanged": true,
+  "requirement_rows": 41,
+  "unique_requirement_ids": 41,
+  "missing_implementation_paths": [],
+  "broken_local_links": [],
+  "source_evidence_unchanged": true,
+  "live_ai_calls": 0,
+  "new_runtime_checks": [
+    "synthetic pure registration validator only"
+  ],
+  "prior_functionality_tests_rerun": false,
+  "pdf_visual_limit": "D09 six pages unreadable via text extraction; full visual proofreading not performed"
+}

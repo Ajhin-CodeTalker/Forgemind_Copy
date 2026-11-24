@@ -1,0 +1,18 @@
+✔ the generated term list loaded and matches its recorded size (2.1756ms)
+✔ every term compiles and lands in exactly one index bucket (0.2379ms)
+✔ synthetic cosplay listings are still allowed (47.0337ms)
+✔ synthetic seller display names are still allowed (1.003ms)
+✔ the index folds text and terms the same way the matcher already did (0.4399ms)
+✔ a multi-word term needs its words next to each other (0.2637ms)
+✔ screening the same listing twice gives the same answer (8.788ms)
+✔ an allowed result carries no codes, no fields and no copy (11.7041ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 604.2321
+
+

@@ -1,0 +1,5 @@
+﻿PASS: empty pool fails
+PASS: two test characters and six images pass; labels blank
+PASS: Luck cannot enter test even with valid minimum counts
+PASS: renamed known body image rejected by hash
+Fixture content is manifest-only test data in a temporary directory; no dataset images created or edited.

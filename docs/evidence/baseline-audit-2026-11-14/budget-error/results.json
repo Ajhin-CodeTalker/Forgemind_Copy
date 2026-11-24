@@ -1,0 +1,271 @@
+{
+  "isolated_fixture": true,
+  "results": [
+    {
+      "width": 1366,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "reproduced_missing_image": true,
+      "save_disabled": true
+    },
+    {
+      "legacy_fallback_visible": true
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/api/outfit/materials",
+      "method": "POST"
+    },
+    {
+      "path": "/planning/preview",
+      "method": "POST"
+    },
+    {
+      "path": "/project-context",
+      "method": "POST"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/api/outfit/materials",
+      "method": "POST"
+    },
+    {
+      "path": "/planning/preview",
+      "method": "POST"
+    },
+    {
+      "path": "/project-context",
+      "method": "POST"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    }
+  ]
+}

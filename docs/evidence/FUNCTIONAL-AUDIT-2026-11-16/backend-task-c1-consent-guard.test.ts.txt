@@ -1,0 +1,13 @@
+✔ C1.a: Backend consent guard - image request without consent rejected before network (1.7561ms)
+✔ C1.b: Provider config returns correct provider (0.388ms)
+✔ C1.c: Health endpoint provider detection (0.4392ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 570.033
+
+

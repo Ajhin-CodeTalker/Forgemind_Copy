@@ -1,0 +1,26 @@
+diff --git a/docs/evidence/UI-FIX-1/backup/src/screens/cosplayer/ProjectPlanningScreen.tsx.before b/forgemind-mobile/src/screens/cosplayer/ProjectPlanningScreen.tsx
+index 8476f9b..a993d46 100644
+--- a/docs/evidence/UI-FIX-1/backup/src/screens/cosplayer/ProjectPlanningScreen.tsx.before
++++ b/forgemind-mobile/src/screens/cosplayer/ProjectPlanningScreen.tsx
+@@ -50,9 +50,9 @@ export default function ProjectPlanningScreen({ route, navigation }: { navigatio
+     <Text style={{color:c.textSecondary}}>Your planning workspace · {project?.stated_skill_level??'skill unknown'} · Target {project?.target_completion_date??'not set'}</Text>
+     <Text style={{color:c.textSecondary,fontSize:12,lineHeight:18}}>Suggestions use this project's confirmed information. Review changes before saving.</Text>
+     </View>
+-    <View accessibilityRole="tablist" style={styles.tools}>
++    <View style={styles.tools}><ScrollView horizontal showsHorizontalScrollIndicator={false} accessibilityRole="tablist" contentContainerStyle={styles.toolsRow}>
+       {[['flow','Project guide','list-outline'],['budget','Budget','wallet-outline'],['character','Character match','people-outline'],['attire','Attire & materials','shirt-outline'],['build','Build & tasks','construct-outline'],['preview','3D preview','cube-outline'],['context','Project information','information-circle-outline']].map(([id,label,icon])=><TouchableOpacity key={id} accessibilityRole="tab" accessibilityState={{selected:tool===id}} accessibilityLabel={label} onPress={()=>{setTool(id);navigation?.setParams({tool:id});}} style={[styles.tool,{borderColor:tool===id?c.primary:c.border,backgroundColor:tool===id?c.primary:c.card}]}><Ionicons name={icon as keyof typeof Ionicons.glyphMap} size={18} color={tool===id?'#FFFFFF':c.primary}/><Text style={{color:tool===id?'#FFFFFF':c.text,fontWeight:'600',fontSize:12,flexShrink:1}}>{label}</Text></TouchableOpacity>)}
+-    </View>
++    </ScrollView></View>
+     {shared.error?<Text accessibilityRole="alert" style={{color:c.error}}>{shared.error}</Text>:null}
+     {tool === 'flow' && project ? <ProjectWorkflowPanel context={shared.context} loading={shared.loading || shared.referenceLoading} error={shared.error} onOpen={openStep} onReload={shared.reload} /> : null}
+     {tool==='context'&&project ? <ProjectFoundationPanel key={project.project_id} context={shared.context} error={shared.error} reload={shared.reload} /> : null}
+@@ -77,6 +77,7 @@ const styles = StyleSheet.create({
+   title: { ...typography.h2 },
+   workspaceHeader: { padding: 18, borderWidth: 1, borderRadius: 18, gap: 10 },
+   workspaceLabel: { flexDirection: 'row', gap: 8, alignItems: 'center' },
+-  tools: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+-  tool: { minHeight: 52, padding: 12, borderRadius: 12, borderWidth: 1, flexDirection: 'row', alignItems: 'center', gap: 8, flexGrow: 1, flexBasis: '45%' },
++  tools: { height: 56, overflow: 'hidden' },
++  toolsRow: { flexDirection: 'row', gap: 8, alignItems: 'center' },
++  tool: { height: 52, paddingHorizontal: 14, borderRadius: 12, borderWidth: 1, flexDirection: 'row', alignItems: 'center', gap: 8 },
+ });

@@ -1,0 +1,1 @@
+﻿src/marketplace/offersRouter.ts(893,33): error TS2339: Property 'listing_seller_user_id' does not exist on type 'OfferRow & { seller_item_photo_url?: string | undefined; proposer_item_photo_url?: string | undefined; }'.

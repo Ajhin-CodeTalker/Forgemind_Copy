@@ -1,0 +1,22 @@
+[groq-response-validation] {"operation":"costume_analysis","stage":"json","format":"json_schema"}
+[groq-response-validation] {"operation":"costume_analysis","stage":"schema","format":"json_schema"}
+[groq-response-validation] {"operation":"costume_analysis","stage":"schema","format":"json_schema"}
+[groq-response-validation] {"operation":"costume_analysis","stage":"schema","format":"json_schema"}
+[groq-provider-rejection] {"status":400,"code":"json_validate_failed","operation":"build_proposal","format":"json_schema","generation_parseable":false,"generation_root":null}
+✔ costume schema uses supported closed required objects, arrays, enum and nullable fields (5.3341ms)
+✔ vision uses strict schema generation with the exact schema and both validators (3.155ms)
+✔ strict generation still independently rejects malformed/schema-invalid/unverified monetary outputs without retry (2.4491ms)
+✔ generation schema rejects numeric costume prices before domain validation (0.694ms)
+✔ costume generation has a bounded output allowance and retains strict response validation (1.5355ms)
+✔ invalid response diagnostics identify rejection stage without logging image or generated text (0.7693ms)
+✔ text planning keeps strict structured output (0.8426ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 655.9406
+
+

@@ -1,0 +1,29 @@
+PASS dropped box leaves demo projection identical to absent box
+PASS high confidence policy
+PASS medium confidence policy
+PASS low confidence policy
+PASS nearest catalog fallback tier C for known but unsupported wig style when no ready wig exists
+PASS tier C chooses actual ready library piece for incompatible top evidence
+PASS tight capri generator only maps to tier B
+PASS outer blocked for Male; no fake coat or duplicated cape
+PASS outer blocked for Female; no fake coat or duplicated cape
+PASS female blocked top has no non-blocked alternative and remains null
+PASS blocked gloves never placed or faked
+PASS unknown sentinel never crashes; tier D note and no fabricated item
+PASS strict existing validator wins for {"slot":"outer"}
+PASS strict existing validator wins for {"slot":"book"}
+PASS strict existing validator wins for {"type":"cloak"}
+PASS strict existing validator wins for {"colorWords":["#broken"]}
+PASS strict existing validator wins for {"fit":"tight"}
+PASS unknown color sentinel is omitted and noted without weakening strict validation
+PASS unsupported dress schema leaves hidden empty and outer null
+PASS response validation rejects {"file":"unknown.glb"}
+PASS response validation rejects {"color":"#broken"}
+PASS response validation rejects {"source":"fallback","tier":"A"}
+PASS response validation rejects {"placed":true,"confidence":0.1}
+PASS response validation rejects {"candidates":["unknown-piece"]}
+PASS response rejects unknown slots
+PASS response rejects blocked files and body mismatch
+Passed: 26
+
+

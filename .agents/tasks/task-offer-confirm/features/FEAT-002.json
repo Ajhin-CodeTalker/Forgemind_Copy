@@ -1,0 +1,38 @@
+{
+  "id": "FEAT-002",
+  "type": "feat",
+  "description": "Backend API implementation: Modify accept endpoint to branch on offer_type (commission→'accepted', purchase/trade→'awaiting_confirmation' with item validation). Extend withdraw endpoint to allow either party during 'awaiting_confirmation'. Add POST /offers/:offer_id/confirm-buyer and POST /offers/:offer_id/confirm-seller endpoints. Implement completeOfferInternal() helper following trades/tradeService.ts pattern. Update formatOffer() to include confirmation timestamps.",
+  "status": "pending",
+  "steps": [
+    "Add OwnershipChangedError and ItemReservedError custom error classes at top of forgemind-backend/src/marketplace/offersRouter.ts after imports",
+    "Extend OfferStatus type to include 'awaiting_confirmation' | 'completed'",
+    "Add proposer_confirmed_at and recipient_confirmed_at fields (Date | null) to OfferRow interface",
+    "Update formatOffer() function to include proposer_confirmed_at and recipient_confirmed_at as ISO strings (or null) in return object",
+    "Modify POST /:offer_id/accept handler: Load offer+listing with JOIN to get seller_user_id, item_id, listing_status. Branch on offer_type: commission→set 'accepted' (terminal, early return); purchase/trade→validate item_id not null, query owned_attire with FOR UPDATE, verify ownership (user_id===seller_user_id), verify availability_status='free', set status='awaiting_confirmation'",
+    "Modify POST /:offer_id/withdraw handler: If status='pending', proposer only (existing rule). If status='awaiting_confirmation', load seller_user_id via JOIN, allow either proposer or seller. Other statuses→400 error",
+    "Create completeOfferInternal(client, offerId, attireId, listingId, sellerUserId, buyerUserId) function: Lock owned_attire with FOR UPDATE, verify user_id===sellerUserId (throw OwnershipChangedError if not), verify availability_status='free' (throw ItemReservedError if not), UPDATE owned_attire SET user_id=buyerUserId, INSERT into inventory_item_history with reason='sale', UPDATE structured_offers SET status='completed', UPDATE listings SET listing_status='sold', INSERT audit_events with action='complete'",
+    "Create POST /:offer_id/confirm-buyer endpoint: Load offer+listing with FOR UPDATE OF o, verify caller is proposer_user_id, verify status='awaiting_confirmation', idempotency check (if proposer_confirmed_at already set return 200 with current state), SET proposer_confirmed_at=NOW(), INSERT audit_events with action='confirm_buyer', check if recipient_confirmed_at also set (if so call completeOfferInternal with try/catch for OwnershipChangedError and ItemReservedError), return updated offer",
+    "Create POST /:offer_id/confirm-seller endpoint: Mirror of confirm-buyer but verify caller is seller_user_id (from JOIN), set recipient_confirmed_at, check proposer_confirmed_at, same completion logic and error handling"
+  ],
+  "acceptance_criteria": [
+    "TypeScript compilation succeeds: cd forgemind-backend && npm run typecheck",
+    "Commission offers: accept sets status='accepted' (terminal), no item validation performed",
+    "Purchase/trade offers: accept validates item exists, ownership matches seller, availability_status='free', then sets status='awaiting_confirmation'",
+    "Withdraw endpoint allows either party during 'awaiting_confirmation' status",
+    "Confirm-buyer endpoint verifies caller is buyer, sets proposer_confirmed_at, triggers completion if both timestamps set",
+    "Confirm-seller endpoint verifies caller is seller, sets recipient_confirmed_at, triggers completion if both timestamps set",
+    "completeOfferInternal() transfers ownership (owned_attire.user_id), writes inventory_item_history with reason='sale', marks offer completed, marks listing sold, writes audit event with action='complete'",
+    "Idempotent confirms: calling confirm twice returns 200 success with current state (no 409 error)",
+    "Error handling: OwnershipChangedError→400 error='ownership_changed', ItemReservedError→400 error='item_reserved'",
+    "formatOffer() includes proposer_confirmed_at and recipient_confirmed_at in response (ISO strings or null)"
+  ],
+  "verification": [
+    "cd forgemind-backend && npm run typecheck (must pass with zero errors)",
+    "Manual API testing with curl or Postman: POST /marketplace/offers (create purchase offer) → POST /offers/:id/accept (status should be 'awaiting_confirmation') → POST /offers/:id/confirm-buyer → POST /offers/:id/confirm-seller → verify status='completed' and item transferred in database",
+    "Test commission offer: create commission offer → accept → verify status='accepted' (not 'awaiting_confirmation'), no confirm endpoints available",
+    "Test idempotency: confirm-buyer twice → second call returns 200 with current offer state (no error)",
+    "Test withdrawal during confirmation: accept offer → buyer confirms → seller withdraws → verify status='withdrawn'"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

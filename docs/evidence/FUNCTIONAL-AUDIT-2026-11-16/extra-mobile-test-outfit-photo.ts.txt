@@ -1,0 +1,35 @@
+PASS saved Amber result is accepted (Female)
+PASS saved Aki result is accepted (Male)
+PASS all nine slots are present after validation
+PASS missing slot is rejected
+PASS unknown slot is rejected
+PASS wrong schema version is rejected
+PASS lowercase body value is rejected
+PASS bad color is rejected
+PASS bad tier is rejected
+PASS confidence outside 0 to 1 is rejected
+PASS a missing color is allowed
+PASS non-object responses are rejected
+PASS consent guard accepts both flags true
+PASS consent guard rejects missing, false and string values
+PASS body mapping converts male and female and rejects others
+PASS unclassified 503 reports unavailability without asserting overload
+PASS error text for 502 offers manual entry
+PASS error text for 400 uses the server message when present
+PASS error text for 400 without a message is still readable
+PASS error text never crashes on odd bodies
+PASS generated capri piece needs no library file and retains parameters
+PASS source and tier must agree; unsupported source is rejected
+PASS low-confidence placement and invalid hidden slots are rejected
+Passed: 23
+Failed: 0
+✔ scripts\test-outfit-photo.ts (412.5979ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 423.9886
+

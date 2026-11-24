@@ -1,0 +1,78 @@
+[REAL FUNCTION TEST] Using functions from projectUpdates.ts module
+[IMPORT] createProject: src/utils/projectUpdates.ts
+[IMPORT] setProjectCharacter: src/utils/projectUpdates.ts:73-102
+[IMPORT] setReferenceBrief: src/utils/projectUpdates.ts:110-125
+
+
+--- Test 1: Choosing character sets character_id, variant_id, brief_status=character_chosen ---
+PASS  character_id set
+PASS  variant_id set
+PASS  brief_status changed to character_chosen
+PASS  updated_at changed
+PASS  other fields unchanged
+PASS  user_id unchanged
+[Status] needs_character → character_chosen
+
+--- Test 2: Save-to-project is idempotent (double save = same result) ---
+PASS  reference_brief_id set on first save
+PASS  brief_status changed to look_confirmed
+PASS  reference_brief_id same on second save
+PASS  brief_status still look_confirmed
+PASS  character_id unchanged
+PASS  variant_id unchanged
+[Idempotency] Double save: reference_brief_id and brief_status stable
+
+--- Test 3: Status NEVER goes backward (look_confirmed must not become character_chosen) ---
+PASS  Initial status
+[Step 1] Initial: look_confirmed
+PASS  Status MUST stay look_confirmed
+PASS  Character updated
+PASS  Variant updated
+[GUARD] Status stayed at look_confirmed despite character change
+PASS  Forward: needs_character → character_chosen
+PASS  Forward: character_chosen → look_confirmed
+[OK] Forward progression: needs_character → character_chosen → look_confirmed works
+
+--- Test 4: Only matching project_id is updated ---
+PASS  Project A updated
+PASS  Project A has character_id
+PASS  Project B unchanged
+PASS  Project B has no character_id
+[Isolation] Only target project updated
+
+--- Test 5: setReferenceBrief only updates project with matching user_id ---
+PASS  Owner project updated
+PASS  Owner reference_brief_id set
+PASS  Other user project unchanged
+PASS  Other user has no reference_brief_id
+[User isolation] setReferenceBrief checks user_id
+PASS  Other user project still unchanged
+PASS  Other user reference_brief_id not set
+[Security] Cannot update other user's project
+
+--- Test 6: createProject never auto-links an event ---
+PASS  linked_event_id is null
+PASS  project_name set
+PASS  user_id set
+PASS  status is planning
+PASS  brief_status set
+[New projects] linked_event_id: null (no auto-linking)
+
+================================
+[FLOW-2b Task 6] passed: 33
+[FLOW-2b Task 6] failed: 0
+================================
+
+[STATUS GUARD] Test 3 enforces: status never goes backward
+[GUARD] look_confirmed must not become character_chosen
+✔ scripts\test-flow2b.mjs (92.6532ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 107.9689
+
+

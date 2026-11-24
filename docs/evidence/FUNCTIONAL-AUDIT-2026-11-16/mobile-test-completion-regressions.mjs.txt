@@ -1,0 +1,323 @@
+✔ task deletion preserves history and rejects locked or depended-on work (1.9306ms)
+✔ deadline schedule works backward, respects dependency order and exposes impossible start (4.4485ms)
+✔ all five approaches automatically produce distinct initial plans; OWN never purchases (6.8283ms)
+✖ automatic draft waits for review and data; rejection changes no tasks and prevents repeated initial proposals (5.9862ms)
+✔ normalized synchronization excludes reference images and financial spending and retains resource observations (0.9696ms)
+✔ selective local re-plan keeps stable IDs and completed/manual/unrelated tasks (2.5971ms)
+✔ locked work survives regeneration even on ID collisions and malicious replacement (0.9331ms)
+✔ ranking uses explained preferences, required tools and sourced budget evidence; legacy prices stay unknown (2.4291ms)
+✔ confirmed components influence character compatibility without fabricating inventory (0.4746ms)
+✔ different-color inventory is only a possible substitute, never an exact match (0.7346ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 9
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5502.9566
+
+✖ failing tests:
+
+test at scripts\test-completion-regressions.mjs:45:1
+✖ automatic draft waits for review and data; rejection changes no tasks and prevents repeated initial proposals (5.9862ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + {
+  +   affected_budget_entries: [],
+  +   base_revision: '[["regression","fixture","2026-11-12","beginner","2026-12-20",1000,null],["brief",true,[["coat",{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},null]]],[]]',
+  +   changes: [
+  +     {
+  +       previous: null,
+  +       proposed: {
+  +         component_id: 'coat',
+  +         created_at: '2026-11-12',
+  +         dependencies: [],
+  +         due_date: null,
+  +         estimated_time_hours: null,
+  +         generated: true,
+  +         history: [],
+  +         phase: 'research',
+  +         planning_signature: '[{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},"beginner","2026-12-20",1000,[],[],null,null,null,{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."},[]]',
+  +         planning_source: 'rules',
+  +         priority: 'normal',
+  +         project_id: 'regression',
+  +         required_materials: [],
+  +         required_tools: [],
+  +         status: 'pending',
+  +         task_description: 'Review Blue coat reference, construction method and required tools',
+  +         task_id: 'rules:regression:coat:coat-research',
+  +         task_order: 1,
+  +         updated_at: '2026-11-12'
+  +       },
+  +       task_id: 'rules:regression:coat:coat-research'
+  +     },
+  +     {
+  +       previous: null,
+  +       proposed: {
+  +         component_id: 'coat',
+  +         created_at: '2026-11-12',
+  +         dependencies: [
+  +           'rules:regression:coat:coat-research'
+  +         ],
+  +         due_date: null,
+  +         estimated_time_hours: null,
+  +         generated: true,
+  +         history: [],
+  +         phase: 'materials',
+  +         planning_signature: '[{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},"beginner","2026-12-20",1000,[],[],null,null,null,{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."},[]]',
+  +         planning_source: 'rules',
+  +         priority: 'normal',
+  +         project_id: 'regression',
+  +         required_materials: [],
+  +         required_tools: [],
+  +         status: 'pending',
+  +         task_description: 'Prepare Blue coat materials; check catalog handling notes and quantities',
+  +         task_id: 'rules:regression:coat:coat-materials',
+  +         task_order: 2,
+  +         updated_at: '2026-11-12'
+  +       },
+  +       task_id: 'rules:regression:coat:coat-materials'
+  +     },
+  +     {
+  +       previous: null,
+  +       proposed: {
+  +         component_id: 'coat',
+  +         created_at: '2026-11-12',
+  +         dependencies: [
+  +           'rules:regression:coat:coat-materials'
+  +         ],
+  +         due_date: null,
+  +         estimated_time_hours: null,
+  +         generated: true,
+  +         history: [],
+  +         phase: 'design',
+  +         planning_signature: '[{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},"beginner","2026-12-20",1000,[],[],null,null,null,{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."},[]]',
+  +         planning_source: 'rules',
+  +         priority: 'normal',
+  +         project_id: 'regression',
+  +         required_materials: [],
+  +         required_tools: [],
+  +         status: 'pending',
+  +         task_description: 'Design patterns or construction layout for Blue coat',
+  +         task_id: 'rules:regression:coat:coat-design',
+  +         task_order: 3,
+  +         updated_at: '2026-11-12'
+  +       },
+  +       task_id: 'rules:regression:coat:coat-design'
+  +     },
+  +     {
+  +       previous: null,
+  +       proposed: {
+  +         component_id: 'coat',
+  +         created_at: '2026-11-12',
+  +         dependencies: [
+  +           'rules:regression:coat:coat-design'
+  +         ],
+  +         due_date: null,
+  +         estimated_time_hours: null,
+  +         generated: true,
+  +         history: [],
+  +         phase: 'mock-up',
+  +         planning_signature: '[{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},"beginner","2026-12-20",1000,[],[],null,null,null,{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."},[]]',
+  +         planning_source: 'rules',
+  +         priority: 'normal',
+  +         project_id: 'regression',
+  +         required_materials: [],
+  +         required_tools: [],
+  +         status: 'pending',
+  +         task_description: 'Test Blue coat fit and technique on a mock-up or sample',
+  +         task_id: 'rules:regression:coat:coat-mockup',
+  +         task_order: 4,
+  +         updated_at: '2026-11-12'
+  +       },
+  +       task_id: 'rules:regression:coat:coat-mockup'
+  +     },
+  +     {
+  +       previous: null,
+  +       proposed: {
+  +         component_id: 'coat',
+  +         created_at: '2026-11-12',
+  +         dependencies: [
+  +           'rules:regression:coat:coat-mockup'
+  +         ],
+  +         due_date: null,
+  +         estimated_time_hours: null,
+  +         generated: true,
+  +         history: [],
+  +         phase: 'construction',
+  +         planning_signature: '[{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},"beginner","2026-12-20",1000,[],[],null,null,null,{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."},[]]',
+  +         planning_source: 'rules',
+  +         priority: 'normal',
+  +         project_id: 'regression',
+  +         required_materials: [],
+  +         required_tools: [],
+  +         status: 'pending',
+  +         task_description: 'Construct Blue coat',
+  +         task_id: 'rules:regression:coat:coat-build',
+  +         task_order: 5,
+  +         updated_at: '2026-11-12'
+  +       },
+  +       task_id: 'rules:regression:coat:coat-build'
+  +     },
+  +     {
+  +       previous: null,
+  +       proposed: {
+  +         component_id: 'coat',
+  +         created_at: '2026-11-12',
+  +         dependencies: [
+  +           'rules:regression:coat:coat-build'
+  +         ],
+  +         due_date: null,
+  +         estimated_time_hours: null,
+  +         generated: true,
+  +         history: [],
+  +         phase: 'finishing',
+  +         planning_signature: '[{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},"beginner","2026-12-20",1000,[],[],null,null,null,{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."},[]]',
+  +         planning_source: 'rules',
+  +         priority: 'normal',
+  +         project_id: 'regression',
+  +         required_materials: [],
+  +         required_tools: [],
+  +         status: 'pending',
+  +         task_description: 'Finish Blue coat and inspect edges, closures and durability',
+  +         task_id: 'rules:regression:coat:coat-finish',
+  +         task_order: 6,
+  +         updated_at: '2026-11-12'
+  +       },
+  +       task_id: 'rules:regression:coat:coat-finish'
+  +     },
+  +     {
+  +       previous: null,
+  +       proposed: {
+  +         component_id: 'coat',
+  +         created_at: '2026-11-12',
+  +         dependencies: [
+  +           'rules:regression:coat:coat-finish'
+  +         ],
+  +         due_date: null,
+  +         estimated_time_hours: null,
+  +         generated: true,
+  +         history: [],
+  +         phase: 'testing',
+  +         planning_signature: '[{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},"beginner","2026-12-20",1000,[],[],null,null,null,{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."},[]]',
+  +         planning_source: 'rules',
+  +         priority: 'normal',
+  +         project_id: 'regression',
+  +         required_materials: [],
+  +         required_tools: [],
+  +         status: 'pending',
+  +         task_description: 'Test-wear Blue coat: comfort, mobility and attachment security',
+  +         task_id: 'rules:regression:coat:coat-test',
+  +         task_order: 7,
+  +         updated_at: '2026-11-12'
+  +       },
+  +       task_id: 'rules:regression:coat:coat-test'
+  +     },
+  +     {
+  +       previous: null,
+  +       proposed: {
+  +         component_id: 'coat',
+  +         created_at: '2026-11-12',
+  +         dependencies: [
+  +           'rules:regression:coat:coat-test'
+  +         ],
+  +         due_date: null,
+  +         estimated_time_hours: null,
+  +         generated: true,
+  +         history: [],
+  +         phase: 'buffer',
+  +         planning_signature: '[{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},"beginner","2026-12-20",1000,[],[],null,null,null,{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."},[]]',
+  +         planning_source: 'rules',
+  +         priority: 'normal',
+  +         project_id: 'regression',
+  +         required_materials: [],
+  +         required_tools: [],
+  +         status: 'pending',
+  +         task_description: 'Reserve time for Blue coat corrections before 2026-12-20',
+  +         task_id: 'rules:regression:coat:coat-buffer',
+  +         task_order: 8,
+  +         updated_at: '2026-11-12'
+  +       },
+  +       task_id: 'rules:regression:coat:coat-buffer'
+  +     },
+  +     {
+  +       previous: null,
+  +       proposed: {
+  +         component_id: 'coat',
+  +         created_at: '2026-11-12',
+  +         dependencies: [
+  +           'rules:regression:coat:coat-buffer'
+  +         ],
+  +         due_date: null,
+  +         estimated_time_hours: null,
+  +         generated: true,
+  +         history: [],
+  +         phase: 'packing',
+  +         planning_signature: '[{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},"beginner","2026-12-20",1000,[],[],null,null,null,{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."},[]]',
+  +         planning_source: 'rules',
+  +         priority: 'normal',
+  +         project_id: 'regression',
+  +         required_materials: [],
+  +         required_tools: [],
+  +         status: 'pending',
+  +         task_description: 'Pack Blue coat and its required care or repair items',
+  +         task_id: 'rules:regression:coat:coat-pack',
+  +         task_order: 9,
+  +         updated_at: '2026-11-12'
+  +       },
+  +       task_id: 'rules:regression:coat:coat-pack'
+  +     }
+  +   ],
+  +   component_ids: [
+  +     'coat'
+  +   ],
+  +   context_revision: '{"schema_version":1,"account_identity":{"email":"fixture","user_id":null},"project":{"project_id":"regression","user_id":"fixture","reference_brief_id":"brief","project_name":"Test","character_id":"","variant_id":"","stated_budget":1000,"stated_skill_level":"beginner","target_completion_date":"2026-12-20","created_at":"2026-11-12","updated_at":"2026-11-12"},"briefing":{"brief_id":"brief","project_id":"regression","reference_image":"","character_name":"Known target","preferences":[],"available_tools":[]},"selected_character":null,"description":"Known target","preferences":[],"resources":[],"tools":[],"event":null,"reference":{"brief_id":"brief","image":null,"local_consent":null,"hosted_consent":"required_per_send"},"review":{"version":1,"briefId":"brief","referenceImage":"","confirmed":true,"components":[{"id":"coat","source":"user","originalAI":null,"userCorrections":[],"value":{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"}}],"deletedComponents":[],"result":null},"detected_components":[],"confirmed_components":[{"id":"coat","source":"user","originalAI":null,"userCorrections":[],"value":{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"}}],"component_corrections":[{"component_id":"coat","corrections":[]}],"inventory":[],"inventory_loaded":true,"inventory_offline":false,"quantities":null,"missing_resources":null,"budget":{"plan":null,"legacy_local_entries":[],"actual_centavos":null,"remaining_centavos":null},"planning":{"tasks":[],"approaches":[{"component_id":"coat","approach":"make"}],"dependencies":[],"durations":[],"requirements":[]},"warnings":["This local project has no verified backend project UUID. Budget is linked on this device only."],"resource_matches":[{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."}]}',
+  +   created_at: '2026-11-12',
+  +   id: 'dynamic-1794827714373-zx9unr7vrkm',
+  +   owner_account: 'fixture',
+  +   project_id: 'regression',
+  +   reason: 'Dynamic component plan. Schedule unknown: enter actual weekly availability. Cost, shipping and labor changes are unknown until priced; budget ledger unchanged.',
+  +   requires_confirmation: true,
+  +   source: 'rules',
+  +   status: 'pending'
+  + }
+  - null
+  
+      at TestContext.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-completion-regressions.mjs:50:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: {
+      id: 'dynamic-1794827714373-zx9unr7vrkm',
+      project_id: 'regression',
+      owner_account: 'fixture',
+      component_ids: [ 'coat' ],
+      base_revision: '[["regression","fixture","2026-11-12","beginner","2026-12-20",1000,null],["brief",true,[["coat",{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"},null]]],[]]',
+      status: 'pending',
+      requires_confirmation: true,
+      reason: 'Dynamic component plan. Schedule unknown: enter actual weekly availability. Cost, shipping and labor changes are unknown until priced; budget ledger unchanged.',
+      created_at: '2026-11-12',
+      affected_budget_entries: [],
+      source: 'rules',
+      context_revision: '{"schema_version":1,"account_identity":{"email":"fixture","user_id":null},"project":{"project_id":"regression","user_id":"fixture","reference_brief_id":"brief","project_name":"Test","character_id":"","variant_id":"","stated_budget":1000,"stated_skill_level":"beginner","target_completion_date":"2026-12-20","created_at":"2026-11-12","updated_at":"2026-11-12"},"briefing":{"brief_id":"brief","project_id":"regression","reference_image":"","character_name":"Known target","preferences":[],"available_tools":[]},"selected_character":null,"description":"Known target","preferences":[],"resources":[],"tools":[],"event":null,"reference":{"brief_id":"brief","image":null,"local_consent":null,"hosted_consent":"required_per_send"},"review":{"version":1,"briefId":"brief","referenceImage":"","confirmed":true,"components":[{"id":"coat","source":"user","originalAI":null,"userCorrections":[],"value":{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"}}],"deletedComponents":[],"result":null},"detected_components":[],"confirmed_components":[{"id":"coat","source":"user","originalAI":null,"userCorrections":[],"value":{"type":"top","name":"Blue coat","colors":["#0000ff"],"material":"","style":"","notes":"","plan":"make"}}],"component_corrections":[{"component_id":"coat","corrections":[]}],"inventory":[],"inventory_loaded":true,"inventory_offline":false,"quantities":null,"missing_resources":null,"budget":{"plan":null,"legacy_local_entries":[],"actual_centavos":null,"remaining_centavos":null},"planning":{"tasks":[],"approaches":[{"component_id":"coat","approach":"make"}],"dependencies":[],"durations":[],"requirements":[]},"warnings":["This local project has no verified backend project UUID. Budget is linked on this device only."],"resource_matches":[{"component_id":"coat","selected_material":null,"method":"evidence_and_candidates","ownership":"missing_or_unknown","candidates":[],"quantity_sufficient":null,"fit_confirmed":false,"tools":[],"note":"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations."}]}',
+      changes: [
+        [Object], [Object],
+        [Object], [Object],
+        [Object], [Object],
+        [Object], [Object],
+        [Object]
+      ]
+    },
+    expected: null,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+

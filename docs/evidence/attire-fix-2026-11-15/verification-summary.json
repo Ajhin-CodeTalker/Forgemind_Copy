@@ -1,0 +1,23 @@
+{
+  "backend_typecheck": "passed",
+  "focused_backend": {
+    "passed": 33,
+    "failed": 0
+  },
+  "core_suite": {
+    "mobile_passed": 65,
+    "backend_passed": 27,
+    "failed": 0
+  },
+  "client_costume": {
+    "passed": 10,
+    "failed": 0
+  },
+  "browser": {
+    "passed": 8,
+    "failed": 0,
+    "replayed_actual_live_output": true
+  },
+  "live_after_fix": "not verified; latest HTTP 503",
+  "mobile_production_source_changed": false
+}

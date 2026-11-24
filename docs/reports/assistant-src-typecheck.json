@@ -1,0 +1,72 @@
+{
+  "scope": "src only; no emitting build",
+  "totalErrors": 13,
+  "changedFileErrors": [],
+  "errors": [
+    {
+      "file": "src/contexts/ChatContext.tsx",
+      "line": 89,
+      "message": "No overload matches this call.   Overload 1 of 3, '(initialValue: AppStateStatus): RefObject<AppStateStatus>', gave the following error.     Argument of type 'string | null | undefined' is not assignable to parameter of type 'AppStateStatus'.       Type 'undefined' is not assignable to type 'AppStateStatus'.   Overload 2 of 3, '(initialValue: AppStateStatus | null): RefObject<AppStateStatus | null>', gave the following error.     Argument of type 'string | null | undefined' is not assignable to parameter of type 'AppStateStatus | null'.       Type 'undefined' is not assignable to type 'AppStateStatus | null'.   Overload 3 of 3, '(initialValue: AppStateStatus | undefined): RefObject<AppStateStatus | undefined>', gave the following error.     Argument of type 'string | null | undefined' is not assignable to parameter of type 'AppStateStatus | undefined'.       Type 'null' is not assignable to type 'AppStateStatus | undefined'."
+    },
+    {
+      "file": "src/screens/cosplayer/ChatThreadScreen.tsx",
+      "line": 119,
+      "message": "Property 'scrollToEnd' does not exist on type '((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ Context: Context<...>; }>'."
+    },
+    {
+      "file": "src/screens/cosplayer/ChatThreadScreen.tsx",
+      "line": 272,
+      "message": "Type 'RefObject<(((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<...>) | null>' is not assignable to type 'Ref<ScrollViewInstance> | undefined'.   Type 'RefObject<(((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<...>) | null>' is not assignable to type 'RefObject<ScrollViewInstance | null>'.     Type '(((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ ...; }>) | null' is not assignable to type 'ScrollViewInstance | null'.       Type '((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ Context: Context<...>; }>' is not assignable to type 'ScrollViewInstance | null'."
+    },
+    {
+      "file": "src/screens/cosplayer/CreateListingScreen.tsx",
+      "line": 463,
+      "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+    },
+    {
+      "file": "src/screens/cosplayer/CreateListingScreen.tsx",
+      "line": 466,
+      "message": "Argument of type '\"commission\"' is not assignable to parameter of type 'SetStateAction<\"\" | TransactionType>'."
+    },
+    {
+      "file": "src/screens/cosplayer/CreateListingScreen.tsx",
+      "line": 474,
+      "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+    },
+    {
+      "file": "src/screens/cosplayer/CreateListingScreen.tsx",
+      "line": 478,
+      "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+    },
+    {
+      "file": "src/screens/cosplayer/CreateListingScreen.tsx",
+      "line": 484,
+      "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+    },
+    {
+      "file": "src/screens/cosplayer/OwnedItemDetail.tsx",
+      "line": 187,
+      "message": "Argument of type 'string | null | undefined' is not assignable to parameter of type 'string | undefined'.   Type 'null' is not assignable to type 'string | undefined'."
+    },
+    {
+      "file": "src/screens/shared/ShareableCardScreen.tsx",
+      "line": 112,
+      "message": "Argument of type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to parameter of type 'CaptureTarget'.   Type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'RefObject<HostElement | Component<{}, {}, any> | null>'.     Type '((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null' is not assignable to type 'HostElement | Component<{}, {}, any> | null'.       Type '(props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode' is not assignable to type 'HostElement | Component<{}, {}, any> | null'."
+    },
+    {
+      "file": "src/screens/shared/ShareableCardScreen.tsx",
+      "line": 144,
+      "message": "Argument of type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to parameter of type 'CaptureTarget'.   Type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'RefObject<HostElement | Component<{}, {}, any> | null>'.     Type '((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null' is not assignable to type 'HostElement | Component<{}, {}, any> | null'.       Type '(props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode' is not assignable to type 'HostElement | Component<{}, {}, any> | null'."
+    },
+    {
+      "file": "src/screens/shared/ShareableCardScreen.tsx",
+      "line": 230,
+      "message": "Type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'Ref<ReactNativeElement> | undefined'.   Type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'RefObject<ReactNativeElement | null>'.     Type '((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null' is not assignable to type 'ReactNativeElement | null'.       Type '(props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode' is not assignable to type 'ReactNativeElement'."
+    },
+    {
+      "file": "src/utils/photoConsent.ts",
+      "line": 9,
+      "message": "An import path can only end with a '.ts' extension when 'allowImportingTsExtensions' is enabled."
+    }
+  ]
+}

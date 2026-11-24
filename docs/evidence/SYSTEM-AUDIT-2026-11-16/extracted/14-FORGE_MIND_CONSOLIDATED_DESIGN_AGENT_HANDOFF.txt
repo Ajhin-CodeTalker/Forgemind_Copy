@@ -1,0 +1,1311 @@
+
+--- PAGE 1 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 1
+ FORGEMIND --- CONSOLIDATED DESIGN &
+ AGENT HANDOFF
+Version: 1.0\
+Purpose: Single source of truth for a design agent or
+Figma-connected agent to create the complete ForgeMind mobile
+application UI/UX.\
+Status: Design specification assembled from supplied documents and
+latest user direction. This is not proof that the described features are
+implemented.
+------------------------------------------------------------------------
+1. MASTER AGENT PROMPT
+You are the lead product designer and UI/UX implementation agent for
+FORGEMIND. Your job is to design the actual editable mobile application
+in the existing Figma file---not merely describe it, produce a proposal,
+or make a presentation about it.
+Non-negotiable instructions
+ Read this entire handoff before designing.
+ Use the official concept checklist, Master System Framework, Agent
+ Framework, and Flowcharts as the source of truth.
+ Inspect the existing Figma file and its current pages, frames,
+ components, styles, and extension/agent setup before creating
+anything. Reuse good existing work. Do not overwrite or delete
+existing work without approval.
+ Build actual editable Figma frames, components, variants, Auto
+ Layout, and prototype connections.
+ Design mobile-first at 390 × 844 px unless an existing approved
+ frame system specifies otherwise.
+ Keep one consistent design system across all modules and roles.
+ Prioritize the Cosplayer journey and four connected AI components.
+ Then build Marketplace, Event Organizer, and Holder.
+ Do not invent features that contradict the checklist or framework.
+ Distinguish design mockups from working backend/AI behavior. A
+ prototype interaction is not proof of production functionality.
+
+
+--- PAGE 2 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 2
+Work in stages. After each stage, report completed frames, reusable
+ components, prototype links, unresolved items, and the next stage.
+Do not proceed past a major stage if the design foundation is
+clearly inconsistent.
+Product identity
+Official title:\
+FORGEMIND: AN AI-ASSISTED MOBILE APPLICATION FOR COSPLAY PROJECT
+PLANNING, RESOURCE MANAGEMENT, MARKETPLACE TRADING, AND EVENT
+COORDINATION
+ForgeMind helps cosplayers move from a character idea or reference image
+to an editable plan for attire, materials, budget, construction,
+progress, and event preparation. It also supports event organizers with
+logistics tracking, commitment coordination, and contest classification.
+Core principle: AI suggests. The user decides. ForgeMind updates
+only the affected parts of the project.
+User roles
+ Cosplayer --- primary user; manages cosplay projects, attire
+ visualization, resources, budget, progress, and marketplace
+participation.
+ Event Organizer --- manages event logistics, commitments, and
+ contest classification.
+ Holder --- the sole administrative role.
+ 
+There is no separate Admin role in the approved checklist. The user's
+latest clarification expands the Holder's operational authority: Holder
+functions as the administrator, can manage staff and their
+access/assignments, and can delete system-managed records/content across
+the platform. Design this as an administrative control center while
+keeping Holder as the role name. Do not create a second Admin account
+type.
+For destructive actions, design clear confirmation, target
+identification, and an administrative activity/audit history. This is a
+recommended safety and accountability UI treatment; it does not reduce
+the Holder's requested authority. Do not silently delete data from a
+prototype click without a clear confirmation state.
+
+
+--- PAGE 3 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 3
+------------------------------------------------------------------------
+2. SOURCE DOCUMENT REGISTER
+Use these materials together:
+ForgeMind Concept Checklist Form --- official title, scope,
+ roles, and limitations.
+ ForgeMind Master System Framework & User Flow --- product
+ purpose, confirmed decisions, end-to-end journey, shared project
+context, four AI components, dynamic re-planning, dashboard,
+evaluation, and design/implementation stages.
+ ForgeMind Agent Framework --- agent conduct, technical context,
+ development priorities, privacy/security, data rules,
+coding/reporting rules, and project continuity.
+ ForgeMind Flowcharts --- visual process definitions for the main
+ journey and AI workflows.
+ Existing Figma file --- current design canvas and any installed
+ extension/agent integration. Inspect before modifying.
+ Latest Holder clarification in this handoff --- Holder has
+ administrator-level authority and manages staff.
+If two documents appear inconsistent, do not silently choose. Report the
+conflict, identify which statement is newer or more specific, and ask
+for confirmation only when the conflict affects the design.
+------------------------------------------------------------------------
+3. OFFICIAL CONCEPT CHECKLIST --- SCOPE
+The checklist describes ForgeMind as an AI-assisted mobile application
+supporting:
+ Cosplayer project planning.
+  Attire visualization.
+  Resource and budget management.
+  Progress tracking.
+  Marketplace trading.
+  Event organizer logistics tracking.
+  Commitment coordination.
+  Contest classification.
+ 
+The system operates through three roles: Cosplayers, Event Organizers,
+
+
+--- PAGE 4 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 4
+and Holder.
+3.1 Attire visualization requirements
+Users can log an attire item through: - Photograph. - Typed text. -
+English/Taglish voice input.
+Match logged items against a character reference library that supports
+multiple named variants per character: - Canon. - Fan-art-inspired. -
+Fully user-original.
+Do not limit cosplay variants to what an official series depicts.
+Use tiered matching: - Exact Match. - Close Match. - Loose Match.
+Support searches by: - Owned item. - Target character. - Character
+variant.
+Render results on a base 3D human body model. This is not a scan,
+measurement, or photographic likeness of the user.
+For voice input, show the transcribed text to the user for confirmation
+before saving.
+3.2 Marketplace requirements
+  Marketplace covers cosplay-related items and services broadly, not
+ one narrow item type.
+  Holder verifies participant identity before any listing, trade,
+ commission, or chat use.
+  Every listing is screened against a defined permitted-category list
+ when posted.
+  Out-of-scope listings are blocked before becoming public.
+  A Holder appeal path is available for disputed blocks.
+  Chat is transaction-scoped.
+  A structured offer log is required for pricing data the system
+ computes.
+3.3 Event Organizer requirements
+Support: - Logistics tracking. - Commitment coordination. - Contest
+classification.
+
+
+--- PAGE 5 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 5
+3.4 Checklist limitations --- preserve these
+  Suggestion quality depends on the volume and quality of logged data,
+ especially early in deployment.
+  Attire-variant matching depends on reference-library coverage. A
+ genuinely new variant may initially appear only as a loose match
+until named and confirmed.
+  Identity verification is Holder-only and non-automated.
+  3D visualization uses a single base body model and does not predict
+ fit on the user's body.
+  Voice-input accuracy depends on the speech-recognition service;
+ transcribed text must be shown for confirmation before saving.
+  Automated listing screening checks only whether an item falls within
+ permitted cosplay scope. It does not verify authenticity, condition,
+legal ownership, or safety.
+  An unusual but legitimate item may be misclassified; the Holder
+ appeal path exists to correct this.
+  Marketplace chat is never analyzed by AI and does not replace the
+ structured offer used for pricing computations.
+  Except for automatic listing-block action, system outputs are
+ suggestions rather than final decisions, including proposed new
+style variants.
+  The system does not process payments, arrange shipping, mediate
+ disputes, track live location, provide general event discovery,
+resolve external logistics failures beyond notification, judge
+attendee behavior, or generate captions/social content on a user's
+behalf.
+  Evaluation concerns usefulness and accuracy as a decision-support
+ tool, not a fully autonomous platform.
+------------------------------------------------------------------------
+4. MASTER USER JOURNEY
+The checklist and flowcharts establish this high-level Cosplayer flow:
+Sign In.
+ Short Brief --- skill, budget, date, owned items.
+ Choose Character or Upload Image.
+ AI Reads Image.
+ Check Pieces.
+ 
+
+--- PAGE 6 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 6
+See on 3D Model.
+ Plan Budget and Materials.
+ My Projects.
+ 
+The Master System Framework further specifies that the user can enter a
+text description, upload a reference image, or use both. After the
+briefing and component results are reviewed and confirmed,
+recommendations are prepared automatically and displayed in the project
+dashboard.
+4.1 Detailed journey
+Phase A --- Project briefing
+Collect, when relevant: - Character/costume description. - Reference
+image(s). - Total budget. - Target completion/event date. - Skill
+level. - Owned clothing and costume pieces. - Available materials. -
+Available tools. - User preferences. - Comfort and mobility
+considerations.
+Support multiple reference images where possible, including front, back,
+side, and detail views.
+Phase B --- Consent and analysis
+  Before sending an image or text to an external AI service, show the
+ appropriate consent screen.
+  If consent is declined, stop external AI processing and offer manual
+ entry.
+  Identify visible components such as clothing, armor, props, wig,
+ footwear, accessories, closures, and other relevant pieces.
+  Show component name, description, color, and confidence/uncertainty
+ where available.
+  Mark uncertain results honestly.
+  Let the user correct, rename, add, remove, and confirm pieces.
+  Do not proceed with an invalid or incomplete brief.
+ 
+Phase C --- Recommendations
+After the brief and component review are confirmed, prepare AI
+recommendations automatically. Show clear recommendation cards and
+suggested next steps in the project dashboard.
+
+
+--- PAGE 7 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 7
+Phase D --- Build plan
+For each confirmed component, suggest: - MAKE. - BUY. - ALTER. -
+COMMISSION.
+Explain why, based on the user's budget, skills, time, tools, material
+access, and construction difficulty. Generate a project-specific plan,
+not a fixed universal task list.
+Phase E --- Ongoing project
+Allow the user to accept, edit, add, delete, reject, reorder, and
+complete tasks. If one input changes, update only the affected
+components and related tasks. Preserve completed and unrelated work.
+------------------------------------------------------------------------
+5. FOUR CONNECTED AI COMPONENTS
+All four components share one current project context. They must not
+behave as disconnected assistants.
+Part 1 --- Budget Guidance and Adaptive Re-planning
+Create: - Budget overview. - Suggested spending ceiling per component. -
+Budget allocation. - Expense tracking. - Overspending warning. -
+Adjustment options. - Confirmation. - Updated budget.
+Show separately: - Total budget. - Allocated amount. - Estimated cost. -
+Confirmed cost. - Actual spending. - Remaining balance.
+When a component exceeds its ceiling, present: 1. Rebalance other
+allocations. 2. Raise total budget. 3. Choose a cheaper option. 4.
+Accept overspending.
+The user chooses. Recalculate and update project context after
+confirmation. Never present an unknown or estimated price as confirmed.
+Part 2 --- Character Suggestion and Resource-Based
+Customization
+Use: - Owned items. - Budget. - Skill. - Deadline. - Available tools. -
+Comfort and mobility, where supplied. - Costume complexity. -
+Character/variant reference.
+
+
+--- PAGE 8 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 8
+Create: - Character suggestions and ranking. - Reasons for each
+suggestion. - Character details and variants. - Resource
+compatibility. - Owned/missing pieces. - User reference upload. -
+Proposed colors/tags. - User confirmation. - Customization preview.
+If the user already has a target character, do not force alternatives.
+If a new character reference is uploaded, AI may propose colors and
+tags, but the user confirms them.
+The 3D view uses the fixed generic base model/body model defined by the
+concept. It is not personalized to the user.
+Part 3 --- Attire Analysis and Materials Recommendation
+Create: - Reference upload. - Consent. - Analysis. - Detected
+components. - Component details. - Materials catalog. - Material
+recommendations and alternatives. - Required tools. - Product
+search/comparison where supported. - Buy-or-Make direction. - Save
+selection.
+Use catalog-based recommendations. Do not invent products, prices,
+sellers, availability, or specifications. Clearly mark unknown values.
+Part 4 --- Build Approach and Dynamic Task Planning
+Create: - Planning dashboard. - Per-component approach cards. - MAKE /
+BUY / ALTER / COMMISSION. - Recommendation reason. - User
+confirmation/change. - Task generation state. - Initial phased plan. -
+Task details. - Edit/add/delete/reorder/reject/complete. - Updated
+plan. - Change summary.
+Tasks may include research, design, sourcing, mock-up, construction,
+finishing, fitting, testing, repairs, and packing, only when relevant.
+Each task may contain: - Name and description. - Priority. - Estimated
+duration. - Estimated cost. - Materials and tools. - Target date. -
+Dependencies. - Status.
+Dynamic re-planning
+When budget, inventory, deadline, component, material, or approach
+changes: 1. Identify the changed input. 2. Identify affected components.
+ Recalculate affected costs. 4. Update related materials and tasks. 5.
+ Update affected dependencies and dates. 6. Update readiness. 7. Explain
+
+
+--- PAGE 9 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 9
+the changes. 8. Ask the user to review and confirm.
+Preserve completed tasks, unrelated tasks, confirmed decisions, and user
+edits. Do not regenerate the entire project for a small change.
+Example: If a skirt changes from MAKE to BUY, retire only unfinished
+fabrication tasks for that skirt, add relevant search/purchase tasks,
+and update its cost/schedule. Preserve unrelated completed work.
+------------------------------------------------------------------------
+6. SHARED PROJECT CONTEXT AND DASHBOARD
+The four AI components use one shared project record containing:
+ Project profile and description.
+  Selected character and variant.
+  Reference images and consent status.
+  Detected and user-confirmed costume pieces.
+  Inventory, materials, and tools.
+  Budget, allocations, and expenses.
+  Material/product selections.
+  Build approach per component.
+  Tasks, dependencies, dates, and status.
+  User approvals and project change history.
+ 
+Dashboard sections: 1. Project overview. 2. AI suggestions. 3. Budget
+summary. 4. Costume components. 5. Materials and shopping. 6. Build
+approach. 7. Task plan and progress. 8. Upcoming deadlines. 9. Readiness
+summary. 10. Recent activities and notifications.
+Readiness must be transparent and based on confirmed project
+information, not a fabricated AI score.
+------------------------------------------------------------------------
+7. MARKETPLACE UI
+Create: - Marketplace home. - Categories. - Search and filters. -
+Listing details. - Create listing. - Listing preview. - Category
+screening state. - Listing status. - Structured offer. - Offer
+history. - Transaction-scoped chat. - My listings/offers. - Appeal
+submission and status.
+Only verified participants may use listing, trading, commission, and
+
+
+--- PAGE 10 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 10
+chat features.
+Automated listing screening checks permitted category scope only.
+Out-of-scope listings are blocked before publication. The Holder handles
+appeals.
+Do not design payment processing, shipping arrangement, dispute
+mediation, AI chat analysis, or automatic
+authenticity/condition/ownership/safety verification.
+------------------------------------------------------------------------
+8. EVENT ORGANIZER UI
+Create a separate Event Organizer experience: - Dashboard. - Logistics
+records. - Add/edit logistics record. - Logistics details and status. -
+Commitment dashboard/list. - Add/edit commitment. - Commitment
+details/status. - Contest classification dashboard. - Contest records. -
+Add/edit classification.
+Do not add general event discovery, live GPS tracking, attendee behavior
+judging, or external logistics resolution beyond notifications.
+------------------------------------------------------------------------
+9. HOLDER ADMINISTRATIVE CONTROL CENTER
+Holder is the sole administrative role in the concept checklist. The
+latest user clarification states that Holder operates like the
+administrator, can delete anything, and manages staff accordingly.
+Design Holder as the central administrative control center.
+Create: 1. Holder dashboard. 2. Staff management. 3. Staff list and
+staff profile. 4. Add staff. 5. Edit staff details. 6. Assign/reassign
+staff responsibilities. 7. Activate/deactivate staff access. 8.
+Role/permission overview for staff. 9. Identity verification queue and
+applicant details. 10. Manual approve/reject verification. 11.
+Marketplace listing moderation. 12. Blocked listing records. 13. Appeal
+review and decision. 14. User/account management. 15. Content/record
+management. 16. Administrative activity/audit history. 17. System
+settings.
+Holder authority: - Manage staff and their assignments/access. - Review
+and manage user accounts. - Manage platform records and content. -
+
+
+--- PAGE 11 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 11
+Delete records/content across the platform as required. - Handle
+identity verification manually. - Moderate listings and decide appeals.
+Do not create a separate Admin role. Staff are managed by Holder; do not
+assume staff have unrestricted Holder powers. Show staff permissions as
+assigned/controlled by Holder. For deletion, provide target details,
+clear confirmation, and activity history. The user's request grants
+broad Holder deletion authority; the design should not silently imply
+that ordinary staff can do the same.
+Clarification to preserve: The checklist explicitly says Holder is
+the sole administrative role and handles identity verification. The
+expanded ability to manage staff and delete anything is a newer
+user-provided requirement and should be treated as an extension to the
+Holder module, not as a new role.
+------------------------------------------------------------------------
+10. DESIGN SYSTEM AND FIGMA STRUCTURE
+Visual direction
+Use a polished, professional, cosplay-inspired mobile UI. Avoid a
+generic ecommerce look or childish anime styling.
+Suggested palette: - Deep charcoal #171923 - Primary purple
+#7856D8 - Light purple #A78BFA - Teal #65C8C5 - Amber #F5C66B -
+Light background #F7F7FB - White #FFFFFF
+Suggested semantic colors: - Purple: user screens/actions. - Teal: AI
+actions. - Amber: user decisions. - Gray: data/storage.
+Create: - Color and typography styles. - Buttons and inputs. - Cards and
+status badges. - Navigation bars. - Modals and confirmation dialogs. -
+AI recommendation cards. - Progress indicators. -
+Empty/loading/error/success states. - Reusable components and variants.
+Use Auto Layout, clear layer names, consistent spacing, and responsive
+mobile layouts.
+Suggested Figma pages
+01 --- Cover and Brand Identity\
+02 --- Design System and Components\
+
+
+--- PAGE 12 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 12
+03 --- Authentication and Onboarding\
+04 --- Project Briefing\
+05 --- Consent and Attire Analysis\
+06 --- Character Suggestion and 3D Visualizer\
+07 --- Budget Guidance\
+08 --- Materials Recommendation\
+09 --- Build Approach and Task Planning\
+10 --- Cosplayer Dashboard and My Projects\
+11 --- Marketplace\
+12 --- Event Organizer\
+13 --- Holder Administration and Staff Management\
+14 --- Prototype and User Flows
+------------------------------------------------------------------------
+11. FLOWCHARTS --- TEXTUAL DIAGRAMS
+The source flowcharts use four categories: - Purple = user
+actions/screens. - Teal = AI actions. - Amber = user decisions. - Gray =
+data/storage.
+Diagram A --- Main ForgeMind user flow
+ flowchart TD
+    A[Sign In] --> B[Short Brief: skill, budget, date, owned items]
+    B --> C[Choose Character or Upload Image]
+    C --> D{Consent for external AI processing?}
+    D -- Declined --> E[Manual Entry]
+    D -- Accepted --> F[AI Reads Image / Text]
+    E --> G[Confirm Project Context]
+    F --> H[Check Detected Pieces]
+    H --> G
+    G --> I[See on Fixed 3D Base Model]
+    I --> J[Plan Budget and Materials]
+    J --> K[My Projects Dashboard]
+Diagram B --- Budget Guidance
+ flowchart TD
+    A[Project Brief + Confirmed Pieces] --> B[AI Suggests Spending Ceiling per Part]
+    B --> C[User Reviews / Adjusts]
+    C --> D[Save Confirmed Ceilings]
+    D --> E[User Logs Cost]
+    E --> F{Over Component Ceiling?}
+    F -- No --> G[Update Totals]
+    F -- Yes --> H[AI Recomputes and Presents Options]
+    H --> I{User Decision}
+    I --> J[Rebalance]
+    I --> K[Raise Total Budget]
+    I --> L[Choose Cheaper Option]
+    I --> M[Accept Overspending]
+    J --> N[Update Budget Context]
+    K --> N
+    L --> N
+    M --> N
+    G --> O[Budget Overview]
+    N --> O
+
+
+--- PAGE 13 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 13
+Diagram C --- Character Suggestion and Resource-Based
+Customization
+ flowchart TD
+    A[Owned Items + Budget + Skill + Deadline] --> B[AI Ranks Characters / Variants with Reasons]
+    B --> C[User Selects Character]
+    C --> D{Character in Reference Library?}
+    D -- Yes --> E[Load Character / Variant Reference]
+    D -- No --> F[Upload Reference Image]
+    F --> G[AI Proposes Colors and Tags]
+    G --> H[User Confirms or Edits]
+    H --> E
+    E --> I[Show Owned and Missing Pieces on Fixed Base Model]
+    I --> J[Wear Owned / Recolor / Review Approximation]
+    J --> K[Save to My Project]
+Diagram D --- Attire Analysis and Materials
+ flowchart TD
+    A[User Uploads Reference Image] --> B{Consent to Send Image to AI?}
+    B -- Declined --> C[Stop Processing; Offer Manual Entry]
+    B -- Accepted --> D[AI Detects Pieces, Colors, Confidence]
+    D --> E[User Confirms or Corrects Each Piece]
+    E --> F{Exact Match Found?}
+    F -- Yes --> G[Show Match]
+    F -- No --> H[Label Approximated]
+    H --> I{User Choice}
+    I -- Use Anyway --> J[Continue]
+    I -- Skip --> K[Omit Piece]
+    G --> J
+    J --> L[Recommend Materials per Piece]
+    K --> L
+    L --> M[User Reviews and Saves]
+Diagram E --- Dynamic Task Planning
+ flowchart TD
+    A[Confirmed Look + Inventory + Budget + Deadline] --> B[AI Generates Tasks, Order, Effort Estimate]
+    B --> C[User Views Plan]
+    C --> D[User Edits, Reorders, Adds, or Rejects Tasks]
+    D --> E[AI Regenerates Affected Tasks, Costs, Readiness]
+    E --> F[Updated Plan]
+    F --> C
+The plan is generated per project, not from one fixed task list.
+Diagram F --- Holder administration
+ flowchart TD
+    A[Holder Login] --> B[Holder Dashboard]
+    B --> C[Manage Staff]
+    B --> D[Manage User Accounts]
+    B --> E[Manual Identity Verification]
+    B --> F[Marketplace Moderation]
+    B --> G[Appeal Decisions]
+    B --> H[Manage Platform Records and Content]
+    C --> I[Assign / Edit / Activate / Deactivate Staff]
+    D --> J[Review / Manage / Delete as Authorized]
+    E --> K[Approve or Reject]
+    F --> L[Approve or Block Listing]
+    G --> M[Review and Decide Appeal]
+    H --> N[Confirm Deletion / Record Activity]
+This is the expanded Holder design based on the latest user
+clarification. It extends the checklist's sole-administrator role.
+------------------------------------------------------------------------
+
+
+--- PAGE 14 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 14
+12. LIMITATIONS AND FEATURES THAT MUST NOT BE ADDED
+Do not design or claim: - Personalized body scanning or measurement. -
+Body-size sliders or photographic likeness. - Automatic identity
+verification. - AI analysis of marketplace chat. - Payment processing. -
+Shipping arrangement. - Dispute mediation. - Live location tracking. -
+General event discovery. - Attendee behavior judging. - Automatic social
+captions/content. - Automated authenticity, condition, ownership, or
+safety verification for listings. - AI outputs as guaranteed/final
+decisions, except the specified automatic permitted-category listing
+block.
+The 3D preview is not a fit prediction. Voice recognition must show a
+transcript for confirmation. Matching depends on reference-library
+coverage. Suggestion quality depends on logged data.
+------------------------------------------------------------------------
+13. PROTOTYPE ACCEPTANCE CHECKLIST
+Before calling the design stage complete, verify:
+ [ ] The file contains actual editable mobile UI screens, not only
+ documentation.
+  [ ] Design System components are reusable.
+  [ ] Role-based navigation is separate.
+  [ ] Main eight-step Cosplayer flow is represented.
+  [ ] Consent and manual-entry alternative are represented.
+  [ ] Photo, typed, and English/Taglish voice input are represented.
+  [ ] Transcript confirmation is represented.
+  [ ] Exact, Close, and Loose match labels are represented.
+  [ ] Canon, fan-art-inspired, and user-original variants are
+ represented.
+  [ ] Fixed base model restriction is visible.
+  [ ] Four AI components share the same project context.
+  [ ] Budget options and confirmation are represented.
+  [ ] Materials recommendations use catalog-based information.
+  [ ] Make/Buy/Alter/Commission are represented.
+  [ ] Task plan is project-specific.
+  [ ] Dynamic re-planning updates affected items only.
+  [ ] Completed/unrelated tasks are preserved.
+  [ ] Marketplace verification and listing screening are represented.
+ 
+
+--- PAGE 15 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 15
+ [ ] Transaction-scoped chat and structured offers are represented.
+  [ ] Holder manual verification and appeals are represented.
+  [ ] Holder staff management and broad deletion controls are
+ represented.
+  [ ] Event Organizer logistics, commitments, and classification are
+ represented.
+  [ ] Unsupported features are not introduced.
+  [ ] Prototype connections cover the key user journeys.
+  [ ] Mockups are not described as implemented backend functionality.
+ 
+------------------------------------------------------------------------
+14. REQUIRED AGENT REPORT AFTER DESIGN
+At the end of each design stage, return:
+Stage completed --- exact name.
+ Figma pages/frames created --- list names.
+ Components created or reused --- list.
+ Prototype links/interactions --- what works in the prototype.
+ Checklist coverage --- completed, partial, missing.
+ Decisions made --- especially any interpretation of ambiguous
+ requirements.
+ Conflicts or questions --- do not hide them.
+ Not implemented / not verified --- clearly state limitations.
+ Next recommended stage --- one specific next step.
+ 
+Never claim that AI, backend, database, or 3D behavior works merely
+because a visual screen or prototype click exists.
+------------------------------------------------------------------------
+15. CURRENT FIGMA FILE AND EXTENSION
+User-provided Figma design link:
+https://www.figma.com/design/IY8SQvprvoS4luBwWj1tUv/Untitled?node-id=0-1&m=dev&t=u8dYqYbxQjwmEZUJ-1
+Embed reference:
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.c
+om/design/IY8SQvprvoS4luBwWj1tUv/Untitled?node-id=0-1&embed-host=share" allowfullscreen></iframe>
+The link was supplied by the user. Direct external retrieval may require
+Figma access/permissions; the agent should inspect it inside the user's
+authenticated Figma workspace or through the installed Figma extension.
+
+
+--- PAGE 16 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 16
+Do not claim the file has been inspected until the actual canvas has
+been read.
+------------------------------------------------------------------------
+16. IMPORTANT SOURCE ALIGNMENT NOTES
+ The Concept Checklist is the approved scope/limitation reference.
+ The Master System Framework is a planning/design-stage document; it
+ explicitly does not claim that every proposed feature is already
+implemented.
+ The Flowcharts show the process logic and decision loops.
+ The Agent Framework contains engineering, privacy, security,
+ dataset, reporting, and implementation guidance. Follow it when
+moving from design into coding.
+ The latest user clarification expands Holder's administrative
+ responsibilities to staff management and broad deletion authority.
+Treat this as an updated requirement while retaining Holder as the
+only administrator.
+ Do not assume staff roles, permission levels, or exact staff job
+ titles that the user has not defined. Design configurable staff
+assignments/permissions under Holder control and flag detailed
+permission policy as a decision to confirm.
+ The current Figma file and extension must be inspected before
+ editing. This handoff does not claim that the link has been
+successfully opened or that the extension is configured correctly.
+End of consolidated ForgeMind design and agent handoff.
+------------------------------------------------------------------------
+17. TECHNICAL AND OPERATIONAL FEASIBILITY
+ASSESSMENT
+Purpose of this section
+This section explains what ForgeMind needs technically and
+operationally, what can reasonably be built, what depends on external
+services or data, what needs human supervision, and what must be tested
+before the system can be considered feasible.
+Important distinction: The source documents describe the intended
+
+
+--- PAGE 17 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 17
+system and recommend a technical approach. They do not establish that a
+final technology stack, hosting provider, AI provider, database, budget,
+staffing plan, or production deployment has already been selected or
+tested. Do not represent recommendations below as confirmed
+implementation facts.
+17.1 Feasibility summary
+-----------------------------------------------------------------------
+Area Preliminary assessment Main condition
+----------------------- ----------------------- -----------------------
+Mobile UI and Feasible Build reusable screens
+navigation and test on real
+devices
+Shared project records Feasible Define and validate a
+structured data model
+Budget arithmetic Highly feasible Use deterministic
+backend calculations,
+not LLM arithmetic
+User inventory and Feasible Define ownership,
+project tracking status, and update
+rules
+AI text recommendations Feasible with Use confirmed project
+constraints context and show
+uncertainty
+Image-based attire Feasible with Requires suitable
+analysis constraints vision service/model
+and reference data
+Exact/close/loose Feasible as decision Requires matching
+matching support criteria, curated
+reference library, and
+evaluation
+3D base-model preview Feasible with scope Fixed base model and
+limits compatible 3D
+assets/rendering
+approach
+Dynamic task generation Feasible with Combine deterministic
+
+
+--- PAGE 18 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 18
+safeguards planning rules with AI
+suggestions
+Marketplace Feasible as a scoped Human identity
+platform module verification,
+moderation, offers, and
+transaction controls
+Event Organizer tools Feasible Define logistics,
+commitment, and
+classification records
+Holder administration Feasible Strong authorization,
+staff permissions, and
+audit history
+Android/iOS/Web support Conditional Depends on selected
+libraries and
+platform-specific
+capabilities
+Production operation Not yet established Requires security,
+hosting, support,
+backup, monitoring, and
+acceptance testing
+-----------------------------------------------------------------------
+This is a preliminary design-stage assessment, not a completed technical
+audit or measured feasibility result.
+------------------------------------------------------------------------
+18. TECHNICAL FEASIBILITY
+18.1 Proposed technical architecture
+Use a modular client-server architecture unless an audit of the existing
+application demonstrates a better working architecture.
+flowchart TD
+    U[Mobile App: Cosplayer / Event Organizer / Holder] --> UI[Presentation Layer and Role-Based Navigati
+on]
+    UI --> API[Authenticated Backend API]
+    API --> AUTH[Authentication and Authorization]
+    API --> DB[(Structured Database)]
+    API --> FILES[Image and File Storage]
+    API --> RULES[Business Rules and Calculations]
+    API --> AI[AI Orchestration Layer]
+    AI --> VISION[Image Analysis / Computer Vision Service]
+    AI --> LLM[Language Model / Recommendation Service]
+    RULES --> PLAN[Task and Dependency Planner]
+    PLAN --> DB
+
+
+--- PAGE 19 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 19
+    AI --> DB
+    API --> MARKET[Marketplace and Moderation Services]
+    API --> EVENTS[Event Organizer Services]
+    API --> ADMIN[Holder and Staff Administration]
+    API --> NOTIFY[Notification Service]
+Architecture responsibilities
+Mobile client - Displays role-specific screens. - Collects and
+validates user input. - Requests permissions only when needed. - Shows
+consent, progress, errors, recommendations, and confirmation. - Does not
+contain privileged Holder decisions or trusted financial calculations.
+Backend API - Authenticates users and checks authorization for every
+protected operation. - Validates input and enforces business rules. -
+Coordinates project data, AI services, marketplace, event, and Holder
+functions. - Records important user decisions and administrative
+actions.
+Structured database - Stores users, role assignments, staff
+permissions, projects, references, consent records, costume components,
+inventory, budgets, expenses, materials, approaches, tasks,
+dependencies, marketplace records, offers, events, commitments,
+verification decisions, appeals, and audit events. - Uses relationships
+and constraints to prevent inconsistent or orphaned records. - Keeps
+estimates distinct from confirmed prices and actual expenses.
+File storage - Stores uploaded reference images and permitted
+attachments. - Stores file metadata, ownership, consent/processing
+status, and retention information. - Avoids exposing private files
+through public URLs without authorization.
+AI orchestration - Sends only the information required for a
+specific task. - Uses computer vision for image interpretation where
+suitable. - Uses an LLM for explanation, comparison, and contextual
+suggestions. - Validates AI output before saving or displaying it as
+structured system data. - Marks uncertain or unsupported outputs and
+requires user review.
+Business rules and calculations - Calculate currency totals,
+allocations, balances, limits, and structured offer computations
+deterministically. - Validate role permissions, listing category rules,
+status transitions, and task dependencies. - Do not rely on an LLM as
+the source of truth for arithmetic or authorization.
+Task planner - Builds project-specific tasks from confirmed
+components and approaches. - Uses dependencies, durations, deadlines,
+
+
+--- PAGE 20 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 20
+and resource availability where known. - Recalculates only affected
+tasks when a relevant input changes. - Preserves completed and unrelated
+tasks.
+18.2 Technology decisions: confirmed versus not yet confirmed
+The Agent Framework establishes an Expo-oriented testing direction for
+projects using React Native and Expo: - Expo Go is the primary mobile
+testing environment when supported. - Expo Web/browser testing is
+expected when the selected architecture and libraries support it. - Test
+on physical Android/iOS devices, not only browser emulation. - Check
+library compatibility and use a development build if a required native
+module is unsupported by Expo Go.
+However, the source documents do not conclusively establish the final
+backend framework, database engine, hosting provider, AI model/provider,
+image-storage service, or 3D rendering library.
+The design agent must therefore: 1. Inspect the current project and
+existing Figma/code artifacts. 2. Record the technologies actually
+present. 3. Avoid selecting a new stack based only on preference. 4.
+Identify missing decisions and recommend options with trade-offs. 5.
+Keep the UI independent from assumptions about a particular backend
+vendor.
+18.3 Shared data model feasibility
+The Master System Framework requires all four AI components to use the
+same current project context.
+Minimum logical entities to consider:
+-----------------------------------------------------------------------
+Entity Example stored information
+----------------------------------- -----------------------------------
+User Account identity, contact details,
+account status
+Role assignment Cosplayer, Event Organizer, Holder
+Staff assignment Staff member, assigned
+responsibilities, permissions,
+status
+Project Owner, title, description, selected
+
+
+--- PAGE 21 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 21
+character, deadline, total budget
+Reference asset File reference, owner, project,
+consent, analysis status
+Character and variant Character identity,
+canon/fan-art/user-original variant
+Costume component Name, description, color,
+confidence, confirmation state
+Inventory item Owned item, quantity, condition,
+availability
+Budget allocation Component ceiling, estimate,
+confirmed amount
+Expense Actual spending, date, related
+component
+Material/product Name, specifications, source, price
+status, selection
+Build approach Make, Buy, Alter, Commission, user
+decision
+Task Description, status, duration,
+cost, target date
+Task dependency Prerequisite task and dependent
+task
+Project revision Changed input, affected records,
+user approval
+Marketplace listing Owner, category, status, moderation
+result
+Identity verification Applicant, submitted evidence
+reference, Holder decision
+Structured offer Parties, items/services, terms,
+amount, status
+Transaction chat Authorized parties, transaction
+reference, messages
+Appeal Blocked listing, reason, Holder
+decision
+
+
+--- PAGE 22 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 22
+Event logistics Organizer, event record, logistics
+status
+Commitment Person/team, commitment, due date,
+status
+Contest classification Contest category and classification
+record
+Audit event Actor, action, target, timestamp,
+outcome
+-----------------------------------------------------------------------
+This is a logical planning list, not a finalized database schema. The
+technical team must define exact fields, data types, indexes,
+constraints, relationships, retention, and migration strategy.
+18.4 AI and data feasibility
+Image analysis and attire matching
+Feasibility depends on: - Image quality and clarity. - Multiple angles
+and close-up references. - Coverage of canon, fan-art-inspired, and
+user-original variants. - Reliable labels for costume components. -
+Appropriate image-analysis service/model. - A documented evaluation set.
+The interface must support: - Upload and consent. - Analysis progress
+and failure states. - Detected components with confidence/uncertainty. -
+Exact, close, or loose match labels. - Manual correction and entry. -
+User confirmation before saving.
+Do not promise perfect recognition. The checklist explicitly states that
+results depend on reference-library coverage and that new variants may
+initially receive only a loose match.
+Voice input
+Feasibility depends on device/browser permissions and the chosen
+speech-recognition service. The system must: - Request microphone
+permission when needed. - Provide a typed-input alternative. - Display
+the recognized English/Taglish transcript. - Let the user edit and
+confirm the transcript before saving. - Handle unavailable, denied, or
+inaccurate transcription.
+
+
+--- PAGE 23 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 23
+LLM recommendations
+Use an LLM to explain and compare options, not to act as the database or
+rule engine.
+Recommended safeguards: - Supply the confirmed project context and
+relevant records only. - Require structured output for
+recommendations. - Validate returned fields and values. - Label
+estimates and uncertainty. - Do not save consequential changes without
+user approval. - Log model/service errors without exposing private
+prompts or sensitive data.
+Budget calculations
+Use backend code for: - Currency arithmetic. - Budget ceilings and
+allocations. - Remaining balances. - Overspending checks. - Structured
+offer calculations. - Cost changes after a user decision.
+Use integer minor currency units where appropriate to avoid
+floating-point rounding errors. Keep estimated, quoted/confirmed, and
+actual amounts distinct.
+Dynamic task planning
+A hybrid approach is more reliable than asking an LLM to rebuild the
+whole plan: 1. Store confirmed components, approaches, resources, and
+dates. 2. Generate candidate tasks from relevant rules and AI
+suggestions. 3. Validate task dependencies and required fields. 4.
+Identify which tasks depend on the changed component. 5. Recalculate
+affected tasks and costs. 6. Preserve completed and unrelated tasks. 7.
+Present a change summary for user approval.
+18.5 3D visualization feasibility
+The checklist requires rendering items on a single base human body
+model. It does not require a user-specific body scan or fit prediction.
+The UI should communicate: - This is a visual preview on a generic base
+model. - It is not a body measurement or fit guarantee. - Unsupported
+garment/prop types may use a 2D preview or clearly labeled placeholder
+until compatible assets exist.
+The technical audit must determine: - Whether suitable base-model and
+garment assets are available. - Whether assets can be layered,
+
+
+--- PAGE 24 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 24
+recolored, and positioned. - Whether the chosen renderer works on target
+devices. - Expected performance on mid-range phones. - Asset licensing
+and file-size constraints.
+Do not imply that a static image is a fully functional 3D editor.
+18.6 Security, privacy, and authorization feasibility
+Minimum controls: - Secure authentication and session/token handling. -
+Server-side role and permission checks. - Holder-only identity
+verification decisions. - Staff permissions explicitly assigned by
+Holder. - Object-level authorization so users cannot access another
+user's projects or files. - Protected image/file access. - Consent
+before external image processing. - Transaction-scoped marketplace
+chat. - Input validation, rate limiting, and safe error handling. -
+Audit records for Holder actions and sensitive changes. - Backup and
+recovery procedures. - Data retention and deletion rules.
+The Holder may have broad platform deletion authority as requested, but
+the system should record who deleted what and when. Staff must not
+inherit Holder powers automatically.
+The project must decide how deletion interacts with audit records, legal
+retention, account closure, and backup copies. This is an unresolved
+policy decision, not something the UI designer should invent.
+18.7 Technical risks and mitigations
+-----------------------------------------------------------------------
+Risk Consequence Mitigation / design
+response
+----------------------- ----------------------- -----------------------
+Poor reference coverage Weak or incorrect Exact/close/loose
+matches labels, manual
+correction, expandable
+library
+AI hallucinated prices Incorrect budgets Verified source fields;
+label estimates;
+deterministic totals
+Inconsistent shared Conflicting module Shared project record
+context recommendations and revision history
+
+
+--- PAGE 25 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 25
+Task regeneration Lost user progress Dependency-aware
+overwrites work partial updates and
+preservation rules
+Unauthorized Data exposure or Server-side permission
+Holder/staff action destructive changes checks and audit trail
+Large image/3D assets Slow mobile experience Compression,
+thumbnails, lazy
+loading, asset
+optimization
+Expo/native library Features fail on device Compatibility audit and
+incompatibility physical-device testing
+Speech recognition Incorrect saved input Transcript review and
+failure manual text fallback
+Marketplace Legitimate listing Appeal workflow and
+misclassification blocked human Holder review
+External AI outage/cost Feature unavailable or Graceful fallback,
+expensive usage limits,
+retry/error states
+Incomplete backups Data loss Scheduled backups and
+restore testing
+-----------------------------------------------------------------------
+18.8 Technical acceptance and verification
+A feature is not technically verified merely because its screen exists.
+Require evidence at these levels:
+Level Evidence
+------------- ------------------------------------------------------
+Designed Figma frames and component specification
+Prototyped Prototype navigation and interaction states
+Implemented Source code and configuration
+Integrated Client, backend, database, and service communication
+Tested Test cases executed with results
+Verified Expected behavior confirmed on target environment
+Deployed Running in the intended environment with monitoring
+Test categories: - Unit tests for calculations and rules. - Integration
+
+
+--- PAGE 26 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 26
+tests for API/database/AI-service boundaries. - End-to-end tests for
+role-based user journeys. - Regression tests for updates and preserved
+tasks. - Security and authorization tests. - Usability tests with
+representative users. - Performance tests for image and 3D screens. -
+Compatibility tests on supported Android, iOS, and Web environments.
+Follow the Agent Framework's Expo guidance: physical-device Expo Go
+testing where supported, browser testing where supported, and a
+development build where required by native dependencies.
+------------------------------------------------------------------------
+19. OPERATIONAL FEASIBILITY
+19.1 Intended operational users
+-------------------------------------------------------------------------
+User Main operational Typical activities
+responsibilities
+----------------------- ----------------------- -------------------------
+Cosplayer Plan and manage Brief project, confirm
+personal cosplay pieces, review
+projects suggestions, manage
+budget/materials/tasks,
+use marketplace
+Event Organizer Manage event-related Track logistics,
+operational records commitments, and contest
+classifications
+Holder Administer the platform Verify identities,
+moderate listings, manage
+staff/access, review
+appeals, manage
+records/content
+-------------------------------------------------------------------------
+The system should be understandable to users with varying levels of
+technical and cosplay experience.
+19.2 Operational workflows
+
+
+--- PAGE 27 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 27
+Cosplayer workflow
+ Register/sign in.
+ Create a project using text, image, or both.
+ Enter budget, deadline, skills, inventory, and tools.
+ Review image-processing consent.
+ Review detected costume components or use manual entry.
+ Confirm character, variant, and pieces.
+ Review the four AI components' recommendations.
+ Accept, reject, or edit suggestions.
+ Track budget, materials, approaches, and tasks.
+ Review updates when project information changes.
+ 
+Event Organizer workflow
+ Sign in under Event Organizer.
+ Open the Organizer dashboard.
+ Create or update logistics records.
+ Manage commitments and statuses.
+ Maintain contest classifications.
+ Review notifications and outstanding records.
+ 
+Holder workflow
+ Sign in as Holder.
+ Review verification queue.
+ Manually approve or reject identity verification.
+ Review new or blocked listings.
+ Review appeals and decide outcomes.
+ Manage user accounts and platform content.
+ Manage staff accounts, assignments, and permissions.
+ Perform administrative deletion when needed.
+ Review administrative activity history.
+ 
+19.3 Staff operations under Holder
+The user's latest clarification requires Holder to manage staff
+accordingly. The system should support configurable staff management
+without inventing final job titles or granting staff unapproved powers.
+Provide: - Staff directory. - Add/edit staff profile. - Assign
+responsibilities. - Configure permissions. - Activate/deactivate staff
+access. - Reassign work. - View staff activity relevant to assigned
+
+
+--- PAGE 28 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 28
+duties. - Revoke access when necessary.
+Potential permission categories for Holder to configure: - Verification
+support (administrative processing only; final identity decision remains
+Holder-only). - Listing review support (if explicitly authorized; final
+policy to be confirmed). - Event/logistics support. - User support. -
+Content/record management.
+Important: These are possible permission categories for
+configuration, not confirmed staff roles. The Holder remains the only
+administrator and the final identity-verification decision-maker. Staff
+must not automatically receive unrestricted deletion or Holder
+privileges.
+19.4 Operational requirements
+For real operation, ForgeMind needs: - A maintained mobile
+application. - Reliable backend and database hosting. - File/image
+storage. - AI and speech services where enabled. - Internet connectivity
+for server-backed features. - User support and issue-reporting
+process. - Holder availability for manual verification and appeals. -
+Staff onboarding and permission assignment. - Content/category policy
+maintenance. - Backup, monitoring, and incident response. - User
+guidance for consent, AI uncertainty, and marketplace limitations.
+The checklist does not specify actual staffing headcount, operating
+hours, service-level targets, or support budget. These must be
+established by the project team.
+19.5 Training and usability
+Provide simple, contextual help: - First-project walkthrough for
+Cosplayers. - Explanation of exact/close/loose matching. - Clear
+difference between estimate, confirmed quote, and actual expense. -
+Explanation that AI suggestions require user review. - Voice transcript
+correction. - Holder guidance for identity verification and appeals. -
+Staff guidance for assigned permissions and escalation to Holder. -
+Event Organizer guidance for logistics, commitments, and contest
+classifications.
+Use plain language, visible progress, helpful empty states, and
+actionable error messages. Avoid relying on color alone to communicate
+status.
+
+
+--- PAGE 29 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 29
+19.6 Operational limitations and human responsibilities
+Some functions intentionally remain human-controlled: - Holder identity
+verification. - User acceptance of AI recommendations. - User
+confirmation of transcribed voice input. - User correction/confirmation
+of detected attire pieces. - Holder appeal decisions. - User decisions
+about spending and build approach.
+The marketplace category screen only checks whether a listing is within
+permitted cosplay scope. It does not establish item authenticity,
+safety, condition, or legal ownership.
+The system does not process payments, arrange shipping, mediate
+disputes, track live location, or resolve external logistics failures
+beyond notification. Operational instructions and UI must not imply
+otherwise.
+19.7 Operational risks and mitigations
+-----------------------------------------------------------------------
+Risk Operational impact Mitigation
+----------------------- ----------------------- -----------------------
+Holder verification Users cannot Queue, status
+backlog list/trade/chat visibility, staff
+support where
+authorized, Holder
+workload monitoring
+Staff permission Unauthorized access or Explicit permission
+confusion delays matrix, least
+privilege, clear
+assignment screens
+Users misunderstand AI Overreliance on Explain uncertainty and
+output suggestions require confirmation
+Incomplete user Poor recommendations Guided inventory entry
+inventory and editable records
+Missing reference Low match quality Manual variant naming
+variants and user-submitted
+references
+
+
+--- PAGE 30 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 30
+Marketplace false block Legitimate listing Appeal submission and
+delayed Holder review
+Event records become Poor coordination Status, owner, due
+outdated date, and update
+history
+Poor onboarding Abandoned projects Guided setup and
+contextual help
+Service interruption AI or app functions Graceful failure
+unavailable states, manual
+alternatives,
+operational monitoring
+Staff turnover Unassigned Reassignment and access
+responsibilities deactivation workflow
+-----------------------------------------------------------------------
+19.8 Operational acceptance criteria
+Before operational readiness is claimed, verify that: - Each role can
+sign in and sees only its authorized functions. - Cosplayers can
+complete a project through manual entry even if AI services are
+unavailable. - Users can understand and confirm AI-generated or
+transcribed results. - Holder can complete identity verification
+manually. - Holder can manage staff and revoke staff access. - Staff
+permissions are enforced by the backend, not only hidden in the UI. -
+Holder can moderate listings and decide appeals. - Administrative
+deletion requires clear target confirmation and is recorded. - Event
+Organizer can manage logistics, commitments, and contest
+classifications. - Users can see status and recover from common
+errors. - Support, backup, and incident procedures have been documented.
+------------------------------------------------------------------------
+20. FEASIBILITY QUESTIONS AND DECISIONS STILL
+REQUIRED
+Do not guess these details. Record them as open decisions and ask the
+project owner when they materially affect architecture or scope.
+
+
+--- PAGE 31 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 31
+Technical decisions
+  What is the current application framework and version?
+  What backend framework and API architecture are already in use?
+  Which database engine and hosting environment are selected?
+  Which AI/image-analysis provider or model will be used?
+  Which speech-to-text service supports English/Taglish adequately?
+  Where will uploaded images and reference assets be stored?
+  Which 3D rendering library and base-model assets are feasible?
+  What are the expected number of users, images, and concurrent
+ requests?
+  What are the AI service cost limits and usage quotas?
+  What data retention and deletion rules apply?
+ 
+Operational decisions
+  How many Holder-managed staff members are expected?
+  Which staff responsibilities are needed?
+  Which actions can staff perform without Holder approval?
+  Does Holder alone make all identity-verification decisions? The
+ checklist says yes.
+  What are the expected verification and appeal response times?
+  Who maintains permitted listing categories and reference-library
+ content?
+  Who provides user support and handles service incidents?
+  What are the expected operating hours and support capacity?
+  What onboarding or training materials will be provided?
+ 
+Feasibility process
+For every open decision: 1. State why it matters. 2. Identify available
+options. 3. Compare cost, complexity, risk, and maintainability. 4.
+Recommend a practical option. 5. Record the owner's decision. 6. Update
+architecture, screens, and acceptance criteria.
+------------------------------------------------------------------------
+21. FEASIBILITY REPORT REQUIRED FROM THE
+DESIGN/TECHNICAL AGENT
+The agent must produce a separate feasibility report after inspecting
+
+
+--- PAGE 32 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 32
+the current Figma file and, when source code is available, the current
+application.
+Required report structure:
+Executive summary.
+ Scope reviewed and evidence inspected.
+ Technical feasibility by module.
+ Proposed architecture and data flow.
+ Data model and integration requirements.
+ AI service and dataset dependencies.
+ Mobile, Web, and 3D feasibility.
+ Security and privacy requirements.
+ Operational feasibility by user role.
+ Holder and staff operating model.
+ Technical and operational risks.
+ Cost/resource dependencies (only when evidence is available;
+ otherwise identify unknowns).
+ Open decisions and assumptions.
+ Test and acceptance plan.
+ Overall conclusion: feasible, feasible with conditions, or not yet
+ established.
+For each conclusion, label it: - Source-confirmed --- explicitly
+supported by supplied project documents. - Observed --- verified in
+the actual Figma file or source code. - Recommended --- proposed by
+the agent based on engineering judgment. - Unknown --- requires
+owner input or technical testing.
+Do not state that the system is fully feasible or production-ready until
+the required dependencies, implementation, and tests have been verified.
+------------------------------------------------------------------------
+22. FEASIBILITY-AWARE DESIGN AGENT INSTRUCTIONS
+When designing each screen, include the operational and technical states
+needed for the real workflow.
+For each major feature, consider: - Normal state. - Loading state. -
+Empty state. - Error/unavailable state. - Permission denied state. -
+Validation state. - Uncertain AI result. - User correction state. -
+Confirmation state. - Saved state. - Unauthorized access state where
+relevant.
+
+
+--- PAGE 33 ---
+FORGEMIND | CONSOLIDATED DESIGN & AGENT HANDOFF
+Page 33
+Do not design only the ideal happy path.
+Use realistic but clearly illustrative sample data. Do not invent actual
+sellers, verified prices, real AI accuracy percentages, operational
+response times, staff headcounts, or production status.
+Where a feature depends on an external AI service, database, speech
+service, file storage, or 3D engine, show the dependency in the
+technical notes and design the appropriate failure/fallback state.
+The final Figma handoff should let a developer understand: - What the
+screen does. - Which role can access it. - What data it reads. - What
+data it changes. - Which service or backend rule it depends on. - What
+the user must confirm. - What happens if the operation fails. - What
+tests are needed.
+End of feasibility extension.

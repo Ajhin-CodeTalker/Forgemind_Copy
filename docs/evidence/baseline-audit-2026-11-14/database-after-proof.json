@@ -1,0 +1,12 @@
+{
+  "read_only": true,
+  "protected_tables": 18,
+  "unchanged": true,
+  "changed": [],
+  "catalog": [
+    {
+      "status": "draft",
+      "count": 11
+    }
+  ]
+}

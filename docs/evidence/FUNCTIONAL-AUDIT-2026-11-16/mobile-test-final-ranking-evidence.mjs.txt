@@ -1,0 +1,13 @@
+✔ sourced partial BUY price changes relevant factor but never proves total affordability (7.3624ms)
+✔ documented EVA tools affect only explicitly selected workflow; user availability is separate evidence (0.8403ms)
+✔ future price evidence remains unknown; legacy estimates and untouched variants are not verified (0.6618ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 532.0481
+
+

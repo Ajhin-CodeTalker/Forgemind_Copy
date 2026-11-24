@@ -1,0 +1,16 @@
+✔ DELETE uses canonical API base, local alias, backend ID and real bearer format (86.6324ms)
+✔ stale backend 404 identifies missing route and never reports success (15.6179ms)
+✔ HTTP 401 rejects confirmation without local deletion (14.5508ms)
+✔ HTTP 403 rejects confirmation without local deletion (13.0007ms)
+✔ HTTP 503 rejects confirmation without local deletion (10.1339ms)
+✔ account mismatch is explicit; missing session and network failure never succeed (31.0891ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 599.7483
+
+

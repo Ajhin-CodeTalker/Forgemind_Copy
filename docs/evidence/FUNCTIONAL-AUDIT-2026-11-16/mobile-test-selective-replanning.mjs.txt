@@ -1,0 +1,13 @@
+✔ Selective re-planning: Rejected proposal preserves all tasks (2.0743ms)
+✔ Task status values: completed, pending, in_progress are valid (0.3385ms)
+✔ Task generation markers: generated flag and planning_source tracking (0.1904ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 533.8258
+
+

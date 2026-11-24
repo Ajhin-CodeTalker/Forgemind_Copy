@@ -1,0 +1,116 @@
+✔ installed React Navigation parses and round-trips / (23.3399ms)
+✔ installed React Navigation parses and round-trips /projects/proj-local-123 (3.2341ms)
+✔ installed React Navigation parses and round-trips /projects/proj-local-123/planning (0.5248ms)
+✔ installed React Navigation parses and round-trips /briefing?projectId=proj-local-123 (1.151ms)
+✔ installed React Navigation parses and round-trips /projects/proj-local-123/components (0.3321ms)
+✔ installed React Navigation parses and round-trips /projects/new (0.2446ms)
+✔ installed React Navigation parses and round-trips /projects/create (0.1967ms)
+✔ installed React Navigation parses and round-trips /characters (5.9977ms)
+✔ installed React Navigation parses and round-trips /marketplace (9.0032ms)
+✔ installed React Navigation parses and round-trips /items (3.1905ms)
+✔ installed React Navigation parses and round-trips /profile (10.156ms)
+✖ opaque IDs remain exact strings, including encoded spaces and slash (1.4031ms)
+✖ direct project URLs include Home in navigation state without fabricating browser history (0.2599ms)
+✖ all registered ProjectStackNavigator screens remain linkable (2.3181ms)
+✔ all registered CharacterStackNavigator screens remain linkable (1.5017ms)
+✔ all registered OwnedItemStackNavigator screens remain linkable (0.8044ms)
+✔ all registered MarketplaceStackNavigator screens remain linkable (0.6787ms)
+✔ all registered ProfileStackNavigator screens remain linkable (0.6404ms)
+✔ all registered EventsStackNavigator screens remain linkable (0.8085ms)
+✔ all registered LogisticsStackNavigator screens remain linkable (0.8391ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 17
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 548.282
+
+✖ failing tests:
+
+test at scripts\test-web-linking.mjs:24:1
+✖ opaque IDs remain exact strings, including encoded spaces and slash (1.4031ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'ProjectDashboard'
+  - 'proj-custom / costume'
+  
+      at TestContext.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-web-linking.mjs:27:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'ProjectDashboard',
+    expected: 'proj-custom / costume',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at scripts\test-web-linking.mjs:29:1
+✖ direct project URLs include Home in navigation state without fabricating browser history (0.2599ms)
+  TypeError: Cannot read properties of undefined (reading 'state')
+      at TestContext.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-web-linking.mjs:31:55)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7)
+
+test at scripts\test-web-linking.mjs:39:4
+✖ all registered ProjectStackNavigator screens remain linkable (2.3181ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      'AllProjects',
+  -   'CalendarBrowse',
+  -   'CharacterCatalog',
+  -   'ContestsList',
+  -   'CreateCharacter',
+  -   'CreateInviteMeetup',
+  -   'CreateProject',
+  -   'EventMeetups',
+  -   'InviteMeetupDetail',
+  -   'InviteMeetupsHome',
+  -   'JoinInviteMeetup',
+  -   'NewBrief',
+  -   'PlanningBrief',
+  -   'ProjectDashboard',
+  -   'ProjectPlanning',
+  -   'ProjectsList',
+  -   'ReferenceReview'
+    ]
+  
+      at TestContext.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-web-linking.mjs:43:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'AllProjects' ],
+    expected: [
+      'AllProjects',        'CalendarBrowse',
+      'CharacterCatalog',   'ContestsList',
+      'CreateCharacter',    'CreateInviteMeetup',
+      'CreateProject',      'EventMeetups',
+      'InviteMeetupDetail', 'InviteMeetupsHome',
+      'JoinInviteMeetup',   'NewBrief',
+      'PlanningBrief',      'ProjectDashboard',
+      'ProjectPlanning',    'ProjectsList',
+      'ReferenceReview'
+    ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+

@@ -1,0 +1,16 @@
+{
+  "files": [
+    "forgemind-mobile/src/components/FloatingAssistant.tsx",
+    "forgemind-mobile/src/components/AssistantFeedbackSettings.tsx",
+    "forgemind-mobile/src/utils/assistantConversation.ts",
+    "forgemind-mobile/src/utils/assistantDrafts.ts",
+    "forgemind-mobile/src/contexts/ProjectsContext.tsx",
+    "forgemind-backend/src/planning/assistant.ts"
+  ],
+  "hits": [],
+  "patterns": [
+    "Alert.alert",
+    "{ expression && <Text"
+  ],
+  "hooksInMap": "Reviewed callbacks; hooks stay in component bodies."
+}

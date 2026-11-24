@@ -1,0 +1,97 @@
+# FORGEMIND FLOWCHARTS
+
+## Page 1 --- How ForgeMind works
+
+**AI-powered planning from idea to build**
+
+### Main app flow --- 8 steps
+
+1.  Sign In.
+2.  Short Brief: skill, budget, date, owned items.
+3.  Choose Character or Upload Image.
+4.  AI Reads Image.
+5.  Check Pieces.
+6.  See on 3D Model.
+7.  Plan Budget and Materials.
+8.  My Projects.
+
+### Four AI components
+
+1.  Budget Guidance.
+2.  Character Suggestion.
+3.  Attire and Materials.
+4.  Task Planning.
+
+### Flowchart color legend
+
+-   Purple = user screens/actions.
+-   Teal = AI actions.
+-   Amber = user decisions.
+-   Grey = data/storage.
+
+## Page 2 --- AI Budget Guidance and Adaptive Re-planning
+
+1.  Project Brief + Confirmed Pieces.
+2.  AI suggests a spending ceiling per part.
+3.  User reviews and adjusts.
+4.  Ceilings saved.
+5.  User logs cost.
+6.  Decision: Over ceiling?
+    -   No: update totals.
+    -   Yes: AI recomputes budget and shows four options:
+        -   Rebalance.
+        -   Raise total budget.
+        -   Choose cheaper option.
+        -   Accept overspend.
+7.  User chooses an option.
+8.  Budget context updated.
+
+Principle: AI proposes; user decides.
+
+## Page 3 --- Character Suggestion and Resource-Based Customization
+
+1.  Inputs include owned items, budget, skill, and deadline.
+2.  AI ranks characters/variants with reasons.
+3.  User picks one.
+4.  If character is not in the library:
+    -   4a. Upload reference image.
+    -   4b. AI proposes colors and tags.
+    -   4c. User confirms.
+5.  3D base body shows owned and missing pieces.
+6.  User customizes: Wear Owned, Recolor, accept or reject approximated
+    pieces.
+7.  Save to My Project.
+
+## Page 4 --- Attire Analysis and Materials Recommendation
+
+1.  User uploads reference image.
+2.  Consent screen: "Image sent to AI".
+    -   If declined: stop and offer manual entry.
+    -   If accepted: continue.
+3.  AI detects pieces with colors and confidence.
+4.  User confirms or fixes each piece.
+5.  Check whether an exact match is found.
+    -   Yes: show as matched.
+    -   No: label "Approximated"; user decides Use Anyway or Skip.
+6.  AI recommends materials per piece and Buy-or-Make direction.
+7.  User saves to project.
+
+## Page 5 --- Dynamic Task Planning
+
+1.  Confirmed look + inventory + budget + deadline.
+2.  AI generates tasks, order, and effort estimate.
+3.  User views plan.
+4.  User edits, reorders, adds, or rejects tasks.
+5.  AI regenerates affected tasks, costs, and readiness.
+6.  Updated plan.
+7.  Loop back to user views plan.
+
+The plan is generated per project, not fixed.
+
+## Page 6 --- Human Control and Data Rules
+
+1.  AI only suggests; user confirms results.
+2.  Consent before sending any image or text.
+3.  Fixed catalog data, computed reasoning.
+
+Exception: automatic listing block in marketplace.

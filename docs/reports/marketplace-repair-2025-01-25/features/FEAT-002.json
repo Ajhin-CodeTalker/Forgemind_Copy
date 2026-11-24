@@ -1,0 +1,39 @@
+{
+  "id": "FEAT-002",
+  "type": "fix",
+  "description": "Fix inventory photo retrieval and display in CreateListingScreen: resolve 404 errors for ba91a9e7-4bd5-4f21-bf15-8eb6b0f6faa4.jpg and c927a368-5393-4575-a25d-2b8533e44c6b.jpg, remove React Native Web text node errors",
+  "status": "pending",
+  "steps": [
+    "Investigate 404 errors: query owned_attire table for items with photo_urls containing 'ba91a9e7-4bd5-4f21-bf15-8eb6b0f6faa4' or 'c927a368-5393-4575-a25d-2b8533e44c6b'",
+    "Check photo_urls format: examine whether these are /inventory/photos/ paths, /uploads/owned-items/ legacy paths, data URIs, or HTTP URLs",
+    "Check filesystem: search forgemind-backend/private/inventory-photos/ for these UUID filenames across all user subdirectories",
+    "Check legacy location: search forgemind-backend/uploads/owned-items/ for these files",
+    "Root cause analysis: determine why these specific photos return 404 (missing files, wrong path format in DB, authentication issue, or user_id mismatch)",
+    "Fix approach 1: If files exist but path format is wrong, write data migration to normalize photo_urls to /inventory/photos/{uuid}.{ext} format",
+    "Fix approach 2: If files missing, identify orphaned references and either remove from photo_urls array or mark items as having missing photos",
+    "Fix approach 3: If authentication issue, verify CrossPlatformImage component correctly passes Authorization header for /inventory/photos/ requests",
+    "Fix React Native Web text node error: grep forgemind-mobile/src/screens/cosplayer/CreateListingScreen.tsx for bare text nodes inside <View> components, wrap all text in <Text> components",
+    "Specific fix: line 555 area and inventory item rendering section likely has <View><bare text></View> pattern that must become <View><Text>bare text</Text></View>",
+    "Test fix: run Expo web server, navigate to Create Listing, check browser console for 404s and React Native Web warnings",
+    "Verify all 20 inventory items (19 free items per investigation findings) display photos correctly without console errors"
+  ],
+  "acceptance_criteria": [
+    "No 404 errors for ba91a9e7-4bd5-4f21-bf15-8eb6b0f6faa4.jpg or c927a368-5393-4575-a25d-2b8533e44c6b.jpg in browser console",
+    "No 'Unexpected text node cannot be child of <View>' errors in browser console",
+    "All 19 free inventory items display photos or graceful fallback in Create Listing screen",
+    "CrossPlatformImage component logs show successful photo loads, not errors",
+    "OwnedAttireContext logs show '19/20 items reported with usable photos' or better"
+  ],
+  "verification": [
+    "Start backend: cd forgemind-backend && npm run dev",
+    "Start mobile web: cd forgemind-mobile && expo start --web",
+    "Sign in with test account at localhost:8081",
+    "Navigate to Owned Items → Create Listing",
+    "Open browser DevTools console, filter for errors and warnings",
+    "Confirm: no 404 image requests, no React Native Web text warnings",
+    "Confirm: inventory items render with photos or 'Photo missing' fallback icon",
+    "Check OwnedAttireContext console logs for photo count and usability stats"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

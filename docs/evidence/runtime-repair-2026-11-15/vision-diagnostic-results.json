@@ -1,0 +1,26 @@
+{
+  "synthetic_only": true,
+  "results": [
+    {
+      "core": "costume_analysis",
+      "status": "fallback_to_manual",
+      "reason": "provider_unavailable",
+      "attempts": 1,
+      "component_count": 0,
+      "trace": {
+        "http_status": 503,
+        "finish_reason": null,
+        "retry_after": null,
+        "provider_error_code": null,
+        "limit_window": null,
+        "limit_tokens": null,
+        "requested_tokens": null,
+        "used_tokens": null,
+        "output_limit": 4096,
+        "response_format": "json_schema",
+        "reply_characters": 0,
+        "json_valid": false
+      }
+    }
+  ]
+}

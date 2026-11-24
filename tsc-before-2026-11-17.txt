@@ -1,0 +1,599 @@
+__tests__/budgetGuidanceService.test.ts(10,1): error TS2304: Cannot find name 'jest'.
+__tests__/budgetGuidanceService.test.ts(13,1): error TS2304: Cannot find name 'jest'.
+__tests__/budgetGuidanceService.test.ts(14,21): error TS2304: Cannot find name 'jest'.
+__tests__/budgetGuidanceService.test.ts(19,1): error TS2304: Cannot find name 'jest'.
+__tests__/budgetGuidanceService.test.ts(26,1): error TS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/budgetGuidanceService.test.ts(27,3): error TS2593: Cannot find name 'beforeEach'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/budgetGuidanceService.test.ts(28,5): error TS2304: Cannot find name 'jest'.
+__tests__/budgetGuidanceService.test.ts(29,30): error TS2503: Cannot find namespace 'jest'.
+__tests__/budgetGuidanceService.test.ts(32,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/budgetGuidanceService.test.ts(39,11): error TS2304: Cannot find name 'expect'.
+__tests__/budgetGuidanceService.test.ts(43,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/budgetGuidanceService.test.ts(51,5): error TS2304: Cannot find name 'expect'.
+__tests__/budgetGuidanceService.test.ts(54,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/budgetGuidanceService.test.ts(61,11): error TS2304: Cannot find name 'expect'.
+__tests__/budgetGuidanceService.test.ts(65,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/budgetGuidanceService.test.ts(72,11): error TS2304: Cannot find name 'expect'.
+__tests__/costumeAnalysisService.test.ts(11,1): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(12,1): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(15,1): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(16,24): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(20,1): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(21,28): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(21,37): error TS7006: Parameter 'x' implicitly has an 'any' type.
+__tests__/costumeAnalysisService.test.ts(24,1): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(25,21): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(25,30): error TS7006: Parameter 'base64' implicitly has an 'any' type.
+__tests__/costumeAnalysisService.test.ts(25,38): error TS7006: Parameter 'max' implicitly has an 'any' type.
+__tests__/costumeAnalysisService.test.ts(28,1): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(32,1): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(33,22): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(34,17): error TS2339: Property 'aiProcessing' does not exist on type 'PhotoSendConsent'.
+__tests__/costumeAnalysisService.test.ts(34,55): error TS2339: Property 'storageUse' does not exist on type 'PhotoSendConsent'.
+__tests__/costumeAnalysisService.test.ts(42,1): error TS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(43,3): error TS2593: Cannot find name 'beforeEach'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(44,5): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(45,30): error TS2503: Cannot find namespace 'jest'.
+__tests__/costumeAnalysisService.test.ts(56,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(65,49): error TS2345: Argument of type '{ image: string; skill: string; tools: string[]; consent: { aiProcessing: "consent"; storageUse: "consent"; }; signal: AbortSignal; }' is not assignable to parameter of type '{ image: string; skill: string; tools: string[]; consent: PhotoSendConsent; signal: AbortSignal; onStage?: ((stage: "sending" | "analyzing") => void) | undefined; }'.
+  Types of property 'consent' are incompatible.
+    Type '{ aiProcessing: "consent"; storageUse: "consent"; }' is missing the following properties from type 'PhotoSendConsent': consent, characterArtOnly
+__tests__/costumeAnalysisService.test.ts(66,5): error TS2304: Cannot find name 'expect'.
+__tests__/costumeAnalysisService.test.ts(69,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(78,49): error TS2345: Argument of type '{ image: string; skill: string; tools: string[]; consent: { aiProcessing: "consent"; storageUse: "consent"; }; signal: AbortSignal; }' is not assignable to parameter of type '{ image: string; skill: string; tools: string[]; consent: PhotoSendConsent; signal: AbortSignal; onStage?: ((stage: "sending" | "analyzing") => void) | undefined; }'.
+  Types of property 'consent' are incompatible.
+    Type '{ aiProcessing: "consent"; storageUse: "consent"; }' is missing the following properties from type 'PhotoSendConsent': consent, characterArtOnly
+__tests__/costumeAnalysisService.test.ts(79,5): error TS2304: Cannot find name 'expect'.
+__tests__/costumeAnalysisService.test.ts(82,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(91,11): error TS2304: Cannot find name 'expect'.
+__tests__/costumeAnalysisService.test.ts(91,41): error TS2345: Argument of type '{ image: string; skill: string; tools: string[]; consent: { aiProcessing: "consent"; storageUse: "consent"; }; signal: AbortSignal; }' is not assignable to parameter of type '{ image: string; skill: string; tools: string[]; consent: PhotoSendConsent; signal: AbortSignal; onStage?: ((stage: "sending" | "analyzing") => void) | undefined; }'.
+  Types of property 'consent' are incompatible.
+    Type '{ aiProcessing: "consent"; storageUse: "consent"; }' is missing the following properties from type 'PhotoSendConsent': consent, characterArtOnly
+__tests__/costumeAnalysisService.test.ts(95,1): error TS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(96,3): error TS2593: Cannot find name 'beforeEach'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(97,5): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(98,30): error TS2503: Cannot find namespace 'jest'.
+__tests__/costumeAnalysisService.test.ts(109,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(116,11): error TS2304: Cannot find name 'expect'.
+__tests__/costumeAnalysisService.test.ts(116,41): error TS2345: Argument of type '{ image: string; skill: string; tools: string[]; consent: { aiProcessing: "consent"; storageUse: "consent"; }; signal: AbortSignal; }' is not assignable to parameter of type '{ image: string; skill: string; tools: string[]; consent: PhotoSendConsent; signal: AbortSignal; onStage?: ((stage: "sending" | "analyzing") => void) | undefined; }'.
+  Types of property 'consent' are incompatible.
+    Type '{ aiProcessing: "consent"; storageUse: "consent"; }' is missing the following properties from type 'PhotoSendConsent': consent, characterArtOnly
+__tests__/costumeAnalysisService.test.ts(119,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(126,11): error TS2304: Cannot find name 'expect'.
+__tests__/costumeAnalysisService.test.ts(126,41): error TS2345: Argument of type '{ image: string; skill: string; tools: string[]; consent: { aiProcessing: "consent"; storageUse: "consent"; }; signal: AbortSignal; }' is not assignable to parameter of type '{ image: string; skill: string; tools: string[]; consent: PhotoSendConsent; signal: AbortSignal; onStage?: ((stage: "sending" | "analyzing") => void) | undefined; }'.
+  Types of property 'consent' are incompatible.
+    Type '{ aiProcessing: "consent"; storageUse: "consent"; }' is missing the following properties from type 'PhotoSendConsent': consent, characterArtOnly
+__tests__/costumeAnalysisService.test.ts(130,1): error TS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(131,3): error TS2593: Cannot find name 'beforeEach'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(132,5): error TS2304: Cannot find name 'jest'.
+__tests__/costumeAnalysisService.test.ts(133,30): error TS2503: Cannot find namespace 'jest'.
+__tests__/costumeAnalysisService.test.ts(138,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/costumeAnalysisService.test.ts(147,11): error TS2304: Cannot find name 'expect'.
+__tests__/costumeAnalysisService.test.ts(147,41): error TS2345: Argument of type '{ image: string; skill: string; tools: string[]; consent: { aiProcessing: "decline"; storageUse: "consent"; }; signal: AbortSignal; }' is not assignable to parameter of type '{ image: string; skill: string; tools: string[]; consent: PhotoSendConsent; signal: AbortSignal; onStage?: ((stage: "sending" | "analyzing") => void) | undefined; }'.
+  Types of property 'consent' are incompatible.
+    Type '{ aiProcessing: "decline"; storageUse: "consent"; }' is missing the following properties from type 'PhotoSendConsent': consent, characterArtOnly
+__tests__/costumeAnalysisService.test.ts(148,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(7,3): error TS2322: Type '"segmentation"' is not assignable to type '"pose" | "fallback"'.
+__tests__/referenceValidation.test.ts(30,1): error TS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(31,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(32,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(35,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(36,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(39,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(40,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(43,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(44,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(47,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(50,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(53,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(54,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(57,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(59,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(62,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(64,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(64,33): error TS2345: Argument of type '{ schema_version: number; image: { width: number; height: number; }; method: "pose" | "fallback"; mode: "full"; components: AIComponent[]; warnings: string[]; }' is not assignable to parameter of type 'ReferenceResult'.
+  Types of property 'schema_version' are incompatible.
+    Type 'number' is not assignable to type '1'.
+__tests__/referenceValidation.test.ts(67,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(69,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(72,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(74,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(77,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(80,5): error TS2304: Cannot find name 'expect'.
+__tests__/referenceValidation.test.ts(83,3): error TS2593: Cannot find name 'test'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.
+__tests__/referenceValidation.test.ts(86,5): error TS2304: Cannot find name 'expect'.
+docs/evidence/backup-2026-11-11/untracked/src/components/CharacterRecommendationsPanel.tsx(3,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CharacterRecommendationsPanel.tsx(4,43): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CharacterRecommendationsPanel.tsx(5,29): error TS2307: Cannot find module '../contexts/ProjectsContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CharacterRecommendationsPanel.tsx(6,35): error TS2307: Cannot find module '../contexts/UserCharactersContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CharacterRecommendationsPanel.tsx(7,39): error TS2307: Cannot find module '../data/variantSpecifications' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CharacterRecommendationsPanel.tsx(9,27): error TS2307: Cannot find module '../utils/budgetGuidance' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CharacterRecommendationsPanel.tsx(31,25): error TS7006: Parameter 'resource' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/CharacterRecommendationsPanel.tsx(31,35): error TS7006: Parameter 'i' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/CharacterRecommendationsPanel.tsx(40,42): error TS7006: Parameter 'x' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeAnalysisDetails.tsx(3,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeAnalysisDetails.tsx(4,24): error TS2307: Cannot find module './buttons/Button' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(3,42): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(4,29): error TS2307: Cannot find module './reference/Collapsible' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(6,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(7,30): error TS2307: Cannot find module '../constants/consentText' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(8,35): error TS2307: Cannot find module '../utils/photoConsent' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(10,34): error TS2307: Cannot find module '../services/ReferenceExtractionService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(11,32): error TS2307: Cannot find module '../services/PlanningBriefService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(22,62): error TS7006: Parameter 'h' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(30,118): error TS7006: Parameter '_' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(30,120): error TS7006: Parameter 'i' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/CostumeIntelligencePanel.tsx(59,86): error TS7006: Parameter 'x' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(3,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(4,29): error TS2307: Cannot find module '../contexts/ProjectsContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(5,43): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(6,29): error TS2307: Cannot find module './reference/Collapsible' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(10,33): error TS2307: Cannot find module '../services/BudgetGuidanceService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(11,34): error TS2307: Cannot find module '../services/ReferenceExtractionService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(12,34): error TS2307: Cannot find module '../utils/referenceReviews' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(13,37): error TS2307: Cannot find module '../types/referenceExtraction' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(14,27): error TS2307: Cannot find module '../utils/budgetGuidance' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(25,106): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(33,107): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(39,117): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(41,39): error TS7006: Parameter 'component' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(50,119): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(59,83): error TS7006: Parameter 'id' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/DynamicPlanPanel.tsx(67,172): error TS7006: Parameter 'id' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(3,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(4,43): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(5,29): error TS2307: Cannot find module './reference/Collapsible' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(6,61): error TS2307: Cannot find module '../services/FrameworkLearningService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(7,42): error TS2307: Cannot find module '../utils/frameworkLearning' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(8,34): error TS2307: Cannot find module '../services/ReferenceExtractionService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(9,34): error TS2307: Cannot find module '../utils/referenceReviews' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(11,30): error TS2307: Cannot find module '../utils/colorNames' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(25,228): error TS7006: Parameter 'data' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(25,285): error TS7006: Parameter 'e' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(26,40): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(26,46): error TS7006: Parameter 'index' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(28,133): error TS7006: Parameter 'hex' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(30,68): error TS7006: Parameter 'p' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(30,113): error TS7006: Parameter 'option' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/MaterialsPlanningPanel.tsx(40,423): error TS7006: Parameter 'p' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/ProjectFoundationPanel.tsx(3,43): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/ProjectFoundationPanel.tsx(4,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/ProjectFoundationPanel.tsx(5,29): error TS2307: Cannot find module '../contexts/ProjectsContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/ProjectFoundationPanel.tsx(36,40): error TS7006: Parameter 'component' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/ProjectFoundationPanel.tsx(41,42): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/components/projects/PlanningSection.tsx(3,26): error TS2307: Cannot find module '../../contexts/ThemeContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/components/projects/PlanningSection.tsx(4,51): error TS2307: Cannot find module '../../theme' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(3,29): error TS2307: Cannot find module '../contexts/ProjectsContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(4,25): error TS2307: Cannot find module '../contexts/UserContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(5,32): error TS2307: Cannot find module '../contexts/OwnedAttireContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(6,27): error TS2307: Cannot find module '../contexts/EventsContext' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(7,32): error TS2307: Cannot find module '../services/PlanningBriefService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(8,34): error TS2307: Cannot find module '../services/ReferenceExtractionService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(9,32): error TS2307: Cannot find module '../services/LocalAiConsentService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(10,38): error TS2307: Cannot find module '../services/BudgetGuidanceService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(12,50): error TS2307: Cannot find module '../data' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(17,42): error TS7006: Parameter 'p' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/hooks/useProjectContext.ts(27,94): error TS7006: Parameter 'b' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/navigation/webLinking.ts(2,44): error TS2307: Cannot find module './ProjectStackNavigator' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/navigation/webLinking.ts(3,46): error TS2307: Cannot find module './CharacterStackNavigator' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/navigation/webLinking.ts(4,46): error TS2307: Cannot find module './OwnedItemStackNavigator' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/navigation/webLinking.ts(5,48): error TS2307: Cannot find module './MarketplaceStackNavigator' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/navigation/webLinking.ts(6,44): error TS2307: Cannot find module './ProfileStackNavigator' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/navigation/webLinking.ts(7,43): error TS2307: Cannot find module './EventsStackNavigator' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/navigation/webLinking.ts(8,46): error TS2307: Cannot find module './LogisticsStackNavigator' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/services/CostumeAnalysisService.ts(3,37): error TS2307: Cannot find module './OutfitPhotoService' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/services/CostumeAnalysisService.ts(6,37): error TS2307: Cannot find module '../utils/planningBriefs' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/services/CostumeAnalysisService.ts(7,35): error TS2307: Cannot find module '../utils/outfitPhoto' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/services/CostumeAnalysisService.ts(8,39): error TS2307: Cannot find module '../types/outfitPhoto' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/services/CostumeAnalysisService.ts(22,79): error TS7006: Parameter 'value' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/services/ReferenceImageService.ts(3,37): error TS2307: Cannot find module '../utils/planningBriefs' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/characterRecommendations.ts(1,43): error TS2307: Cannot find module '../data/variantSpecifications' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/characterRecommendations.ts(13,43): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/characterRecommendations.ts(13,64): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/characterRecommendations.ts(21,38): error TS7006: Parameter 'r' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/characterRecommendations.ts(22,34): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ beginner: number; intermediate: number; advanced: number; expert: number; }'.
+docs/evidence/backup-2026-11-11/untracked/src/utils/characterRecommendations.ts(22,56): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ beginner: number; intermediate: number; advanced: number; expert: number; }'.
+docs/evidence/backup-2026-11-11/untracked/src/utils/componentResources.ts(1,40): error TS2307: Cannot find module '../types/referenceExtraction' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/componentResources.ts(2,34): error TS2307: Cannot find module '../types/owned-attire' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/componentResources.ts(14,56): error TS7006: Parameter 'd' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/componentResources.ts(34,31): error TS7006: Parameter 'name' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/costumeReview.ts(2,38): error TS2307: Cannot find module '../types/referenceExtraction' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/costumeReview.ts(3,57): error TS2307: Cannot find module './referenceReviews' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(1,52): error TS2307: Cannot find module './budgetGuidance' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(2,38): error TS2307: Cannot find module '../types/referenceExtraction' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(7,36): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(8,35): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(8,61): error TS7006: Parameter 'edit' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(9,35): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(12,48): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(12,87): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(13,68): error TS18046: 's' is of type 'unknown'.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(14,61): error TS18046: 'actual' is of type 'unknown'.
+docs/evidence/backup-2026-11-11/untracked/src/utils/currentBudgetAssessment.ts(16,26): error TS18046: 'actual' is of type 'unknown'.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(2,36): error TS2307: Cannot find module '../types/projects' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(3,38): error TS2307: Cannot find module '../types/referenceExtraction' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(10,49): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(15,98): error TS7006: Parameter 'r' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(18,56): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(23,186): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(24,27): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(24,30): error TS7006: Parameter 'i' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(25,503): error TS7006: Parameter 'x' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(25,587): error TS7006: Parameter 'x' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(57,155): error TS7006: Parameter 'x' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(68,123): error TS7006: Parameter 'id' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(81,54): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(82,39): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(82,41): error TS7006: Parameter 'i' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/dynamicPlanning.ts(94,203): error TS2345: Argument of type '{}' is not assignable to parameter of type 'string'.
+docs/evidence/backup-2026-11-11/untracked/src/utils/projectBriefConnection.ts(1,30): error TS2307: Cannot find module '../types/projects' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/projectBriefConnection.ts(2,41): error TS2307: Cannot find module '../types/planningBrief' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/projectBriefConnection.ts(3,46): error TS2307: Cannot find module './planningBriefs' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/projectBriefConnection.ts(21,58): error TS7006: Parameter 'b' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/projectChangeProposals.ts(1,36): error TS2307: Cannot find module '../types/projects' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/projectChangeProposals.ts(2,38): error TS2307: Cannot find module '../types/referenceExtraction' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/projectChangeProposals.ts(3,31): error TS2307: Cannot find module './componentPlanning' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/projectChangeProposals.ts(15,70): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/projectChangeProposals.ts(22,26): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/projectChangeProposals.ts(23,12): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/resourceEvidence.ts(1,80): error TS2307: Cannot find module '../types/referenceExtraction' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/resourceEvidence.ts(2,34): error TS2307: Cannot find module '../types/owned-attire' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(1,52): error TS2307: Cannot find module '../types/projects' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(2,36): error TS2307: Cannot find module '../types/planningBrief' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(3,38): error TS2307: Cannot find module '../types/referenceExtraction' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(4,34): error TS2307: Cannot find module '../types/owned-attire' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(5,33): error TS2307: Cannot find module './budgetGuidance' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(6,31): error TS2307: Cannot find module './localAiConsent' or its corresponding type declarations.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(32,86): error TS18046: 'b' is of type 'unknown'.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(40,53): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(44,95): error TS2363: The right-hand side of an arithmetic operation must be of type 'any', 'number', 'bigint' or an enum type.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(44,95): error TS18048: 'actual' is possibly 'undefined'.
+docs/evidence/backup-2026-11-11/untracked/src/utils/sharedProjectContext.ts(45,102): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(3,37): error TS2307: Cannot find module '../utils/outfitPhoto' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(4,42): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(5,29): error TS2307: Cannot find module './reference/Collapsible' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(6,53): error TS2307: Cannot find module './CostumeAnalysisDetails' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(7,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(8,30): error TS2307: Cannot find module '../constants/consentText' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(9,83): error TS2307: Cannot find module '../services/AiProviderService' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(10,35): error TS2307: Cannot find module '../utils/photoConsent' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(11,34): error TS2307: Cannot find module './ArtworkDeclaration' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(12,40): error TS2307: Cannot find module '../services/CostumeAnalysisService' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(13,34): error TS2307: Cannot find module '../services/ReferenceExtractionService' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(14,32): error TS2307: Cannot find module '../services/PlanningBriefService' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(15,39): error TS2307: Cannot find module '../utils/costumeReview' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(16,38): error TS2307: Cannot find module '../utils/costumeAnalysis' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(17,43): error TS2307: Cannot find module '../utils/sharedProjectContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(45,62): error TS7006: Parameter 'h' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(66,162): error TS7006: Parameter 'value' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(68,185): error TS7006: Parameter '_' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(68,187): error TS7006: Parameter 'i' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(71,53): error TS18046: 'e' is of type 'unknown'.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(72,54): error TS18046: 'e' is of type 'unknown'.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(100,42): error TS7006: Parameter 'p' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(100,44): error TS7006: Parameter 'i' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(115,86): error TS7006: Parameter 'x' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(4,48): error TS2307: Cannot find module '../services/AiProviderService' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(5,30): error TS2307: Cannot find module '../constants/consentText' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(6,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(7,29): error TS2307: Cannot find module '../contexts/ProjectsContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(8,25): error TS2307: Cannot find module '../contexts/UserContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(9,43): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(10,29): error TS2307: Cannot find module './reference/Collapsible' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(12,118): error TS2307: Cannot find module '../utils/dynamicPlanning' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(13,43): error TS2307: Cannot find module '../utils/sharedProjectContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(14,63): error TS2307: Cannot find module '../utils/projectChangeProposals' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(15,33): error TS2307: Cannot find module '../services/BudgetGuidanceService' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(16,34): error TS2307: Cannot find module '../services/ReferenceExtractionService' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(19,29): error TS2307: Cannot find module '../utils/componentPlanning' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(20,28): error TS2307: Cannot find module '../utils/taskRevision' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(21,47): error TS2307: Cannot find module '../utils/projectRecommendations' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(41,31): error TS7006: Parameter 'value' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(49,62): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(49,292): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(50,106): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(51,70): error TS7006: Parameter 'entry' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(52,47): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(52,76): error TS7006: Parameter 'a' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(52,78): error TS7006: Parameter 'b' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(53,38): error TS7006: Parameter 'task' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(60,107): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(75,117): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(77,39): error TS7006: Parameter 'component' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(98,8): error TS18047: 'advice' is possibly 'null'.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(98,36): error TS7006: Parameter 'a' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(98,119): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(98,122): error TS18047: 'advice' is possibly 'null'.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(99,143): error TS18047: 'advice' is possibly 'null'.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(99,156): error TS18047: 'advice' is possibly 'null'.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(107,62): error TS7006: Parameter 'task' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(108,44): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(108,167): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(111,113): error TS7006: Parameter 'id' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(111,145): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(119,23): error TS7006: Parameter 'other' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(119,64): error TS7006: Parameter 'other' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(133,217): error TS7006: Parameter 'id' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(133,249): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(166,30): error TS7006: Parameter 'change' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(167,87): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(167,114): error TS7006: Parameter 'x' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(169,209): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/ProposalHistoryPanel.tsx(2,24): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/ProposalHistoryPanel.tsx(5,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/ProposalHistoryPanel.tsx(6,59): error TS2307: Cannot find module '../utils/proposalHistory' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/ProposalHistoryPanel.tsx(7,29): error TS2307: Cannot find module './reference/Collapsible' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/ProposalHistoryPanel.tsx(8,30): error TS2307: Cannot find module '../types/projects' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/components/ProposalHistoryPanel.tsx(98,132): error TS7006: Parameter 'counts' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/ProposalHistoryPanel.tsx(98,139): error TS7006: Parameter 'id' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/components/ProposalHistoryPanel.tsx(98,251): error TS18046: 'count' is of type 'unknown'.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(11,72): error TS2307: Cannot find module '../../components' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(12,27): error TS2307: Cannot find module '../../components/inputs/DateInput' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(13,59): error TS2307: Cannot find module '../../theme' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(14,54): error TS2307: Cannot find module '../../constants/bodyType' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(15,29): error TS2307: Cannot find module '../../contexts/ProjectsContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(16,27): error TS2307: Cannot find module '../../contexts/EventsContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(17,25): error TS2307: Cannot find module '../../contexts/UserContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(18,50): error TS2307: Cannot find module '../../data' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(19,53): error TS2307: Cannot find module '../../utils/readiness' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(20,59): error TS2307: Cannot find module '../../types/projects' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(21,31): error TS2307: Cannot find module '../../utils/dateHelpers' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(22,34): error TS2307: Cannot find module '../../components/OwnedOutfitPanel' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(23,32): error TS2307: Cannot find module '../../contexts/OwnedAttireContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(24,35): error TS2307: Cannot find module '../../hooks/useProjectContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(25,33): error TS2307: Cannot find module '../../components/projects/PlanningSection' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(26,38): error TS2307: Cannot find module '../../components/ProjectWorkflowPanel' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(27,35): error TS2307: Cannot find module '../../components/DeleteProjectAction' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(28,35): error TS2307: Cannot find module '../../components/FloatingAssistant' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(99,34): error TS7006: Parameter 'p' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(130,42): error TS7006: Parameter 'e' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(151,28): error TS2571: Object is of type 'unknown'.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(151,89): error TS18046: 'b' is of type 'unknown'.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(151,131): error TS7006: Parameter 'sum' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(151,136): error TS7006: Parameter 'b' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(152,30): error TS2571: Object is of type 'unknown'.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(152,92): error TS18046: 'b' is of type 'unknown'.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(152,141): error TS7006: Parameter 'b' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(152,166): error TS7006: Parameter 'sum' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(152,171): error TS7006: Parameter 'b' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(157,47): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(225,178): error TS7006: Parameter 'action' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(244,117): error TS7006: Parameter 'sum' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(244,121): error TS7006: Parameter 'p' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(247,44): error TS7006: Parameter 'text' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(268,236): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(268,340): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(269,57): error TS7006: Parameter 'component' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(285,93): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(285,255): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(287,30): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(287,123): error TS7006: Parameter 'task' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(330,43): error TS7006: Parameter 'event' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(371,35): error TS7006: Parameter 'milestone' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(459,28): error TS7006: Parameter 'task' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(509,42): error TS7006: Parameter 'w' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(509,87): error TS7006: Parameter 'w' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx(541,29): error TS7006: Parameter 'item' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(4,32): error TS2307: Cannot find module '../../contexts/OwnedAttireContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(5,35): error TS2307: Cannot find module '../../contexts/UserCharactersContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(6,29): error TS2307: Cannot find module '../../contexts/ProjectsContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(7,25): error TS2307: Cannot find module '../../contexts/UserContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(8,26): error TS2307: Cannot find module '../../contexts/ThemeContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(9,34): error TS2307: Cannot find module '../../components/OwnedOutfitPanel' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(10,37): error TS2307: Cannot find module '../../components/BudgetGuidancePanel' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(11,38): error TS2307: Cannot find module '../../config/planningCapabilities' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(12,37): error TS2307: Cannot find module '../../theme' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(13,35): error TS2307: Cannot find module '../../hooks/useProjectContext' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(14,40): error TS2307: Cannot find module '../../components/ProjectFoundationPanel' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(15,47): error TS2307: Cannot find module '../../components/CharacterRecommendationsPanel' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(16,40): error TS2307: Cannot find module '../../components/MaterialsPlanningPanel' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(18,38): error TS2307: Cannot find module '../../components/ProjectWorkflowPanel' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(19,37): error TS2307: Cannot find module '../../utils/projectWorkflow' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(21,35): error TS2307: Cannot find module '../../components/FloatingAssistant' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(33,37): error TS7006: Parameter 'candidate' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx(34,33): error TS7006: Parameter 'candidate' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/types/referenceExtraction.ts(1,39): error TS2307: Cannot find module './extractedOutfit' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/types/referenceExtraction.ts(2,52): error TS2307: Cannot find module '../utils/costumeAnalysis' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/utils/referenceReviews.ts(2,50): error TS2307: Cannot find module '../types/extractedOutfit' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/utils/referenceReviews.ts(3,22): error TS2307: Cannot find module '../data/outfitKeywords.json' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/utils/referenceReviews.ts(4,21): error TS2307: Cannot find module '../data/outfitPalette.json' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/utils/referenceReviews.ts(5,41): error TS2307: Cannot find module './costumeAnalysis' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/utils/referenceReviews.ts(6,72): error TS2307: Cannot find module './resourceEvidence' or its corresponding type declarations.
+docs/reports/components-editable-backup-2026-11-17/src/utils/referenceReviews.ts(18,142): error TS7006: Parameter 'p' implicitly has an 'any' type.
+docs/reports/components-editable-backup-2026-11-17/src/utils/referenceReviews.ts(61,99): error TS7006: Parameter 'p' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(3,37): error TS2307: Cannot find module '../utils/outfitPhoto' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(4,42): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(5,29): error TS2307: Cannot find module './reference/Collapsible' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(6,53): error TS2307: Cannot find module './CostumeAnalysisDetails' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(7,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(8,30): error TS2307: Cannot find module '../constants/consentText' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(9,83): error TS2307: Cannot find module '../services/AiProviderService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(10,35): error TS2307: Cannot find module '../utils/photoConsent' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(11,34): error TS2307: Cannot find module './ArtworkDeclaration' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(12,40): error TS2307: Cannot find module '../services/CostumeAnalysisService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(13,34): error TS2307: Cannot find module '../services/ReferenceExtractionService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(14,32): error TS2307: Cannot find module '../services/PlanningBriefService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(15,39): error TS2307: Cannot find module '../utils/costumeReview' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(16,34): error TS2307: Cannot find module '../utils/referenceReviews' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(17,28): error TS2307: Cannot find module '../utils/buildLabels' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(18,38): error TS2307: Cannot find module '../utils/costumeAnalysis' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(19,43): error TS2307: Cannot find module '../utils/sharedProjectContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(50,62): error TS7006: Parameter 'h' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(71,162): error TS7006: Parameter 'value' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(76,53): error TS18046: 'e' is of type 'unknown'.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(77,54): error TS18046: 'e' is of type 'unknown'.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(106,42): error TS7006: Parameter 'p' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(106,44): error TS7006: Parameter 'i' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(128,86): error TS7006: Parameter 'x' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(133,46): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx(133,52): error TS7006: Parameter 'index' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(1,28): error TS2307: Cannot find module '../utils/buildLabels' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(4,48): error TS2307: Cannot find module '../services/AiProviderService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(5,30): error TS2307: Cannot find module '../constants/consentText' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(6,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(7,29): error TS2307: Cannot find module '../contexts/ProjectsContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(8,25): error TS2307: Cannot find module '../contexts/UserContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(9,43): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(10,29): error TS2307: Cannot find module './reference/Collapsible' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(11,38): error TS2307: Cannot find module './ProposalHistoryPanel' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(12,118): error TS2307: Cannot find module '../utils/dynamicPlanning' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(13,43): error TS2307: Cannot find module '../utils/sharedProjectContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(14,63): error TS2307: Cannot find module '../utils/projectChangeProposals' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(15,33): error TS2307: Cannot find module '../services/BudgetGuidanceService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(16,34): error TS2307: Cannot find module '../services/ReferenceExtractionService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(17,34): error TS2307: Cannot find module '../utils/referenceReviews' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(18,37): error TS2307: Cannot find module '../types/referenceExtraction' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(19,29): error TS2307: Cannot find module '../utils/componentPlanning' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(20,28): error TS2307: Cannot find module '../utils/taskRevision' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(21,47): error TS2307: Cannot find module '../utils/projectRecommendations' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(42,31): error TS7006: Parameter 'value' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(50,62): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(50,292): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(51,106): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(52,70): error TS7006: Parameter 'entry' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(53,47): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(53,76): error TS7006: Parameter 'a' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(53,78): error TS7006: Parameter 'b' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(54,38): error TS7006: Parameter 'task' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(61,107): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(76,117): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(78,39): error TS7006: Parameter 'component' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(99,8): error TS18047: 'advice' is possibly 'null'.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(99,36): error TS7006: Parameter 'a' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(99,119): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(99,122): error TS18047: 'advice' is possibly 'null'.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(100,143): error TS18047: 'advice' is possibly 'null'.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(100,156): error TS18047: 'advice' is possibly 'null'.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(108,62): error TS7006: Parameter 'task' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(109,44): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(109,167): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(112,113): error TS7006: Parameter 'id' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(112,145): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(120,23): error TS7006: Parameter 'other' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(120,64): error TS7006: Parameter 'other' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(134,217): error TS7006: Parameter 'id' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(134,249): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(144,151): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(168,30): error TS7006: Parameter 'change' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(169,87): error TS7006: Parameter 't' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(169,114): error TS7006: Parameter 'x' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx(171,209): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(3,43): error TS2307: Cannot find module './index' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(4,26): error TS2307: Cannot find module '../contexts/ThemeContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(5,29): error TS2307: Cannot find module '../contexts/ProjectsContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(6,34): error TS2307: Cannot find module '../services/ReferenceExtractionService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(7,32): error TS2307: Cannot find module '../services/PlanningBriefService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(8,38): error TS2307: Cannot find module '../services/BudgetGuidanceService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(9,28): error TS2307: Cannot find module '../utils/buildLabels' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(10,85): error TS2307: Cannot find module '../utils/componentEditing' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(11,57): error TS2307: Cannot find module '../utils/referenceReviews' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(12,28): error TS2307: Cannot find module '../utils/budgetAdapter' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(13,40): error TS2307: Cannot find module '../utils/referenceRecovery' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(14,43): error TS2307: Cannot find module '../utils/sharedProjectContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(15,73): error TS2307: Cannot find module '../types/referenceExtraction' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(32,47): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(33,44): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(40,51): error TS7006: Parameter 'tool' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(96,65): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(111,152): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(114,17): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(122,50): error TS7006: Parameter 'tool' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(130,22): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx(149,81): error TS7006: Parameter 'value' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(3,43): error TS2307: Cannot find module '../../components' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(4,30): error TS2307: Cannot find module '../../constants/consentText' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(5,32): error TS2307: Cannot find module '../../services/LocalAiConsentService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(6,39): error TS2307: Cannot find module '../../utils/localAiConsent' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(7,25): error TS2307: Cannot find module '../../contexts/UserContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(8,26): error TS2307: Cannot find module '../../contexts/ThemeContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(9,32): error TS2307: Cannot find module '../../contexts/OwnedAttireContext' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(10,34): error TS2307: Cannot find module '../../components/OwnedOutfitPanel' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(11,32): error TS2307: Cannot find module '../../services/PlanningBriefService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(12,52): error TS2307: Cannot find module '../../services/ReferenceExtractionService' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(13,121): error TS2307: Cannot find module '../../utils/referenceReviews' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(14,34): error TS2307: Cannot find module '../../utils/colorNames' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(15,31): error TS2307: Cannot find module '../../utils/warningMessages' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(16,29): error TS2307: Cannot find module '../../components/reference/Collapsible' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(17,31): error TS2307: Cannot find module '../../components/reference/ReferenceCard' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(18,46): error TS2307: Cannot find module '../../components/reference/StepTabs' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(19,28): error TS2307: Cannot find module '../../components/reference/StatusChip' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(20,24): error TS2307: Cannot find module '../../components/reference/Swatch' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(21,59): error TS2307: Cannot find module '../../theme' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(22,36): error TS2307: Cannot find module '../../types/planningBrief' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(23,73): error TS2307: Cannot find module '../../types/referenceExtraction' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(24,21): error TS2307: Cannot find module '../../data/outfitPalette.json' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(25,40): error TS2307: Cannot find module '../../components/FrameworkLearningPanel' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(26,31): error TS2307: Cannot find module '../../utils/componentPlanning' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(27,54): error TS2307: Cannot find module '../../components/CostumeAnalysisDetails' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(28,62): error TS2307: Cannot find module '../../utils/referenceRecovery' or its corresponding type declarations.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(136,98): error TS7006: Parameter 'next' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(156,290): error TS7006: Parameter 'previous' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(173,48): error TS7006: Parameter 'next' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(187,142): error TS7006: Parameter 'component' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(187,153): error TS7006: Parameter 'i' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(195,27): error TS7006: Parameter 'group' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(195,127): error TS7006: Parameter 'piece' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(197,35): error TS7006: Parameter 'component' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(197,46): error TS7006: Parameter 'i' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(207,64): error TS7006: Parameter 'hex' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(207,120): error TS7006: Parameter 'color' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(207,167): error TS7031: Binding element 'hex' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(207,172): error TS7031: Binding element 'name' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(233,133): error TS7006: Parameter 'id' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(233,137): error TS7006: Parameter 'material' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(233,202): error TS7006: Parameter 'component' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(254,57): error TS7006: Parameter 'type' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(257,86): error TS7006: Parameter 'color' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(257,136): error TS7006: Parameter 'color' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(257,424): error TS7006: Parameter 'color' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(261,97): error TS7006: Parameter 'material' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(267,196): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(267,289): error TS7006: Parameter 'c' implicitly has an 'any' type.
+docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx(278,112): error TS7006: Parameter 'c' implicitly has an 'any' type.
+scripts-backup/scripts/check_add_item.ts(9,29): error TS2307: Cannot find module '../src/types/owned-attire' or its corresponding type declarations.
+scripts-backup/scripts/check_add_item.ts(112,57): error TS7006: Parameter 'u' implicitly has an 'any' type.
+scripts-backup/scripts/check_add_item.ts(126,59): error TS7006: Parameter 'u' implicitly has an 'any' type.
+scripts-backup/scripts/check_garment_mapping.ts(9,40): error TS2307: Cannot find module '../src/utils/wearing' or its corresponding type declarations.
+scripts-backup/scripts/check_garment_mapping.ts(10,34): error TS2307: Cannot find module '../src/types/owned-attire' or its corresponding type declarations.
+scripts-backup/scripts/print_flask_body.ts(4,44): error TS2307: Cannot find module '../src/utils/mockCatalog' or its corresponding type declarations.
+scripts-backup/scripts/test_before_after.ts(5,44): error TS2307: Cannot find module '../src/utils/mockCatalog' or its corresponding type declarations.
+scripts-backup/scripts/test_real_data_scoring.ts(12,44): error TS2307: Cannot find module '../src/utils/mockCatalog' or its corresponding type declarations.
+src/contexts/ChatContext.tsx(89,46): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(initialValue: AppStateStatus): RefObject<AppStateStatus>', gave the following error.
+    Argument of type 'string | null | undefined' is not assignable to parameter of type 'AppStateStatus'.
+      Type 'undefined' is not assignable to type 'AppStateStatus'.
+  Overload 2 of 3, '(initialValue: AppStateStatus | null): RefObject<AppStateStatus | null>', gave the following error.
+    Argument of type 'string | null | undefined' is not assignable to parameter of type 'AppStateStatus | null'.
+      Type 'undefined' is not assignable to type 'AppStateStatus | null'.
+  Overload 3 of 3, '(initialValue: AppStateStatus | undefined): RefObject<AppStateStatus | undefined>', gave the following error.
+    Argument of type 'string | null | undefined' is not assignable to parameter of type 'AppStateStatus | undefined'.
+      Type 'null' is not assignable to type 'AppStateStatus | undefined'.
+src/screens/cosplayer/ChatThreadScreen.tsx(119,32): error TS2339: Property 'scrollToEnd' does not exist on type '((props: Omit<ScrollViewProps, "ref"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ Context: Context<...>; }>'.
+src/screens/cosplayer/ChatThreadScreen.tsx(272,9): error TS2322: Type 'RefObject<(((props: Omit<ScrollViewProps, "ref"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<...>) | null>' is not assignable to type 'Ref<ScrollViewInstance> | undefined'.
+  Type 'RefObject<(((props: Omit<ScrollViewProps, "ref"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<...>) | null>' is not assignable to type 'RefObject<ScrollViewInstance | null>'.
+    Type '(((props: Omit<ScrollViewProps, "ref"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ ...; }>) | null' is not assignable to type 'ScrollViewInstance | null'.
+      Type '((props: Omit<ScrollViewProps, "ref"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ Context: Context<...>; }>' is not assignable to type 'ScrollViewInstance | null'.
+src/screens/cosplayer/CreateListingScreen.tsx(463,21): error TS2367: This comparison appears to be unintentional because the types '"" | TransactionType' and '"commission"' have no overlap.
+src/screens/cosplayer/CreateListingScreen.tsx(466,40): error TS2345: Argument of type '"commission"' is not assignable to parameter of type 'SetStateAction<"" | TransactionType>'.
+src/screens/cosplayer/CreateListingScreen.tsx(474,28): error TS2367: This comparison appears to be unintentional because the types '"" | TransactionType' and '"commission"' have no overlap.
+src/screens/cosplayer/CreateListingScreen.tsx(478,21): error TS2367: This comparison appears to be unintentional because the types '"" | TransactionType' and '"commission"' have no overlap.
+src/screens/cosplayer/CreateListingScreen.tsx(484,21): error TS2367: This comparison appears to be unintentional because the types '"" | TransactionType' and '"commission"' have no overlap.
+src/screens/cosplayer/OwnedItemDetail.tsx(187,9): error TS2345: Argument of type 'string | null | undefined' is not assignable to parameter of type 'string | undefined'.
+  Type 'null' is not assignable to type 'string | undefined'.
+src/screens/shared/ShareableCardScreen.tsx(112,36): error TS2345: Argument of type 'RefObject<((props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to parameter of type 'CaptureTarget'.
+  Type 'RefObject<((props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'RefObject<HostElement | Component<{}, {}, any> | null>'.
+    Type '((props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null' is not assignable to type 'HostElement | Component<{}, {}, any> | null'.
+      Type '(props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode' is not assignable to type 'HostElement | Component<{}, {}, any> | null'.
+src/screens/shared/ShareableCardScreen.tsx(144,36): error TS2345: Argument of type 'RefObject<((props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to parameter of type 'CaptureTarget'.
+  Type 'RefObject<((props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'RefObject<HostElement | Component<{}, {}, any> | null>'.
+    Type '((props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null' is not assignable to type 'HostElement | Component<{}, {}, any> | null'.
+      Type '(props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode' is not assignable to type 'HostElement | Component<{}, {}, any> | null'.
+src/screens/shared/ShareableCardScreen.tsx(230,15): error TS2322: Type 'RefObject<((props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'Ref<ReactNativeElement> | undefined'.
+  Type 'RefObject<((props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'RefObject<ReactNativeElement | null>'.
+    Type '((props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null' is not assignable to type 'ReactNativeElement | null'.
+      Type '(props: Omit<ViewProps, "ref"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode' is not assignable to type 'ReactNativeElement'.
+src/utils/photoConsent.ts(9,30): error TS5097: An import path can only end with a '.ts' extension when 'allowImportingTsExtensions' is enabled.
+tests/task-c1a-provider-wiring.test.ts(7,51): error TS5097: An import path can only end with a '.ts' extension when 'allowImportingTsExtensions' is enabled.
+tests/task-c1a-provider-wiring.test.ts(8,32): error TS5097: An import path can only end with a '.ts' extension when 'allowImportingTsExtensions' is enabled.
+tests/task-c1a-provider-wiring.test.ts(9,30): error TS5097: An import path can only end with a '.ts' extension when 'allowImportingTsExtensions' is enabled.
+tools/diag1/saved/costumeBuilder.CURRENT.ts(13,27): error TS2307: Cannot find module '../data/costumeStyles.json' or its corresponding type declarations.

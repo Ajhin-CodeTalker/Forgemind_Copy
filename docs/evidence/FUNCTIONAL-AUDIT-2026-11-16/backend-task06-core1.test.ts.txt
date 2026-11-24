@@ -1,0 +1,27 @@
+✔ below estimated cost exceeds; above cost within, reserve included (9.7468ms)
+✔ ceilings never masquerade as prices and unknown never yields feasible (1.1138ms)
+✔ missing prices, unit mismatch, missing labor and shipping remain unknown (1.4337ms)
+✔ owned materials cost zero while labor and shipping remain included (0.5252ms)
+✔ owned component retains historic expenses without another purchase (0.6561ms)
+✔ confirmed price overrides estimates without double counting actual expenses (0.5635ms)
+✔ actual expenses above confirmed price are included (0.593ms)
+✔ proposal rejection leaves the exact input unchanged; budget changes recalculate (1.7919ms)
+✔ component sync preserves confirmed prices, actual expenses and unrelated allocation (0.9297ms)
+✔ fractional material quantities round up to centavos (0.4871ms)
+✔ invalid price catalog, duplicates, date, currency, quantity and overflow rejected (1.7805ms)
+✔ past deadline warns without inventing labor duration (1.6744ms)
+✔ declined/revoked consent and unavailable configuration never invoke transport (0.9915ms)
+✔ structured provider reasoning uses allowlisted summary and returns measured tokens, unknown cost (3.7133ms)
+✔ malformed reasoning and fabricated numerical claims are rejected (0.3623ms)
+✔ timeout returns safely for nonresponsive transport (11.5435ms)
+✔ rate limit bounds repeated paid requests (1.9091ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1099.0142
+
+

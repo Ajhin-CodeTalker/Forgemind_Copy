@@ -1,0 +1,28 @@
+✔ only a verified role may post (2.4316ms)
+✔ sell and commission need seller or both (0.4825ms)
+✔ a trade is open to any verified role (0.3066ms)
+✔ an unverified or roleless account posts nothing (0.4346ms)
+✔ service categories only take commissions (1.6801ms)
+✔ item categories take sell and trade only (0.2731ms)
+✔ an unknown category is treated as an item category, not a free pass (0.2406ms)
+✔ allowedPostTypes is the intersection of role and category (0.3349ms)
+✔ the public seller name prefers the seller display name and never an email (0.3176ms)
+✔ exactly three post types are accepted (0.3889ms)
+✔ the four retired post types are recognised as retired, not as nonsense (0.3247ms)
+✔ a retired post type is a 400 that names the type and the three that exist (2.3317ms)
+✔ sell needs a price greater than zero (1.4061ms)
+✔ commission needs a starting rate greater than zero (0.445ms)
+✔ trade needs both items and its estimated value is optional (0.7025ms)
+✔ a commission does not need a condition and gets the storage default (0.4874ms)
+✔ a sell still needs a condition, because a thing on a shelf has one (0.4272ms)
+✔ the legacy transaction_type still maps onto its three surviving values (0.2912ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2534.0228
+
+

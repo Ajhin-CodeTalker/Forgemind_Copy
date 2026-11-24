@@ -1,0 +1,53 @@
+--- a/forgemind-mobile/scripts/start-all.ps1
++++ b/forgemind-mobile/scripts/start-all.ps1
+@@ -109,10 +109,6 @@
+     Write-Host "  All ports already free" -ForegroundColor Gray
+ }
+ 
+-# Also kill any stray node/python processes
+-Get-Process -Name "node" -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+-Get-Process -Name "python","pythonw" -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+-
+ # -------------------------------------------------------------------------
+ # 1. Tailscale Check
+ # -------------------------------------------------------------------------
+--- a/forgemind-mobile/scripts/stop-all.ps1
++++ b/forgemind-mobile/scripts/stop-all.ps1
+@@ -91,37 +91,6 @@
+     Write-Host "  All ports already free" -ForegroundColor Gray
+ }
+ 
+-# Stop PowerShell jobs
+-Write-Step "Stopping PowerShell jobs..."
+-$jobs = @(Get-Job | Where-Object { $_.State -eq "Running" })
+-if ($jobs.Count -gt 0) {
+-    $jobs | Stop-Job
+-    $jobs | Remove-Job -Force
+-    Write-Success "Stopped $($jobs.Count) job(s)"
+-} else {
+-    Write-Host "  No running jobs found" -ForegroundColor Gray
+-}
+-
+-# Stop node processes (backend, Metro)
+-Write-Step "Stopping Node processes..."
+-$nodeProcs = @(Get-Process -Name "node" -ErrorAction SilentlyContinue)
+-if ($nodeProcs.Count -gt 0) {
+-    $nodeProcs | Stop-Process -Force -ErrorAction SilentlyContinue
+-    Write-Success "Stopped $($nodeProcs.Count) Node process(es)"
+-} else {
+-    Write-Host "  No Node processes found" -ForegroundColor Gray
+-}
+-
+-# Stop Python processes (Flask)
+-Write-Step "Stopping Python processes..."
+-$pythonProcs = @(Get-Process -Name "python","pythonw" -ErrorAction SilentlyContinue)
+-if ($pythonProcs.Count -gt 0) {
+-    $pythonProcs | Stop-Process -Force -ErrorAction SilentlyContinue
+-    Write-Success "Stopped $($pythonProcs.Count) Python process(es)"
+-} else {
+-    Write-Host "  No Python processes found" -ForegroundColor Gray
+-}
+-
+ # Verify ports are free
+ Write-Host ""
+ Write-Step "Verifying ports are free..."

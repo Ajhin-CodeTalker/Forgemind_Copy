@@ -1,0 +1,19 @@
+{
+  "backup": "C:\\Users\\Alord\\AppData\\Local\\Temp\\forgemind-c1a-before",
+  "files": {
+    "src/types/planningBrief.ts": "e11e1212df2104d919d2d9e28ed04f0cfc9756055bc29a11f636992a837e32b0",
+    "src/types/referenceExtraction.ts": "1bb096143397506d5c7a66b4dd25b64ece77fb10b3d5fd212b4698476d9cc23d",
+    "src/utils/planningBriefs.ts": "9157f963ef9b4eaf0f4fcbe27905b59f0d9d28cc8bfb008cca3b7d153dac1e34",
+    "src/utils/sharedProjectContext.ts": "a362a37b24a6a4c7489f4819abde4030eaa90b159c5b8ff5e67b4138d5f72675",
+    "src/utils/referenceReviews.ts": "382f0d15023810f853356efc193fb60720408e6fdf8c11f83f61d3bd28769283",
+    "src/services/PlanningBriefService.ts": "f079f601ea7d76e33334dab304f5a48227028967b58d83dba99e775f9cac4418",
+    "src/hooks/useProjectContext.ts": "477aa656eadc8fa14f34498897dc8b7856b71ebe78c8129403d634158c304186",
+    "src/components/BudgetGuidancePanel.tsx": "4803a66f8aa66acb9af4d61c82efe08ee1328b2ae175d949fb562cdbf746dcbf",
+    "src/screens/cosplayer/ProjectPlanningScreen.tsx": "84f9369ad13eb29c987a0fe8d670c5da58f684d43001bb9da455a05bd5f9cc10",
+    "src/screens/cosplayer/PlanningBriefScreen.tsx": "38821e1b39962ca8df6587950b57e145b4c9edd0438b500ddf55a238caa2c54e",
+    "src/screens/cosplayer/ReferenceReviewScreen.tsx": "b4eaf49f3b310e41cfc04d23a3aabdc3602a5ec6793a7d5bda026a1025cdfea0",
+    "src/contexts/ProjectsContext.tsx": "96c42b6d125949b12c77b31d5fb8f1660ae5c5fa6a9a9f4186fd517e8bc177e2",
+    "scripts/test-planning-briefs.mjs": "cebaa08da199858f206a38276ba5ba8ecb2b4f37e5458ece4a8f7cc6a6e89f59"
+  },
+  "durable_backup": "docs/evidence/c1a-2026-11-14/pre-task-files"
+}

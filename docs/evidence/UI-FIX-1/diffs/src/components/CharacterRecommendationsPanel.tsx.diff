@@ -1,0 +1,32 @@
+diff --git a/docs/evidence/UI-FIX-1/backup/src/components/CharacterRecommendationsPanel.tsx.before b/forgemind-mobile/src/components/CharacterRecommendationsPanel.tsx
+index c7bde94..776f3b6 100644
+--- a/docs/evidence/UI-FIX-1/backup/src/components/CharacterRecommendationsPanel.tsx.before
++++ b/forgemind-mobile/src/components/CharacterRecommendationsPanel.tsx
+@@ -1,5 +1,6 @@
+ import React, { useMemo, useState } from 'react';
+ import { Text, TextInput, View } from 'react-native';
++import { Ionicons } from '@expo/vector-icons';
+ import { useTheme } from '../contexts/ThemeContext';
+ import { Button, ConfirmationModal } from './index';
+ import { useProjects } from '../contexts/ProjectsContext';
+@@ -18,11 +19,17 @@ export function CharacterRecommendationsPanel({ context, onBrief, onReview }: {
+   const ranked = useMemo(() => rankCharacters(context, variantSpecifications, query), [context.revision, query]);
+   return <View style={{ gap: 12 }}>
+     <Text style={{ color: c.text, fontSize: 22, fontWeight: '700' }}>Find a character that fits your resources</Text>
+-    <Text style={{ color: c.textSecondary }}>Local matching · no external AI request. Inventory matches are suggestions to confirm. Catalog coverage: {variantSpecifications.length} variants.</Text>
++    <Text style={{ color: c.textSecondary }}>Match your confirmed pieces with the local catalog.</Text>
++    <Text style={{ color: c.textSecondary, alignSelf: 'flex-start', padding: 8, borderRadius: 12, backgroundColor: c.card, borderWidth: 1, borderColor: c.border }}>{new Set(variantSpecifications.map(v => v.characterName)).size} characters in catalog</Text>
+     <Text style={{color:c.text}}>Current selection: {context.selected_character?.name??context.briefing?.character_name??'not selected'}. Your stated brief and reference are preserved when you review alternatives.</Text>
+     <TextInput accessibilityLabel="Search character recommendations" placeholder="Character, variant, style or description" placeholderTextColor={c.textSecondary} value={query} onChangeText={setQuery} style={{ color: c.text, padding: 14, borderColor: c.border, borderWidth: 1, borderRadius: 12 }} />
+-    <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}><Button sentenceCase title="Edit name, description or image" variant="secondary" onPress={onBrief} /><Button sentenceCase title="Review image and customize pieces" variant="secondary" onPress={onReview} /></View>
+-    {!ranked.length ? <Text style={{ color: c.text }}>No catalog match. Keep your stated character and enter costume pieces manually, or change the search.</Text> : null}
++    <View style={{ gap: 12, width: '100%' }}><Button sentenceCase fullWidth title="Edit name, description or image" variant="secondary" onPress={onBrief} /><Button sentenceCase fullWidth title="Review image and customize pieces" variant="secondary" onPress={onReview} /></View>
++    {!ranked.length ? <View style={{ padding: 18, borderRadius: 18, borderWidth: 1, borderColor: c.border, backgroundColor: c.card, alignItems: 'center', gap: 12 }}>
++      <View style={{ padding: 16, borderRadius: 40, backgroundColor: c.background }}><Ionicons name="search-outline" size={28} color={c.primary}/></View>
++      <Text style={{color:c.text,fontSize:18,fontWeight:'700'}}>No catalog match</Text>
++      <Text style={{color:c.textSecondary,textAlign:'center'}}>Try a different search, or add your costume pieces yourself.</Text>
++      <Button sentenceCase fullWidth title="Add pieces myself" variant="secondary" onPress={onReview}/>
++    </View> : null}
+     {ranked.slice(0, all ? ranked.length : MAX_CARDS).map(r => <View key={r.id} style={{ padding: 18, borderWidth: 1, borderColor: c.border, backgroundColor: c.card, borderRadius: 18, gap: 8 }}>
+       <Text style={{ color: c.text, fontSize: 18, fontWeight: '700' }}>{r.character} · {r.variant}</Text>
+       <Text style={{ color: c.primary }}>{r.score}/100 rule score · {r.difficulty} · Deadline: {r.deadline_status.replace(/_/g, ' ')}</Text>

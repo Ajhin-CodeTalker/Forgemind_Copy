@@ -1,0 +1,34 @@
+✔ web: no upload before choice (28.5706ms)
+✔ web: decline saves preference, enters manual, zero uploads (16.0818ms)
+✔ web: allow and fast double tap produce exactly one actual service POST (13.5405ms)
+✔ web: remembered allowed uploads once without asking (11.4057ms)
+✔ web: remembered declined stays manual with zero uploads (10.709ms)
+✔ web: account A preference does not apply to B (24.1674ms)
+✔ web: preference survives new repository and session (22.0994ms)
+✔ web: reset to Ask shows consent again (19.9118ms)
+✔ web: failed preference save sends nothing (12.8345ms)
+✔ web: closed attempt cannot send or affect next account (9.6747ms)
+✔ android: no upload before choice (9.7088ms)
+✔ android: decline saves preference, enters manual, zero uploads (9.1222ms)
+✔ android: allow and fast double tap produce exactly one actual service POST (7.9516ms)
+✔ android: remembered allowed uploads once without asking (9.4974ms)
+✔ android: remembered declined stays manual with zero uploads (7.0216ms)
+✔ android: account A preference does not apply to B (18.0007ms)
+✔ android: preference survives new repository and session (18.3568ms)
+✔ android: reset to Ask shows consent again (19.2824ms)
+✔ android: failed preference save sends nothing (7.6413ms)
+✔ android: closed attempt cannot send or affect next account (17.1264ms)
+✔ corrupt preference fails closed (8.5195ms)
+✔ expired screen attempt does not resume upload after choice storage resolves (7.6809ms)
+✔ consent modal scrolls body but keeps both action buttons outside scroll area (35.3427ms)
+✔ project without a brief link shows consent before missing-link error and offers manual entry (201.7706ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1776.927
+
+

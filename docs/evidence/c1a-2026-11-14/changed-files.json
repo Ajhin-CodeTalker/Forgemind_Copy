@@ -1,0 +1,26 @@
+{
+  "modified": [
+    "src/types/planningBrief.ts",
+    "src/types/referenceExtraction.ts",
+    "src/utils/planningBriefs.ts",
+    "src/utils/sharedProjectContext.ts",
+    "src/utils/referenceReviews.ts",
+    "src/services/PlanningBriefService.ts",
+    "src/hooks/useProjectContext.ts",
+    "src/components/BudgetGuidancePanel.tsx",
+    "src/screens/cosplayer/ProjectPlanningScreen.tsx",
+    "src/screens/cosplayer/PlanningBriefScreen.tsx",
+    "src/screens/cosplayer/ReferenceReviewScreen.tsx",
+    "src/contexts/ProjectsContext.tsx",
+    "scripts/test-planning-briefs.mjs"
+  ],
+  "new_source": [
+    "src/utils/referenceRecovery.ts"
+  ],
+  "new_tests": [
+    "scripts/test-c1a-reference.mjs",
+    "scripts/c1a-browser.cjs",
+    "scripts/c1a-authenticated-server.cjs"
+  ],
+  "scope": "diff against preserved pre-task working files, not HEAD"
+}

@@ -1,0 +1,16 @@
+✔ deletes selected profile, completed work, expenses, reference copies and history only (2.5832ms)
+✔ foreign ownership and unreadable snapshots cannot delete data (0.4872ms)
+✔ reload tombstone survives failed copy cleanup and retry removes only pending copies (0.8901ms)
+✔ references shared with another active project are preserved (0.3532ms)
+✔ legacy project-id reference review is removed without a linked brief (0.5296ms)
+✔ brief rewrite failure persists cleanup job and reload recovers remaining private copies (1.2747ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 444.0998
+
+

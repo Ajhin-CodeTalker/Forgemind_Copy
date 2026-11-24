@@ -1,0 +1,17 @@
+✔ blocked cases are rejected with the expected code (66.9761ms)
+✔ allowed cases pass, guarding against false positives (23.8599ms)
+✔ a violation names the field that tripped, never the term (11.4023ms)
+✔ display name applies language rules and ignores relevance (1.9938ms)
+✔ normalization folds the obfuscations it claims to (1.0771ms)
+✔ moderation is pure: same input, same output (1.0187ms)
+✔ over-long fields are ignored by moderation, not crashed on (0.6181ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 673.3881
+
+

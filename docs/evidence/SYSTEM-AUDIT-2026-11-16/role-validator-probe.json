@@ -1,0 +1,8 @@
+{
+  "check": "Pure validator accepts caller-supplied head role on registration",
+  "accepted": true,
+  "returned_role": "head",
+  "network_calls": 0,
+  "database_writes": 0,
+  "limitation": "Validator only, not a live signup or end-to-end privilege test"
+}

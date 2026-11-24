@@ -1,0 +1,2 @@
+﻿+3 src/screens/cosplayer/OfferDetailScreen.tsx TS2339 Property 'seller_item_photo_url' does not exist on type 'Offer'.
++3 src/screens/cosplayer/OfferDetailScreen.tsx TS2339 Property 'proposer_item_photo_url' does not exist on type 'Offer'.

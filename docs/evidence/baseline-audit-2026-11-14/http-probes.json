@@ -1,0 +1,55 @@
+[
+  {
+    "url": "http://localhost:3000/health",
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "db": "ok",
+      "vlmKeyConfigured": true,
+      "vlmEnabled": true,
+      "aiProvider": "groq",
+      "photoProvider": "gemini"
+    }
+  },
+  {
+    "url": "http://localhost:5000/health",
+    "status": 200,
+    "body": {
+      "service": "forgemind-ai",
+      "status": "healthy",
+      "version": "1.0.0"
+    }
+  },
+  {
+    "url": "http://localhost:3000/planning/linked/audit",
+    "status": 401,
+    "body": {
+      "error": "invalid_session",
+      "message": "Missing, unknown, or expired session"
+    }
+  },
+  {
+    "url": "http://localhost:3000/project-context",
+    "status": 401,
+    "body": {
+      "error": "invalid_session",
+      "message": "Missing, unknown, or expired session"
+    }
+  },
+  {
+    "url": "http://localhost:3000/inventory",
+    "status": 401,
+    "body": {
+      "error": "invalid_session",
+      "message": "Missing, unknown, or expired session"
+    }
+  },
+  {
+    "url": "http://localhost:3000/api/ai/transcribe",
+    "status": 401,
+    "body": {
+      "error": "invalid_session",
+      "message": "Missing, unknown, or expired session"
+    }
+  }
+]

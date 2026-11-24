@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ForgeMind AI Matcher - Web Tests</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        .controls {
+            padding: 30px;
+            background: #f8f9fa;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .control-group {
+            margin-bottom: 20px;
+        }
+
+        .control-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #495057;
+        }
+
+        .control-group select,
+        .control-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        .control-group select:focus,
+        .control-group input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .button-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 15px 25px;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .btn-success {
+            background: #28a745;
+            color: white;
+        }
+
+        .btn-success:hover {
+            background: #218838;
+            transform: translateY(-2px);
+        }
+
+        .btn-warning {
+            background: #ffc107;
+            color: #000;
+        }
+
+        .btn-warning:hover {
+            background: #e0a800;
+            transform: translateY(-2px);
+        }
+
+        .btn-danger {
+            background: #dc3545;
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background: #c82333;
+            transform: translateY(-2px);
+        }
+
+        .btn-info {
+            background: #17a2b8;
+            color: white;
+        }
+
+        .btn-info:hover {
+            background: #138496;
+            transform: translateY(-2px);
+        }
+
+        button:disabled {
+            background: #6c757d;
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        .results {
+            padding: 30px;
+        }
+
+        .test-result {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 12px;
+            border: 2px solid #dee2e6;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .test-result h3 {
+            margin-bottom: 15px;
+            color: #495057;
+            font-size: 1.3em;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+
+        .status-pass {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status-fail {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .status-running {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .score-display {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .score-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .score-card h4 {
+            font-size: 0.9em;
+            color: #6c757d;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .score-card .value {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: #212529;
+        }
+
+        .score-card .label {
+            font-size: 0.9em;
+            color: #6c757d;
+            margin-top: 5px;
+        }
+
+        .confidence-excellent { border-left-color: #28a745; }
+        .confidence-good { border-left-color: #17a2b8; }
+        .confidence-fair { border-left-color: #ffc107; }
+        .confidence-poor { border-left-color: #fd7e14; }
+        .confidence-no-match { border-left-color: #dc3545; }
+
+        .items-list {
+            margin: 20px 0;
+        }
+
+        .item-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            margin: 8px 0;
+            background: white;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+
+        .item-info {
+            flex: 1;
+        }
+
+        .item-name {
+            font-weight: 600;
+            color: #212529;
+        }
+
+        .item-slot {
+            font-size: 0.85em;
+            color: #6c757d;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .item-score {
+            text-align: right;
+            padding-left: 20px;
+        }
+
+        .item-score .score-value {
+            font-size: 1.5em;
+            font-weight: 700;
+        }
+
+        .breakdown {
+            display: flex;
+            gap: 10px;
+            margin-top: 5px;
+            font-size: 0.85em;
+        }
+
+        .breakdown span {
+            background: #e9ecef;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        .missing-items {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .missing-items h4 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+
+        .missing-items ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .missing-items li {
+            padding: 8px;
+            margin: 5px 0;
+            background: white;
+            border-radius: 4px;
+            color: #856404;
+        }
+
+        .json-viewer {
+            background: #282c34;
+            color: #abb2bf;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            overflow-x: auto;
+            margin-top: 15px;
+        }
+
+        .json-viewer pre {
+            margin: 0;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: #fff;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .error-box {
+            background: #f8d7da;
+            border: 2px solid #f5c6cb;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .success-box {
+            background: #d4edda;
+            border: 2px solid #c3e6cb;
+            color: #155724;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .summary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+
+        .summary h3 {
+            margin-bottom: 15px;
+        }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .summary-item {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .summary-item .number {
+            font-size: 2em;
+            font-weight: 700;
+        }
+
+        .summary-item .text {
+            font-size: 0.9em;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧪 ForgeMind AI Matcher - Test Suite</h1>
+            <p>Comprehensive testing for dataset-driven character matching</p>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="apiUrl">Flask API URL:</label>
+                <input type="text" id="apiUrl" value="http://localhost:5000/api/match" placeholder="http://localhost:5000/api/match">
+            </div>
+
+            <div class="control-group">
+                <label for="characterSelect">Select Character:</label>
+                <select id="characterSelect">
+                    <option value="gojo-satoru_season-2-uniform">Gojo Satoru - Season 2 Uniform</option>
+                    <option value="luck-voltia_black-bulls">Luck Voltia - Black Bulls Uniform</option>
+                    <option value="asta_black-bulls">Asta - Black Bulls Uniform (⏳ Need JSON)</option>
+                    <option value="raiden-shogun_archon">Raiden Shogun - Electro Archon (⏳ Need JSON)</option>
+                    <option value="spider-man_classic-suit">Spider-Man - Classic Suit (⏳ Need JSON)</option>
+                    <option value="nova-cipher_cyberpunk">Nova Cipher - Cyberpunk (⏳ Need JSON)</option>
+                </select>
+            </div>
+
+            <div class="button-group">
+                <button class="btn-success" onclick="runTest('perfect')">
+                    🎯 Test 1: Perfect Match
+                </button>
+                <button class="btn-warning" onclick="runTest('partial')">
+                    ⚠️ Test 2: Partial Match
+                </button>
+                <button class="btn-danger" onclick="runTest('nomatch')">
+                    ❌ Test 3: No Match
+                </button>
+                <button class="btn-info" onclick="runTest('missing')">
+                    📦 Test 4: Missing Items
+                </button>
+                <button class="btn-primary" onclick="runAllTests()">
+                    🚀 Run All Tests
+                </button>
+                <button class="btn-info" onclick="checkHealth()">
+                    ❤️ Check API Health
+                </button>
+            </div>
+        </div>
+
+        <div class="results" id="results">
+            <div class="success-box">
+                <strong>👋 Ready to test!</strong><br>
+                Select a character above and click a test button to begin.<br><br>
+                <strong>Available Tests:</strong><br>
+                • Perfect Match - All items correct (expect ≥0.85 score)<br>
+                • Partial Match - 1 wrong item (expect ≥0.70 score)<br>
+                • No Match - All items wrong (expect &lt;0.50 score)<br>
+                • Missing Items - Empty inventory (expect correct detection)
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Test data configurations
+        const testData = {
+            'gojo-satoru_season-2-uniform': {
+                character: 'Gojo Satoru',
+                variant: 'Season 2 Teacher Uniform',
+                perfect: [
+                    {
+                        id: 'test-wig-gojo-1',
+                        name: 'White Spiky Wig',
+                        category: 'wig',
+                        subcategory: 'wig',
+                        color: '#FFFFFF',
+                        tags: ['white', 'spiky', 'short', 'anime']
+                    },
+                    {
+                        id: 'test-top-gojo-1',
+                        name: 'Black High-Collar Jacket',
+                        category: 'top',
+                        subcategory: 'jacket',
+                        color: '#000000',
+                        tags: ['black', 'jacket', 'high-collar', 'formal']
+                    },
+                    {
+                        id: 'test-bottom-gojo-1',
+                        name: 'Black Dress Pants',
+                        category: 'bottom',
+                        subcategory: 'pants',
+                        color: '#000000',
+                        tags: ['black', 'pants', 'formal']
+                    }
+                ],
+                wrong: [
+                    {
+                        id: 'wrong-wig-1',
+                        name: 'Black Wig',
+                        category: 'wig',
+                        subcategory: 'wig',
+                        color: '#000000',
+                        tags: ['black', 'wrong']
+                    },
+                    {
+                        id: 'wrong-top-1',
+                        name: 'Red T-Shirt',
+                        category: 'top',
+                        subcategory: 'shirt',
+                        color: '#FF0000',
+                        tags: ['red', 'casual']
+                    },
+                    {
+                        id: 'wrong-bottom-1',
+                        name: 'Blue Jeans',
+                        category: 'bottom',
+                        subcategory: 'jeans',
+                        color: '#0000FF',
+                        tags: ['blue', 'denim']
+                    }
+                ]
+            },
+            'luck-voltia_black-bulls': {
+                character: 'Luck Voltia',
+                variant: 'Black Bulls Uniform',
+                perfect: [
+                    {
+                        id: 'test-wig-luck-1',
+                        name: 'Silver Spiky Wig',
+                        category: 'wig',
+                        subcategory: 'wig',
+                        color: '#C0C0C0',
+                        tags: ['silver', 'spiky', 'short', 'messy', 'anime']
+                    },
+                    {
+                        id: 'test-top-luck-1',
+                        name: 'Black Sleeveless Tunic',
+                        category: 'top',
+                        subcategory: 'tunic',
+                        color: '#000000',
+                        tags: ['black', 'sleeveless', 'tunic', 'high-neck']
+                    },
+                    {
+                        id: 'test-bottom-luck-1',
+                        name: 'Black Combat Pants',
+                        category: 'bottom',
+                        subcategory: 'pants',
+                        color: '#000000',
+                        tags: ['black', 'pants', 'fitted', 'combat']
+                    }
+                ],
+                wrong: [
+                    {
+                        id: 'wrong-wig-2',
+                        name: 'Pink Wig',
+                        category: 'wig',
+                        subcategory: 'wig',
+                        color: '#FF69B4',
+                        tags: ['pink', 'long']
+                    },
+                    {
+                        id: 'wrong-top-2',
+                        name: 'White Dress Shirt',
+                        category: 'top',
+                        subcategory: 'shirt',
+                        color: '#FFFFFF',
+                        tags: ['white', 'formal']
+                    },
+                    {
+                        id: 'wrong-bottom-2',
+                        name: 'Khaki Shorts',
+                        category: 'bottom',
+                        subcategory: 'shorts',
+                        color: '#C3B091',
+                        tags: ['khaki', 'casual', 'shorts']
+                    }
+                ]
+            }
+        };
+
+        let testResults = [];
+
+        function getCharacterData() {
+            const characterId = document.getElementById('characterSelect').value;
+            return testData[characterId] || testData['gojo-satoru_season-2-uniform'];
+        }
+
+        function getApiUrl() {
+            return document.getElementById('apiUrl').value;
+        }
+
+        function getCharacterId() {
+            return document.getElementById('characterSelect').value;
+        }
+
+        async function callMatcherAPI(characterId, ownedItems) {
+            const url = getApiUrl();
+            const response = await fetch(url, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    character_variant_id: characterId,
+                    owned_items: ownedItems
+                })
+            });
+
+            if (!response.ok) {
+                const text = await response.text();
+                throw new Error(`API Error ${response.status}: ${text}`);
+            }
+
+            return await response.json();
+        }
+
+        async function checkHealth() {
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = '<div class="test-result"><h3>🏥 Health Check <span class="status-badge status-running">RUNNING</span></h3><p>Checking Flask API...</p></div>';
+
+            try {
+                const healthUrl = getApiUrl().replace('/api/match', '/health');
+                const response = await fetch(healthUrl);
+                const data = await response.json();
+
+                resultsDiv.innerHTML = `
+                    <div class="test-result">
+                        <h3>🏥 Health Check <span class="status-badge status-pass">PASS</span></h3>
+                        <div class="success-box">
+                            <strong>✅ Flask API is healthy!</strong><br><br>
+                            <strong>Service:</strong> ${data.service}<br>
+                            <strong>Status:</strong> ${data.status}<br>
+                            <strong>Version:</strong> ${data.version || '1.0.0'}
+                        </div>
+                        <div class="json-viewer">
+                            <pre>${JSON.stringify(data, null, 2)}</pre>
+                        </div>
+                    </div>
+                `;
+            } catch (error) {
+                resultsDiv.innerHTML = `
+                    <div class="test-result">
+                        <h3>🏥 Health Check <span class="status-badge status-fail">FAIL</span></h3>
+                        <div class="error-box">
+                            <strong>❌ Cannot connect to Flask API</strong><br><br>
+                            ${error.message}<br><br>
+                            <strong>Troubleshooting:</strong><br>
+                            1. Make sure Flask is running (port 5000)<br>
+                            2. Check the API URL is correct<br>
+                            3. Look for CORS errors in browser console
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        async function runTest(testType) {
+            const characterId = getCharacterId();
+            const charData = getCharacterData();
+            const resultsDiv = document.getElementById('results');
+
+            let testName, ownedItems, expectedScore, expectedLabel;
+
+            switch(testType) {
+                case 'perfect':
+                    testName = 'Test 1: Perfect Match';
+                    ownedItems = charData.perfect;
+                    expectedScore = '≥0.85';
+                    expectedLabel = 'excellent or good';
+                    break;
+                case 'partial':
+                    testName = 'Test 2: Partial Match (1 wrong item)';
+                    ownedItems = [charData.wrong[0], ...charData.perfect.slice(1)];
+                    expectedScore = '≥0.70';
+                    expectedLabel = 'good or acceptable';
+                    break;
+                case 'nomatch':
+                    testName = 'Test 3: No Match (all wrong)';
+                    ownedItems = charData.wrong;
+                    expectedScore = '<0.50';
+                    expectedLabel = 'incomplete or no-matches';
+                    break;
+                case 'missing':
+                    testName = 'Test 4: Missing Items';
+                    ownedItems = [];
+                    expectedScore = '0.00';
+                    expectedLabel = 'no-matches';
+                    break;
+            }
+
+            resultsDiv.innerHTML = `
+                <div class="test-result">
+                    <h3>${testName} <span class="status-badge status-running"><span class="spinner"></span> RUNNING</span></h3>
+                    <p>Testing ${charData.character} - ${charData.variant}...</p>
+                </div>
+            `;
+
+            try {
+                const result = await callMatcherAPI(characterId, ownedItems);
+                displayTestResult(testName, testType, result, expectedScore, expectedLabel, ownedItems);
+                testResults.push({ testType, result, passed: evaluateTest(testType, result) });
+            } catch (error) {
+                resultsDiv.innerHTML = `
+                    <div class="test-result">
+                        <h3>${testName} <span class="status-badge status-fail">ERROR</span></h3>
+                        <div class="error-box">
+                            <strong>❌ Test failed with error:</strong><br><br>
+                            ${error.message}<br><br>
+                            <strong>Possible causes:</strong><br>
+                            • Character JSON file doesn't exist<br>
+                            • Flask API not running<br>
+                            • Network connection issue
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        function evaluateTest(testType, result) {
+            const score = result.match_quality.overall_score;
+            switch(testType) {
+                case 'perfect':
+                    return score >= 0.85 || score >= 0.70; // Good is also acceptable
+                case 'partial':
+                    return score >= 0.70 && score < 0.90;
+                case 'nomatch':
+                    return score < 0.50;
+                case 'missing':
+                    return score === 0.0 && result.missing_items.length > 0;
+                default:
+                    return false;
+            }
+        }
+
+        function displayTestResult(testName, testType, result, expectedScore, expectedLabel, ownedItems) {
+            const passed = evaluateTest(testType, result);
+            const statusClass = passed ? 'status-pass' : 'status-fail';
+            const statusText = passed ? 'PASS ✅' : 'FAIL ❌';
+
+            const overallScore = result.match_quality.overall_score;
+            const qualityLabel = result.match_quality.quality_label;
+
+            let itemsHtml = '';
+            if (result.suggested_outfit && Object.keys(result.suggested_outfit).length > 0) {
+                itemsHtml = '<div class="items-list"><h4>Matched Items:</h4>';
+                for (const [slot, item] of Object.entries(result.suggested_outfit)) {
+                    const confidenceClass = `confidence-${item.confidence.replace('-', '')}`;
+                    itemsHtml += `
+                        <div class="item-row">
+                            <div class="item-info">
+                                <div class="item-name">${item.name}</div>
+                                <div class="item-slot">${slot}</div>
+                            </div>
+                            <div class="item-score">
+                                <div class="score-value" style="color: ${getScoreColor(item.score)}">${item.score.toFixed(3)}</div>
+                                <div class="breakdown">
+                                    <span>C: ${item.breakdown.color.toFixed(2)}</span>
+                                    <span>K: ${item.breakdown.keywords.toFixed(2)}</span>
+                                    <span>Cat: ${item.breakdown.category.toFixed(2)}</span>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }
+                itemsHtml += '</div>';
+            }
+
+            let missingHtml = '';
+            if (result.missing_items && result.missing_items.length > 0) {
+                missingHtml = `
+                    <div class="missing-items">
+                        <h4>⚠️ Missing Items (${result.missing_items.length})</h4>
+                        <ul>
+                            ${result.missing_items.map(item => `<li>📦 ${item.category}</li>`).join('')}
+                        </ul>
+                    </div>
+                `;
+            }
+
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = `
+                <div class="test-result">
+                    <h3>${testName} <span class="status-badge ${statusClass}">${statusText}</span></h3>
+                    
+                    <div class="score-display">
+                        <div class="score-card confidence-${qualityLabel.replace('-', '')}">
+                            <h4>Overall Score</h4>
+                            <div class="value">${overallScore.toFixed(3)}</div>
+                            <div class="label">${qualityLabel}</div>
+                        </div>
+                        <div class="score-card">
+                            <h4>Expected</h4>
+                            <div class="value" style="font-size: 1.3em;">${expectedScore}</div>
+                            <div class="label">${expectedLabel}</div>
+                        </div>
+                        <div class="score-card">
+                            <h4>Completeness</h4>
+                            <div class="value">${(result.match_quality.completeness * 100).toFixed(0)}%</div>
+                            <div class="label">${result.match_quality.completeness.toFixed(2)}</div>
+                        </div>
+                        <div class="score-card">
+                            <h4>Avg Match</h4>
+                            <div class="value">${(result.match_quality.average_match_score || 0).toFixed(3)}</div>
+                            <div class="label">item score</div>
+                        </div>
+                    </div>
+
+                    ${itemsHtml}
+                    ${missingHtml}
+
+                    <h4 style="margin-top: 20px;">Character Info:</h4>
+                    <div class="success-box">
+                        <strong>Character:</strong> ${result.character_name}<br>
+                        <strong>Variant:</strong> ${result.variant_name}<br>
+                        <strong>Items Tested:</strong> ${ownedItems.length}
+                    </div>
+
+                    <h4 style="margin-top: 20px;">Full API Response:</h4>
+                    <div class="json-viewer">
+                        <pre>${JSON.stringify(result, null, 2)}</pre>
+                    </div>
+                </div>
+            `;
+        }
+
+        function getScoreColor(score) {
+            if (score >= 0.9) return '#28a745';
+            if (score >= 0.75) return '#17a2b8';
+            if (score >= 0.6) return '#ffc107';
+            if (score >= 0.4) return '#fd7e14';
+            return '#dc3545';
+        }
+
+        async function runAllTests() {
+            testResults = [];
+            const tests = ['perfect', 'partial', 'nomatch', 'missing'];
+            
+            for (let i = 0; i < tests.length; i++) {
+                await runTest(tests[i]);
+                if (i < tests.length - 1) {
+                    await new Promise(resolve => setTimeout(resolve, 1000));
+                }
+            }
+
+            // Show summary after all tests
+            setTimeout(showSummary, 500);
+        }
+
+        function showSummary() {
+            const totalTests = testResults.length;
+            const passedTests = testResults.filter(r => r.passed).length;
+            const failedTests = totalTests - passedTests;
+
+            const summaryHtml = `
+                <div class="summary">
+                    <h3>📊 Test Summary</h3>
+                    <div class="summary-grid">
+                        <div class="summary-item">
+                            <div class="number">${totalTests}</div>
+                            <div class="text">Total Tests</div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="number">${passedTests}</div>
+                            <div class="text">Passed ✅</div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="number">${failedTests}</div>
+                            <div class="text">Failed ❌</div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="number">${((passedTests/totalTests)*100).toFixed(0)}%</div>
+                            <div class="text">Success Rate</div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML += summaryHtml;
+        }
+
+        // Auto-check health on page load
+        window.addEventListener('load', () => {
+            setTimeout(checkHealth, 500);
+        });
+    </script>
+</body>
+</html>

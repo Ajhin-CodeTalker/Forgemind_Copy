@@ -1,0 +1,5 @@
+{
+  "src/utils/budgetGuidance.ts": true,
+  "src/utils/budgetAdapter.ts": true,
+  "src/services/BudgetGuidanceService.ts": true
+}

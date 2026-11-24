@@ -1,0 +1,19 @@
+{
+  "src/types/planningBrief.ts": "3dfee1d4d9634129daa42efb442c9e5e3f1ecdb527a3eae60cbf7b0fbb375a21",
+  "src/types/referenceExtraction.ts": "f54f0636710a18a01d7dab3c1815bbc15c84a9391c0b06660c763f594c46c202",
+  "src/utils/planningBriefs.ts": "1a84177e11a3e710048605e69c6a9eb31ee1b598c261887c45048177532c98ea",
+  "src/utils/sharedProjectContext.ts": "0eb47251662c1953e8dba9a0ea29cac55637fe52ada9e58fc46edff80767cfc8",
+  "src/utils/referenceReviews.ts": "cd8bd645276823e201047d99186b8a8a4b03d9062c3134a84fa3dac0c8ce8230",
+  "src/services/PlanningBriefService.ts": "d13d4098911abbce449ce1e0b64815d01c586e2fe65a0695416017ce03bdc48d",
+  "src/hooks/useProjectContext.ts": "dc4100615d34a8d9613a1aae822f9e81075d9ef809ef5a5e536d5a9d249e60ef",
+  "src/components/BudgetGuidancePanel.tsx": "2053ad25eda280dd02a9d91c59dbea7672a5b339edf58c0edef46f4b7104588b",
+  "src/screens/cosplayer/ProjectPlanningScreen.tsx": "effa9b5bfa4ab329a3f3c7b974d11b9729a327c5e312af88fb507fd4520da93f",
+  "src/screens/cosplayer/PlanningBriefScreen.tsx": "a2c52c4ed7c298e9c4a80d3c8aae22ab98a7ab04e8370d9ce9d45199ee39d7d9",
+  "src/screens/cosplayer/ReferenceReviewScreen.tsx": "fa6173df2dcdb64844f628c0476ce56d1714c157652ee59abff05f98f7acbf5a",
+  "src/contexts/ProjectsContext.tsx": "11ba0c257d1bfe35704dd1ad809d4bee456a7454441d93bbb046f3f58bb3652f",
+  "scripts/test-planning-briefs.mjs": "50705949ca1cd1ef476512fd43c6eb26b15d4a1e9e3b991b9f122125b27b26c5",
+  "src/utils/referenceRecovery.ts": "c0f7fd2a00092b90f849f1d044abe08285b81aeec1ffad85530ce752e7836108",
+  "scripts/test-c1a-reference.mjs": "a89d6ae3b61344c716caa077b491a19fec3cc60eb2df03b8bce71c2f3afa2b7c",
+  "scripts/c1a-browser.cjs": "f758f77ac63b7e4ff3c7c90fd3643a83b580ef25849a06d7bfca48669b1e034b",
+  "scripts/c1a-authenticated-server.cjs": "9a5e6c658350801a0e6f6e8184aaf6e6654a13c522f2f9f6217d3fc4dcd70ed1"
+}

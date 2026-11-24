@@ -1,0 +1,262 @@
+
+> forgemind-mobile@1.0.0 test:cores
+> node scripts/test-cores.cjs
+
+
+Connected project flow, character matching, planning, budget and recovery
+(node:24196) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/src/utils/budgetGuidance.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pesos and centavos round trip, including odd amounts and safe integer rejection (2.2573ms)
+✔ skills and deadlines map to engine accepted values (4.693ms)
+✔ nothing saves until confirm; cancel also saves nothing; repeated confirm is ignored (1.9772ms)
+✔ two projects with different budgets receive different real-engine ceilings and isolated links (2.7978ms)
+✔ only confirmed unambiguous Own slots are used; owned slots change ceilings (2.2339ms)
+✔ failed creation or mutation shows error and preserves prior state and storage (1.5149ms)
+✔ real overspend options and each decision wait for confirmation and load new state (8.7343ms)
+✔ storage failure retains server plan and supports link retry without another creation (1.0295ms)
+✔ unreadable response is an error and does not replace the prior plan (0.5787ms)
+✔ service reuses stored Bearer authentication and relays backend error text in plain words (28.4789ms)
+✔ screen uses a shared card limit and modal confirmation for writes (3.2802ms)
+✔ 1 unrelated missing image does not block active read or account list; reads preserve bytes/index (24.3575ms)
+✔ 2 active missing image identifies exact reference and invalidates old confirmation without mutation (2.0818ms)
+✔ 3 valid manual brief and confirmed pieces are usable with no image (1.3195ms)
+✔ 4 changed image excludes stale confirmation and unavailable manual decision is tied to exact key (0.5595ms)
+✔ 5 malformed and undecodable images become recoverable states, original bytes retained (1.4213ms)
+✔ 6 local image read failure is isolated; index failure is explicit; no writes or record loss (2.6179ms)
+✔ 7 backend failure never displays false save success and requires reload (1.2708ms)
+✔ 8 manual Budget creation uses only reviewed components and exact centavos (3.2471ms)
+✔ 9 save/reload and new-device link recovery preserve exact saved financial state (1.6571ms)
+✔ 10 repeated confirmation cannot create duplicate records (0.9245ms)
+✔ 11 stale version conflict preserves saved state and blocks blind retry (0.912ms)
+✔ 12 manual recovery confirmation persists separately; replacement retains damaged reference archive (2.782ms)
+✔ existing sourcing values and Bottom label; confirmed review only (6.8202ms)
+✔ fixed price ranges, owned zero, known and unknown materials (0.5581ms)
+✔ generated tasks use existing Task fields, stable IDs, lead times, difficulty and due ordering (5.1024ms)
+✔ regeneration preserves manual tasks, other projects and user-controlled completion (4.1214ms)
+✔ local fallback covers ALTER and COMMISSION and preserves unrelated work on approach changes (0.6294ms)
+✔ countdown uses Manila calendar date; past, today, leap dates, missing and invalid dates (2.137ms)
+✔ single readiness formula: average components, owned=1, task fraction, no tasks=0, rounded (0.9274ms)
+✔ budget estimates include accessories and owned zero, preserve manual budget/expenses on regeneration (0.9158ms)
+✔ budget edges: zero, unset, empty/all owned, spent greater than estimate, alternatives remaining (1.4584ms)
+✔ expense validation rejects empty names, zero, negatives, NaN, infinity; uses existing actual_amount (1.0779ms)
+✔ shopping phrases use closed vocabulary, exclude owned, unknown material is explicit, Bottom label (0.6137ms)
+✔ event aggregate uses same component formula and preserves opt-in privacy threshold (1.2396ms)
+✔ core test guard refuses external fetch and TCP before opening a connection (2.7149ms)
+✔ core test guard refuses standard database ports on loopback (0.3606ms)
+✔ core test guard permits isolated HTTP fixtures and refuses redirect escapes (271.8831ms)
+✔ character matching uses actual inventory, filters unavailable/foreign rows and never invents prices (6.9282ms)
+✔ confirmed shoes map to the viewer shoes slot without claiming an owned item (53.1475ms)
+✔ catalog ranking returns no match, deduplicates variants and responds to skill/deadline (1.0488ms)
+✔ native byte signature rejects mislabeled HEIC, oversized, invalid and preserves actual PNG MIME (0.5389ms)
+✔ existing material catalog reuses confirmed supplied cues and no invented supplier prices (16.9764ms)
+✔ build request whitelists minimal context and supports five approaches without source IDs/photos (2.1798ms)
+✔ OWN approach generates verification tasks only, not purchasing or construction tasks (0.4506ms)
+✔ planning context includes only available owned-account inventory and real ledger amounts (0.9483ms)
+✔ provider response rejects duplicates, invalid references and circular dependencies (2.5137ms)
+✔ selective MAKE to BUY supersedes only affected unfinished generated tasks and preserves completed/manual/edited/other tasks (6.2649ms)
+✔ reject proposal leaves all tasks intact; stale and protected-task tampering rejected (1.4795ms)
+✔ schedule requires actual availability, validates cycles and marks deadline risk without invented shipping (0.6535ms)
+✔ manual reorder actually swaps visible order even when legacy order numbers tie and preserves IDs/progress (1.3599ms)
+✔ six-step workflow: approach choice → review info → generate → review changes → approve/reject → apply preserves decision history and user intent (0.8227ms)
+✔ six-step workflow: reject proposal preserves all tasks and stores decision history for audit (0.5874ms)
+✔ guide routes missing brief, unconfirmed pieces and inventory loading to the required next action (5.9249ms)
+✔ changed or damaged reference cannot appear confirmed in the guide (1.9343ms)
+✔ all four cores share confirmed components and exact budget values; local proposal remains uncommitted (8.1372ms)
+✔ manual task does not suppress the automatically prepared complete initial plan (1.9613ms)
+✔ partial plan only proposes missing components and respects explicit rejection (1.3428ms)
+✔ budget and inventory changes flag affected tasks while preserving protected work (3.3829ms)
+✔ budget read failures never claim that financial setup is complete; cached inventory remains visible (0.7162ms)
+✔ confirmed components survive restart and remain isolated by account and brief (3.6322ms)
+✔ edits retain immutable AI values and every prior user value (1.1201ms)
+✔ failed writes preserve previous data; corrupt data cannot be silently replaced (1.6171ms)
+✔ only confirmed values become targets; plans never assign owned item IDs (0.7358ms)
+✔ deletion retains original component in audit history and removes its targets (0.7589ms)
+ℹ tests 65
+ℹ suites 0
+ℹ pass 65
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1951.6068
+
+Backend budget reasoning, attire contracts, consent and build proposals (stubbed providers)
+✔ build provider boundary respects declined/revoked consent and disabled configuration (4.9672ms)
+✖ structured build output is independently validated before returning proposal data (20.6316ms)
+✖ invalid JSON and valid JSON with invalid task references are rejected (2.4696ms)
+✖ build requests are rate limited per authenticated owner (1.4464ms)
+✖ build provider timeout returns no fabricated proposal (1.83ms)
+✔ below estimated cost exceeds; above cost within, reserve included (5.4047ms)
+✔ ceilings never masquerade as prices and unknown never yields feasible (1.6022ms)
+✔ missing prices, unit mismatch, missing labor and shipping remain unknown (2.2563ms)
+✔ owned materials cost zero while labor and shipping remain included (0.6405ms)
+✔ owned component retains historic expenses without another purchase (1.0075ms)
+✔ confirmed price overrides estimates without double counting actual expenses (0.8748ms)
+✔ actual expenses above confirmed price are included (2.0065ms)
+✔ proposal rejection leaves the exact input unchanged; budget changes recalculate (3.9694ms)
+✔ component sync preserves confirmed prices, actual expenses and unrelated allocation (1.82ms)
+✔ fractional material quantities round up to centavos (0.9829ms)
+✔ invalid price catalog, duplicates, date, currency, quantity and overflow rejected (2.6516ms)
+✔ past deadline warns without inventing labor duration (0.8946ms)
+✔ declined/revoked consent and unavailable configuration never invoke transport (0.5472ms)
+✖ structured provider reasoning uses allowlisted summary and returns measured tokens, unknown cost (16.2131ms)
+✔ malformed reasoning and fabricated numerical claims are rejected (1.9599ms)
+✖ timeout returns safely for nonresponsive transport (1.976ms)
+✔ rate limit bounds repeated paid requests (2.4418ms)
+✔ complete arbitrary/repeated pieces validate without assigning model IDs or financial facts (3.9935ms)
+✔ no costume and uncertain outcomes do not invent a compulsory outfit (0.3079ms)
+✖ existing Gemini adapter receives the dedicated system instruction, schema, bounded image and minimal context (0.9157ms)
+✖ disabled provider does not contact network; blocked, truncated, malformed and hallucinated financial responses fail (0.404ms)
+✔ HTTP route enforces authentication/consent/attestation/decoding/context/rate/timeout before returning validated proposals (238.8022ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 19
+ℹ fail 8
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1857.7004
+
+✖ failing tests:
+
+test at tests\task06-build-provider.test.ts:23:25
+✖ structured build output is independently validated before returning proposal data (20.6316ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'provider_unavailable'
+  - 'available'
+  
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\tests\task06-build-provider.test.ts:18:9)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'provider_unavailable',
+    expected: 'available',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\task06-build-provider.test.ts:29:25
+✖ invalid JSON and valid JSON with invalid task references are rejected (2.4696ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'provider_unavailable'
+  - 'invalid_response'
+  
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\tests\task06-build-provider.test.ts:21:9)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'provider_unavailable',
+    expected: 'invalid_response',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\task06-build-provider.test.ts:34:25
+✖ build requests are rate limited per authenticated owner (1.4464ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'provider_unavailable'
+  - 'available'
+  
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\tests\task06-build-provider.test.ts:26:29)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'provider_unavailable',
+    expected: 'available',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\task06-build-provider.test.ts:39:25
+✖ build provider timeout returns no fabricated proposal (1.83ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'provider_unavailable'
+  - 'timeout'
+  
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\tests\task06-build-provider.test.ts:30:136)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'provider_unavailable',
+    expected: 'timeout',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\task06-core1.test.ts:97:25
+✖ structured provider reasoning uses allowlisted summary and returns measured tokens, unknown cost (16.2131ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'unavailable'
+  - 'available'
+  
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\tests\task06-core1.test.ts:80:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'unavailable',
+    expected: 'available',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\task06-core1.test.ts:114:25
+✖ timeout returns safely for nonresponsive transport (1.976ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'unavailable'
+  - 'timeout'
+  
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\tests\task06-core1.test.ts:86:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'unavailable',
+    expected: 'timeout',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\task07-costume.test.ts:29:25
+✖ existing Gemini adapter receives the dedicated system instruction, schema, bounded image and minimal context (0.9157ms)
+  Error: offline_transport_required
+      at createProvider (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\src\ai\providerFactory.ts:34:65)
+      at routeRequest (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\src\ai\providerRouter.ts:13:36)
+      at Object.analyze (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\src\ai\costumeAnalysis.ts:55:36)
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\tests\task07-costume.test.ts:23:30)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests\task07-costume.test.ts:38:25
+✖ disabled provider does not contact network; blocked, truncated, malformed and hallucinated financial responses fail (0.404ms)
+  Error: offline_transport_required
+      at createProvider (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\src\ai\providerFactory.ts:34:65)
+      at routeRequest (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\src\ai\providerRouter.ts:13:36)
+      at Object.analyze (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\src\ai\costumeAnalysis.ts:55:36)
+      at TestContext.<anonymous> (C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-backend\tests\task07-costume.test.ts:29:227)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+Core checks failed. See the errors above.

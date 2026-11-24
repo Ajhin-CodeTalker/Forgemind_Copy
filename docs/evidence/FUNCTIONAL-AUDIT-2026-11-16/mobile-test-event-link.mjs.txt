@@ -1,0 +1,43 @@
+[Event Link Test] Verifying new projects have linked_event_id: null
+[IMPORT] addProject: ProjectsContext.tsx:131-157 (line 147: linked_event_id: null)
+
+--- Test 1: New project from NewBriefScreen has linked_event_id: null ---
+PASS  linked_event_id is null
+PASS  project_name set
+PASS  user_id set
+PASS  status is planning
+[Code path] NewBriefScreen.tsx:143 → addProject() → ProjectsContext.tsx:147
+[Result] linked_event_id: null
+
+--- Test 2: Migrated project has linked_event_id: null ---
+PASS  Migrated project linked_event_id is null
+PASS  Migrated project has reference_brief_id
+PASS  Migrated project brief_status is needs_character
+[Code path] migrateBriefsToProjects.ts:85 → line 95: linked_event_id: null
+[Result] linked_event_id: null
+
+================================
+[Event Link Test] passed: 7
+[Event Link Test] failed: 0
+================================
+
+[CONCLUSION] New projects have NO linked event (linked_event_id: null)
+[CODE PATHS]
+  1. NewBriefScreen.tsx:143 → addProject() → ProjectsContext.tsx:147
+  2. migrateBriefsToProjects.ts:95
+
+[NOTE] If user sees Manila CosCon 2026, it may be:
+  - Demo data from projects.json (demo-user-1)
+  - User manually linked the event after creation
+  - Looking at a different project
+✔ scripts\test-event-link.mjs (86.0952ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 97.3605
+
+

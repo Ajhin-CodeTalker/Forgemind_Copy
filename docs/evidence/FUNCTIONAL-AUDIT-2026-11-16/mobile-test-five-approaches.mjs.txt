@@ -1,0 +1,17 @@
+✔ Approach OWN generates verification-focused tasks (1.9854ms)
+✔ Approach MAKE generates construction tasks (0.4324ms)
+✔ Approach BUY generates sourcing/purchasing tasks (0.4307ms)
+✔ Approach ALTER generates modification tasks (0.3733ms)
+✔ Approach COMMISSION generates coordination tasks (0.4747ms)
+✔ Multiple components with different approaches can coexist (0.2706ms)
+✔ Selective re-planning: changing one approach does not affect others (0.1902ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 943.2112
+
+

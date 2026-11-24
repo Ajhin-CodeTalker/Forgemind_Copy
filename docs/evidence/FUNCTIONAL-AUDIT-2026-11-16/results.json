@@ -1,0 +1,238 @@
+[
+  {
+    "name": "backend-attire-specificity.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-build-piece-contract.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-c3a-groq-availability.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-c3a-reliability.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-cheaper-quote.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-dispatch-policy.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-expenses.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-final-vision-remediation.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-flow1-validation.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-four-core-provider-regression.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-free-tier-eligibility.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-marketplace-rules.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-moderation-data.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-moderation.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-nov13-vision-regression.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-planning-engine.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-project-context-error.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-task-c1-consent-guard.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-task-g1-groq-vision.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-task06-build-provider.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-task06-core1.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-task07-costume.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "backend-task08b-providers.test.ts",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-acceptance-gaps.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-budget-guidance.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-c1a-reference.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-c3a-reliability.cjs",
+    "exit": 1
+  },
+  {
+    "name": "mobile-test-completion-regressions.mjs",
+    "exit": 1
+  },
+  {
+    "name": "mobile-test-component-planning.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-costume-analysis.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-costume-coverage.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-deletion-request.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-event-link.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-extraction-port.cjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-final-ranking-evidence.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-five-approaches.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-flow2b.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-foundation-ui.mjs",
+    "exit": 1
+  },
+  {
+    "name": "mobile-test-foundation.mjs",
+    "exit": 1
+  },
+  {
+    "name": "mobile-test-history-ui.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-local-ai-consent.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-migration.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-nov13-vision.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-own-verification.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-planning-briefs.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-planning-popup.cjs",
+    "exit": 1
+  },
+  {
+    "name": "mobile-test-project-deletion.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-project-workflow.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-proposal-history.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-provider-discovery.cjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-reference-reviews.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-saved-looks.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-selective-replanning.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-task06-feasibility.mjs",
+    "exit": 0
+  },
+  {
+    "name": "mobile-test-web-linking.mjs",
+    "exit": 1
+  },
+  {
+    "name": "python-safe-tests",
+    "exit": 0
+  },
+  {
+    "name": "backend-types",
+    "exit": 0
+  },
+  {
+    "name": "mobile-types",
+    "exit": 2
+  },
+  {
+    "name": "mobile-pure",
+    "exit": 1
+  }
+]

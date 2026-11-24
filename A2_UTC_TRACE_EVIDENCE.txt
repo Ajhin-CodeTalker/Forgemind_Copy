@@ -1,0 +1,88 @@
+FE-7 Step 2 Part A2: UTC Date Shift Fix - Simulated Trace Evidence
+
+SCENARIO: App running at 03:00 UTC+8 (Philippines) on 2026-09-21
+Local time: 2026-09-21 03:00:00 UTC+8
+UTC time:   2026-09-20 19:00:00 UTC
+
+=== OLD APPROACH (BROKEN) ===
+
+Code:
+  const today = new Date().toISOString().slice(0, 10);
+
+Execution at 03:00 UTC+8:
+  new Date()           → Date object (local: 2026-09-21 03:00:00 UTC+8)
+  .toISOString()       → "2026-09-20T19:00:00.000Z" (converts to UTC!)
+  .slice(0, 10)        → "2026-09-20"
+
+RESULT: "2026-09-20" ❌ WRONG!
+The function returns YESTERDAY's date because UTC is 8 hours behind.
+
+IMPACT:
+- An event with start_date "2026-09-21" would be rejected as "in the past"
+- Users creating events at 12:01 AM - 07:59 AM would see wrong validation
+- "Past" badges would show on current-day events
+
+=== NEW APPROACH (CORRECT) ===
+
+Code (from src/utils/dateHelpers.ts):
+  export const getTodayLocal = (): string => {
+    const now = new Date();
+    const year = now.getFullYear();
+    const month = String(now.getMonth() + 1).padStart(2, '0');
+    const day = String(now.getDate()).padStart(2, '0');
+    return `${year}-${month}-${day}`;
+  };
+
+Execution at 03:00 UTC+8:
+  new Date()           → Date object (local: 2026-09-21 03:00:00 UTC+8)
+  .getFullYear()       → 2026 (uses local timezone)
+  .getMonth()          → 8 (0-indexed, so September)
+  + 1                  → 9
+  .padStart(2, '0')    → "09"
+  .getDate()           → 21 (uses local timezone)
+  .padStart(2, '0')    → "21"
+  Result               → "2026-09-21"
+
+RESULT: "2026-09-21" ✅ CORRECT!
+The function returns TODAY's date in local timezone.
+
+=== VERIFICATION ===
+
+Grep for remaining date-only derivations via toISOString():
+  grep -r "toISOString().slice(0.*10)" src/**/*.ts
+  Result: No matches found ✅
+
+Grep for remaining split('T')[0] derivations:
+  grep -r ".split(['\"]T['\"])[0]" src/**/*.ts
+  Result: No matches found ✅
+
+All date-only derivations now use getTodayLocal() or local date helpers.
+
+Full-timestamp fields (created_at, updated_at, confirmed_at, etc.) correctly
+use getNowISO() which returns UTC timestamps - this is CORRECT for timestamps.
+
+=== FILES UPDATED ===
+
+src/utils/dateHelpers.ts (created):
+- getTodayLocal()
+- getNowISO()
+- compareDateStrings()
+- isDateInPast()
+- isDateTodayOrFuture()
+- daysBetween()
+
+src/contexts/EventsContext.tsx:
+- Replace `new Date().toISOString()` → `getNowISO()` for timestamps
+- Replace manual today calculation → `getTodayLocal()` / `isDateInPast()`
+- Replace string comparison → `compareDateStrings()`
+
+src/screens/organizer/EventsScreen.tsx:
+- Replace manual isPastEvent() → uses `isDateInPast()` helper
+
+src/screens/organizer/EventDetailScreen.tsx:
+- Replace manual isPastEvent() → uses `isDateInPast()` helper
+
+=== CONCLUSION ===
+
+UTC shift bug is FIXED. All date-only operations now use local timezone.
+Timestamps (created_at, updated_at) correctly use UTC.

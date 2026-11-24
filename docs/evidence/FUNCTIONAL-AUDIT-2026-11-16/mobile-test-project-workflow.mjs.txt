@@ -1,0 +1,17 @@
+✔ guide routes missing brief, unconfirmed pieces and inventory loading to the required next action (4.0127ms)
+✔ changed or damaged reference cannot appear confirmed in the guide (0.9918ms)
+✔ all four cores share confirmed components and exact budget values; local proposal remains uncommitted (4.4599ms)
+✔ manual task does not suppress the automatically prepared complete initial plan (1.2688ms)
+✔ partial plan only proposes missing components and respects explicit rejection (1.4118ms)
+✔ budget and inventory changes flag affected tasks while preserving protected work (2.9043ms)
+✔ budget read failures never claim that financial setup is complete; cached inventory remains visible (0.6765ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 794.8335
+
+

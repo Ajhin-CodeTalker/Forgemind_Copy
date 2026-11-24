@@ -1,0 +1,12 @@
+diff --git a/docs/evidence/UI-FIX-1/backup/src/components/CrossPlatformImage.tsx.before b/forgemind-mobile/src/components/CrossPlatformImage.tsx
+index e590ebf..2127061 100644
+--- a/docs/evidence/UI-FIX-1/backup/src/components/CrossPlatformImage.tsx.before
++++ b/forgemind-mobile/src/components/CrossPlatformImage.tsx
+@@ -60,6 +60,7 @@ export const CrossPlatformImage: React.FC<CrossPlatformImageProps> = ({
+   ...imageProps
+ }) => {
+   const [hasError, setHasError] = React.useState(false);
++  React.useEffect(() => { setHasError(false); }, [uri]);
+   const imageSource = normalizeImageUri(uri, Platform.OS);
+ 
+   // Debug logging

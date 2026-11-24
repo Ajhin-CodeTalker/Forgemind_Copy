@@ -1,0 +1,13 @@
+✔ coverage preserves repeated layers, props and specific names without modifying analysis (9.0146ms)
+✔ an unlisted area remains empty rather than inventing a piece (0.918ms)
+✔ coverage uses bounded keyword matches so cape is not inferred from landscape (0.5652ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 727.8945
+
+

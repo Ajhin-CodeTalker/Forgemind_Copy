@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "split": "test",
+  "reviewed_by": "",
+  "training_image_hashes": [],
+  "images": [],
+  "notes": "Add independent human-reviewed image hashes and visible piece labels; do not use training images. No accuracy can be measured with this empty template."
+}

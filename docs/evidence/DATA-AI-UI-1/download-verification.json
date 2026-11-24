@@ -1,0 +1,63 @@
+{
+  "source": "https://huggingface.co/datasets/detection-datasets/fashionpedia/tree/main/data",
+  "checked_on": "2026-11-16",
+  "files": [
+    {
+      "file": "train-00000-of-00007-fe108070118553c3.parquet",
+      "bytes": 481667449,
+      "sha256": "a575e7d8303d52197cd7d8a5e327321a602d3eeafe39e47a0e5d2c03041549c2",
+      "source_sha256": "a575e7d8303d52197cd7d8a5e327321a602d3eeafe39e47a0e5d2c03041549c2",
+      "verified": true
+    },
+    {
+      "file": "train-00001-of-00007-f41a5a9c38c9005b.parquet",
+      "bytes": 480159159,
+      "sha256": "16207bd39a7e4ee3d472a255a73c688a7219f43d16e2e589606543a1b1354b3f",
+      "source_sha256": "16207bd39a7e4ee3d472a255a73c688a7219f43d16e2e589606543a1b1354b3f",
+      "verified": true
+    },
+    {
+      "file": "train-00002-of-00007-40bc8456894bcbcd.parquet",
+      "bytes": 480166798,
+      "sha256": "18e37384ce00be54a535bf31bcee5cae4ccf100016b61c236bae35ae8b971537",
+      "source_sha256": "18e37384ce00be54a535bf31bcee5cae4ccf100016b61c236bae35ae8b971537",
+      "verified": true
+    },
+    {
+      "file": "train-00003-of-00007-9a99ff8dc572e02c.parquet",
+      "bytes": 489888780,
+      "sha256": "efcf114285c0122343069a79251b3ae69e2a1100bac3c7dce063074ead282042",
+      "source_sha256": "efcf114285c0122343069a79251b3ae69e2a1100bac3c7dce063074ead282042",
+      "verified": true
+    },
+    {
+      "file": "train-00004-of-00007-f4e6f12cd2cedfea.parquet",
+      "bytes": 487726084,
+      "sha256": "d54fa61a5a95876a0e634df37b3381972bf2227dca14f8e4cc24abbf02ed3b0b",
+      "source_sha256": "d54fa61a5a95876a0e634df37b3381972bf2227dca14f8e4cc24abbf02ed3b0b",
+      "verified": true
+    },
+    {
+      "file": "train-00005-of-00007-41d8dfe1edb6591e.parquet",
+      "bytes": 487389925,
+      "sha256": "0efa0f3fc5ecf3deb217776b1518118e1c499629c4a15770e9a51a6355a6d00a",
+      "source_sha256": "0efa0f3fc5ecf3deb217776b1518118e1c499629c4a15770e9a51a6355a6d00a",
+      "verified": true
+    },
+    {
+      "file": "train-00006-of-00007-f41b0f2f4bbefac9.parquet",
+      "bytes": 486997231,
+      "sha256": "ce32e71d5045d17f82148c9be1ff98801ac7174aef0d55bc729939a9decd1989",
+      "source_sha256": "ce32e71d5045d17f82148c9be1ff98801ac7174aef0d55bc729939a9decd1989",
+      "verified": true
+    },
+    {
+      "file": "val-00000-of-00001-0b29e85429788213.parquet",
+      "bytes": 84847838,
+      "sha256": "64fb378e09409c2859b3f3c2a521572b0d6f8118fc9274c03f3f8c34f3bf9132",
+      "source_sha256": "64fb378e09409c2859b3f3c2a521572b0d6f8118fc9274c03f3f8c34f3bf9132",
+      "verified": true
+    }
+  ],
+  "all_verified": true
+}

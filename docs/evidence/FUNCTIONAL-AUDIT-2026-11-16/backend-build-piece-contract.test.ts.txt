@@ -1,0 +1,13 @@
+[groq-provider-rejection] {"status":400,"code":"json_validate_failed","operation":"build_proposal","format":"json_schema","generation_parseable":false,"generation_root":null}
+✔ per-request schema requires exactly the supplied approach keys and binds task references (4.0166ms)
+✔ upstream schema-generation rejection is invalid response rather than missing image capability (1.8865ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 657.8846
+
+

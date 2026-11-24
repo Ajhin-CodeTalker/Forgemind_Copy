@@ -1,0 +1,203 @@
+Planning
+
+PROJECT WORKSPACE
+Moonlit lavender adventurer costume with handmade embroidered accessories
+Your planning workspace · beginner · Target 2026-12-20
+Suggestions use this project's confirmed information. Review changes before saving.
+
+Project guide
+
+Budget
+
+Character match
+
+Attire & materials
+
+Build & tasks
+
+3D preview
+
+Project information
+Build your plan
+Choose affected pieces. Groq proposes component-specific tasks; completed, manually created, edited and unrelated tasks are preserved. Budget changes require separate approval.
+Planning guidance
+This project has 2 confirmed pieces and 7 saved tasks. Your target is 2026-12-20. Review the approach for each piece, then review the task proposal before saving.
+This summary uses saved project information. It is not a new AI response.
+Wig: Make
+⌄
+Coat: Buy
+⌄
+Schedule not set yet: enter actual weekly availability. Add effort hours to your tasks and weekly availability to calculate dates.  
+Generate approach recommendations and task proposal
+Required start: Needs a deadline, task effort and weekly availability · Work due: 2026-12-20 · Buffer: 0 days. Dates use your effort estimates and weekly availability.
+Review dated schedule
+Schedule is incomplete. Add weekly hours, task hours and a project target date.
+Prepare local task proposal
+Local planning uses rules for your confirmed approaches and pieces. It sends nothing to external AI. Review the proposed tasks before accepting; add effort and verified prices yourself.
+Task workspace (7)
+⌃
+Add manual task
+Enter a task name above to add a task.
+All
+To do
+In progress
+Done
+Find supplies 1
+Not started
+⌄
+Find supplies 2
+In progress
+⌄
+Find supplies 3
+Done
+⌄
+Find supplies 4
+Not started
+⌄
+Find supplies 5
+Not started
+⌄
+Show more (2)
+Planning Decision History
+Plan for 4 pieces: Accepted
+⌄
+Plan for 4 pieces: Accepted
+⌄
+Plan for 2 pieces: Rejected
+⌄
+See all (6)
+
+
+Home
+
+
+Projects
+
+
+Plan
+
+
+Market
+
+
+You
+ForgeMind assistant
+Close
+AI is off right now. Showing rule-based help.
+Answers stay here until Apply all. Closing clears this conversation and unsaved answers.
+Refresh
+AI: rank next steps
+Feedback settings
+Assistant
+Unknown: target date. Add a target date in Edit project brief.
+Saved project budget: PHP 100.00.
+Saved ledger: planned PHP 30.00, spent PHP 20.00, remaining PHP 80.00.
+Task status: 0 of 1 completed.
+Unknown: material for Wig. Add the material you verified in Attire & materials.
+Unknown: material for Coat. Add the material you verified in Attire & materials.
+Answered by rules
+Thumbs up answer 1
+Thumbs down answer 1
+Wrong
+Unclear
+Missing info
+You
+my wig is synthetic
+Assistant
+Draft from your answer. Review your answers before Apply all.
+Answered by rules
+Thumbs up answer 2
+Thumbs down answer 2
+Wrong
+Unclear
+Missing info
+You
+Cotton
+Assistant
+Draft from your answer. Review your answers before Apply all.
+Answered by rules
+Thumbs up answer 3
+Thumbs down answer 3
+Wrong
+Unclear
+Missing info
+You
+Linen
+Assistant
+Draft from your answer. Review your answers before Apply all.
+Answered by rules
+Thumbs up answer 4
+Thumbs down answer 4
+Wrong
+Unclear
+Missing info
+You
+Scissors, Comb
+Assistant
+Draft from your answer. Review your answers before Apply all.
+Answered by rules
+Thumbs up answer 5
+Thumbs down answer 5
+Wrong
+Unclear
+Missing info
+You
+Done
+Assistant
+Draft from your answer. Review your answers before Apply all.
+Answered by rules
+Thumbs up answer 6
+Thumbs down answer 6
+Wrong
+Unclear
+Missing info
+You
+Own
+Assistant
+Draft from your answer. Review your answers before Apply all.
+Answered by rules
+Thumbs up answer 7
+Thumbs down answer 7
+Wrong
+Unclear
+Missing info
+You
+Commission
+Assistant
+Draft from your answer. Review your answers before Apply all.
+Answered by rules
+Thumbs up answer 8
+Thumbs down answer 8
+Wrong
+Unclear
+Missing info
+You
+Unknown
+Assistant
+Unknown. We will leave that value unchanged.
+Answered by rules
+Thumbs up answer 11
+Thumbs down answer 11
+Wrong
+Unclear
+Missing info
+You
+synthetic
+Assistant
+Draft from your answer. Review your answers before Apply all.
+Answered by rules
+Thumbs up answer 12
+Thumbs down answer 12
+Wrong
+Unclear
+Missing info
+Review your answers
+For Wig, is the wig synthetic or real hair?
+Synthetic
+Apply all
+Edit
+Clear
+What material have you verified for Coat?
+Unknown
+Voice input
+Send

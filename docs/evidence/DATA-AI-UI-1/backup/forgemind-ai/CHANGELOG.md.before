@@ -1,0 +1,8 @@
+# Changelog
+
+## November 2, 2026 — BTW-FINISH M0
+
+Preserved pre-existing extraction mask-shape coverage separately from unrelated
+voice work. Added a launcher regression test for explicit host, port and Torch
+thread settings, without loading models or opening sockets. Mobile launcher
+continues to import only the reference extraction app. No voice endpoint tested.

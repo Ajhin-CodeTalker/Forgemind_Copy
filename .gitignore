@@ -1,0 +1,80 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# Python virtual environments
+venv/
+env/
+ENV/
+.venv/
+**/venv/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache directories
+.cache/
+.pytest_cache/
+*.cache
+
+# Web export directories (too large)
+*-web-export-*/
+body-v9-v3-web-export-*/
+
+# Worktrees
+.worktrees/
+*-worktree/
+.codex-worktrees/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backups
+_backup_*/
+*.backup
+*.bak
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+
+# Large dataset files
+datasets/
+*.zip
+*.tar.gz
+*.rar
+
+# Model weights and large AI files
+*.pth
+*.pt
+*.h5
+*.pkl
+*.ckpt
+models/*/weights/

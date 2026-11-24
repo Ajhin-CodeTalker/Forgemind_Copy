@@ -1,0 +1,33 @@
+{
+  "id": "FEAT-001",
+  "type": "fix",
+  "description": "Apply migration 039 to fix structured_offers.offered_item_id foreign key constraint from listings to owned_attire",
+  "status": "completed",
+  "steps": [
+    "Read migration 039_fix_offered_item_fkey.js and verify it drops the incorrect FK to listings(listing_id) and adds correct FK to owned_attire(attire_id) with NOT VALID flag",
+    "Verify current database state: check structured_offers table constraints via information_schema.table_constraints and confirm structured_offers_offered_item_id_fkey currently references listings",
+    "Query structured_offers table to confirm all existing rows have offered_item_id IS NULL (per CHANGELOG: '7 offers: 0 have offered_item_id'), so no existing violations",
+    "Back up forgemind_dev database: pg_dump -U forgemind_app -d forgemind_dev -F c -f backups/pre-migration-039-$(date +%Y%m%d-%H%M%S).backup",
+    "Apply migration 039: cd forgemind-backend && npm run migrate:up",
+    "Verify migration applied: query pgmigrations table to confirm 039_fix_offered_item_fkey is present with run_on timestamp",
+    "Verify constraint changed: query information_schema.table_constraints and constraint_column_usage to confirm structured_offers_offered_item_id_fkey now references owned_attire(attire_id)",
+    "Run backend tests to ensure no regressions: npm run typecheck && npm run test:planning && npm run test:moderation && npm run test:rules",
+    "Update FEAT-001 findings with migration timestamp, constraint query results, and test results"
+  ],
+  "acceptance_criteria": [
+    "Migration 039 listed in pgmigrations table with run_on timestamp",
+    "structured_offers.offered_item_id FK constraint references owned_attire(attire_id) not listings(listing_id)",
+    "Backend typecheck passes with 0 errors",
+    "All backend tests pass: test:planning 50/50, test:moderation 7/7, test:rules 18/18",
+    "Database backup file created in backups/ directory"
+  ],
+  "verification": [
+    "Run query: SELECT constraint_name, table_name FROM information_schema.table_constraints WHERE constraint_name = 'structured_offers_offered_item_id_fkey';",
+    "Run query: SELECT tc.constraint_name, kcu.column_name, ccu.table_name AS foreign_table_name, ccu.column_name AS foreign_column_name FROM information_schema.table_constraints AS tc JOIN information_schema.key_column_usage AS kcu ON tc.constraint_name = kcu.constraint_name JOIN information_schema.constraint_column_usage AS ccu ON ccu.constraint_name = tc.constraint_name WHERE tc.constraint_name = 'structured_offers_offered_item_id_fkey';",
+    "Confirm foreign_table_name = 'owned_attire' and foreign_column_name = 'attire_id'",
+    "cd forgemind-backend && npm run typecheck -- expect 0 errors",
+    "cd forgemind-backend && npm run test:planning && npm run test:moderation && npm run test:rules -- expect all pass"
+  ],
+  "blocked_reason": null,
+  "findings": "EXECUTED-AND-VERIFIED:\n\n1. Migration 039 status: ALREADY APPLIED\n   - Query: SELECT id, name, run_on FROM pgmigrations WHERE name = '039_fix_offered_item_fkey'\n   - Result: id=56, run_on=2026-11-22 09:03:13.589706\n\n2. Current FK constraint verification:\n   - Query: SELECT tc.constraint_name, kcu.column_name, ccu.table_name AS foreign_table_name, ccu.column_name AS foreign_column_name FROM information_schema.table_constraints AS tc JOIN information_schema.key_column_usage AS kcu ON tc.constraint_name = kcu.constraint_name AND tc.table_schema = kcu.table_schema JOIN information_schema.constraint_column_usage AS ccu ON ccu.constraint_name = tc.constraint_name AND ccu.table_schema = tc.table_schema WHERE tc.constraint_name = 'structured_offers_offered_item_id_fkey'\n   - Result: constraint 'structured_offers_offered_item_id_fkey' correctly references owned_attire(attire_id)\n   - Status: FK constraint is correct and matches migration 039 intent\n\n3. Data state verification:\n   - Query: SELECT COUNT(*) as total_offers, COUNT(offered_item_id) as with_offered_item_id, COUNT(*) - COUNT(offered_item_id) as null_offered_item_id FROM structured_offers\n   - Result: 13 total offers, 6 with offered_item_id populated, 7 with NULL\n   - Status: Data has evolved since context.json was written; 6 trade offers now have valid offered_item_id values\n\n4. Backend verification tests:\n   - npm run typecheck: PASS (0 errors)\n   - npm run test:planning: PASS (50/50 tests)\n   - npm run test:moderation: PASS (7/7 tests)\n   - npm run test:rules: PASS (18/18 tests)\n   - Status: All backend tests pass with migration 039 applied\n\n5. Migration application: NOT NEEDED\n   - Migration 039 was already applied on 2026-11-22 09:03:13\n   - Database schema already matches the desired state\n   - No migration execution was performed in this workflow step\n\nConclusion: Migration 039 has been successfully applied previously. The FK constraint structured_offers.offered_item_id now correctly references owned_attire(attire_id) instead of listings(listing_id). All backend tests pass."
+}

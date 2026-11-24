@@ -1,0 +1,16 @@
+{
+  "source": "Preserved current-session command output before response-format change",
+  "status": "available",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "component_count": 3,
+  "trace": {
+    "http_status": 200,
+    "finish_reason": "stop",
+    "reply_characters": 7788,
+    "json_valid": true,
+    "schema_valid": true,
+    "contract_valid": true
+  },
+  "synthetic_only": true
+}

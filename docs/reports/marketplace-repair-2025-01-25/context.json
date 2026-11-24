@@ -1,0 +1,31 @@
+{
+  "project_type": "Expo 58 React Native mobile (Android/iOS/Web) + Node.js/TypeScript/Express/PostgreSQL backend",
+  "language": "TypeScript",
+  "build_system": "npm scripts: backend uses tsc (TypeScript compiler), mobile uses Expo CLI",
+  "test_framework": "Backend uses ts-node/tsx for test execution. Tests: test:planning, test:moderation, test:rules, test:planning-ledger. No mobile test framework currently",
+  "build_command": "Backend: npm run build (tsc -p tsconfig.json). Mobile: expo start (development, no build needed for web). No pr-check command exists.",
+  "test_command": "Backend: npm run typecheck && npm run test:planning && npm run test:moderation && npm run test:rules. Mobile: no automated tests.",
+  "verification_instructions": "1. Backend typecheck must pass (npm run typecheck). 2. Run backend tests (test:planning 50/50, test:moderation 7/7, test:rules 18/18). 3. Start backend (npm run dev on port 3000). 4. Start mobile web (expo start --web on port 8081). 5. Manual browser testing: sign in, navigate to inventory→create listing→select item→verify photos display. 6. Test trade flow: create listing, make offer with inventory item, accept, confirm both parties, verify ownership transfer.",
+  "snapshot_or_generated_files": "None that are checked in. Build artifacts in dist/ are gitignored.",
+  "environment_constraints": "Backend runs on port 3000 (must not have stale processes). Mobile dev server on 8081. PostgreSQL on localhost:5432/forgemind_dev. Never restart services automatically. Database migrations via npm run migrate, never auto-apply. Expo 58 installed version must match docs.expo.dev/versions/v58.0.0/. Both Android and iOS must be considered (current dev is Windows + Android).",
+  "contribution_requirements": "Per forgemind-backend/AGENTS.md: work only in forgemind-backend and forgemind-mobile, preserve pre-existing user changes, use EXECUTED-AND-VERIFIED evidence label, never move/rename workspace folders, keys in environment variables only, no push or merge without explicit authorization. Per forgemind-mobile/AGENTS.md: support both Android and iOS, read exact Expo 58 docs, Windows dev + Android Expo Go testing is current setup but not proof of iPhone acceptance.",
+  "key_patterns": "Backend: Express routers in src/{domain}/router.ts, migrations in migrations/, database query() helper in src/db.ts with withTransaction for atomicity. Frontend: Context providers in src/contexts/, screens in src/screens/{role}/, shared components in src/components/. Image handling: CrossPlatformImage component handles data URIs, HTTP URLs, blob URLs, file:// paths with platform-specific normalization. Inventory photos: private route /inventory/photos/{uuid}.{ext} requires auth, stored in backend private/inventory-photos/{user_id}/{filename}. Marketplace uses structured_offers table with offer_type (purchase/trade/commission), status (pending/awaiting_confirmation/completed/declined/withdrawn), two-party confirmation (proposer_confirmed_at, recipient_confirmed_at) before ownership transfer.",
+  "relevant_files": [
+    "forgemind-mobile/src/contexts/OwnedAttireContext.tsx",
+    "forgemind-mobile/src/screens/cosplayer/CreateListingScreen.tsx",
+    "forgemind-mobile/src/screens/cosplayer/MakeOfferScreen.tsx",
+    "forgemind-mobile/src/screens/cosplayer/OfferDetailScreen.tsx",
+    "forgemind-mobile/src/components/CrossPlatformImage.tsx",
+    "forgemind-mobile/src/utils/photoUtils.ts",
+    "forgemind-backend/src/marketplace/offersRouter.ts",
+    "forgemind-backend/src/marketplace/listingsRouter.ts",
+    "forgemind-backend/src/inventory/inventoryRouter.ts",
+    "forgemind-backend/src/inventory/photosRouter.ts",
+    "forgemind-backend/migrations/039_fix_offered_item_fkey.js",
+    "forgemind-backend/migrations/018_listing_photos.js",
+    "forgemind-backend/migrations/024_marketplace_inventory.js",
+    "forgemind-backend/migrations/025_m2a_listing_inventory_link.js",
+    "forgemind-backend/migrations/026_offer_two_party_confirmation.js"
+  ],
+  "directory_structure": "Root workspace contains forgemind-backend/ (Node.js API server), forgemind-mobile/ (Expo React Native app), docs/ (reports, specs), scripts/ (PowerShell automation). Backend: src/{domain}/router.ts + controller logic, migrations/ for schema, private/inventory-photos/ for user uploads. Mobile: src/screens/{role}/ for UI, src/contexts/ for state, src/services/ for API clients, src/components/ for shared UI, src/utils/ for helpers."
+}

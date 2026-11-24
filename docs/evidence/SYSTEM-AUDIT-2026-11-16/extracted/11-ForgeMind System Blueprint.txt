@@ -1,0 +1,382 @@
+
+--- PAGE 1 ---
+FORGE
+MIND
+Complete AI-Powered Cosplay Planning
+and Management System
+From character selection to budget planning, costume
+creation, and project completion.
+
+--- PAGE 2 ---
+One ecosystem. Every cosplay decision connected.
+FORGEMIND
+SHARED PROJECT CORE
+USER
+PROJECT CREATION
+AI ANALYSIS
+CHARACTER SELECT
+BUDGET GUIDANCE
+ATTIRE + MATERIALS
+BUILD APPROACH
+AI TASK PLAN
+DASHBOARD
+MARKETPLACE +
+COMMUNITY
+
+--- PAGE 3 ---
+Master system flow — input to completion
+CREATE PROJECT
+INPUTS + CONSENT
+AI COSTUME
+ANALYSIS
+CONFIRM
+COMPONENTS
+4 AI CORES
+BUILD APPROACH
+GENERATE TASK
+PLAN
+DASHBOARD +
+UPDATES
+PROJECT COMPLETE
+Name / description  •  reference image  •  budget  •  deadline  •  skill  •  resources
+Every confirmed change writes to shared project data and selectively re-runs only affected
+recommendations.
+
+--- PAGE 4 ---
+A five-stage journey, with AI beside the maker
+1  CREATE
+USER ACTION
+Set vision, budget, deadline
+SYSTEM RESPONSE
+Capture brief + inventory
+2  ANALYZE
+USER ACTION
+Confirm detected costume
+pieces
+SYSTEM RESPONSE
+Parse image and
+complexity
+3  RECOMMEND
+USER ACTION
+Choose compatible options
+SYSTEM RESPONSE
+Balance cost, skill,
+resources
+4  PLAN
+USER ACTION
+Accept or edit build
+approach
+SYSTEM RESPONSE
+Generate dependent task
+graph
+5  COMPLETE
+USER ACTION
+Track progress and close
+project
+SYSTEM RESPONSE
+Re-plan and assess
+readiness
+
+--- PAGE 5 ---
+AI budget guidance that adapts with every choice
+INPUT
+TOTAL BUDGET
+ALLOCATION ENGINE
+components • ceilings • priorities
+ESTIMATED vs ACTUAL
+Remaining budget • warnings • alternatives
+Armor
+₱ 2,400 / ₱ 2,700
+Dynamic ceiling and option set
+Wig
+₱ 800 / ₱ 620
+Dynamic ceiling and option set
+Footwear
+₱ 1,200 / ₱ 1,350
+Dynamic ceiling and option set
+Props
+₱ 1,600 / ₱ 980
+Dynamic ceiling and option set
+USER CHANGE →  REALLOCATE →  WARN →  SUGGEST CHEAPER OPTION
+
+--- PAGE 6 ---
+Character fit, grounded in real resources
+NAME OR
+REFERENCE IMAGE
+FILTER + RANK
+complexity • skill • budget •
+inventory
+Variant A
+92% fit
+Low complexity
+7/9 items owned
+Variant B
+84% fit
+Medium
+complexity
+5/9 items owned
+Variant C
+71% fit
+High complexity
+3/9 items owned
+INVENTORY MATCH
+Owned clothing
+ Owned materials
+ Missing resources
+ Substitution options
+
+--- PAGE 7 ---
+From pixels to components, materials, and products
+REFERENCE
+IMAGE ANALYSIS
+CLOTHING
+ fabric / trim
+ products + alternatives
+WIG
+ fiber / dye
+ products + alternatives
+FOOTWEAR
+ boots / fasteners
+ products + alternatives
+ARMOR
+ EVA / thermoplastic
+ products + alternatives
+PROP
+ foam / paint
+ products + alternatives
+
+--- PAGE 8 ---
+Choose the right build path. Then turn it into action.
+MAKE
+Skill + materials
+BUY
+Fast + available
+ALTER
+Reuse + customize
+COMMISSION
+Specialist delivery
+ AI EVALUATES
+cost • time • skill
+tools • deadline
+PHASES
+ TASKS
+ DEADLINES
+DEPENDENCIES
+ MATERIALS + TOOLS
+ COST + PROGRESS
+
+--- PAGE 9 ---
+Application screens — project start
+Projects
+Active builds, progress, deadlines, and a clear new-project
+action.
+AI insight ready
+Component status
+Budget & timeline
+Next recommended action
+Open project
+Project Briefing
+Character, reference, budget, date, skill, inventory, tools,
+preferences.
+Component status
+Budget & timeline
+Next recommended action
+AI insight ready
+Review & continue
+
+--- PAGE 10 ---
+Application screens — consent and review
+Image Processing Consent
+Transparent explanation, allow or decline, plus manual
+entry alternative.
+Budget & timeline
+Next recommended action
+AI insight ready
+Component status
+Open project
+Component Review
+Detected pieces, confidence, details, and edit / add /
+remove controls.
+Next recommended action
+AI insight ready
+Component status
+Budget & timeline
+Review & continue
+
+--- PAGE 11 ---
+Application screens — character and budget
+Character & Resource Match
+Variants, complexity, compatibility, inventory and
+substitutions.
+AI insight ready
+Component status
+Budget & timeline
+Next recommended action
+Open project
+AI Recommendation Center
+Allocations, ceilings, estimated vs actual costs, and
+warnings.
+Component status
+Budget & timeline
+Next recommended action
+AI insight ready
+Review & continue
+
+--- PAGE 12 ---
+Application screens — source and customize
+Materials & Product Search
+Component search, prices, alternatives, add to project,
+mark owned.
+Budget & timeline
+Next recommended action
+AI insight ready
+Component status
+Open project
+Costume 3D Preview
+Layered costume preview with owned / missing states and
+customization.
+Next recommended action
+AI insight ready
+Component status
+Budget & timeline
+Review & continue
+
+--- PAGE 13 ---
+Application screens — decide, plan, deliver
+Build Approach
+MAKE • BUY • ALTER • COMMISSION, with AI
+rationale.
+AI insight ready
+Component status
+Budget & timeline
+Next recommended action
+Open project
+AI Task Plan
+Phases, tasks, deadlines, tools, dependencies and
+status.
+Component status
+Budget & timeline
+Next recommended action
+AI insight ready
+Review & continue
+Project Dashboard
+Readiness, budget, sourcing, plan and next best
+action.
+Budget & timeline
+Next recommended action
+AI insight ready
+Component status
+Open project
+
+--- PAGE 14 ---
+Shared project data keeps every intelligence aligned
+MOBILE APP
+ BACKEND API
+ SHARED DATABASE
+ AI SERVICES
+ PLANNING ENGINE
+ DASHBOARD
+Project brief
+ Images + consent
+ Confirmed components
+User inventory
+ Budget records
+ Materials + products
+Build approaches
+ Tasks + dependencies
+ Project history
+BIDIRECTIONAL SYNCHRONIZATION
+
+--- PAGE 15 ---
+Change one decision. Update only what it touches.
+EXAMPLE 01  •  SKIRT: MAKE → BUY
+BEFORE — MAKE
+Find fabric  →  measure  →  cut  →  sew  →  fit
+AFTER — BUY
+Search  →  compare  →  select  →  purchase  →  track delivery  →  check fitting
+Armor, wig, footwear, prop, and makeup tasks remain unchanged.
+EXAMPLE 02  •  WIG BUDGET: ₱500 → ₱800
+Allocation revised
+ Products re-ranked
+ Remaining budget recalculated
+ Purchase task updated if needed
+
+--- PAGE 16 ---
+Project dashboard — every signal in one view
+Crimson Sentinel
+OVERALL PROGRESS
+72%
+SPENT OF ₱ 12K
+₱ 8,420
+TASKS COMPLETE
+18
+READINESS
+86%
+COMPONENT TRACKER
+Armor  •  MAKE  •  68%
+Wig  •  BUY  •  delivered
+Footwear  •  ALTER  •  40%
+Prop  •  MAKE  •  sourcing
+UPCOMING
+Today — seal armor panels
+Fri — wig fitting
+Sun — prop paint test
+Dependencies checked
+AI NEXT BEST ACTION
+Order silver trim today to protect the
+finishing deadline. Budget impact: within
+ceiling.
+
+--- PAGE 17 ---
+Supporting features extend the project beyond the build
+MARKETPLACE
+Buy, sell, secondhand
+COMMISSION SERVICES
+Find specialist makers
+COMMUNITY
+Share knowledge and builds
+GROUP COSPLAY
+Coordinate shared deadlines
+EVENT PREP
+Convention schedule and logistics
+PACKING + READINESS
+Final checklist, no forgotten props
+
+--- PAGE 18 ---
+A proven foundation, extended with focused intelligence
+EXISTING FOUNDATION PROPOSED ENHANCEMENTS
+Expo + React Native
+ Permitted generative AI integration
+Node.js + TypeScript
+ Computer vision component detection
+Python + Flask AI services
+ Dynamic planning + selective re-plan
+Database + persistence
+ 3D preview via web graphics
+Product / material matching
+ Readiness and recommendation engine
+
+--- PAGE 19 ---
+The complete connected ecosystem
+USER INPUT
+ PROJECT BRIEF
+ IMAGE + COSTUME ANALYSIS
+ 4 AI CORES
+ SHARED DATA
+RECOMMENDATIONS
+BUILD APPROACH
+DYNAMIC TASKS
+DASHBOARD
+COMPLETION
+USER CHANGES TRIGGER SELECTIVE UPDATES — NOT A FULL RESET
+
+--- PAGE 20 ---
+FORGEMIND
+ONE INTELLIGENT
+PROJECT CORE
+BUDGET
+ CHARACTER + RESOURCE
+ATTIRE + MATERIAL
+ BUILD + TASK PLAN
+An intelligent cosplay planning system transforming a character idea into a
+personalized, budget-aware, resource-based, dynamically managed cosplay project.

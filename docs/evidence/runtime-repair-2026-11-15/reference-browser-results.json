@@ -1,0 +1,15 @@
+{
+  "isolated_account": true,
+  "real_local_extraction": true,
+  "uploads": 1,
+  "status": 200,
+  "results": [
+    "Component review asks consent before local upload",
+    "Real browser upload reaches restored extraction service",
+    "Analysis remains unconfirmed until user review",
+    "Reviewed local extraction saves actual result and confirmed pieces",
+    "Reload recovers confirmed review without sending the image again",
+    "No browser runtime errors"
+  ],
+  "errors": []
+}

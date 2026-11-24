@@ -1,0 +1,14 @@
+✔ provider discovery uses configured server address and caches recognized provider (101.8131ms)
+✔ unavailable discovery is retried and never guesses a provider (19.0856ms)
+✔ old server response without provider remains unknown and can recover (19.2413ms)
+✔ network failure remains recoverable (11.7145ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 507.056
+
+

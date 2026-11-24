@@ -1,0 +1,542 @@
+FORGEMIND
+MARKETPLACE
+Comprehensive Implementation Specification
+Version 1.0 | 13 November 2026
+DESIGN MILESTONE: 160 OF 160 DECISIONS COMPLETED
+Requirements baseline only — not evidence of implementation, testing, or deployment.
+
+Document control
+Field
+Value
+Product
+ForgeMind Marketplace
+Version/date
+1.0 / 13 November 2026
+Design status
+160/160 decisions completed
+Implementation status
+Not verified
+Purpose
+Guide product, UX, engineering, security, QA, operations, and release work
+
+Executive summary
+ForgeMind Marketplace is specified as an integrated marketplace and community ecosystem within ForgeMind. Its approved direction includes individual and quantity listings, bundles, offers/counteroffers, sales and trades, shipping and meetups, transaction evidence and timelines, receipts, user statistics and exports, privacy/security, AI-assisted discovery, moderation, administration, knowledge/support, profiles/showcases, communities/events/competitions, sponsorships/partners, quotations/orders, production tracking, cancellations/refunds, and financial reconciliation.
+The selected architecture direction is to integrate with ForgeMind's existing database/backend/state/real-time infrastructure, use linked inventory with listing snapshots, a modular Marketplace backend, a fully integrated frontend, and feature-based components. This direction must be validated against the actual workspace before implementation.
+1. Product principles
+Marketplace is a first-class ForgeMind experience, not a disconnected application.
+AI suggests; the user decides. AI must not silently commit commercial, ownership, or account changes.
+Preserve existing ForgeMind records and working functionality.
+Privacy-first defaults, resource-level authorization, and auditability apply throughout.
+External payment records must never be presented as payments processed by ForgeMind.
+Design completion is not implementation completion; every feature requires test evidence and owner acceptance.
+2. Scope and critical reconciliation gates
+2.1 Included scope
+Listings, inventory links, bundles, quantities, duplicate prevention, photos, category screening, moderation, and appeals.
+Offers, counteroffers, competing offers, reservations, sales, trades, shipping, meetups, returns, cancellations, refunds, evidence, timelines, and receipts.
+Search, filters, sorting, saved searches, alerts, image search, comparisons, project-aware AI recommendations, and AI assistance.
+Profiles, themes, showcases, social interactions, communities, events, polls, competitions, rewards, sponsorships, partners, inquiries, quotations, and orders.
+Holder administration, security, analytics, reports, health monitoring, incident response, configuration, audit, backups, knowledge, and support.
+2.2 Decision traceability limitation
+The conversation confirms completion of 160 decisions. The exact option-by-option text for Questions 1–52 is not present in the current retrievable record; some earlier selections are represented only by summaries. This specification does not invent missing answers. Recover the original Q1–52 decision log and cross-check earlier selections before treating this as a fully reconciled 160-row register.
+2.3 Conflicts in supplied ForgeMind documents
+Issue
+Earlier source statement
+Later direction
+Required action
+Project baseline
+Revised Four-Core plan says greenfield: no app, backend, or database.
+Later choice selects integration with existing ForgeMind infrastructure.
+Inspect actual workspace. If no existing foundation exists, obtain owner approval to initialize it; do not claim reuse of nonexistent assets.
+Marketplace scope
+Earlier handoff excludes Marketplace, payments, shipping arrangements, and dispute mediation.
+Later questionnaire approves extensive Marketplace, fulfillment, returns, refunds, and admin workflows.
+Approve formal scope expansion against governing checklist before implementation.
+Payments
+Earlier handoff says ForgeMind does not process payments.
+Later decisions require reconciliation of externally reported payments/refunds.
+Keep payments external unless separately approved; distinguish reported, evidence-reviewed, and independently verified states.
+Disputes
+Earlier handoff excludes dispute mediation.
+Later decisions include admin-mediated returns, appeals, and refund review.
+Define Holder authority and policy boundaries; do not imply legal adjudication or custody of funds.
+Roles
+Cosplayer, Event Organizer, Holder; Holder is sole platform admin.
+Communities use Owner/Admin/Moderator/Member/Restricted Member.
+Keep Holder as platform admin; community roles are community-scoped.
+AI/chat
+Earlier handoff says Marketplace chat is not analyzed by AI.
+Later choice approves AI Assistant with authorized project context.
+Use authorized project/catalog/policy data; no private transaction-chat analysis without separate approval and consent.
+
+2.4 Non-assumptions
+No verified codebase, schema, backend, routes, state store, or real-time service until inspected.
+No payment gateway or payment custody is authorized.
+Manual shipping updates do not imply carrier API or live tracking; optional location discovery does not imply live GPS.
+Category screening does not verify authenticity, condition, ownership, or safety.
+Exact SLA durations, fees, tax rules, upload limits, non-audit retention, backup retention, RPO, and RTO remain open.
+3. Roles and access
+Actor
+Capabilities
+Boundary
+Buyer
+Search, compare, save, inquire, offer, transact/trade, confirm fulfillment, review, report, support, export own data.
+Own private data and authorized transaction records only.
+Seller
+Listings, bundles, quantities, offers, quotes, orders, production and fulfillment updates.
+Cannot unilaterally rewrite accepted terms or buyer evidence.
+Community Owner/Admin/Moderator
+Manage assigned community settings, membership, content, events, polls, contests, and moderation.
+Community-scoped; no platform admin privileges.
+Member/Restricted Member
+Participate according to community permissions and restrictions.
+Restrictions must be scoped, reasoned, and reviewable.
+Partner/Sponsor
+Verified directory profile, inquiries, proposals, quotations, sponsorship commitments.
+Verification documents remain private.
+Staff/Support Agent
+Handle assigned support, moderation, verification, or operations.
+Holder delegates permissions; no unrestricted platform admin by default.
+Holder
+Sole platform-level administrator; staff, verification, moderation, appeals, settings, records, and authorized deletion.
+Sensitive actions require confirmation, authorization, and audit.
+
+3.1 Buyer workflow
+Complete onboarding and privacy preferences, or skip.
+Browse/search/filter/sort, use image search, or conversational AI with authorized context.
+Inspect listing, bundle checklist/photos, seller information, and comparisons.
+Save listings/searches; submit offers, counteroffers, or competing offers.
+Inventory quantity is reserved only after offer acceptance.
+Follow transaction timeline; coordinate shipping or meetup; exchange evidence; confirm receipt or report an issue.
+Access digital receipts, personal transaction dashboard, statistics, and authorized exports.
+Submit reviews, reports, support, return, cancellation, or refund requests as applicable.
+3.2 Seller workflow
+Complete Holder-managed identity verification before listing, trading, commission, or transaction-scoped chat use.
+Create individual, quantity-based, or bundle listing with custom cover and required component details.
+Set price, optional minimum quantity, bulk discounts, and optional free-shipping terms.
+Submit listing to category screening; use Holder escalation and formal appeal where applicable.
+Respond to offers/counteroffers; accept or decline under transaction rules.
+After acceptance, manage reserved inventory, transaction/order, manual shipping or meetup workflow.
+Provide production updates and respond to modification, cancellation, and refund requests.
+4. Functional requirements
+4.1 Listings and bundles
+Individual and quantity-based listings with available quantity tracking.
+Link ForgeMind inventory while preserving immutable listing snapshots of published attributes and transaction terms.
+Bundles: custom cover photo, mandatory component checklist, strict duplicate prevention, maximum five photos per component.
+Optional minimum order quantity, bulk discounts, and optional free shipping.
+Freeze listing details while offers are pending; define permitted non-commercial edits.
+Automatic permitted-category screening; Holder escalation and formal appeal. Images do not prove authenticity or ownership.
+4.2 Offers and transactions
+Structured offers, counteroffers, competing offers, and full offer history.
+Selected pending-offer expiration is 72 hours; counteroffers are unlimited. Make configurable and rate-limit abuse.
+Reserve quantity only after offer acceptance; transactional stock checks prevent overselling.
+Support sales and item-for-item trades, mutual cancellation, transaction-scoped chat, complete timeline, evidence, and digital receipts.
+Preserve accepted terms; competing-offer reservation rules must be deterministic and tested.
+Do not analyze private transaction chat with AI by default.
+4.3 Shipping, meetups, returns, refunds
+Support shipping and meetups; optional free shipping must state who bears cost.
+Saved shipping addresses are private. Shipping status updates are manual; do not claim live carrier tracking.
+Buyer can confirm receipt or report an issue within a configured window. The conversation referenced 72 hours; verify against the original decision log.
+Both parties confirm meetup completion. Include safety guidance, reminders, and missed-meetup reporting.
+Allow image/document evidence uploads and admin-mediated return resolution.
+Cancellation/refund requests require reason, evidence, partner response, review, and status history.
+Evidence-based refund verification requires partner evidence and buyer confirmation; a receipt alone does not prove receipt of funds.
+Keep payments external unless separately approved.
+4.4 Search, AI, notifications
+Advanced search/filters and complete sorting; saved searches with alerts; optional location discovery; image search; side-by-side comparison.
+Project-aware recommendations update automatically, explain each recommendation, and collect feedback.
+Conversational search remembers preferences within the current session only.
+Full Marketplace AI Assistant uses authorized project context and permitted Marketplace data.
+Granular in-app, push, and email preferences with smart grouping/deduplication.
+Never invent availability, prices, sellers, shipping estimates, ratings, or compatibility; label unknown/stale information.
+4.5 Account and security
+Complete personal transaction dashboard, Marketplace statistics, and authorized data export.
+Granular privacy controls with privacy-first defaults.
+2FA for sensitive Marketplace actions.
+Suspicious-activity detection with Holder escalation and Security Dashboard.
+Progressive enforcement with reasons, evidence, notice, appeal, and audit.
+Report listings and users; automated checks escalate to Holder.
+4.6 Admin and operations
+Complete Marketplace Admin Dashboard as Holder-facing operational dashboard.
+Real-time analytics, authorized report exports, scheduled automated reports.
+Granular feature toggles; disabling a module must not corrupt or strand accepted transactions.
+Centralized configuration with validation, version history, comparison, and rollback.
+Sensitive transaction/reservation/security/privacy/financial/enforcement changes require independent second-person approval; proposer cannot approve own request.
+System health covers APIs, database, jobs, real-time, notifications, AI, storage, backups, and integrations.
+Controlled incident response may retry safe operations, restart eligible workers, activate fallbacks, alert Holder, and escalate; no unsafe transaction mutations.
+Automated backup and disaster recovery with integrity checks and periodic restore tests.
+Centralized tamper-resistant audit trail with controlled archival; indefinite retention remains subject to privacy law and deletion obligations.
+4.7 Knowledge and support
+Complete searchable Knowledge Base, initially English and Filipino, with administrator-reviewed translations.
+In-app support center with tickets, attachments, tracking, replies, escalation, and history.
+Live chat plus tickets; chat can convert to ticket.
+AI first-line support grounded in approved Knowledge Base/policies; escalate disputes, security, suspensions, uncertainty, or user request.
+AI ticket summaries are labeled, reviewable/editable, and linked to original conversation.
+Priority-based support and SLA management; exact durations require approval.
+Complete satisfaction surveys after resolution.
+Feedback/feature request portal with comments, votes, status, moderation, and admin responses.
+Public roadmap, complete changelog, personalized update notices, in-app What's New.
+Interactive walkthroughs, skippable personalized onboarding, guided optional profile completion.
+4.8 Profiles and communities
+Customizable safe profile themes, banners, layouts, previews, and reset; no arbitrary script injection.
+Multiple showcase collections with images, descriptions, categories, ordering, and visibility controls; no automatic publishing of private inventory/projects.
+Showcase likes, comments, replies, sharing, notifications, reporting, blocking, and owner controls.
+Public, Private, and Invite-Only communities.
+Community roles Owner, Administrator, Moderator, Member, Restricted Member; roles are community-scoped.
+Posts, discussions, member management, pinned announcements, moderation, search, analytics.
+Events with registration, RSVP, attendee limits, waiting lists, reminders, discussion, attendance, history.
+Polls with single/multiple choice, anonymous voting, deadlines, results, restrictions, history.
+Competitions with registration, submissions, judging, community voting, leaderboards, winners, achievements, and appeals.
+Winners use configurable combined judges' scores and community voting; publish criteria and weights before voting.
+Rewards include badges, certificates, prize descriptions, sponsor rewards, recognition, and fulfillment tracking.
+4.9 Partners, sponsors, quotations, orders
+Sponsorship management: registration, proposals, contributions, packages, agreements, recognition, fulfillment, analytics, history.
+Sponsor identity/document verification and approval; documents private; appeal path.
+Verified partner directory with profiles, categories, services, portfolios, approved contacts, sponsorship history, reviews, administration.
+Partner inquiries with messaging, forms, attachments, quotation requests, response tracking, and history.
+Quotation/proposal management with itemized pricing, scope, delivery estimates, terms, revisions, expiry, accept/reject/request revision.
+Acceptance automatically creates an order from accepted quotation; prevent duplicate conversion and preserve accepted source version.
+Order/production tracking with progress, estimated completion, photos/updates, delay notices, and customer-partner communication.
+Formal order modifications require revised proposal and both parties' approval.
+Cancellation/refund workflows with reasons, evidence, approval/rejection, status, administrative review.
+Evidence-based refund verification: partner evidence plus buyer confirmation.
+Financial reconciliation distinguishes agreed, reported, evidence-reviewed, independently verified, outstanding, cancelled, refunded, and disputed amounts.
+5. Architecture and integration
+Selected direction: integrate with existing ForgeMind database; linked inventory with listing snapshots; modular Marketplace backend within existing backend; fully integrated frontend; feature-based components; reuse state management and real-time infrastructure after validation.
+Implement safe API recovery/retry and automated backup/disaster recovery.
+Do not select physical schema names, route names, or package structure until actual ForgeMind conventions are inspected.
+5.1 Mandatory architecture discovery gate
+Inspect repository, branches, app entry points, routes, components, authentication, authorization, state, real-time transport, backend, database engine/schema, migration tooling, file storage, deployment, and tests.
+Record what exists, works, is incomplete, or absent; do not rely on old unverified status claims.
+Confirm whether Marketplace belongs in existing schema or a dedicated schema/namespace in the same database.
+Review transaction boundaries, ownership constraints, authorization, and backup/restore.
+Create architecture decision record and integration map before migrations.
+If project is greenfield, stop and obtain owner approval to initialize foundations; do not claim reuse of nonexistent infrastructure.
+5.2 Logical architecture
+Layer
+Responsibility
+ForgeMind client
+Integrated Marketplace navigation, buyer/seller, community, partner, support, notifications, profiles, Holder console.
+Feature modules
+Listings, bundles, offers, transactions, fulfillment, orders, refunds, communities, contests, partners, support, AI, analytics, security.
+Shared state/realtime
+Reuse validated ForgeMind state/event infrastructure; authorize all events.
+API/auth
+Authenticated API, resource authorization, validation, rate limits, idempotency, audit context.
+Domain services
+Listings, snapshots, offers, reservations, transactions, fulfillment, orders, refunds, moderation, community, partner, support.
+AI orchestration
+Recommendations, conversational/image search, assistant, support summaries, bounded to authorized data.
+Database/storage
+Marketplace records, ForgeMind references, immutable snapshots, audit records, media/evidence with access controls.
+Operations
+Feature flags, config versions, monitoring, incident response, backup/restore, release gates.
+
+Logical API domains: catalog/listings; inventory snapshots; bundles; offers/counteroffers; transactions/receipts/evidence; shipping/meetups; quotations/orders/production/modifications; cancellations/returns/refunds; communities/events/contests; partners/sponsors; support/knowledge/feedback; administration/configuration/audit/security/health/reports. Exact endpoints must follow existing ForgeMind conventions.
+6. Data architecture and integrity
+Physical table names and normalization must be designed after the database audit. Required logical domains:
+Domain
+Logical records
+Integrity requirements
+Identity/access
+users, verifications, sessions, MFA, roles, permissions, privacy settings
+Reuse ForgeMind identity if available; Holder platform authority; community roles scoped.
+Listings/inventory
+listings, snapshots, inventory links, quantities, media, categories, bundle components
+Snapshot published terms; duplicate checks; mandatory checklist; five photos/component.
+Negotiation
+offers, counteroffers, competing offers, offer events, reservations
+Idempotent acceptance; reserve after acceptance; transactional stock control.
+Transactions
+transactions, participants, events, chat refs, receipts, evidence
+Participant-only access; preserve accepted terms and timeline.
+Fulfillment
+private address refs, shipping events, meetups, confirmations, delivery confirmations
+Private addresses; manual shipping; mutual meetup confirmation.
+Quotes/orders
+inquiries, quotations, quote versions, acceptances, orders, items, production events, modifications
+Preserve accepted quote; one order per acceptance; dual approval for changes.
+Returns/refunds
+returns, cancellations, refund requests, evidence, confirmations, reviews
+Separate request, approval, external processing, and receipt confirmation.
+Community/social
+profiles, themes, showcases, interactions, communities, memberships, roles, posts, comments
+Enforce visibility on every read; prevent role escalation.
+Events/contests
+events, registrations, attendance, polls, votes, competitions, submissions, scores, awards, prizes
+Voting eligibility/deadlines; published weights; no duplicate votes.
+Partners/sponsors
+partners, verifications, sponsor profiles, proposals, agreements, contributions, fulfillment
+Private documents; approved public status; commitment traceability.
+Support/knowledge
+articles, translations, tickets, messages, chat, AI summaries, SLA events, surveys, feature requests
+Authorized access; preserve original conversation; summaries labeled/reviewable.
+AI/search
+saved searches, alerts, recommendation events, feedback, assistant sessions, image search jobs
+Session-only search memory; authorized project context.
+Governance/ops
+feature flags, config versions, approvals, audit/security events, incidents, backup runs, reports
+Append-only audit; no self-approval; idempotent retries.
+
+6.1 Data lifecycle
+Audit records: indefinite retention with controlled archival only as legally justified; privacy law, purpose limitation, legal holds, and deletion/anonymization obligations prevail.
+Private addresses, identity/sponsor documents, refund evidence, and support attachments need restricted storage and separate retention policies.
+Exports include only records the requester is authorized to access.
+Deletion requires authorization, confirmation, dependency/legal-hold checks, and audit; use archival/anonymization where hard deletion is not lawful or safe.
+Backups must be encrypted, access-controlled, integrity-checked, and restore-tested; exact retention and RPO/RTO remain policy decisions.
+7. Security and privacy
+Privacy-first defaults for profiles, addresses, showcases, project context, support conversations, and evidence.
+Server-side role/resource authorization on every API and file path.
+2FA for sensitive Marketplace actions.
+Suspicious activity detection with Holder escalation; avoid irreversible automated enforcement without approved policy.
+Progressive enforcement with reasons, evidence, notice, appeal, and audit.
+Secure uploads: type/size validation, malware scanning where available, access-control metadata, safe file serving.
+Rate limits for offers, comments, votes, reports, messaging, saved-search alerts, and support.
+Sensitive configuration changes require independent approval.
+Audit events are tamper-resistant but must not retain unnecessary personal data contrary to law.
+Never expose identity documents, private addresses, security signals, or internal moderation notes publicly.
+AI reads only authorized project context and approved Marketplace data; no default private-chat analysis.
+8. AI behavior and boundaries
+Recommendations use authorized project context and real listing/catalog records; explain reasons.
+Automatic updates refresh suggestions but do not silently accept them.
+Conversational search retains preferences only within current session.
+Image search returns candidate matches with uncertainty and links to actual listing records.
+AI Assistant cannot accept offers, cancel orders, approve refunds, modify inventory, or overturn Holder decisions without explicit authorized action.
+AI first-line support uses approved Knowledge Base/policies and escalates disputes, security, suspensions, uncertainty, and user requests.
+AI ticket summaries are labeled, reviewable/editable, and linked to original conversation.
+No AI analysis of private transaction chat without separate approval, purpose, consent, and access policy.
+9. Operations and governance
+Capability
+Requirement
+Holder Admin Dashboard
+Users, listings, offers, transactions, reports, returns, partners, communities, moderation, configuration.
+Analytics
+Real-time Marketplace analytics with documented metrics and privacy-aware aggregation.
+Reports
+Export authorized reports; schedule jobs; log access and exports.
+Feature toggles
+Granular module switches; disabling a feature must not corrupt active transactions.
+Configuration
+Validated central settings, version history, compare/rollback, independent approval for sensitive changes.
+System health
+API, database, jobs, real-time, notifications, AI, storage, backup, integrations.
+Incident response
+Safe retries, eligible worker restarts, fallback, alerts, escalation; no unsafe transaction mutation.
+Backup/recovery
+Automated backup, encryption, integrity checks, documented restore, periodic drills.
+Audit
+Centralized tamper-resistant events, controlled archival, privacy-compliant retention.
+
+10. Testing and acceptance
+10.1 Automated testing
+Unit tests for domain rules, validation, state transitions, permissions, and calculations.
+Integration tests for API/database transactions, inventory snapshots, offers, reservations, orders, refunds, notifications.
+API contract tests for validation, authentication, authorization, idempotency, rate limits, and errors.
+Database tests for constraints, migrations, isolation, foreign keys, and restore compatibility.
+Frontend tests for forms, navigation, permissions, responsive behavior, loading/error/empty states.
+Security tests for IDOR, private file access, MFA, uploads, abuse controls, audit integrity.
+End-to-end tests for buyer, seller, trade, bundle, shipping, meetup, return, quotation, order, support, community, contest, Holder workflows.
+Regression tests for existing ForgeMind Four-Core functionality and all previously working features.
+10.2 Real-browser acceptance
+Use browser automation plus human acceptance; automation alone is insufficient.
+Use disposable test users, listings, projects, communities, partner accounts, and external-payment test records.
+Verify visible behavior and actual persisted database changes.
+Test desktop and mobile-responsive layouts.
+Capture screenshots, logs, test IDs, and database evidence without exposing secrets or real personal data.
+Never run destructive tests against production or original user records.
+10.3 Release gates
+Gate
+Evidence
+Rule
+G0
+Repository/DB inspection, conflict resolution, architecture record.
+No feature work before baseline known.
+G1
+Auth, authorization, private storage, audit, MFA, backup plan.
+No real data before isolation/restore tests pass.
+G2
+Listings, bundles, snapshots, offers, reservations, transactions, timeline, receipts.
+No beta until buyer/seller critical flows pass.
+G3
+Shipping, meetups, returns, quotations, orders, production, refunds, reconciliation.
+No commercial use until policies/payment boundary approved.
+G4
+Search, image search, comparison, recommendations, assistant.
+No quality claims without evaluation/access tests.
+G5
+Profiles, showcases, communities, events, contests, sponsors, partners.
+No public release until privacy/moderation tests pass.
+G6
+Admin/security/health, toggles, incidents, audit, backup, reports.
+No beta until operations and restore drills pass.
+G7
+Automated suite, browser acceptance, regression, security review.
+No release with unresolved critical defects.
+G8
+Staged rollout, monitoring, rollback, notes, support, owner sign-off.
+GA only after beta acceptance.
+
+10.4 Defect severity
+Severity
+Definition
+Release treatment
+Critical
+Data loss, unauthorized access, ownership/transaction corruption, security compromise, core flow failure.
+Block release.
+High
+Major workflow failure, incorrect reservation/order/refund, privacy leak, broken admin control.
+Block until fixed or formally risk-accepted with safe workaround.
+Medium
+Partial failure with workaround; noncritical analytics/report issue.
+Owner acceptance and fix plan required.
+Low
+Cosmetic/minor usability issue without data/security impact.
+Track and disclose where relevant.
+
+11. Staged release
+Internal testing: Holder, developers, authorized testers validate security, DB integrity, toggles, transactions, audit, and recovery.
+Controlled beta: selected users/partners; clear beta label, monitored support, limited exposure where practical, feedback collection.
+General availability: enable for eligible users only after acceptance gates, operational readiness, and owner approval.
+Maintain public roadmap, full changelog/release notes, and in-app What's New center. Release notes identify version/date, features, improvements, bug fixes, security, performance, UI/UX, and policy changes. Personalized notifications respect preferences; critical security notices must be communicated.
+12. Implementation roadmap
+Phase
+Workstream
+Deliverables
+0
+Architecture/scope reconciliation
+Inspect repository/schema; resolve greenfield-vs-existing conflict; approve scope expansion; architecture record.
+1
+Foundation
+Auth, authorization, private storage, audit, config, feature flags, tests, migrations, backup baseline.
+2
+Marketplace core
+Listings, bundles, snapshots, moderation, offers, reservations, transactions.
+3
+Fulfillment/commercial
+Shipping, meetups, evidence, returns, quotes, orders, production, modifications, cancellations/refunds, reconciliation.
+4
+Discovery/AI
+Search, filters, sorting, saved searches, image search, comparisons, recommendations, assistant.
+5
+Community
+Profiles, showcases, interactions, communities, roles, events, polls, competitions, rewards.
+6
+Partners/support
+Sponsor verification, directory, inquiries, Knowledge Base, tickets, live chat, AI support, SLA, surveys, feedback.
+7
+Operations
+Admin/security/health, analytics, exports, scheduled reports, incidents, backup/restore, audit archive.
+8
+Hardening/release
+Automated/browser acceptance, security review, regression, docs, beta, GA.
+
+Implement vertical slices and gate each phase. Prioritize transaction integrity and authorization before advanced AI, social, or analytics. Do not attempt every module in one release.
+13. Implementation readiness dashboard
+Track all 160 design decisions and actual implementation evidence.
+Area
+Required tracking
+Decision traceability
+Decision ID, selected option, requirement ID, source, approval date, conflict status.
+Feature implementation
+Not started/In progress/Blocked/Implemented/Verified; owner, dependencies, code location.
+Database/API
+Migration, schema objects, API contract, authorization test, rollback status.
+Frontend
+Screens/components, routes, state integration, responsive status, error/empty/loading coverage.
+Security/privacy
+Control mapping, test evidence, open findings, accepted risks.
+Automated tests
+Suite, run ID, pass/fail, meaningful coverage, linked defects.
+Browser acceptance
+Browser/device, workflow, screenshots/logs, persisted-state verification, tester sign-off.
+Documentation
+Knowledge articles, admin manual, API docs, changelog, release notes, handoff.
+Release readiness
+Gate status, critical/high defects, rollback, monitoring, owner approval.
+
+A feature is not complete because a screen or mock response exists. It is complete only after acceptance criteria, automated tests, browser verification, security/privacy checks, documentation, and owner sign-off.
+14. Owner approvals still required
+Recover exact Q1–Q52 decision log and cross-check earlier selections.
+Resolve actual ForgeMind baseline: existing integrated application or greenfield; confirm repository, DB engine/schema, backend, state, and real-time infrastructure.
+Approve Marketplace scope expansion against the earlier official checklist and limitations.
+Confirm Holder authority and delegated staff permissions.
+Approve external payment evidence, refund policy, shipping/meetup terms, delivery windows, return eligibility, cancellation policy, refund timeframes.
+Set support SLA durations/service hours and file upload limits.
+Approve permitted/prohibited listing taxonomy and appeal policy.
+Set retention for non-audit personal data/evidence; audit retention remains subject to law.
+Set backup retention, RPO/RTO, incident thresholds, recovery targets.
+Confirm push/email providers, AI provider/models, quotas, data processing terms, and fallbacks.
+Define analytics metrics, event taxonomy, freshness, and report recipients.
+Define sponsor/partner verification standards and prize fulfillment responsibilities.
+Confirm operating jurisdiction and obtain applicable privacy, consumer, e-commerce, tax, and payment-policy review.
+15. Definition of done
+Architecture and scope conflicts formally resolved.
+Every in-scope module has an owner, requirements, and acceptance criteria.
+Listing, offer, reservation, transaction, fulfillment, order, cancellation, and refund states are correct and tested.
+No unauthorized access to addresses, identity documents, evidence, support, or project data.
+Sensitive actions require correct authentication and authorization.
+Sensitive configuration changes use independent approval and audit.
+Automated suite and full real-browser acceptance pass for critical workflows.
+Existing ForgeMind functionality passes regression tests.
+Backup restore and incident recovery have been exercised.
+Support, moderation, Holder staffing, and escalation are operational.
+Policies, Knowledge Base, release notes, and privacy notices are reviewed and published.
+No unresolved critical defects remain; high defects are fixed or block release.
+Controlled beta is reviewed and accepted by the owner.
+Readiness dashboard contains verifiable evidence and final owner sign-off.
+Appendix A — Later selections captured in the available record
+Grouped traceability summary; not a substitute for exact missing wording of Questions 1–52.
+Decision area
+Selected direction
+Q53/listing model
+Individual and quantity-based listings.
+Bundles
+Five photos/component; custom cover; mandatory component checklist; strict duplicate prevention.
+Quantity/pricing
+Reserve only after offer acceptance; optional MOQ; bulk discounts; optional free shipping.
+Shipping/delivery
+Private saved addresses; manual shipping status; buyer receipt confirmation or issue reporting.
+Returns/moderation
+Admin-mediated return resolution; report listings/users; automatic checks with admin escalation; formal appeal; progressive enforcement.
+Admin/reporting
+Complete Marketplace Admin Dashboard; real-time analytics; authorized report exports; scheduled automated reports.
+Notifications/search
+Granular preferences; in-app/push/email; smart grouping; advanced search/filters; complete sorting; saved searches with alerts.
+AI discovery
+Project-aware recommendations, automatic updates, explanations and feedback; conversational search with session-only memory; assistant with authorized project context; image search; side-by-side comparison.
+Meetups/transactions
+Optional location discovery; shipping and meetups; both-party confirmation; safety; reminders/missed-meetup reports; image/document evidence; timeline; digital receipts.
+Personal data/security
+Personal transaction dashboard, statistics/export; granular privacy; privacy-first defaults; 2FA for sensitive actions; suspicious activity detection; Security Dashboard.
+Architecture/reliability
+Existing DB integration; linked inventory snapshots; modular backend; integrated frontend; feature-based components; reuse state/realtime; safe recovery/retry; automated backup/disaster recovery.
+Quality/release
+Comprehensive automated tests; full browser acceptance; staged release; granular toggles; system health; controlled incident response.
+Configuration/governance
+Central configuration; versioning/rollback; second-person approval for sensitive changes; centralized audit; indefinite retention with controlled archival subject to law.
+Knowledge/support
+Multilingual Knowledge Base (English/Filipino); support center; live chat/tickets; AI first-line/human escalation; AI ticket summaries; priority/SLA; satisfaction surveys.
+Feedback/education
+Feedback portal; public roadmap; complete changelog; personalized update notices; What's New; interactive walkthroughs; personalized onboarding; guided profile completion.
+Profiles/communities
+Custom themes; showcases/social interactions; community system; public/private/invite-only; hierarchical roles; events; polls; competitions.
+Competitions/partners
+Combined judges/community voting; rewards; sponsorship management and verification; verified partner directory; inquiries; quotation/proposal management.
+Orders/finance
+Automatic order from accepted quote; production tracking; formal modifications; cancellation/refund management; evidence-based refund verification; financial reconciliation.
+Q160/readiness
+Complete implementation readiness and acceptance system.
+
+Appendix B — Key state workflows
+B1 Listing/transaction
+Draft → Screening → Published/Blocked → Offer Pending → Accepted/Declined/Expired → Transaction Active → Fulfillment → Receipt Confirmed/Issue Reported → Completed/Cancelled/Return Resolution.
+B2 Quotation/order
+Inquiry → Quotation Draft → Sent → Revision Requested/Accepted/Rejected/Expired → Order Created idempotently → Confirmed → Material Preparation → Production → Quality Inspection → Packaging → Shipped/Ready for Pickup → Delivered → Completed.
+B3 Order modification
+Requested → Partner Review → Revised Proposal → Buyer Approval → Partner Approval → Applied/Rejected/Withdrawn. No modification applies before required approvals.
+B4 Refund
+Requested → Eligibility Review → Approved/Rejected → Processing Externally → Partner Evidence Submitted → Awaiting Buyer Confirmation → Confirmed Received/Disputed → Administrative Review → Resolved.
+B5 Configuration
+Draft → Validation → Pending Second-Person Approval for sensitive changes → Approved/Rejected → Published → Versioned → Rollback Available. Proposer cannot approve own sensitive change.
+Appendix C — Source alignment
+This specification incorporates the ForgeMind Consolidated Design & Agent Handoff and the revised Four-Core Greenfield Build Plan as supporting context. Those sources conflict on whether ForgeMind already exists and whether Marketplace is in scope. This conflict is preserved as a formal pre-implementation gate. Later Marketplace questionnaire choices are treated as subsequent user direction, subject to formal scope approval.
+This document is not legal advice, a security certification, a migration script, or proof of implementation. Applicable privacy, consumer, e-commerce, tax, payment, and data-retention requirements must be reviewed for the actual operating jurisdiction.

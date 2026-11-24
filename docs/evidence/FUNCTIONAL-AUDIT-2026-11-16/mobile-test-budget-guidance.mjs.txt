@@ -1,0 +1,25 @@
+(node:23264) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/src/utils/budgetGuidance.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pesos and centavos round trip, including odd amounts and safe integer rejection (2.1593ms)
+✔ skills and deadlines map to engine accepted values (4.7513ms)
+✔ nothing saves until confirm; cancel also saves nothing; repeated confirm is ignored (1.4855ms)
+✔ two projects with different budgets receive different real-engine ceilings and isolated links (1.6311ms)
+✔ only confirmed unambiguous Own slots are used; owned slots change ceilings (0.7817ms)
+✔ failed creation or mutation shows error and preserves prior state and storage (1.4384ms)
+✔ real overspend options and each decision wait for confirmation and load new state (5.3901ms)
+✔ storage failure retains server plan and supports link retry without another creation (0.8323ms)
+✔ unreadable response is an error and does not replace the prior plan (0.3973ms)
+✔ service reuses stored Bearer authentication and relays backend error text in plain words (26.3541ms)
+✔ screen uses a shared card limit and modal confirmation for writes (3.3488ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5179.4676
+
+

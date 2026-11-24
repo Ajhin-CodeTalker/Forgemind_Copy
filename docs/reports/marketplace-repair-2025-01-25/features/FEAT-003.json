@@ -1,0 +1,41 @@
+{
+  "id": "FEAT-003",
+  "type": "feat",
+  "description": "Fix trade offer workflow: ensure offered_item_id is sent with trade offers, display both seller and buyer item photos in trade UI, preserve photos after successful trade",
+  "status": "pending",
+  "steps": [
+    "Verify MakeOfferScreen.tsx (line ~180-230): confirm selectedOfferedItemId state is populated when user selects inventory item from the item picker",
+    "Verify MakeOfferScreen.tsx offer submission (line ~140): confirm offered_item_id: input.offered_item_id is included in the request body for trade offers",
+    "Add logging: insert console.log in MakeOfferScreen.tsx handleSubmit to print full request body before createOffer call for verification",
+    "Backend validation already exists: offersRouter.ts lines 132-168 validate offered_item_id exists, belongs to proposer, and availability_status = 'free'",
+    "Fix OfferDetailScreen.tsx to display trade item photos: query owned_attire for offered_item_id, retrieve photo_urls[0], display using CrossPlatformImage with getOwnedItemPhotoUri helper",
+    "Fix OfferDetailScreen.tsx to display listing item photo: add listings.item_id join in backend GET /offers/:id query, return item_photo_url from owned_attire.photo_urls[0]",
+    "Update formatOffer function in offersRouter.ts to include seller_item_photo_url and proposer_item_photo_url in response",
+    "Add photo display section in OfferDetailScreen.tsx rendering: create two-column layout showing SELLER'S ITEM (photo + details) and TRADE OFFER (proposer's photo + details)",
+    "Verify completeOfferInternal function in offersRouter.ts (lines 550-650): confirm trade completion transfers both items correctly via UPDATE owned_attire SET user_id, writes inventory_item_history for both items",
+    "Add photo preservation verification: after trade completion, query owned_attire for both transferred items and confirm photo_urls array is preserved (not cleared or modified)",
+    "Test end-to-end: create listing with inventory item A (has photo), make trade offer with inventory item B (has photo), accept, both parties confirm, verify item A now in buyer's inventory with original photo, item B now in seller's inventory with original photo"
+  ],
+  "acceptance_criteria": [
+    "Trade offers send offered_item_id in POST /marketplace/offers request body",
+    "MakeOfferScreen shows selected inventory item with its photo before submission",
+    "OfferDetailScreen displays both seller's item photo and proposer's item photo for trade offers",
+    "After trade completion (both parties confirmed), both items appear in new owner's inventory with original photos intact",
+    "No photo_urls are null, empty, or changed after trade completion",
+    "inventory_item_history table has 2 entries per completed trade (one for each item with reason='trade')"
+  ],
+  "verification": [
+    "Backend: cd forgemind-backend && npm run typecheck -- expect 0 errors",
+    "Backend: npm run test:rules -- expect 18/18 pass",
+    "Start backend and mobile web servers",
+    "Test flow: Sign in as User A, create listing for Item X (verify photo visible)",
+    "Sign in as User B, navigate to listing, Make Trade Offer, select Item Y from inventory (verify photo visible), submit",
+    "Sign in as User A, view offer detail, verify both Item X and Item Y photos visible",
+    "Accept offer, both users confirm, verify trade completed",
+    "Sign in as User A, check inventory, confirm Item Y present with original photo",
+    "Sign in as User B, check inventory, confirm Item X present with original photo",
+    "Query database: SELECT * FROM inventory_item_history WHERE reason='trade' ORDER BY created_at DESC LIMIT 2; -- expect 2 recent rows"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

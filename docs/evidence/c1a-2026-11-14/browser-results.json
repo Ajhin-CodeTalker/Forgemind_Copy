@@ -1,0 +1,373 @@
+{
+  "checks": [
+    {
+      "name": "active damaged reference has recovery controls",
+      "passed": true
+    },
+    {
+      "name": "stale confirmation cannot create Budget",
+      "passed": true
+    },
+    {
+      "name": "confirmation rechecks components changed while allocation modal was open",
+      "passed": true
+    },
+    {
+      "name": "healthy manual Budget ignores both unrelated missing images",
+      "passed": true
+    },
+    {
+      "name": "real PostgreSQL has exactly one financial creation",
+      "passed": true
+    },
+    {
+      "name": "authenticated page reload reads persisted Budget",
+      "passed": true
+    },
+    {
+      "name": "manual recovery requires explicit component confirmation",
+      "passed": true
+    },
+    {
+      "name": "recovered manual Budget can be created without reference bytes",
+      "passed": true
+    },
+    {
+      "name": "authenticated expense persists exact 12345 centavos once",
+      "passed": true
+    },
+    {
+      "name": "real authenticated stale version returns 409 without ledger change",
+      "passed": true
+    },
+    {
+      "name": "real server rejects missing authentication",
+      "passed": true
+    },
+    {
+      "name": "real server idempotent creation retry returns existing plan",
+      "passed": true
+    },
+    {
+      "name": "expense survives browser reload",
+      "passed": true
+    },
+    {
+      "name": "replacement form opens despite damaged reference",
+      "passed": true
+    },
+    {
+      "name": "real decoder failure preserves manually confirmed Budget",
+      "passed": true
+    },
+    {
+      "name": "retry loading never creates another financial record",
+      "passed": true
+    },
+    {
+      "name": "financial failure offers reload and no false save success",
+      "passed": true
+    },
+    {
+      "name": "no browser runtime errors",
+      "passed": true
+    },
+    {
+      "name": "no duplicate create requests",
+      "passed": true
+    }
+  ],
+  "traces": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-damaged",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-damaged",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-manual",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-manual",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-manual",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/planning/preview",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-manual",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-manual",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-manual",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-manual",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/planning/preview",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/planning/",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-manual",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/a8d73b3c-5c3c-4235-874e-ee243076057d",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/a8d73b3c-5c3c-4235-874e-ee243076057d",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/a8d73b3c-5c3c-4235-874e-ee243076057d",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/a8d73b3c-5c3c-4235-874e-ee243076057d",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-damaged",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-damaged",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-damaged",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-damaged",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-damaged",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-damaged",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/planning/preview",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/planning/",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/c1a-damaged",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb/add_expense",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/5229f0d7-6d68-4ac4-aa95-4905ec706afb",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,9 @@
+{
+  "status": "NOT_RUN",
+  "reason": "No independently labelled images",
+  "images": 0,
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "target_met": false
+}

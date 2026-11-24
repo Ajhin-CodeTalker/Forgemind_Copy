@@ -1,0 +1,18 @@
+[groq-response-validation] {"operation":"costume_analysis","stage":"json","format":"json_schema"}
+✔ G1.a: Groq WITH image request builds proper OpenAI-style content array (5.7534ms)
+✔ G1.b: Groq text-only request uses text model (no image) (1.2353ms)
+✔ G1.c: Parse response with reasoning text before JSON (1.2188ms)
+✔ G1.d: Groq 429 rate limit returns fallback_to_manual via costume route (0.7506ms)
+✔ G1.e: Groq 503 unavailable returns fallback_to_manual via costume route (0.6626ms)
+✔ G1.f: Provider config selects correct models (2.669ms)
+✔ G1.g: Key never appears in logs or responses (1.3968ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 705.0599
+
+

@@ -1,0 +1,32 @@
+
+> forgemind-mobile@1.0.0 test:planning-briefs
+> node --test scripts/test-planning-briefs.mjs
+
+(node:28248) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/src/utils/planningBriefs.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ delete removes only the selected brief, index entry, image, review and brief-scoped looks (53.3478ms)
+✔ deletion shares save queue and deleting the last brief leaves a readable empty index (1.3881ms)
+✔ failed delete restores brief data and allows retry (2.5427ms)
+✔ budget accepts zero and centavos and rejects partial or invalid numbers (0.4428ms)
+✔ brief requires all five inputs and a real date that has not passed (6.8581ms)
+✔ brief and reference survive reopening; records are isolated by account (3.1829ms)
+✔ updating a brief preserves identity and creation date without duplicates (1.066ms)
+✔ concurrent saves do not overwrite each other (2.4064ms)
+✔ corrupt or unknown saved data fails visibly and is not overwritten (0.9936ms)
+✔ failed storage writes report failure and allow a subsequent retry (0.9351ms)
+✔ expired briefs remain readable but need a new target date before saving (0.6439ms)
+✔ FLOW-2: reads old status="brief" as "brief_saved" without rewriting the index (0.4596ms)
+✔ FLOW-2: migration is idempotent - safe to run twice (0.3981ms)
+✔ FLOW-2: accepts new status values character_chosen and look_confirmed (0.3625ms)
+✔ FLOW-2: save with project_id links brief to project (0.3446ms)
+✔ references use separate bounded entries and a failed list commit preserves the old brief (1.0943ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1204.8521

@@ -1,0 +1,15 @@
+✔ build provider boundary respects declined/revoked consent and disabled configuration (1.1211ms)
+✔ structured build output is independently validated before returning proposal data (2.4622ms)
+✔ invalid JSON and valid JSON with invalid task references are rejected (1.1763ms)
+✔ build requests are rate limited per authenticated owner (1.4499ms)
+✔ build provider timeout returns no fabricated proposal (6.3315ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2645.4385
+
+

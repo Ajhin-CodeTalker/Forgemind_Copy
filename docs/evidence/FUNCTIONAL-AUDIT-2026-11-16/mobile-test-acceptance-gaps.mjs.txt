@@ -1,0 +1,15 @@
+✔ recover confirmed server context with aliases, protections, decisions and missing media; reject foreign ownership (15.3692ms)
+✔ shared color never makes a top a wig resource; raw material and explicit review remain eligible (18.4313ms)
+✔ replanning after provider replacement preserves superseded records and reuses active revision (5.0292ms)
+✔ dated schedule uses supplied effort/availability and buffer; exposes impossible start (0.8156ms)
+✔ explicit schedule acceptance only changes generated dates; stale/unknown effort rejected (1.026ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1045.2035
+
+

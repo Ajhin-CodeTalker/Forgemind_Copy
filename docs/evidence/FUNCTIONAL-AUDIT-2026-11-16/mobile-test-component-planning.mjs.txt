@@ -1,0 +1,22 @@
+✔ existing sourcing values and Bottom label; confirmed review only (3.08ms)
+✔ fixed price ranges, owned zero, known and unknown materials (0.4068ms)
+✔ generated tasks use existing Task fields, stable IDs, lead times, difficulty and due ordering (2.5394ms)
+✔ regeneration preserves manual tasks, other projects and user-controlled completion (1.2169ms)
+✔ local fallback covers ALTER and COMMISSION and preserves unrelated work on approach changes (0.6173ms)
+✔ countdown uses Manila calendar date; past, today, leap dates, missing and invalid dates (0.896ms)
+✔ single readiness formula: average components, owned=1, task fraction, no tasks=0, rounded (0.8702ms)
+✔ budget estimates include accessories and owned zero, preserve manual budget/expenses on regeneration (0.8923ms)
+✔ budget edges: zero, unset, empty/all owned, spent greater than estimate, alternatives remaining (0.5071ms)
+✔ expense validation rejects empty names, zero, negatives, NaN, infinity; uses existing actual_amount (0.5119ms)
+✔ shopping phrases use closed vocabulary, exclude owned, unknown material is explicit, Bottom label (0.5004ms)
+✔ event aggregate uses same component formula and preserves opt-in privacy threshold (0.576ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 737.7616
+
+

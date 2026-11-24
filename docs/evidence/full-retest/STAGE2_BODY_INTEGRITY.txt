@@ -1,0 +1,120 @@
+STAGE 2: BODY ASSET INTEGRITY - FULL RE-TEST
+Executed: November 3, 2026
+========================================
+
+SUMMARY: ALL CHECKS PASS
+
+## Hash Verification
+
+### Male V2 GLB
+- Expected: 85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec
+- Actual:   85DD8CFDD1C8D2E7717018E816B7C106710937D1CC02AAB5CFBA2A1743A218EC
+- Result: ✅ EXACT MATCH (case-insensitive)
+
+### Female V2 GLB
+- Expected: d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab
+- Actual:   D9875A953D4805BF25BFB5FDD2DCDEC4F94FF497471C1374AD4378926B8FF0AB
+- Result: ✅ EXACT MATCH (case-insensitive)
+
+## Skeleton Verification (RIG-1 / RIG-1b)
+
+Both bodies verified with `node tools/verify_skeleton.js <glb> <contract>`
+
+### Male V2
+- Joint count: 23 ✅ PASS
+- Bone names: All match ✅ PASS
+- Hierarchy: Matches contract ✅ PASS
+- Inverse bind matrices: Present ✅ PASS
+- Structure: Valid ✅ PASS
+- VERDICT: ✅ SKELETON VALID
+
+### Female V2
+- Joint count: 23 ✅ PASS
+- Bone names: All match ✅ PASS
+- Hierarchy: Matches contract ✅ PASS
+- Inverse bind matrices: Present ✅ PASS
+- Structure: Valid ✅ PASS
+- VERDICT: ✅ SKELETON VALID
+
+## GLB Inspector (Contract-Aware)
+
+Both bodies inspected with `node tools/glb_inspect.js <glb> <contract>`
+
+### Male V2 Results
+| Check | Target | Actual | Result |
+|---|---|---|---|
+| Joint count | 23 | 23 | ✅ PASS |
+| Joint names | all match | all match | ✅ PASS |
+| Skin count | 1 | 1 | ✅ PASS |
+| Triangle count | ≤ 20,000 | 20,000 | ✅ PASS |
+| Morph targets | 0 | 0 | ✅ PASS |
+| File size | report | 555.13 KB | ✅ PASS |
+| Bind-pose translation | < 0.0001 m (0.1 mm) | 0.0006 mm | ✅ PASS |
+| Bind-pose rotation | < 0.01 deg | 0.0001 deg | ✅ PASS |
+| Bone lengths | < 1 mm | 0.009 mm | ✅ PASS |
+| Positional | report | max: 0.01 mm, mean: 0.00 mm | ✅ PASS |
+| L/R symmetry | symmetric | symmetric | ✅ PASS |
+- OVERALL: ✅ PASS
+
+### Female V2 Results
+| Check | Target | Actual | Result |
+|---|---|---|---|
+| Joint count | 23 | 23 | ✅ PASS |
+| Joint names | all match | all match | ✅ PASS |
+| Skin count | 1 | 1 | ✅ PASS |
+| Triangle count | ≤ 20,000 | 20,000 | ✅ PASS |
+| Morph targets | 0 | 0 | ✅ PASS |
+| File size | report | 554.88 KB | ✅ PASS |
+| Bind-pose translation | < 0.0001 m (0.1 mm) | 0.0003 mm | ✅ PASS |
+| Bind-pose rotation | < 0.01 deg | 0.0000 deg | ✅ PASS |
+| Bone lengths | < 1 mm | 0.008 mm | ✅ PASS |
+| Positional | report | max: 0.01 mm, mean: 0.01 mm | ✅ PASS |
+| L/R symmetry | symmetric | symmetric | ✅ PASS |
+- OVERALL: ✅ PASS
+
+## Attach-Proxy Smoke Tests
+
+### 8 Attach-Proxy Smoke Tests (Head, Foot.L/R, Toe.L/R per body)
+Run with `node tools/test_attach_follow.js` (already executed in Stage 1)
+
+- Male V2: 5/5 slots PASS (wig→head, shoes→foot.L/R, shoes→toe.L/R)
+- Female V2: 5/5 slots PASS (same)
+- Position errors: All 0.0000 mm
+- Position changed after bone rotation: YES for all
+- Result: ✅ 10/10 PASS
+
+### Follow-the-Bone Test
+Run with `node tools/test_attach_module.mjs` (already executed in Stage 1)
+
+- Male V2: 5/5 analytic follow tests PASS
+- Female V2: 5/5 analytic follow tests PASS
+- Formula verified: `expected = delta * oldWorld` where `delta = newBoneWorld * inverse(oldBoneWorld)`
+- Result: ✅ 10/10 PASS
+
+## Summary vs Expected
+
+Expected for BOTH bodies:
+- 23 joints ✅ Confirmed
+- 20,000 triangles ✅ Confirmed
+- 1 skin ✅ Confirmed
+- 0 morph targets ✅ Confirmed
+- Symmetric ✅ Confirmed
+- Bind-pose translation < 0.1 mm ✅ Confirmed (male: 0.0006 mm, female: 0.0003 mm)
+- Bind-pose rotation < 0.01 deg ✅ Confirmed (male: 0.0001 deg, female: 0.0000 deg)
+- Bone lengths within 1 mm ✅ Confirmed (male: 0.009 mm, female: 0.008 mm)
+
+## Caveat (per prompt and reports)
+
+These structural checks DO NOT prove anatomical rig quality. They verify:
+- ✅ Geometric integrity (triangle count, structure)
+- ✅ Skeleton structure (23 bones, hierarchy, bind pose)
+- ✅ Contract adherence (joint positions, names)
+- ✅ Symmetry
+
+They DO NOT verify:
+- ❌ Anatomical skeleton quality during animation
+- ❌ Garment fit and aesthetics
+- ❌ Weight painting quality
+- ❌ Visual likeness or proportions
+
+VERDICT: ✅ ALL STAGE 2 CHECKS PASS

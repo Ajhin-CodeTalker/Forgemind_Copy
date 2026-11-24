@@ -1,0 +1,42 @@
+{
+  "id": "FEAT-004",
+  "type": "feat",
+  "description": "Improve CreateListingScreen inventory selection UX: fix timing issues, show clear item states, improve loading and empty states, fix filter logic timing",
+  "status": "pending",
+  "steps": [
+    "Read CreateListingScreen.tsx lines 450-600 (inventory selection section) and identify filter application point (line ~555 per user report)",
+    "Current issue: filter 'availability_status === free && !reserved_trade_id' is applied before isLoaded check, causing items to be hidden during loading",
+    "Fix filter timing: move filter inside the isLoaded conditional so it only applies after items are fully loaded from OwnedAttireContext",
+    "Pattern: if (!isLoaded) { show loading indicator } else { const freeItems = items.filter(...); if (freeItems.length === 0) { show empty state } else { show items } }",
+    "Improve loading state: show ActivityIndicator with 'Loading your inventory...' text while isLoaded === false",
+    "Improve empty state: when freeItems.length === 0 after filtering, show helpful message 'You have no available items. Items must have availability_status=free and not be reserved for trades.' with link to Add Item",
+    "Fix item photo display: ensure each inventory item uses CrossPlatformImage with fallback, current code has this but verify getOwnedItemPhotoUri correctly handles /inventory/photos/ paths",
+    "Add inventory refresh: when transactionType changes to non-commission, call refreshItems() from OwnedAttireContext to ensure fresh data",
+    "Improve item card styling: ensure selected item is visually distinct (check styles.chipSelected is applied), photo is prominent, item details readable",
+    "Fix temporary POST body logging: find and remove console.log for request body (line ~395 per CreateListingScreen code) after confirming offered_item_id is sent correctly",
+    "Remove temporary logging: search for 'TEMPORARY: Log request body' comment and remove entire if (Platform.OS === 'web') console.log block"
+  ],
+  "acceptance_criteria": [
+    "Inventory items appear after loading completes, not before",
+    "Loading state shows 'Loading your inventory...' spinner while isLoaded === false",
+    "Empty state shows helpful message with Add Item link when no free items available",
+    "Filter (availability_status='free' && !reserved_trade_id) is applied only after isLoaded === true",
+    "All 19 free items (per investigation findings) are visible after loading",
+    "Selected item has clear visual indication (border, background color change)",
+    "Item photos display correctly using CrossPlatformImage with fallback icon",
+    "Temporary POST body logging is removed from production code"
+  ],
+  "verification": [
+    "Start mobile web server: cd forgemind-mobile && expo start --web",
+    "Sign in at localhost:8081",
+    "Navigate to Create Listing, watch inventory section carefully",
+    "Confirm: loading spinner appears briefly before items render",
+    "Confirm: all 19 free items appear (not hidden during load)",
+    "Confirm: selecting an item shows visual feedback",
+    "Confirm: item photos load or show fallback icon",
+    "Check browser console: no 'TEMPORARY: Log request body' or 'POST body:' messages",
+    "Test empty state: temporarily set all items to availability_status='committed' in DB, reload, confirm empty message appears"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

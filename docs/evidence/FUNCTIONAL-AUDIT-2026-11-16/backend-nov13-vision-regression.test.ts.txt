@@ -1,0 +1,13 @@
+✔ a consumed call window recovers rather than disabling vision for the process lifetime (2.4211ms)
+✔ visible pieces do not require invented construction materials; low confidence can retain uncertainty (1.082ms)
+✔ costume breakdown can decode a low-resolution illustration without relaxing legacy photo matching (9.1648ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1078.1537
+
+

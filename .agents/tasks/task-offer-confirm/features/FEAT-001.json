@@ -1,0 +1,31 @@
+{
+  "id": "FEAT-001",
+  "type": "feat",
+  "description": "Database migration 026: Add proposer_confirmed_at and recipient_confirmed_at TIMESTAMPTZ columns to structured_offers table. Extend status CHECK constraint to include 'awaiting_confirmation' and 'completed'. Extend audit_events.action CHECK constraint to include 'confirm_buyer', 'confirm_seller', and 'complete'.",
+  "status": "completed",
+  "steps": [
+    "Verify highest existing migration is 025_m2a_listing_inventory_link.js (confirmed via ls command)",
+    "Create forgemind-backend/migrations/026_offer_two_party_confirmation.js following the pattern in migration 025",
+    "Add ALTER TABLE structured_offers ADD COLUMN proposer_confirmed_at TIMESTAMPTZ NULL and recipient_confirmed_at TIMESTAMPTZ NULL",
+    "Add COMMENT ON COLUMN statements documenting both timestamps mirror trades table pattern",
+    "DROP existing structured_offers_status_check constraint, ADD new constraint with extended enum including 'awaiting_confirmation' and 'completed'",
+    "DROP existing audit_events_action_check constraint, ADD new constraint including 'confirm_buyer', 'confirm_seller', 'complete'",
+    "Implement exports.down rollback function that removes columns and restores original constraints",
+    "Test migration: cd forgemind-backend && npm run migrate:up"
+  ],
+  "acceptance_criteria": [
+    "Migration file 026_offer_two_party_confirmation.js exists in forgemind-backend/migrations/",
+    "File exports both exports.up and exports.down functions with proper pgm parameter",
+    "Running npm run migrate:up executes without errors",
+    "Database schema includes new columns: structured_offers.proposer_confirmed_at and recipient_confirmed_at (both TIMESTAMPTZ NULL)",
+    "Status constraint allows: 'pending', 'accepted', 'awaiting_confirmation', 'completed', 'declined', 'withdrawn'",
+    "Audit events action constraint includes: 'create', 'update', 'delete', 'access', 'export', 'verify', 'confirm_buyer', 'confirm_seller', 'complete'"
+  ],
+  "verification": [
+    "cd forgemind-backend && npm run migrate:up (should succeed with no errors)",
+    "Query database to verify columns exist: SELECT proposer_confirmed_at, recipient_confirmed_at FROM structured_offers LIMIT 1",
+    "Attempt INSERT with new status values to verify constraint: INSERT INTO structured_offers (..., status) VALUES (..., 'awaiting_confirmation')"
+  ],
+  "blocked_reason": null,
+  "findings": "Migration 026 successfully created and applied. Database schema now includes:\n- structured_offers.proposer_confirmed_at (TIMESTAMPTZ NULL)\n- structured_offers.recipient_confirmed_at (TIMESTAMPTZ NULL)\n- Extended status constraint: 'pending', 'accepted', 'awaiting_confirmation', 'completed', 'declined', 'withdrawn'\n- Extended audit_events action constraint: 'create', 'update', 'delete', 'access', 'export', 'verify', 'confirm_buyer', 'confirm_seller', 'complete'\n\nAll acceptance criteria verified. Backend TypeScript compilation passes. Migration includes proper rollback function. Follows migration 025 pattern with proper comments and constraint handling."
+}

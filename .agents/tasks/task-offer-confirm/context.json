@@ -1,0 +1,24 @@
+{
+  "project_type": "Node.js/TypeScript/Express backend + React Native/Expo v58 mobile client",
+  "language": "TypeScript",
+  "build_system": "npm with tsc compiler for backend, Expo bundler for mobile",
+  "test_framework": "Custom ts-node test scripts in forgemind-backend/tests/, no formal test runner available. Mobile has no test framework.",
+  "build_command": "Backend: npm run build (tsc -p tsconfig.json). Mobile: no build needed (Expo bundles on start).",
+  "test_command": "Backend: npm run typecheck for compilation validation. No automated tests for this feature. Mobile: npm start for manual testing.",
+  "verification_instructions": "Backend: Run 'npm run typecheck' in forgemind-backend to verify TypeScript compilation. Run 'npm run migrate:up' to apply migration. Mobile: Start Expo dev server with 'npm start' and manually test offer confirmation flow in app.",
+  "snapshot_or_generated_files": "Migration files in forgemind-backend/migrations/ are version-controlled. No generated files that need committing.",
+  "environment_constraints": "Backend requires PostgreSQL connection. Mobile requires backend API running on same network. Migration 026 must be unique (highest existing is 025).",
+  "contribution_requirements": "Follow Expo v57+ documentation at https://docs.expo.dev/versions/v57.0.0/ for mobile changes. Use FOR UPDATE locking pattern from trades/tradeService.ts confirmTrade() function. Write to inventory_item_history table (not item_ownership_history) for marketplace transfers.",
+  "key_patterns": "Backend uses query() and withTransaction() helpers from src/db module. Mobile uses Context API for state (OffersContext) and service layer (OffersApi) for API calls. Error responses use { error: string, message: string } shape. Snake_case for database columns, camelCase for TypeScript.",
+  "relevant_files": [
+    "forgemind-backend/src/marketplace/offersRouter.ts",
+    "forgemind-backend/src/trades/tradeService.ts",
+    "forgemind-backend/migrations/025_m2a_listing_inventory_link.js",
+    "forgemind-mobile/src/types/offers.ts",
+    "forgemind-mobile/src/services/OffersApi.ts",
+    "forgemind-mobile/src/contexts/OffersContext.tsx",
+    "forgemind-mobile/src/screens/cosplayer/OfferDetailScreen.tsx",
+    "forgemind-mobile/src/utils/formatStatus.ts"
+  ],
+  "directory_structure": "forgemind-backend/: src/marketplace/ (offers logic), src/trades/ (reference pattern), migrations/ (schema changes), src/db/ (query helpers). forgemind-mobile/: src/types/ (TypeScript types), src/services/ (API layer), src/contexts/ (state management), src/screens/cosplayer/ (UI), src/utils/ (formatters), src/theme/ (styling constants)."
+}

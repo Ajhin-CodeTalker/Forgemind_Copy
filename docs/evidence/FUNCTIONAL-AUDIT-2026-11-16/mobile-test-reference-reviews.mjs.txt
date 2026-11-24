@@ -1,0 +1,15 @@
+✔ confirmed components survive restart and remain isolated by account and brief (2.5926ms)
+✔ edits retain immutable AI values and every prior user value (1.6219ms)
+✔ failed writes preserve previous data; corrupt data cannot be silently replaced (1.5458ms)
+✔ only confirmed values become targets; plans never assign owned item IDs (0.6258ms)
+✔ deletion retains original component in audit history and removes its targets (0.5471ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 511.8767
+
+

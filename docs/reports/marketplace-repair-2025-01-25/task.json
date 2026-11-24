@@ -1,0 +1,7 @@
+{
+  "task_id": "task-marketplace-repair-2025-01-25",
+  "task_description": "Fix marketplace, inventory selection, listing creation, trade workflow, and image system",
+  "status": "pending",
+  "feature_order": ["FEAT-001", "FEAT-002", "FEAT-003", "FEAT-004", "FEAT-005"],
+  "blocked_reason": null
+}

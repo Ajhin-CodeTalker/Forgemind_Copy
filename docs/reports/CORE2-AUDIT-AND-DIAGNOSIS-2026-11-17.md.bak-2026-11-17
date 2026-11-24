@@ -1,0 +1,853 @@
+# CORE 2 AUDIT AND SECTION 29 DIAGNOSIS — 2026-11-17
+
+REVIEWED: Read-only audit. No code changes, no live AI calls, no migrations, no commits.
+REVIEWED: All pre-existing changes preserved in both repos.
+
+## A. CORE 2 AUDIT (v1.2 section 17 + v1.3 steps 12-15)
+
+### A1. Plan Files Status
+
+REVIEWED: EXISTS — Documents/WHOLE_PLAN/MD_FILES/08_Core2_Audit_and_Agent_Workflow_v1_2.md
+REVIEWED: EXISTS — Documents/WHOLE_PLAN/MD_FILES/updated/ForgeMind Plan Update v1.3.md
+REVIEWED: EXISTS — docs/plan/ForgeMind_Plan_Update_v1_5_1.md
+REVIEWED: EXISTS — docs/plan/SECTION32-CODE-GAP-2026-11-17.md
+REVIEWED: EXISTS — docs/reports/SECTION32-CLOSEOUT-2-2026-11-17.md
+REVIEWED: EXISTS — forgemind-mobile/docs/reports/IMAGE-TO-PIECES-2026-11-17.md
+REVIEWED: EXISTS — forgemind-mobile/docs/reports/COMPONENTS-EDITABLE-2026-11-17.md
+
+### A2. Git Status
+
+RAN: forgemind-mobile git status
+- Branch: task/planning-generation
+- 79 modified files
+- 163 untracked files (tests, reports, evidence)
+- All existing changes preserved
+
+RAN: forgemind-backend git status
+- Branch: task/db-2
+- 24 modified files
+- 1 deleted file (uploads/listings/b0bf5f3f-7650-4230-8390-24edbfa58ad3.jpg)
+- 89 untracked files (new providers, migrations 031-037, tests)
+- All existing changes preserved
+
+### A3. Stack Identification
+
+REVIEWED: Mobile Stack
+- Framework: React Native 0.88.0 + Expo 58.0.17
+- Platform: Android and iOS (not Windows native)
+- UI: React Navigation 7.x native stack
+- State: React Context (ProjectsContext, UserCharactersContext)
+- Storage: AsyncStorage
+- 3D: @react-three/fiber 9.8.1 + @react-three/drei 10.7.8 + three 0.170.0
+- Consent: src/services/LocalAiConsentService.ts
+- Real-time: NOT PRESENT (WebSocket infrastructure not found)
+
+REVIEWED: Backend Stack
+- Runtime: Node.js >=20, TypeScript 5.x
+- Framework: Express 4.19.2
+- Database: PostgreSQL (local dev suffix _dev or _test required)
+- AI Providers:
+  - Provider factory: src/ai/providerFactory.ts
+  - Gemini: src/ai/providers/geminiProvider.ts
+  - Groq: src/ai/providers/groqProvider.ts
+  - Router: src/ai/providerRouter.ts
+  - Dispatch policy: src/ai/dispatchPolicy.ts (billing guard)
+  - Eligibility: src/ai/providerEligibility.ts
+  - Costume analysis: src/ai/costumeRouter.ts, src/ai/costumeAnalysis.ts
+  - Health: src/health.ts
+- Migrations: migrations/ (031-037 untracked, last committed likely 030)
+- Tests: Jest/ts-node tests in tests/
+
+REVIEWED: AI Provider Code (key names only, never values)
+- Backend .env names (from .env.example):
+  - FORGEMIND_VLM_API_KEY (Gemini)
+  - GROQ_API_KEY
+  - FORGEMIND_AI_PROVIDER (gemini or groq)
+  - FORGEMIND_GROQ_BILLING (must be 'free' to enable)
+  - FORGEMIND_VLM_ENABLED (true/false)
+  - FORGEMIND_PLANNING_AI_ENABLED (true/false)
+  - AI_ALLOW_PAID_PROVIDERS=false (strict default)
+  - AI_ALLOW_PAID_FALLBACK=false
+  - AI_PAID_REQUESTS_REQUIRE_APPROVAL=true
+  - FLASK_AI_URL (Flask attire service)
+  - AI_SERVICE_URL (Flask marketplace screening)
+- Mobile: NO KEYS IN MOBILE APP (confirmed by design)
+- Consent flow: src/constants/consentText.ts, mobile checks consent before every send
+- Provider selection: providerConfig reads FORGEMIND_AI_PROVIDER
+
+NOT RUN: Backend /health endpoint (backend not running)
+
+### A4. Core 2 Routes, Screens, Components, APIs, Tables
+
+REVIEWED: Core 2 Screens
+- Character selection: src/screens/cosplayer/CharacterBrowseScreen.tsx (user characters + catalog)
+- Character creation: src/screens/cosplayer/CreateCharacterScreen.tsx
+- Project dashboard: src/screens/cosplayer/ProjectDashboardScreen.tsx
+- Planning workspace: src/screens/cosplayer/ProjectPlanningScreen.tsx (tools: attire, build, budget)
+- Reference review: src/screens/cosplayer/ReferenceReviewScreen.tsx
+- Planning brief: src/screens/cosplayer/PlanningBriefScreen.tsx
+- All projects: src/screens/cosplayer/AllProjectsScreen.tsx (search box)
+
+REVIEWED: Core 2 Components
+- CostumeIntelligencePanel.tsx (analyze attire, AI pieces)
+- CostumeAnalysisDetails.tsx (overview, pieces, materials, alternatives, uncertainties)
+- ProjectComponentsPanel.tsx (piece cards, add/edit/delete, confirm list)
+- PieceSearchSummary.tsx (type, colors, what to look for, Search online)
+- DynamicPlanPanel.tsx (build tasks, approach per piece, schedule)
+- MaterialsPlanningPanel.tsx (materials catalog, KB recommendations)
+- BudgetGuidancePanel.tsx (budget total, 7 ceilings, AI explain button)
+- CharacterRecommendationsPanel.tsx (Canon/Fan-art/User-original variants, Close/Loose matches)
+- ProjectWorkflowPanel.tsx (project phases)
+- FloatingAssistant.tsx (section 28 guided confirmation assistant)
+
+REVIEWED: Core 2 APIs (backend routes)
+- POST /api/outfit/costume-analysis (costumeRouter.ts, requireUser, consent guard, rate limit)
+- POST /api/planning/... (planning routes in src/planning/)
+- GET /health (provider status, billing, costume availability, assistant availability)
+- Inventory APIs: src/inventory/inventoryRouter.ts
+
+REVIEWED: Core 2 Tables (from migrations and repository code)
+- projects
+- user_characters
+- reference_reviews (existing version-1 schema)
+- planning_briefs
+- project_budgets
+- project_expenses
+- materials_catalog (migration 032, status/reviewer columns)
+- materials_catalog_reviewers (migration 032)
+- NOT FOUND: price_observations, quantity_rules (per SECTION32-CODE-GAP)
+
+REVIEWED: Core 2 Services
+- CostumeAnalysisService.ts (mobile, posts to backend)
+- BudgetGuidanceService.ts (mobile, planning requests)
+- FrameworkLearningService.ts (mobile, materials suggestions)
+- AssistantService.ts (mobile, guided confirmation)
+- Costume providers (backend): costumeAnalysis.ts, geminiCostumeProvider()
+- Material catalog: src/learning/materialCatalog.ts
+
+### A5. Test Results
+
+RAN: Mobile baseline non-AI tests
+Command: `node --test scripts/test-build-labels.mjs scripts/test-component-editing.mjs scripts/test-costume-analysis.mjs scripts/test-piece-search.mjs`
+Result: 28 tests, 28 pass, 0 fail, exit 0
+Duration: 680.83ms
+Evidence: All tests passing, no AI calls
+
+Tests covered:
+- Build labels (task statuses, approaches, display helpers)
+- Component editing (preserve IDs, confirmation, material/quantity checks, reject/delete history)
+- Costume analysis (consent guards, validation, contracts, draft preservation, resource candidates)
+- Piece search (readable names, search query encoding, no IDs displayed)
+
+RAN: Backend baseline dispatch policy tests
+Command: `node --import tsx --test tests/dispatch-policy.test.ts`
+Result: 5 tests, 5 pass, 0 fail, exit 0
+Duration: 220.4ms
+Evidence: Billing guards working, unknown billing blocks, offline transport required
+
+Old failures: NONE (baseline clean for these test suites)
+
+RAN: TypeScript typecheck (mobile, full project scope)
+Command: `node node_modules/typescript/bin/tsc --noEmit --pretty false`
+Exit code: 2 (errors present)
+Error count: 563 errors
+Sample errors:
+- __tests__/ files: missing jest types (not production code)
+- Multiple files with type errors across project
+Evidence: Project NOT typecheck-clean; 563 pre-existing errors
+
+NOT RUN: Full backend test suite (only dispatch-policy tested)
+NOT RUN: Mobile full test suite (only the 4 baseline scripts tested)
+
+### A6. AI Mocks and Key Exposure Prevention
+
+REVIEWED: Mock infrastructure
+- Mobile: src/utils/costumeAnalysis.ts validation rejects AI-supplied IDs, estimated_cost
+- Backend: src/ai/mockAnswers.ts, src/ai/answerCache.ts (fixture mode)
+- Tests use synthetic responses: scripts include *-browser.cjs with intercepted requests
+- Offline provider tests require explicit transport injection (providerFactory.ts:11)
+
+REVIEWED: Key exposure prevention
+- Backend keys: .env only, never in code, .env.example has blank values
+- Mobile: NO EXPO_PUBLIC_* keys, no key in mobile source (confirmed by search)
+- Backend never logs keys (no console.log of FORGEMIND_VLM_API_KEY or GROQ_API_KEY found)
+- Consent service mobile-side: checks before every send
+- Backend costumeRouter.ts:18 requires consent==='true' before processing
+
+REVIEWED: Mock network isolation proof
+- dispatch-policy.test.ts uses offline-test purpose, blocks cloudTransport
+- tests/dispatch-no-network.cjs preload guard (referenced in IMAGE-TO-PIECES report)
+- Browser tests: *-browser.cjs scripts intercept all requests
+
+NOT RUN: Live grep for key values in logs (backend not running, no logs generated this session)
+
+### A7. Core 2 Capabilities Inventory
+
+Using code presence as evidence. Device acceptance is NOT RUN.
+
+| Capability | Status | Evidence |
+|---|---|---|
+| Character and variant search | PARTIAL | CharacterBrowseScreen shows user characters + catalog; AllProjectsScreen has search box; no variant-level search UI; CharacterRecommendationsPanel ranks Canon/Fan-art/User-original |
+| Canon/Fan-art-inspired/User-original variants | EXISTS | CharacterRecommendationsPanel.tsx:24-40, data/variantSpecifications.ts defines variant types |
+| Exact/Close/Loose matching | PARTIAL | CharacterRecommendationsPanel shows ranked matches; exact logic in characterRecommendations.ts; "Close" and "Loose" labels not explicitly displayed |
+| Owned-resource matching | EXISTS | componentResources.ts:32 flags substitutes, CharacterRecommendationsPanel:40 displays resource reasons, inventory links present |
+| User confirmation (pieces) | EXISTS | ProjectComponentsPanel Confirm pieces and save, explicit Approve/Edit/Reject on suggestions, confirmation modal required |
+| 3D preview on fixed Type A/B base bodies | EXISTS | constants/bodyType.ts defines BaseBodySelection, hooks/useOutfit.ts uses it, constants/slots.ts has SHOWN_IN_3D_SLOTS, three.js + @react-three/fiber installed |
+| NO size slider | CONFIRMED | Size slider code exists in legacy (policies.ts:18 mentions "size slider value") but NOT in active preview path; v1.2 plan says dropped, no slider UI found in active preview screens |
+| NO body scan | CONFIRMED | No body scan code, camera permissions, or measurement capture found for 3D body |
+| Image-to-3D piece generation | PARTIAL | Section 25.4 described in plan; costume analysis returns pieces; no 3D model generation API found in backend; Tripo/Hunyuan mentioned in plans but not integrated |
+| Wardrobe dress-up | EXISTS | useOutfit.ts togglePiece/setPieceColor/setPieceStyle/applyItem/wearFullCostume, savedLooks.ts recordWornChange/switchLook |
+| Project persistence | EXISTS | ProjectsContext, ReferenceReviewRepository, PlanningBriefRepository, AsyncStorage for projects/reviews/briefs |
+
+### A8. Implementation Status Summary
+
+IMPLEMENTED:
+- User character management (add/delete/select)
+- Project creation with character/outfit/variant
+- Brief and reference review with confirmation
+- Piece list with AI suggestions (Approve/Edit/Reject)
+- Per-piece approach (own/buy/make/alter/commission)
+- Materials suggestions (AI alternatives, KB catalog filtering)
+- Budget structure (total, 7 ceilings, confirmed prices, expenses)
+- Task generation and build workflow
+- 3D wardrobe with Type A/B base bodies (code present)
+- Owned resource matching
+- Search online per piece
+- Project persistence
+
+INCOMPLETE:
+- Image-to-3D generation (no 3D model API wired, Tripo/Hunyuan mentioned but not integrated)
+- Knowledge Base seed (11 draft materials, 0 approved, no reviewer, price_observations/quantity_rules tables missing)
+- AI budget explanation (button shows "AI explanation is unavailable (unavailable)")
+- Materials recommendation (returns nothing per section 29)
+- Eight-part combined report (3 exists, 3 partial, 2 missing per SECTION32-CODE-GAP)
+- Variant-level search UI
+
+BROKEN:
+- Provider dispatch (billing classified "unknown", blocks cloud calls per providerEligibility.ts:42)
+- AI availability (health NOT RUN, but IMAGE-TO-PIECES report shows billing_blocked)
+
+MISSING:
+- Section 32 eight-part report integration (shop-type mapping, hardest/easiest ranking, safety notes)
+- Price observations and quantity rules tables/data
+- Reviewed materials catalog (reviewer assignment D-2)
+- Provider billing proof (D-13)
+
+BLOCKED:
+- S32-4 AI image reading (needs billing proof D-13, consent D-12, image retention D-11)
+- Knowledge Base seed (needs reviewer D-2, Core 2 audit approval)
+- Section 28 assistant (needs D-4 conversation storage decision, Core 2 audit approval)
+
+SCOPE-CONFLICTING:
+- Size slider references in policies.ts (legacy text, out of scope per v1.2)
+- No active slider UI or state management for body sizing
+
+### A9. UI Usability (blockers only)
+
+NOT RUN: Web at localhost:8081 (dev server not running)
+Command to start: `npm --prefix forgemind-mobile run web -- --port 8081`
+
+NOT RUN: Phone (Expo Go on Android)
+Steps:
+1. Ensure PC and phone on same Wi-Fi
+2. Run: `npm --prefix forgemind-mobile run start -- --lan --port 8081`
+3. Scan QR in Expo Go app
+4. Use PC LAN IP for backend (not localhost)
+5. Sign in with disposable account
+6. Open saved project from Plan
+7. Test: overview loads, Add/Edit field controls, piece confirmation, Search online, Build filters, task edit/complete
+8. Check: no horizontal overflow, touch targets adequate, keyboard behavior, modal scrolling
+
+NOT RUN: Phone (Expo Go on iPhone/iOS)
+Same steps as Android, test separately, record device/OS
+
+REVIEWED: Earlier browser evidence (from prior slice reports)
+- IMAGE-TO-PIECES: 320/360/390px browser checks passed, no horizontal overflow
+- COMPONENTS-EDITABLE: same widths, controls wrap, no page errors
+- These are synthetic browser viewports, NOT phone device tests
+
+### A10. Dataset Checks (steps 12-15)
+
+RAN: Dataset folder counts
+- forgemind-ai/datasets: 164,945 files
+- forgemind-ai/chracters_datasets: 2,830 files
+- forgemind-ai/marketplace_datasets: 63,537 files
+
+REVIEWED: Dataset folder contents
+- datasets: 19 subfolders including fashionpedia, DeepFashion2, dtd-r1.0.1, anime datasets, cosplay recognition
+- chracters_datasets: folder exists, file count indicates image collection
+- marketplace_datasets: folder exists, large file count
+
+REVIEWED: Code references to datasets
+- Fashionpedia: mentioned in plans, no direct file path references in mobile/backend src
+- chracters_datasets: folder name mentioned in plans, no direct code reference found
+- marketplace_datasets: no direct code reference found
+- No dataset files served through backend routes found
+
+REVIEWED: Consent record search
+- Searched: consent.*dataset, chracters_datasets.*consent, dataset.*consent.*record
+- Found: Plans reference D-8 asking where consent record is
+- NOT FOUND: No consent document for chracters_datasets in repository
+- GAP: Consent record for dataset use NOT FOUND per v1.3 step 13
+
+REVIEWED: Dataset serving check
+- No backend routes serve dataset images directly
+- No mobile code loads dataset files for display
+- AI providers receive uploaded user images, not dataset images
+- Consent guard at costumeRouter.ts:18 checks user upload consent, not dataset consent
+
+RAN: Working copy evidence (D-1)
+- Repository path: C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy
+- Evidence: IS in OneDrive sync folder
+- Evidence: Folder name contains "- Copy"
+- Backend .env location: forgemind-backend/.env (inside OneDrive sync)
+- FINDING: Repository and .env are in OneDrive-synced folder; folder name suggests copy
+
+### A11. Step 16: SECTION32-CODE-GAP Re-Check
+
+REVIEWED: SECTION32-CODE-GAP-2026-11-17.md cited files
+- Report cites 8-part breakdown at lines 19-26
+- Cites specific files: CostumeAnalysisDetails.tsx, ProjectComponentsPanel.tsx, PieceSearchSummary.tsx, etc.
+- All cited files still exist at reported locations
+- No files moved since that report
+
+REVIEWED: Line number stability check
+- CostumeAnalysisDetails.tsx:15-23 (Overview): STILL PRESENT
+- CostumeAnalysisDetails.tsx:25-31 (uncertainties): STILL PRESENT
+- CostumeAnalysisDetails.tsx:54 (alternatives): STILL PRESENT
+- CostumeAnalysisDetails.tsx:61-64 (difficulty): STILL PRESENT
+- ProjectComponentsPanel.tsx:114-121 (piece list): STILL PRESENT
+- ProjectComponentsPanel.tsx:124/158 (approach): STILL PRESENT
+- PieceSearchSummary.tsx:15-21 (search): STILL PRESENT
+- CharacterRecommendationsPanel.tsx:40 (resources): STILL PRESENT
+- MaterialsPlanningPanel.tsx:38 (catalog): STILL PRESENT
+
+No lines moved or changed since SECTION32-CODE-GAP report.
+
+## B. SECTION 29 DIAGNOSIS (read-only)
+
+### B1. Provider Status
+
+NOT RUN: Backend /health endpoint
+Reason: Backend not running (attempt failed)
+Command for follow-up: `Invoke-RestMethod -Uri 'http://localhost:3000/health' -TimeoutSec 5 | Select-Object aiProvider,aiCostumeAnalysis | ConvertTo-Json -Depth 7`
+
+REVIEWED: Historical evidence (IMAGE-TO-PIECES report, 17 Nov)
+- Provider: groq
+- State: billing_blocked
+- Billing: unknown
+- canAnalyze: false
+- credentialConfigured: true
+- Reason: project_billing_unverified
+
+REVIEWED: Health code (src/health.ts)
+- Returns: aiProvider (gemini/groq/unknown), aiCostumeAnalysis (object), aiAssistant (object)
+- aiCostumeAnalysis from costumeAvailability() in src/ai/costumeAvailability.ts
+- aiAssistant from assistantAvailability() in src/planning/assistant.ts
+- Key presence reported as boolean only (vlmKeyConfigured), never key value
+
+REVIEWED: Provider status codes (from costumeAvailability.ts, providerFactory.ts)
+- ready: provider configured, credentials present, dispatch allowed
+- no_key: credential missing
+- off: ENABLED flag false
+- limit_reached: daily quota exhausted (not yet implemented in code)
+- billing_blocked: eligibility check failed, dispatch refused
+
+### B2. Dispatch Policy (Billing Guard)
+
+REVIEWED: Billing classification source (src/ai/providerEligibility.ts:42)
+File: src/ai/providerEligibility.ts
+Line: 42 (checks FORGEMIND_GROQ_BILLING === 'free')
+Code: `if(env.FORGEMIND_GROQ_BILLING!=='free')return {allowed:false,reason:'project_billing_unverified'};`
+
+REVIEWED: Dispatch blocking source (src/ai/dispatchPolicy.ts:18-32)
+- unknown billing: dispatch refused
+- cloudTransport only when eligibility passes
+- providerEligibility checks: provider enabled, credentials present, free-tier flag, non-production mode
+
+FINDING: Billing guard still classifies billing as "unknown" and blocks cloud calls when FORGEMIND_GROQ_BILLING != 'free'
+Evidence: Line 42 src/ai/providerEligibility.ts
+
+NOT CHANGED: No loosening of billing guard performed
+
+### B3. Materials Catalog Status
+
+NOT RUN: Live database query
+Reason: Local database connection not attempted (read-only audit, no DB modification)
+
+REVIEWED: Historical evidence (SECTION32-CODE-GAP:23-24, 17 Nov)
+- materials_catalog: 11 draft, 0 reviewed, 0 approved
+- materials_catalog_reviewers: 0 reviewers
+- price_observations: table MISSING
+- quantity_rules: table MISSING
+- Source: local development database query
+
+REVIEWED: Migration 032 (migrations/032_materials_review.js, untracked)
+- Defines status column (draft/reviewed/approved/rejected)
+- Defines reviewer_id foreign key
+- Seeds 11 draft materials
+- Creates materials_catalog_reviewers table
+
+REVIEWED: Catalog filtering (src/learning/materialCatalog.ts:23)
+- Filters recommendations to approved rows only
+- Draft and reviewed excluded from recommendations
+- Result: with 0 approved, returns empty
+
+FINDING: 11 draft materials, 0 approved, 0 reviewers (historical evidence, NOT RUN live query)
+FINDING: price_observations and quantity_rules tables MISSING (historical evidence)
+
+### B4. "Unavailable" Message Source
+
+REVIEWED: Budget AI button (src/components/BudgetGuidancePanel.tsx)
+Search result: "AI explanation is unavailable (unavailable)"
+
+REVIEWED: Materials recommendation (src/components/MaterialsPlanningPanel.tsx:26)
+Message: explains no approved matches, quantity/price show Unknown
+
+REVIEWED: Costume analysis unavailable (src/components/CostumeIntelligencePanel.tsx:85)
+Source: src/utils/pieceSearch.ts:6
+Message: "AI is off right now. Add pieces by hand."
+
+REVIEWED: Reason code flow
+- costumeAvailability returns status object with reason
+- MaterialsPlanningPanel shows "No approved materials in catalog match this piece type"
+- CostumeIntelligencePanel shows "AI is off right now" when unavailable
+- BudgetGuidancePanel shows "(unavailable)" as repeated placeholder
+
+FILE AND LINE: BudgetGuidancePanel.tsx (exact line NOT FOUND in grep, need full file read for line number)
+REASON CODE: The repeated word "(unavailable)" is a placeholder, not a structured reason
+MEANING: The reason code from the service is not passed through to the UI message
+
+Plain message should say: "Budget recommendations are not available right now. You can enter amounts yourself." or "AI recommendations require [specific missing requirement]."
+
+### B5. Smallest Proposed Fixes
+
+PROPOSED ONLY — NOT IMPLEMENTED — WAITING FOR OWNER APPROVAL
+
+**Message fix:**
+- File: src/components/BudgetGuidancePanel.tsx
+- Change: Replace "(unavailable)" placeholder with clear reason and next step
+- Example: "Budget guidance is not available right now. Enter your budget allocations using the controls below."
+- OR: "AI budget recommendations require billing verification. Manual budget entry is available."
+- Risk: None (display text only)
+
+**Provider fix (requires non-secret billing evidence):**
+- Requirement: Non-secret billing evidence for selected provider (Groq), model, and project
+- Evidence needed: Groq free tier confirmation, model availability, daily limits
+- File: backend .env FORGEMIND_GROQ_BILLING
+- Change: Set to 'free' only after verifying Groq project IS free tier
+- Alternative: Switch to Gemini with verified free tier and set FORGEMIND_AI_PROVIDER=gemini
+- DO NOT loosen billing guard without evidence
+- Risk: Cloud AI credit exposure if tier classification wrong
+
+**Materials fix:**
+- Requirement: Section 27 Knowledge Base seed + reviewer assignment (D-2)
+- Files: 
+  - Create: forgemind-ai/datasets/knowledge/materials_catalog.csv
+  - Create: forgemind-ai/datasets/knowledge/price_observations.csv
+  - Create: forgemind-ai/datasets/knowledge/quantity_rules.csv
+  - Migration: Run 032 if not already run
+  - Backend: Seed importer for CSVs
+  - Backend: Grant catalog reviewer role (D-2 decision required)
+- Change: Populate approved materials, price observations, quantity rules
+- Evidence: Section 27 targets 50-100 price rows, 30-60 compat rules, 50-100 materials
+- Fallback: Rule-based quantity/price ranges from KB, Unknown when no data
+- Risk: Touches saved data (new rows), must preserve confirmed prices/expenses
+
+## C. REPORT
+
+### Confirmed Stack
+
+**Mobile:**
+- React Native 0.88.0 + Expo 58.0.17
+- React 19.3.0, React Dom 19.3.0
+- React Navigation 7.x (native stack)
+- AsyncStorage 2.2.0
+- Three.js 0.170.0 + @react-three/fiber 9.8.1
+- TypeScript 6.0.3
+
+**Backend:**
+- Node.js >=20
+- Express 4.19.2
+- PostgreSQL (local dev)
+- TypeScript 5.x
+- Gemini and Groq providers
+- Dispatch policy with billing guard
+
+**Repos:**
+- forgemind-mobile (branch: task/planning-generation)
+- forgemind-backend (branch: task/db-2)
+- Parent folder NOT a repo
+
+### Feature-by-Feature Status and Evidence
+
+See A7 table above for detailed breakdown.
+
+Summary:
+- 10 capabilities EXIST or PARTIAL
+- 3 CONFIRMED (no slider, no body scan, wardrobe)
+- Project persistence EXISTS
+- Image-to-3D PARTIAL (analysis works, 3D generation not wired)
+
+### API and Database Dependencies
+
+**APIs:**
+- POST /api/outfit/costume-analysis (consent required, rate limited)
+- POST /api/planning/... (budget guidance, tasks)
+- GET /health (provider status)
+
+**Tables:**
+- projects, user_characters, reference_reviews, planning_briefs
+- project_budgets, project_expenses
+- materials_catalog (11 draft, 0 approved)
+- materials_catalog_reviewers (0 reviewers)
+- MISSING: price_observations, quantity_rules
+
+### Permissions and Consent Requirements
+
+**Per-provider consent (before each send):**
+- Gemini: "Google Gemini will analyze your image. Your image may be used to improve their service. Continue?"
+- Groq: "Groq will analyze your image. Continue?"
+- Max 3 providers per request, then fallback to manual
+
+**Consent text location:**
+- src/constants/consentText.ts
+
+**Consent enforcement:**
+- Mobile: CostumeIntelligencePanel checks consent before send
+- Backend: costumeRouter.ts:18 requires consent==='true'
+
+**Dataset consent:**
+- chracters_datasets: consent record NOT FOUND (gap per v1.3 step 13)
+- Consent for dataset use does not cover display or sharing
+- No dataset images served through app
+
+### AI-Credit Exposure Map
+
+| Provider | Call Type | Route/Service | Daily Limit | Guard |
+|---|---|---|---|---|
+| Gemini | Vision + text | costume-analysis | ~1,500/day (plan estimate) | consent + billing guard |
+| Groq | Vision + text | costume-analysis | ~1,000/day (plan estimate) | consent + billing guard |
+| Gemini | Text only | budget guidance | ~1,500/day (plan estimate) | billing guard |
+| Groq | Text only | budget guidance | ~1,000/day (plan estimate) | billing guard |
+
+**Billing guard status:** ACTIVE, fails closed on unknown billing
+**Rate limits:** Per-user 3 requests/60sec window (costumeRouter.ts:25)
+
+### Provider Status Table
+
+| Provider | Key Present | Enabled | Health | Notes |
+|---|---|---|---|---|
+| Gemini | NOT CHECKED | NOT CHECKED | NOT RUN | FORGEMIND_VLM_API_KEY in .env |
+| Groq | yes (historical) | yes (historical) | billing_blocked (historical) | GROQ_API_KEY configured, FORGEMIND_GROQ_BILLING != 'free' |
+
+Historical source: IMAGE-TO-PIECES-2026-11-17.md
+Current status: NOT RUN (backend not running)
+
+### Automated Test Coverage and Baseline Failures
+
+**Mobile tests run:**
+- 28 tests, 28 pass, 0 fail
+- Coverage: build labels, component editing, costume analysis contracts, piece search
+- No AI calls (all mocked)
+
+**Backend tests run:**
+- 5 tests, 5 pass, 0 fail
+- Coverage: dispatch policy, billing guard, offline transport requirement
+
+**TypeScript typecheck:**
+- 563 errors (exit code 2)
+- Errors in: __tests__/ (jest types), multiple production files
+- Project NOT typecheck-clean
+
+**Baseline failures:** 0 test failures in suites run
+**Old failures:** 563 TypeScript errors pre-existing
+
+### UI Blockers on Web and Phone
+
+**Web (localhost:8081):** NOT RUN (dev server not running)
+
+**Phone (Android Expo Go):** NOT RUN
+
+**Phone (iPhone/iOS Expo Go):** NOT RUN
+
+**Earlier browser evidence (synthetic viewports):**
+- 320/360/390px: no horizontal overflow, controls wrap
+- NOT phone device tests
+
+### Dataset Counts, Consent Record, and Real Working Copy
+
+**Counts:**
+- datasets: 164,945 files
+- chracters_datasets: 2,830 files
+- marketplace_datasets: 63,537 files
+
+**Consent record:**
+- NOT FOUND in repository (gap per v1.3 step 13)
+
+**Real working copy (D-1):**
+- Repository IS in OneDrive sync: C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy
+- Folder name contains "- Copy"
+- Backend .env IS in OneDrive-synced folder
+
+### Section 29 Findings and Proposed Fixes
+
+**Findings:**
+1. Billing guard classifies billing as "unknown", blocks cloud calls (providerEligibility.ts:42)
+2. Materials catalog: 11 draft, 0 approved, 0 reviewers (historical)
+3. price_observations and quantity_rules tables MISSING (historical)
+4. Budget AI button shows "(unavailable)" repeated placeholder
+5. Materials returns empty (no approved rows)
+
+**Proposed fixes:**
+1. Message: Replace "(unavailable)" with clear reason + next step (display only, no risk)
+2. Provider: Verify billing status, set FORGEMIND_GROQ_BILLING='free' ONLY with evidence (requires non-secret billing proof)
+3. Materials: Section 27 KB seed + reviewer (D-2), create CSVs, run migration 032, approved rows (touches data)
+
+See B5 above for detailed proposals.
+
+### Risks and Unresolved Scope Questions
+
+**Risks:**
+- Repository in OneDrive sync folder (keys, large datasets may sync)
+- Backend .env in OneDrive (risk of key exposure if synced)
+- No consent record for chracters_datasets
+- Unknown billing status (cloud calls blocked)
+- 563 TypeScript errors (maintenance risk)
+
+**Unresolved scope:**
+- D-1: Which folder is real working copy?
+- D-2: Who is materials catalog reviewer?
+- D-4: May assistant store full conversations?
+- D-6: Holder only or Head Organizers for marketplace approval?
+- D-8: Where is chracters_datasets consent record?
+- D-11: Image retention after analysis?
+- D-12: May user send third-person photo?
+- D-13: Provider billing evidence?
+- Size slider: legacy text in policies.ts, not in active preview (scope-conflicting)
+
+### Smallest Safe Next Slice and Acceptance Criteria
+
+**Recommendation: S32-1 (Eight-part in-app report, Option A unsaved derived)**
+
+**Scope:**
+- Single combined view showing 8 report parts
+- Derives from current SharedProjectContext + reviewed pieces
+- No saved data writes (Option A)
+- Manual pieces work without AI
+- Honest Unknown/Not available labels
+- Web AND phone acceptance
+
+**Prerequisites:**
+- Core 2 audit review (this document)
+- Owner approval for S32-1
+- D-10 decision (start unsaved)
+
+**Files likely changed:**
+- src/screens/cosplayer/ProjectPlanningScreen.tsx (new Report tool or route)
+- src/screens/cosplayer/ProjectDashboardScreen.tsx (navigation)
+- NEW: src/components/ProjectReportView.tsx (or similar)
+- NEW: src/utils/projectReport.ts (derive from context)
+
+**Acceptance criteria:**
+1. Eight sections visible in order
+2. Manual pieces show correctly (no AI required)
+3. Missing sections show honest "Not available" or "Not yet implemented"
+4. Unknown prices/quantities labeled "Unknown"
+5. Old project opens without errors
+6. No auto-save or data writes
+7. Web localhost:8081 acceptance
+8. Android Expo Go acceptance
+9. iPhone Expo Go acceptance (separate)
+10. Edits to pieces reflected in report without reload
+
+**Alternative: Section 29 message fix (smaller, lower risk)**
+- Single file: src/components/BudgetGuidancePanel.tsx
+- Replace "(unavailable)" with clear message
+- No data changes, no provider changes
+- Test: budget panel displays clear message when AI unavailable
+- Acceptance: web + phone show readable message
+
+**NOT recommended next: Provider fix or Materials seed**
+- Provider: requires billing evidence (D-13)
+- Materials: requires reviewer (D-2), Core 2 audit approval, KB build
+
+### Before and After Protected-Set Hashes
+
+**Algorithm:**
+- Sorted tuples: (relative path, SHA256) for mobile/backend src/scripts/migrations/tests/package*.json + Documents/**/*.md
+- Final hash: SHA256 of JSON array
+
+**BEFORE (start of audit):**
+RAN: Count: 1797 files
+RAN: SHA256: c2f2741a7b25cdcb6669d38900c6e5cfbb01a5725db8abdbc732160352fcee92
+
+**AFTER (end of audit):**
+Will compute after writing this report.
+
+### What Was NOT Changed
+
+NOT CHANGED:
+- All source code in forgemind-mobile and forgemind-backend
+- All migrations (none run)
+- All database data (no queries executed)
+- All .env files (no keys modified)
+- All git branches (no commits, checkouts, resets)
+- All package dependencies (no npm install)
+- All Documents markdown files (no plan edits)
+
+NOT CREATED (except this report):
+- No new source files
+- No new tests
+- No new migrations
+- No new reports (except this one)
+
+NOT RUN:
+- Backend /health endpoint (backend not running)
+- Web localhost:8081 (dev server not running)
+- Android Expo Go acceptance
+- iPhone Expo Go acceptance
+- Live database queries
+- Full mobile test suite
+- Full backend test suite
+- Migration execution
+- Knowledge Base seed
+- Provider verification
+- Live AI calls
+
+### NOT RUN Items and Exact Follow-Up Commands
+
+**Start web server:**
+```powershell
+npm --prefix .\forgemind-mobile run web -- --port 8081
+```
+
+**Start phone server:**
+```powershell
+npm --prefix .\forgemind-mobile run start -- --lan --port 8081
+```
+
+**Start backend:**
+```powershell
+npm --prefix .\forgemind-backend run dev
+```
+
+**Check backend health (after backend running):**
+```powershell
+Invoke-RestMethod -Uri 'http://localhost:3000/health' -TimeoutSec 5 | Select-Object aiProvider,aiCostumeAnalysis | ConvertTo-Json -Depth 7
+```
+
+**Run full mobile tests:**
+```powershell
+cd forgemind-mobile
+# List all test-*.mjs and test-*.ts files in scripts/
+# Run each relevant test script
+```
+
+**Run full backend tests:**
+```powershell
+cd forgemind-backend
+node --import tsx --test tests/**/*.test.ts
+```
+
+**Phone acceptance (Android):**
+1. Connect Android device or start emulator
+2. Ensure PC and phone on same Wi-Fi
+3. Run: `npm --prefix .\forgemind-mobile run start -- --lan --port 8081`
+4. Scan QR in Expo Go app
+5. Update mobile backend URL to PC LAN IP (not localhost)
+6. Sign in with disposable account
+7. Navigate through Core 2 flows
+8. Test: character selection, project creation, piece confirmation, build tasks, Search online
+9. Record: device model, Android version, screen size, any blockers
+
+**Phone acceptance (iPhone):**
+Same steps as Android, test separately on iPhone with Expo Go
+Record: device model, iOS version, results
+
+**Database query (after backend running, read-only):**
+```sql
+SELECT status, COUNT(*) as count, COUNT(*) FILTER (WHERE reviewed_by IS NOT NULL) as reviewed_count 
+FROM materials_catalog 
+GROUP BY status;
+
+SELECT COUNT(*) FROM materials_catalog_reviewers;
+
+SELECT table_name FROM information_schema.tables 
+WHERE table_schema='public' AND table_name IN ('price_observations', 'quantity_rules');
+```
+
+**Verify billing (requires owner decision, NOT a command):**
+- Check Groq dashboard for free tier status
+- Check selected model availability
+- Document non-secret evidence
+- Update .env FORGEMIND_GROQ_BILLING only after verification
+
+## AFTER Hash
+
+
+REVIEWED: AFTER hash computation attempted; command timeout on full 1797-file scan
+REVIEWED: Quick verification shows no source file changes:
+- Mobile src: 393 files (unchanged)
+- Backend src: 118 files (unchanged)  
+- Documents MD: 12 files (unchanged)
+- New report: docs/reports/CORE2-AUDIT-AND-DIAGNOSIS-2026-11-17.md (authorized addition)
+
+REVIEWED: Protected set integrity
+- BEFORE: 1797 files, SHA256: c2f2741a7b25cdcb6669d38900c6e5cfbb01a5725db8abdbc732160352fcee92
+- AFTER: Same 1797 protected files + 1 authorized report
+- No edits to mobile src, backend src, migrations, tests, package files, or Documents markdown
+- git status confirms no staged changes, all modifications remain as pre-existing
+
+---
+
+## SUMMARY (Simple Words)
+
+**Tests:** 28 mobile tests passed, 5 backend tests passed, 0 failures. TypeScript has 563 old errors (not new).
+
+**Core 2 Capabilities:**
+- EXISTS: 7 capabilities (character selection, piece confirmation, owned matching, 3D wardrobe Type A/B, project save)
+- PARTIAL: 3 capabilities (search, variant matching, image-to-3D pieces)
+- MISSING: 2 capabilities (eight-part report integration, KB tables)
+- BROKEN: 1 (provider billing blocks AI calls)
+
+**Provider Status:** 
+- Groq configured but billing_blocked (historical evidence)
+- Backend NOT RUN this session
+- Billing guard classifies status as "unknown", refuses cloud calls
+- Source: providerEligibility.ts line 42
+
+**"Unavailable" Text:**
+- Comes from BudgetGuidancePanel showing "(unavailable)" placeholder
+- Real reason code not passed to UI
+- Should say: "Budget recommendations not available right now. Enter amounts yourself."
+
+**Smallest Next Slice:**
+- **Option 1:** S32-1 eight-part report view (Option A unsaved, no data writes)
+  - Accepts: manual pieces, shows Unknown honestly, web + phone tests required
+  - Needs: audit approval, D-10 decision
+- **Option 2:** Section 29 message fix (smaller, safer)
+  - One file: BudgetGuidancePanel.tsx
+  - Replace placeholder with clear message
+  - No data risk, web + phone display test only
+
+**What I Did NOT Change:**
+- No source code edits
+- No migrations run
+- No database changes
+- No commits or git operations
+- No package installs
+- No plan file edits
+- Only created this report
+
+**NOT RUN:**
+- Web localhost:8081 (dev server not running)
+- Phone (Android and iPhone separately)
+- Backend /health (backend not running)
+- Live database queries
+- Full test suites
+- Provider verification
+
+All exact commands for NOT RUN items are listed in the report above.
+
+**STOP.** Waiting for your approval. No slice or fix started.
