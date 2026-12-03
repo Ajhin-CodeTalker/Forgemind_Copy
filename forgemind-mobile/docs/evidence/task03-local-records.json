@@ -1,0 +1,100 @@
+{
+  "@forgemind:projects:v1:task03-1794221000793%40forgemind.test": {
+    "version": 1,
+    "projects": [
+      {
+        "project_id": "proj-1794221225845-yp1ifs1uxvh",
+        "user_id": "task03-1794221000793@forgemind.test",
+        "character_id": "char-jujutsu-kaisen-gojo",
+        "variant_id": "var-gojo-s2-uniform",
+        "project_name": "Project 2026-11-09 - ₱5000",
+        "stated_budget": 5000,
+        "stated_skill_level": "beginner",
+        "start_date": "2026-11-09",
+        "target_completion_date": "2026-12-20",
+        "linked_event_id": null,
+        "opted_in_readiness_sharing": false,
+        "status": "planning",
+        "created_at": "2026-11-09T10:47:05.845Z",
+        "updated_at": "2026-11-09T10:57:35.201Z",
+        "brief_status": "look_confirmed",
+        "owned_items": "Blue fabric",
+        "reference_brief_id": "brief-1794221225852-omjcv13b10o",
+        "change_history": [
+          {
+            "proposal_id": "proposal-1794221875070-3xx7q6vyknh",
+            "status": "rejected",
+            "reason": "Reconcile tasks with the confirmed component approaches. Completed and manual work remains in history.",
+            "component_ids": [
+              "accessory-1794221794421-wibamons7de"
+            ],
+            "task_ids": [
+              "generated:proj-1794221225845-yp1ifs1uxvh:accessory-1794221794421-wibamons7de:make"
+            ],
+            "at": "2026-11-09T10:58:04.739Z"
+          },
+          {
+            "proposal_id": "proposal-1794221886167-cc3fyt83ouh",
+            "status": "accepted",
+            "reason": "Reconcile tasks with the confirmed component approaches. Completed and manual work remains in history.",
+            "component_ids": [
+              "accessory-1794221794421-wibamons7de"
+            ],
+            "task_ids": [
+              "generated:proj-1794221225845-yp1ifs1uxvh:accessory-1794221794421-wibamons7de:make"
+            ],
+            "at": "2026-11-09T10:58:06.671Z"
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "task_id": "generated:proj-1794221225845-yp1ifs1uxvh:accessory-1794221794421-wibamons7de:make",
+        "project_id": "proj-1794221225845-yp1ifs1uxvh",
+        "generated": true,
+        "component_id": "accessory-1794221794421-wibamons7de",
+        "task_type": "make",
+        "task_description": "Make/dye Top",
+        "due_date": "2026-11-22",
+        "difficulty_rating": 3,
+        "task_order": 1,
+        "status": "pending",
+        "actual_completion_date": null,
+        "history": [],
+        "created_at": "2026-11-09T10:58:06.167Z",
+        "updated_at": "2026-11-09T10:58:06.167Z"
+      }
+    ],
+    "budgetItems": [],
+    "milestones": []
+  },
+  "@forgemind:planning-briefs:v1:task03-1794221000793@forgemind.test": {
+    "version": 1,
+    "briefs": [
+      {
+        "character_name": "Task03 Fictional Clockwork Mage",
+        "skill_level": "beginner",
+        "budget": 5000,
+        "target_date": "2026-12-20",
+        "reference_mode": "manual",
+        "preferences": [
+          "Comfortable; fictional character"
+        ],
+        "available_tools": [
+          "Scissors",
+          "Sewing machine"
+        ],
+        "available_resources": [
+          "Blue fabric"
+        ],
+        "brief_id": "brief-1794221225852-omjcv13b10o",
+        "status": "brief_saved",
+        "created_at": "2026-11-09T10:47:05.852Z",
+        "updated_at": "2026-11-09T10:48:45.708Z",
+        "project_id": "proj-1794221225845-yp1ifs1uxvh",
+        "reference_key": "@forgemind:planning-briefs:v1:task03-1794221000793@forgemind.test:image:brief-1794221225852-omjcv13b10o:1794221225852-2v52rltla0p"
+      }
+    ]
+  }
+}

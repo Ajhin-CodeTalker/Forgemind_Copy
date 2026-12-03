@@ -1,0 +1,220 @@
+/**
+ * Photo Upload Service for Owned Items
+ *
+ * Handles photo upload and URL construction for owned attire items.
+ * Photos are uploaded to /inventory/photos and stored with full server URLs.
+ */
+
+import { Platform } from 'react-native';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { API_BASE_URL, REQUEST_TIMEOUT_MS } from '../config/api';
+import { fetchWithTimeout, isNetworkError } from './http';
+import { logApiIssue } from '../utils/debugLog';
+
+const STORAGE_KEYS = {
+  SESSION_TOKEN: '@forgemind:session_token',
+} as const;
+
+const MAX_PHOTO_SIZE_BYTES = 5 * 1024 * 1024; // 5 MB
+const ALLOWED_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
+
+export interface OwnedItemPhotoUploadResult {
+  success: boolean;
+  photo_id?: string;
+  url?: string;
+  error?: string;
+  errorCode?: 'unsupported_type' | 'photo_too_large' | 'no_file' | 'auth' | 'network' | 'server';
+}
+
+class OwnedItemPhotoService {
+  /** Deletes only private photos after the inventory record stops referencing them. */
+  static async deletePrivatePhoto(photoUrl: string): Promise<void> {
+    if (!/^\/inventory\/photos\/[0-9a-f-]{36}\.(?:jpg|png|webp)$/i.test(photoUrl)) return;
+    const token = await AsyncStorage.getItem(STORAGE_KEYS.SESSION_TOKEN);
+    if (!token) throw new Error('Sign in to remove the stored photo.');
+    const response = await fetchWithTimeout(`${API_BASE_URL}${photoUrl}`, { method: 'DELETE', headers: { Authorization: `Bearer ${token}` } }, REQUEST_TIMEOUT_MS);
+    if (!response.ok && response.status !== 404) throw new Error('The photo was removed from the item, but the stored file could not be deleted.');
+  }
+  /**
+   * Upload a single photo to the owned items photos endpoint.
+   * Returns photo_id and full URL on success.
+   * 
+   * On web, pass the asset.file directly (webFile parameter).
+   * On native, pass the uri string.
+   */
+  static async uploadPhoto(
+    uri: string,
+    filename?: string,
+    mimeType?: string,
+    webFile?: File
+  ): Promise<OwnedItemPhotoUploadResult> {
+    try {
+      const sessionToken = await AsyncStorage.getItem(STORAGE_KEYS.SESSION_TOKEN);
+      if (!sessionToken) {
+        return {
+          success: false,
+          error: 'You must be signed in to upload photos.',
+          errorCode: 'auth',
+        };
+      }
+
+      const validationError = this.validatePhoto(uri, webFile?.size, mimeType || webFile?.type);
+      if (validationError) return { success: false, error: validationError, errorCode: (webFile?.size ?? 0) > MAX_PHOTO_SIZE_BYTES ? 'photo_too_large' : 'unsupported_type' };
+
+      // Create FormData
+      const formData = new FormData();
+
+      if (Platform.OS === 'web') {
+        // Web: use the File object from ImagePicker asset.file property
+        if (webFile) {
+          console.log('[OwnedItemPhotoService] Using web File object:', webFile.name, webFile.size, webFile.type);
+          formData.append('photo', webFile);
+        } else {
+          // ImagePicker callers may only have a temporary blob/data URI.
+          const blob = await (await fetch(uri)).blob();
+          const error = this.validatePhoto(uri, blob.size, blob.type || mimeType);
+          if (error) return { success: false, error, errorCode: blob.size > MAX_PHOTO_SIZE_BYTES ? 'photo_too_large' : 'unsupported_type' };
+          formData.append('photo', blob, filename || 'photo');
+        }
+      } else {
+        // Native: append { uri, name, type }
+        formData.append('photo', {
+          uri,
+          name: filename || 'photo.jpg',
+          type: mimeType || 'image/jpeg',
+        } as any);
+      }
+
+      // DO NOT set Content-Type header - let fetch/XMLHttpRequest set it with boundary
+      console.log('[OwnedItemPhotoService] Uploading to:', `${API_BASE_URL}/inventory/photos`);
+      const response = await fetchWithTimeout(
+        `${API_BASE_URL}/inventory/photos`,
+        {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${sessionToken}`,
+            // No Content-Type - FormData sets it automatically with boundary
+          },
+          body: formData,
+        },
+        REQUEST_TIMEOUT_MS,
+      );
+
+      console.log('[OwnedItemPhotoService] Upload response status:', response.status);
+
+      if (!response.ok) {
+        const data = await response.json().catch(() => ({}));
+        console.error('[OwnedItemPhotoService] Upload failed:', response.status, data);
+        return this.handleUploadError(response.status, data);
+      }
+
+      const data = await response.json();
+      console.log('[OwnedItemPhotoService] Upload success:', data);
+      if (typeof data.photo_id !== 'string' || typeof data.url !== 'string' || !data.photo_id || !data.url) {
+        return {
+          success: false,
+          error: 'Unexpected response from server.',
+          errorCode: 'server',
+        };
+      }
+
+      // Store a relative server path so photos work from other devices.
+      const uploadIndex = data.url.indexOf('/uploads/');
+      return {
+        success: true,
+        photo_id: data.photo_id,
+        url: uploadIndex >= 0 ? data.url.substring(uploadIndex) : data.url,
+      };
+    } catch (error) {
+      if (error instanceof Error && error.name === 'AbortError') {
+        return { success: false, error: 'Upload timed out. Please try again.', errorCode: 'network' };
+      }
+      if (isNetworkError(error)) {
+        logApiIssue('OwnedItemPhotoService', 'network', 'unreachable');
+        return {
+          success: false,
+          error: "Can't reach the server. Check your connection and try again.",
+          errorCode: 'network',
+        };
+      }
+      return {
+        success: false,
+        error: 'Failed to upload photo. Please try again.',
+        errorCode: 'server',
+      };
+    }
+  }
+
+  /**
+   * Validate photo before upload (client-side checks).
+   * Returns error message if invalid, null if valid.
+   */
+  static validatePhoto(uri: string, fileSize?: number, mimeType?: string): string | null {
+    // Check MIME type if available
+    if (mimeType && !ALLOWED_TYPES.includes(mimeType.toLowerCase())) {
+      return 'Only JPEG, PNG, and WebP images are supported.';
+    }
+
+    // Check file size if available
+    if (fileSize !== undefined && fileSize > MAX_PHOTO_SIZE_BYTES) {
+      const sizeMB = (fileSize / (1024 * 1024)).toFixed(1);
+      return `Photo is too large (${sizeMB} MB). Maximum size is 5 MB.`;
+    }
+
+    return null;
+  }
+
+  /**
+   * Handle upload error responses with specific error codes.
+   */
+  private static handleUploadError(status: number, data: any): OwnedItemPhotoUploadResult {
+    const message = typeof data.message === 'string' ? data.message : '';
+    const error = typeof data.error === 'string' ? data.error : '';
+
+    if (status === 400) {
+      if (error === 'unsupported_type') {
+        return {
+          success: false,
+          error: message || 'Only JPEG, PNG, and WebP images are supported.',
+          errorCode: 'unsupported_type',
+        };
+      }
+      if (error === 'no_file') {
+        return {
+          success: false,
+          error: message || 'No photo file provided.',
+          errorCode: 'no_file',
+        };
+      }
+      return {
+        success: false,
+        error: message || 'Invalid photo file.',
+        errorCode: 'server',
+      };
+    }
+
+    if (status === 401) {
+      return {
+        success: false,
+        error: message || 'Your session expired. Please log in again.',
+        errorCode: 'auth',
+      };
+    }
+
+    if (status === 413) {
+      return {
+        success: false,
+        error: message || 'Photo is too large. Maximum size is 5 MB.',
+        errorCode: 'photo_too_large',
+      };
+    }
+
+    return {
+      success: false,
+      error: message || `Upload failed (HTTP ${status})`,
+      errorCode: 'server',
+    };
+  }
+}
+
+export default OwnedItemPhotoService;

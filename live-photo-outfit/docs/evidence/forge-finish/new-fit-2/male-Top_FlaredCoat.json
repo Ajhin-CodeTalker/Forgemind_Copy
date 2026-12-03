@@ -1,0 +1,50 @@
+{
+  "gender": "male",
+  "file": "Top_FlaredCoat_Male.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Male\\Top_FlaredCoat_Male.glb",
+  "sha256": "3470628914b74dd0717f9760ec472a798808bd31c65ec0bbd574732b377b4bd2",
+  "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+  "vertices": 39642,
+  "inside": 2146,
+  "minGapMM": 0.01565038248918024,
+  "maxGapMM": 78.63367184918832,
+  "triangleCrossingPairs": 1170,
+  "supportFraction": 0.7770041874779274,
+  "supportVertices": 39642,
+  "supportRegionMinimumY": 0.5650820136070251,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.57,
+    1.615
+  ],
+  "targetMin": 0.57,
+  "targetMax": 1.615,
+  "bbox": {
+    "min": [
+      -0.4834602177143097,
+      0.5650820136070251,
+      -0.19284383952617645
+    ],
+    "max": [
+      0.4828161299228668,
+      1.6220855712890625,
+      0.1539158821105957
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "top",
+    "mode": "coat",
+    "range": [
+      0.3,
+      0.85
+    ],
+    "flareMM": 70,
+    "maxGapMM": 160
+  },
+  "pass": false,
+  "status": "failed"
+}

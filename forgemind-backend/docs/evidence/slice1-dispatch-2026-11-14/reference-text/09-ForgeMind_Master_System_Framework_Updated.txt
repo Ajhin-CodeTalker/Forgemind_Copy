@@ -1,0 +1,480 @@
+PAGE 1
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 1
+ FORGEMIND
+ Master System Framework & User Flow
+Purpose
+An AI-assisted cosplay project planning system that helps users move from a character idea or reference
+image to a realistic, editable plan for budget, materials, construction, and event preparation.
+Core principle
+AI suggests. The user decides. ForgeMind updates the affected parts of the project.
+Planning document — design stage
+This document describes the proposed system flow and behavior before implementation prompts are sent to the coding agent. It is not a
+claim that every proposed feature is already implemented.
+
+PAGE 2
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 2
+1. Confirmed system decisions
+These decisions are based on the user's latest direction and are the rules for the proposed workflow.
+  Project entry: The user can type a character or costume description, upload a character/reference image, or use both.
+  AI timing: After the briefing is complete and the image/component results are reviewed and confirmed, ForgeMind
+ automatically prepares recommendations.
+ Dashboard presentation: Recommendations, suggested steps, and the cosplay plan appear in the user's project
+ dashboard.
+ Task planning: AI generates an initial complete plan. If one component changes later, update the affected component
+ and related tasks rather than rebuilding the whole plan.
+ User control: The user can accept, edit, add, delete, reject, or change recommendations and tasks.
+  Implementation approach: Extend the existing application. Inspect and reuse working code before adding or
+ installing anything.
+2. What ForgeMind is intended to do
+ForgeMind supports a cosplayer through the practical work of preparing a costume. It helps the user understand what
+needs to be made, bought, altered, or commissioned; what materials and tools are needed; how much money to
+allocate; what tasks must be completed; and how to work toward a target date.
+The system should consider the user's skills, budget, time, owned items, available tools, material access, comfort,
+mobility, and the intended event when those details are provided.
+The system must not assume every user is making the same costume. Recommendations and tasks must be based
+on the current project's confirmed information.
+3. Master user flow
+
+PAGE 3
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 3
+PROJECT BRIEFING
+Description OR uploaded character image
+CONSENT + IMAGE / TEXT ANALYSIS
+ If image analysis is requested, check
+ consent first
+CONFIRM PROJECT CONTEXT
+Character, components, budget, deadline,
+ skills, inventory
+PART 1
+Budget guidance
+PART 2
+Character + resource match
+PART 3
+Attire + materials
+SHARED PROJECT CONTEXT
+Confirmed decisions and current project data
+PART 4 — BUILD APPROACH + TASK PLAN
+ Generate a complete plan; user reviews and
+ edits
+User-approved changes update only affected components and tasks.
+
+PAGE 4
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 4
+4. Detailed user journey
+Phase 1 — Start and brief the project
+  Projects page: The user chooses Start a New Project.
+  Project goal: The user may type a character name, describe the costume, upload an image, or combine text and
+ image.
+ Budget: Enter the total amount available. The system should use the user's currency and store money safely as pesos
+ and centavos where applicable.
+ Deadline: Enter the target completion date or event date.
+  Skills and resources: Enter skill level, owned clothes and costume pieces, materials, tools, and other available
+ resources.
+ Reference library: Allow more than one image where supported. Images from different angles and close-up details
+ can help identify costume layers and small parts.
+ Consent: Before sending an image to an AI service, show the existing consent flow. If the user declines, provide
+ manual entry and do not send the image.
+Phase 2 — Analyze and confirm
+  Analyze the text and/or image using the existing services where possible.
+  Identify visible costume components such as clothing, armor, props, wig, footwear, accessories, closures, and other
+ relevant pieces.
+ Show each detected component with its name, description, color, and confidence or uncertainty where the technology
+ provides it.
+ Mark uncertain results as uncertain. Do not claim an exact match when the result is only an approximation.
+  Let the user correct, rename, add, remove, or confirm components.
+  Do not continue to AI planning with an invalid or missing project brief. Offer a clear manual-entry path.
+ 
+Phase 3 — Automatic AI recommendations
+After the briefing and component review are confirmed, prepare the recommendations automatically. Show the result
+in the project dashboard as readable suggestion cards and suggested next steps. The user should not need to
+manually create the initial task list.
+Phase 4 — Build approach and task plan
+  For each confirmed component, recommend Make, Buy, Alter, or Commission.
+  Explain why the approach fits the user's resources, skills, budget, and deadline.
+  Generate a complete initial plan with only the phases and tasks needed for that project.
+  Include task order, dependencies, estimated duration, materials, tools, estimated cost, and target dates when enough
+ information exists.
+ Show the plan for user review before treating it as the user's confirmed plan.
+ 
+Phase 5 — Dashboard and ongoing updates
+  Show budget, spent amount, remaining amount, components, materials, shopping, tasks, deadlines, and readiness.
+  Let the user edit the plan and record purchases or completed work.
+  When a project input changes, identify what is affected and update only those parts.
+  Keep completed tasks and unrelated user decisions. Explain what changed and why.
+  If a change makes the deadline or budget unrealistic, explain the problem and offer alternatives.
+ 
+PAGE 5
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 5
+5. The four connected AI components
+The four components share one project context. They are not four separate assistants that forget what the others have
+learned.
+Part 1 — AI Budget Guidance
+Purpose: Help the user decide how much to spend on each costume component and keep the full project within the
+available budget.
+  Suggest a spending ceiling for each component, based on the total budget and project needs.
+  Show estimated cost, confirmed cost, actual spending, and remaining budget separately.
+  Consider items the user already owns so the system does not recommend buying them again without a reason.
+  When a component exceeds its suggested ceiling, show choices: find a cheaper option, rebalance other allocations,
+ increase the total budget, or accept the higher cost.
+ Recalculate totals when the user confirms a financial decision.
+  Keep unknown prices marked as estimates or unknown. Never invent a confirmed price.
+ Expected results: Suggested allocations, per-component spending ceilings, expense records, remaining budget,
+overspending warnings, and alternatives.
+Part 2 — AI Character Suggestion and Resource Matching
+Purpose: Help users choose a character or costume version that is practical for their resources and goals.
+  Use the user's description, uploaded reference, preferences, budget, skills, owned items, tools, and deadline.
+  If the user has not chosen a character, suggest possible candidates and explain why each is suitable.
+  Consider costume complexity, resource compatibility, estimated cost, time, comfort, and mobility.
+  Show what the user already owns, what is missing, and what could be substituted or customized.
+  Allow the user to choose a candidate or continue with their own uploaded/described character.
+  Do not force a recommendation if the user's target character is already known.
+ Expected results: Character options, reasons, resource match, missing components, customization suggestions, and
+a user-confirmed character configuration.
+Part 3 — AI Attire Analysis and Materials
+Purpose: Understand the costume pieces and recommend suitable materials, tools, and sourcing options.
+  Use confirmed costume components from image and text analysis.
+  Recommend suitable materials for each component, including alternatives based on what the user owns.
+  Consider material type, thickness, flexibility, durability, finish, skill level, tools, and safe handling.
+  Support component-specific search so the user can search for a wig, fabric, foam, footwear, accessory, or other item.
+  Show product source, price, seller, and availability only when returned by a real catalog or search source.
+  Support Make, Buy, Alter, and Commission as possible sourcing/build directions.
+  Let the user compare options and confirm the selected material or product.
+ Expected results: Component descriptions, material suggestions, tools, alternatives, product search results, and
+confirmed sourcing choices.
+Part 4 — AI Build Approach and Dynamic Task Planning
+Purpose: Decide how each component should be handled and automatically create a practical project plan.
+
+PAGE 6
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 6
+ Recommend Make, Buy, Alter, or Commission for each component.
+  Explain the recommendation using budget, skill, time, tools, material access, and construction difficulty.
+  Generate a complete initial task plan after enough project details and component decisions are confirmed.
+  Create only relevant tasks. Possible phases include research, design, sourcing, mock-up, construction, finishing,
+ fitting, testing, repairs, and packing.
+ Set task order and dependencies. For example, do not schedule final painting before the surface is prepared.
+  Estimate time and cost where there is enough information. Mark uncertain estimates clearly.
+  Allow users to add, edit, delete, reorder, reject, and complete tasks.
+  When a component changes, update only the related tasks and dependencies. Preserve completed and unrelated
+ work.
+Expected results: Build approach per component, complete initial task plan, schedule, dependencies, materials,
+tools, estimated effort, and updated plan.
+
+PAGE 7
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 7
+6. Example: how the four parts work together
+Example project — illustrative values only
+A user describes a character and uploads a reference image. The user has a ■3,000 budget, a 14-day deadline,
+beginner skill level, a black wig, a white shirt, and black shoes.
+Component
+User resource / finding
+Possible AI approach
+Purple wig
+Black wig is owned, but color does not
+match.
+Compare buying a purple wig with altering the owned wig.
+Show cost and feasibility.
+White top
+White shirt is already owned.
+Consider using or altering it instead of buying another top.
+Black skirt
+No suitable skirt is listed in inventory.
+Compare buying a skirt with making one from suitable
+fabric.
+Boots
+Black shoes are owned.
+Check whether they are an acceptable visual and practical
+substitute.
+How information moves
+  Budget Guidance: Sets suggested spending limits and checks the whole ■3,000 budget.
+  Character and Resource Matching: Uses the confirmed character and owned items to identify realistic options.
+  Attire and Materials: Identifies the purple wig, white top, skirt, and footwear; suggests materials and real search
+ options.
+ Build Approach: Recommends an approach for each component and generates the tasks needed to complete them.
+  Dashboard: Displays the recommendations, costs, tasks, deadline, and progress.
+ 
+Example of a later change
+The user changes the wig spending ceiling from ■500 to ■800. ForgeMind updates the wig allocation, checks the
+remaining project budget, and refreshes relevant wig options and purchasing tasks. It does not erase the skirt tasks or
+other completed work.
+If the user changes the skirt from MAKE to BUY, ForgeMind removes or marks obsolete the uncompleted fabrication
+tasks, creates relevant product-search and purchase tasks, and updates the cost and schedule. The user reviews and
+confirms the changes.
+Important: These examples show the intended behavior. They are not fixed rules or prewritten task
+lists that should be repeated for every project.
+7. Additional cosplay planning considerations
+The following information can improve recommendations and planning. Use it when relevant to the user's project; do
+not force every item into every project.
+Reference library and costume breakdown
+  Allow multiple reference images, including front, back, side, and detail views.
+  Record colors, textures, layers, closures, and small accessories when they can be identified.
+  Include clothing, armor, props, wigs, footwear, accessories, underlayers, modesty layers, and fasteners where
+ relevant.
+Materials, tools, and safety
+
+PAGE 8
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 8
+ Possible materials include EVA foam, thermoplastics, fabric, foam clay, cardboard, PVC, resin, electronics, paints,
+ primers, and adhesives.
+ Possible tools include craft knives, cutting mats, heat guns, rotary tools, sewing machines, glue guns, sandpaper,
+ measuring tools, and protective equipment.
+ Material advice must consider safe handling, ventilation, heat, dust, adhesives, and the user's experience.
+  Do not present general temperature, chemical, or safety advice as universal. Use product instructions and appropriate
+ safety guidance.
+Marketplace and sourcing
+  Support search for new, secondhand, handmade, and commissioned items where reliable sources are available.
+  Show seller details, listing price, condition, reviews, shipping, and links only when verified by the source.
+  Encourage users to check measurements, seller history, payment protection, delivery timing, and item condition.
+  ForgeMind may create a purchase or commission task, but must not buy anything or contact a seller without the user's
+ explicit action.
+Event and convention preparation
+  When the user provides an event date, the plan may include costume test wear, mobility and comfort checks, repair kit
+ preparation, packing, transport, and convention-rule checks.
+ For group cosplay, optional tasks may include character assignments, shared materials, group communication,
+ photoshoot coordination, and backup plans.
+ Only add event tasks when they apply to the user's stated goal.
+ 
+PAGE 9
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 9
+8. Shared project context and system behavior
+All four components must read and update the same project information. This prevents one part from making
+recommendations using old or conflicting details.
+Shared information
+What it stores
+Project profile
+Project name, description, selected character, deadline, total budget.
+Images and consent
+Image references, consent choice, analysis status, and permitted processing details.
+Costume components
+Detected and user-confirmed pieces, descriptions, colors, confidence, and status.
+User inventory
+Owned clothes, materials, tools, quantities, and condition where known.
+Budget and expenses
+Allocations, ceilings, estimates, confirmed prices, and actual spending.
+Materials and products
+Catalog items, specifications, sources, search results, and selected options.
+Build approaches
+Make, Buy, Alter, or Commission decisions and explanations.
+Tasks and dependencies
+Task status, dates, order, dependencies, duration, and related component.
+Project history
+User decisions, changes, approvals, and plan revisions.
+Recommended technical approach
+  Structured database: Store project information, confirmed choices, budget records, tasks, and revisions.
+  Computer vision: Analyze images and identify visible costume components. Use existing models and services where
+ they are suitable.
+ LLM: Explain recommendations, compare approaches, and generate contextual suggestions.
+  Backend calculations: Calculate money, validate limits, and check totals using reliable code rather than relying on an
+ AI text answer.
+ Planning logic: Generate tasks and dependencies from confirmed requirements, then schedule them against the
+ deadline.
+ User approval: Save important choices only after the user confirms them.
+ 
+Dynamic update rules
+ What changed?
+What should update?
+Total budget
+Allocations, remaining amount, and affected cost recommendations.
+One component's budget
+That component's options and any affected overall allocation.
+Inventory
+Material needs, purchase recommendations, and affected build approaches.
+Material or product
+Related cost, sourcing, and construction tasks.
+Build approach
+Tasks for that component, its dependencies, cost, and schedule.
+Deadline
+Task dates, durations, feasibility, and buffer time.
+Task completion
+Progress and tasks that depend on the completed work.
+Do not regenerate everything for a small change. Preserve completed tasks, unrelated choices, and
+the user's edits. If the system cannot safely determine what changed, explain the issue and ask the
+user before replacing information.
+
+PAGE 10
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 10
+9. Proposed dashboard layout
+The dashboard is the user's main workspace after recommendations are prepared. It should show the current project
+state and provide access to the four core parts.
+Dashboard section
+What the user sees
+Project overview
+Character or costume goal, reference images, deadline, and overall status.
+AI suggestions
+Readable recommendation cards and suggested next steps, with accept/edit/reject controls.
+Budget
+Total budget, allocated amount, spent amount, remaining amount, and warnings.
+Costume components
+Owned, missing, selected, purchased, in progress, and completed items.
+Materials and shopping
+Recommended materials, product search, selected listings, and purchase status.
+Build approach
+Make, Buy, Alter, or Commission decisions for each component.
+Task plan
+Phases, task list, dates, dependencies, progress, and edits.
+Readiness
+A transparent progress summary based on confirmed components and tasks.
+10. What should be measured during evaluation?
+ Component
+Possible evaluation measures
+Budget Guidance
+Calculation correctness, total-budget compliance, usefulness of alternatives, and correct updates
+after changes.
+Character Suggestion
+Relevance, resource compatibility, budget suitability, and user/expert ratings.
+Attire Analysis
+Precision, recall, F1-score, and user-confirmed component accuracy using a labeled test set.
+Materials Recommendation
+Material suitability, catalog match quality, source accuracy, and expert/user ratings.
+Task Planning
+Task relevance, dependency correctness, schedule feasibility, preservation of completed tasks,
+and user acceptance.
+Compare dynamic task generation with a simple fixed-template baseline if the thesis needs to demonstrate the value
+of context-based planning. Use a clearly defined test set and evaluation method.
+11. Existing application: reuse before rebuilding
+The November 9 changelog describes an existing Expo/React Native application, backend, Python/Flask AI service,
+database, image consent and analysis paths, character catalog, budget work, inventory-backed 3D preview, and local
+task-generation logic. The proposed design must extend these foundations rather than assume they are absent.
+Existing foundation
+Design instruction
+Projects and briefing screens
+Keep the current navigation and extend existing screens where suitable.
+Image consent and review
+Reuse the existing consent and component-confirmation flow. Do not create a duplicate
+consent system.
+Local image pipeline and Gemini
+Inspect both paths and their limits. Do not assume one is automatically the fallback for the
+other.
+Budget backend work
+Verify authenticated persistence and live UI before expanding it.
+Character catalog and matcher
+Inspect existing catalog and matching services before adding new ones.
+3D preview and assets
+Keep the planning workflow usable even when a particular 3D asset is unavailable.
+
+PAGE 11
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 11
+Existing foundation
+Design instruction
+Existing task generation
+Extend it into context-based planning; do not replace it without evidence.
+
+PAGE 12
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 12
+12. Rules that must always be followed
+  Human decisions: AI suggests. The user confirms important choices before they are saved or acted on.
+  No fake information: Do not invent product prices, sellers, availability, material specifications, image matches, or
+ completed tests.
+ Clear uncertainty: Label estimates, approximations, and low-confidence detections.
+  Consent: Do not send images to an external AI service before the required consent choice.
+  Manual option: If image processing is declined or unavailable, allow manual project entry.
+  Budget safety: Use backend calculations and validate totals. Do not let generated text silently change confirmed
+ financial records.
+ Editable results: Let the user add, edit, delete, reorder, accept, or reject suggestions and tasks.
+  Safe re-planning: Update affected work only and preserve completed or unrelated work.
+  Existing code first: Inspect current source, services, database, and dependencies before building.
+  Honest testing: Separate tests that passed from live browser, phone, provider, and database behavior that remains
+ unverified.
+13. Library and component installation rules
+  Inspect package.json, lockfiles, Python requirements, environment files, and current service setup first.
+  Check whether an existing library or service already provides the required capability.
+  Reuse working dependencies. Do not install a second package that does the same job without a clear reason.
+  Install only genuinely missing packages that are compatible with the existing Expo, React Native, Node.js, and Python
+ versions.
+ Use the correct package manager and record the package name, version, purpose, and installation result.
+  Do not expose API keys or secrets in mobile code, source control, or logs.
+  Run focused tests and a full relevant typecheck after changes. Record existing baseline failures separately from new
+ failures.
+14. Caveman-style coding-agent prompt rules
+Every future implementation prompt should use simple words but give complete instructions. Simple wording must not
+mean incomplete requirements.
+Prompt section
+What the agent must be told
+1. Task
+State exactly what to inspect or build.
+2. Existing system
+Name the relevant existing screens, files, services, and behavior to inspect and reuse.
+3. Expected behavior
+Describe what happens from the user's first action to the final result.
+4. User controls
+List what the user can add, edit, delete, accept, reject, and confirm.
+5. Connections
+Explain which other core components and project records must update.
+6. Dependencies
+Inspect first. Reuse existing packages. Install only missing compatible libraries.
+7. Protection rules
+Say what must not be replaced, deleted, reset, or changed.
+8. Tests
+Give exact test cases and explain what success means.
+9. Report
+List changed files, packages, tests, failures, remaining risks, and unverified behavior.
+
+PAGE 13
+FORGEMIND  |  MASTER SYSTEM FRAMEWORK
+Page 13
+15. Should prompts be sent in the same agent session?
+Recommendation: start a new dedicated coding-agent session for the implementation stage, but
+keep the same project workspace and Git branch.
+  Use the current discussion to finish the design. Do not send implementation prompts yet.
+  In the new agent session, first ask for a read-only audit of the current source code, dependencies, database, services,
+ tests, and changelog.
+ Review the audit before approving the implementation plan.
+  Then implement one major feature at a time, test it, and document the result.
+  Do not run two coding agents against the same working files at the same time.
+ 
+16. Proposed design and implementation stages
+ Stage
+Work
+Code changes?
+01 — Flow design
+Finalize the user journey, screens, decisions, and update behavior.
+No
+02 — System audit
+Inspect existing code, services, dependencies, data, and tests.
+No
+03 — Architecture
+Define shared project context, data flow, and component connections.
+Design first
+04 — UI/UX
+Finalize screen layouts and interactions.
+Only after approval
+05 — Implementation
+Extend and connect the four core components.
+Yes
+06 — Testing
+Test calculations, recommendations, persistence, re-planning, and real-device
+behavior.
+Yes, if fixes are
+needed
+17. Current design status
+ Decision
+Current direction
+Project entry
+Text description, uploaded character/reference image, or both.
+AI generation
+Automatic after briefing and component confirmation.
+Recommendation display
+Show suggestions and planning steps in the project dashboard.
+Task generation
+Generate the initial complete plan automatically.
+Later changes
+Update affected components and tasks only; preserve unrelated and completed work.
+User control
+User can review, accept, edit, add, delete, and reject.
+Agent prompt
+Do not send implementation prompt until the flow and existing-system audit are approved.
+End of framework
+ForgeMind is intended to help each user move from a cosplay idea to a realistic and editable project plan. The system
+analyzes the user's goal and resources, recommends options, prepares the work, and adapts when the user makes a
+change. The user remains in control of every important decision.

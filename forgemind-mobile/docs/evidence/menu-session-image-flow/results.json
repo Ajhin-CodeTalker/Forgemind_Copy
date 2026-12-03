@@ -1,0 +1,39 @@
+{
+  "isolated_fixture": true,
+  "inferenceCalls": 1,
+  "results": [
+    {
+      "name": "Consent names actual configured destination",
+      "pass": true
+    },
+    {
+      "name": "Art-only acknowledgment required",
+      "pass": true
+    },
+    {
+      "name": "Decline sends no image",
+      "pass": true
+    },
+    {
+      "name": "Actual returned provider and model displayed",
+      "pass": true
+    },
+    {
+      "name": "Exactly one consented fixture request",
+      "pass": true
+    },
+    {
+      "name": "AI output requires separate draft review",
+      "pass": true
+    },
+    {
+      "name": "Inference leaves confirmed existing pieces unchanged",
+      "pass": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

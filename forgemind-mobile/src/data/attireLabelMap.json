@@ -1,0 +1,86 @@
+{
+  "T-Shirt": {
+    "slot": "top",
+    "confidence": "broad label",
+    "female": "tops/tshirt",
+    "male": "tops/tshirt"
+  },
+  "Longsleeve": {
+    "slot": "top",
+    "confidence": "broad label",
+    "female": "tops/crop_top",
+    "male": "tops/crop_top"
+  },
+  "Pants": {
+    "slot": "bottom",
+    "confidence": "broad label",
+    "female": "bottoms/pants",
+    "male": "bottoms/pants"
+  },
+  "Shoes": {
+    "slot": "footwear",
+    "confidence": "broad label",
+    "female": "feet/idol_platform_shoes",
+    "male": "feet/socks"
+  },
+  "Shirt": {
+    "slot": "top",
+    "confidence": "broad label",
+    "female": "tops/tshirt",
+    "male": "tops/tshirt"
+  },
+  "Dress": {
+    "slot": "top",
+    "confidence": "broad label",
+    "female": "skirts/sundress",
+    "male": "skirts/sundress"
+  },
+  "Outwear": {
+    "slot": "top",
+    "confidence": "broad label",
+    "female": "tops/crop_top",
+    "male": "tops/crop_top"
+  },
+  "Shorts": {
+    "slot": "bottom",
+    "confidence": "broad label",
+    "female": "bottoms/shorts",
+    "male": "bottoms/shorts"
+  },
+  "Skirt": {
+    "slot": "bottom",
+    "confidence": "broad label",
+    "female": "bottoms/bell_bottoms",
+    "male": "bottoms/bell_bottoms"
+  },
+  "Polo": {
+    "slot": "top",
+    "confidence": "broad label",
+    "female": "tops/polo",
+    "male": "tops/polo"
+  },
+  "Hoodie": {
+    "slot": "top",
+    "confidence": "broad label",
+    "female": "outer/hoodie",
+    "male": "outer/hoodie"
+  },
+  "Top": {
+    "slot": "top",
+    "confidence": "broad label",
+    "female": "tops/crop_top",
+    "male": "tops/crop_top"
+  },
+  "Blouse": {
+    "slot": "top",
+    "confidence": "broad label",
+    "female": "tops/crop_top",
+    "male": "tops/crop_top"
+  },
+  "Blazer": {
+    "slot": "top",
+    "confidence": "broad label",
+    "female": "outer/coat_top",
+    "male": "outer/coat_top"
+  }
+}

@@ -1,0 +1,30 @@
+✔ saved task statuses, phases and priorities have friendly labels (1.646ms)
+✔ piece approaches have short labels and personal choices (0.467ms)
+✔ unknown values and missing names never reveal raw codes (0.4673ms)
+✔ character matching uses actual inventory, filters unavailable/foreign rows and never invents prices (5.6268ms)
+✔ confirmed shoes map to the viewer shoes slot without claiming an owned item (46.1984ms)
+✔ catalog ranking returns no match, deduplicates variants and responds to skill/deadline (0.8588ms)
+✔ native byte signature rejects mislabeled HEIC, oversized, invalid and preserves actual PNG MIME (0.4421ms)
+✔ existing material catalog reuses confirmed supplied cues and no invented supplier prices (12.7193ms)
+✔ build request whitelists minimal context and supports five approaches without source IDs/photos (2.0667ms)
+✔ OWN approach generates verification tasks only, not purchasing or construction tasks (0.3902ms)
+✔ planning context includes only available owned-account inventory and real ledger amounts (0.8282ms)
+✔ provider response rejects duplicates, invalid references and circular dependencies (1.2523ms)
+✔ selective MAKE to BUY supersedes only affected unfinished generated tasks and preserves completed/manual/edited/other tasks (4.1189ms)
+✔ reject proposal leaves all tasks intact; stale and protected-task tampering rejected (1.3708ms)
+✔ schedule requires actual availability, validates cycles and marks deadline risk without invented shipping (0.6884ms)
+✔ manual reorder actually swaps visible order even when legacy order numbers tie and preserves IDs/progress (1.2782ms)
+✔ six-step workflow: approach choice → review info → generate → review changes → approve/reject → apply preserves decision history and user intent (0.647ms)
+✔ six-step workflow: reject proposal preserves all tasks and stores decision history for audit (0.4339ms)
+✔ Proposal history saves and retrieves decisions (3.6584ms)
+✔ Proposal history preserves account isolation (0.6798ms)
+✔ Proposal history limits to 10 entries (1.9093ms)
+✔ Proposal history handles empty state (0.3317ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1230.6855

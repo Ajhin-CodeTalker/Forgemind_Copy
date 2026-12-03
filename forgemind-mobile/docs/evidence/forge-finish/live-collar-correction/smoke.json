@@ -1,0 +1,33 @@
+{
+  "console": [],
+  "errors": [],
+  "results": [],
+  "url": "http://127.0.0.1:8097",
+  "fixture": "Declared cached account/inventory and confirmed review fixtures; no analysis service; external HTTP blocked.",
+  "canvasCount": 1,
+  "garments": [
+    {
+      "gender": "male",
+      "id": "accessory-highcollar",
+      "status": "blocked",
+      "actualAssetLoaded": false,
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "blocked",
+      "fitEvidence": "docs/evidence/forge-finish/new-fit-2/male-Accessory_HighCollar.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "accessory-highcollar",
+      "status": "blocked",
+      "actualAssetLoaded": false,
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "blocked",
+      "fitEvidence": "docs/evidence/forge-finish/new-fit-2/female-Accessory_HighCollar.json",
+      "errors": 0
+    }
+  ],
+  "status": "OPENED_PROJECT"
+}

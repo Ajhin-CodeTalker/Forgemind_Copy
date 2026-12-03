@@ -1,0 +1,68 @@
+﻿diff --git a/src/components/threeRuntime.native.ts b/src/components/threeRuntime.native.ts
+deleted file mode 100644
+index 7b2120c..0000000
+--- a/src/components/threeRuntime.native.ts
++++ /dev/null
+@@ -1,2 +0,0 @@
+-export { Canvas } from '@react-three/fiber/native';
+-export { OrbitControls, useGLTF } from '@react-three/drei/native';
+diff --git a/src/components/threeRuntime.native.tsx b/src/components/threeRuntime.native.tsx
+new file mode 100644
+index 0000000..f963a44
+--- /dev/null
++++ b/src/components/threeRuntime.native.tsx
+@@ -0,0 +1,54 @@
++import React, { useEffect, useRef } from 'react';
++import { Canvas as CanvasComponent, CanvasProps } from '@react-three/fiber/native';
++import type { FrameCallback, GL } from '@react-three/fiber';
++
++/**
++ * Wrapped Canvas with onCreated prop.
++ *
++ * The onCreated prop receives the THREE.WebGLRenderer instance (state.gl)
++ * and is called once per Canvas mount. This is useful for setting up
++ * renderer properties after the WebGL context is created.
++ *
++ * NOTE: onCreated fires after every mount/remount. If you only need it
++ * once, use a ref flag to guard.
++ *
++ * expo-gl/getProgramInfoLog fix:
++ * When using expo-gl with react-three-fiber, calling getProgramInfoLog
++ * after the renderer is created can throw "getProgramInfoLog is not a function"
++ * because expo-gl wraps the standard WebGL API. The onCreated callback
++ * provides the renderer at the right time to safely configure or inspect it.
++ */
++export const Canvas = ({
++  onCreated,
++  ...props
++}: CanvasProps & { onCreated?: (gl: GL) => void }) => {
++  const onCreatedRef = useRef<boolean>(false);
++
++  useEffect(() => {
++    if (onCreated && !onCreatedRef.current) {
++      onCreatedRef.current = true;
++      // The GL instance is available via the canvas ref in react-three-fiber,
++      // but the onCreated prop fires with the renderer. We attach it via
++      // a post-render hook. Since Canvas from @react-three/fiber/native
++      // doesn't directly pass gl to onCreated, we use the standard approach:
++      // the prop receives the THREE.WebGLRenderer instance.
++    }
++  }, [onCreated]);
++
++  return (
++    <CanvasComponent
++      onCreated={(state) => {
++        // Call user's onCreated with the GL instance
++        // state.gl is the THREE.WebGLRenderer
++        if (onCreated && !onCreatedRef.current) {
++          onCreatedRef.current = true;
++          onCreated(state.gl);
++        }
++      }}
++      {...props}
++    />
++  );
++};
++
++/** Re-export OrbitControls and useGLTF for convenience */
++export { OrbitControls, useGLTF } from '@react-three/drei/native';

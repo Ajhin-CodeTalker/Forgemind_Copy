@@ -1,0 +1,304 @@
+{
+  "source": "forgemind-mobile/src/data/garmentsManifest.json",
+  "snapshotDate": "2026-11-04",
+  "pieces": [
+    {
+      "id": "accessory-gloves",
+      "slot": "gloves",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Accessory_Gloves_Male.glb",
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "accessory-gloves",
+      "slot": "gloves",
+      "gender": "female",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "bottom-longskirt",
+      "slot": "bottom",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Bottom_LongSkirt_Male.glb",
+      "status": "ready",
+      "styles": {
+        "shape": "skirt",
+        "length": "ankle"
+      }
+    },
+    {
+      "id": "bottom-longskirt",
+      "slot": "bottom",
+      "gender": "female",
+      "file": "assets/models/garments/blender/Bottom_LongSkirt_Female.glb",
+      "status": "ready",
+      "styles": {
+        "shape": "skirt",
+        "length": "ankle"
+      }
+    },
+    {
+      "id": "bottom-pants",
+      "slot": "bottom",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Bottom_Pants_Male.glb",
+      "status": "ready",
+      "styles": {
+        "shape": "fitted",
+        "length": "ankle"
+      }
+    },
+    {
+      "id": "bottom-pants",
+      "slot": "bottom",
+      "gender": "female",
+      "file": "assets/models/garments/blender/Bottom_Pants_Female.glb",
+      "status": "ready",
+      "styles": {
+        "shape": "fitted",
+        "length": "ankle"
+      }
+    },
+    {
+      "id": "bottom-shorts",
+      "slot": "bottom",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Bottom_Shorts_Male.glb",
+      "status": "ready",
+      "styles": {
+        "shape": "fitted",
+        "length": "shorts"
+      }
+    },
+    {
+      "id": "bottom-shorts",
+      "slot": "bottom",
+      "gender": "female",
+      "file": "assets/models/garments/blender/Bottom_Shorts_Female.glb",
+      "status": "ready",
+      "styles": {
+        "shape": "fitted",
+        "length": "shorts"
+      }
+    },
+    {
+      "id": "bottom-skirt",
+      "slot": "bottom",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Bottom_Skirt_Male.glb",
+      "status": "ready",
+      "styles": {
+        "shape": "skirt",
+        "length": "knee"
+      }
+    },
+    {
+      "id": "bottom-skirt",
+      "slot": "bottom",
+      "gender": "female",
+      "file": "assets/models/garments/blender/Bottom_Skirt_Female.glb",
+      "status": "ready",
+      "styles": {
+        "shape": "skirt",
+        "length": "knee"
+      }
+    },
+    {
+      "id": "dress-long",
+      "slot": "top",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Dress_Long_Male.glb",
+      "status": "ready",
+      "styles": {}
+    },
+    {
+      "id": "dress-long",
+      "slot": "top",
+      "gender": "female",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "footwear-boots",
+      "slot": "shoes",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Footwear_Boots_Male.glb",
+      "status": "ready",
+      "styles": {}
+    },
+    {
+      "id": "footwear-boots",
+      "slot": "shoes",
+      "gender": "female",
+      "file": "assets/models/garments/blender/Footwear_Boots_Female.glb",
+      "status": "ready",
+      "styles": {}
+    },
+    {
+      "id": "top-longsleeve",
+      "slot": "top",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Top_LongSleeve_Male.glb",
+      "status": "ready",
+      "styles": {
+        "sleeve": "long",
+        "neckline": "crew"
+      }
+    },
+    {
+      "id": "top-longsleeve",
+      "slot": "top",
+      "gender": "female",
+      "file": null,
+      "status": "blocked",
+      "styles": {
+        "sleeve": "long",
+        "neckline": "crew"
+      }
+    },
+    {
+      "id": "top-tshirt",
+      "slot": "top",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Top_TShirt_Male.glb",
+      "status": "ready",
+      "styles": {
+        "sleeve": "short",
+        "neckline": "crew"
+      }
+    },
+    {
+      "id": "top-tshirt",
+      "slot": "top",
+      "gender": "female",
+      "file": null,
+      "status": "blocked",
+      "styles": {
+        "sleeve": "short",
+        "neckline": "crew"
+      }
+    },
+    {
+      "id": "top-tank",
+      "slot": "top",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Top_Tank_Male.glb",
+      "status": "ready",
+      "styles": {
+        "sleeve": "none",
+        "neckline": "crew"
+      }
+    },
+    {
+      "id": "top-tank",
+      "slot": "top",
+      "gender": "female",
+      "file": null,
+      "status": "blocked",
+      "styles": {
+        "sleeve": "none",
+        "neckline": "crew"
+      }
+    },
+    {
+      "id": "accessory-cape",
+      "slot": "top",
+      "gender": "male",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "accessory-highcollar",
+      "slot": "top",
+      "gender": "male",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "bottom-baggypants",
+      "slot": "bottom",
+      "gender": "male",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "bottom-tights",
+      "slot": "bottom",
+      "gender": "male",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "footwear-legwarmers",
+      "slot": "shoes",
+      "gender": "male",
+      "file": "assets/models/garments/blender/Footwear_LegWarmers_Male.glb",
+      "status": "ready",
+      "styles": {}
+    },
+    {
+      "id": "top-flaredcoat",
+      "slot": "top",
+      "gender": "male",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "accessory-cape",
+      "slot": "top",
+      "gender": "female",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "accessory-highcollar",
+      "slot": "top",
+      "gender": "female",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "bottom-baggypants",
+      "slot": "bottom",
+      "gender": "female",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "bottom-tights",
+      "slot": "bottom",
+      "gender": "female",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    },
+    {
+      "id": "footwear-legwarmers",
+      "slot": "shoes",
+      "gender": "female",
+      "file": "assets/models/garments/blender/Footwear_LegWarmers_Female.glb",
+      "status": "ready",
+      "styles": {}
+    },
+    {
+      "id": "top-flaredcoat",
+      "slot": "top",
+      "gender": "female",
+      "file": null,
+      "status": "blocked",
+      "styles": {}
+    }
+  ]
+}

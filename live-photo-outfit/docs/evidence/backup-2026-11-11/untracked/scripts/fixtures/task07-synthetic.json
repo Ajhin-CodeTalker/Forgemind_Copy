@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "analysis_status": "completed",
+  "overall_description": "SYNTHETIC TEST DOUBLE: a purple layered costume. Not a live image result.",
+  "style": "fantasy",
+  "color_palette": [
+    "purple",
+    "black"
+  ],
+  "layering": "outer coat over underlayer",
+  "distinctive_features": [
+    "broad collar"
+  ],
+  "components": [
+    {
+      "component_name": "SYNTHETIC purple coat",
+      "category": "coat",
+      "review_type": "top",
+      "visual_description": "TEST DOUBLE: a purple outer layer with a broad collar.",
+      "observed_details": [
+        "TEST DOUBLE: purple panels"
+      ],
+      "inferred_details": [
+        "Back fastening is unknown"
+      ],
+      "primary_color": "purple",
+      "secondary_colors": [
+        "black"
+      ],
+      "texture": "matte appearance",
+      "silhouette": "long outer layer",
+      "layering": "over an unknown underlayer",
+      "construction_features": [
+        "visible collar"
+      ],
+      "visible_closures": [],
+      "confidence": "medium",
+      "uncertainties": [
+        "Original fiber and hidden back unknown"
+      ],
+      "materials": [
+        {
+          "material_name": "Cotton twill",
+          "purpose": "Proposed main shell",
+          "reason": "A structured fabric could hold the collar shape; test a sample.",
+          "properties": [
+            "structure depends on weight"
+          ],
+          "alternatives": [
+            "Polyester gabardine",
+            "Cotton blend"
+          ],
+          "suitability": "medium",
+          "source_status": "suggested"
+        }
+      ],
+      "construction_methods": [
+        "Suggested: test a paper pattern and sew a mock-up"
+      ],
+      "required_tools": [
+        "Sewing kit"
+      ],
+      "difficulty": "intermediate",
+      "difficulty_reason": "A fitted collar may need a mock-up",
+      "estimated_cost": null
+    },
+    {
+      "component_name": "SYNTHETIC second outer panel",
+      "category": "coat",
+      "review_type": "top",
+      "visual_description": "TEST DOUBLE: a purple outer layer with a broad collar.",
+      "observed_details": [
+        "TEST DOUBLE: purple panels"
+      ],
+      "inferred_details": [
+        "Back fastening is unknown"
+      ],
+      "primary_color": "purple",
+      "secondary_colors": [
+        "black"
+      ],
+      "texture": "matte appearance",
+      "silhouette": "long outer layer",
+      "layering": "over an unknown underlayer",
+      "construction_features": [
+        "visible collar"
+      ],
+      "visible_closures": [],
+      "confidence": "medium",
+      "uncertainties": [
+        "Original fiber and hidden back unknown"
+      ],
+      "materials": [
+        {
+          "material_name": "Cotton twill",
+          "purpose": "Proposed main shell",
+          "reason": "A structured fabric could hold the collar shape; test a sample.",
+          "properties": [
+            "structure depends on weight"
+          ],
+          "alternatives": [
+            "Polyester gabardine",
+            "Cotton blend"
+          ],
+          "suitability": "medium",
+          "source_status": "suggested"
+        }
+      ],
+      "construction_methods": [
+        "Suggested: test a paper pattern and sew a mock-up"
+      ],
+      "required_tools": [
+        "Sewing kit"
+      ],
+      "difficulty": "intermediate",
+      "difficulty_reason": "A fitted collar may need a mock-up",
+      "estimated_cost": null
+    }
+  ],
+  "missing_or_uncertain_details": [
+    "No physical fabric measurements"
+  ],
+  "user_questions": [
+    "Which material feels comfortable?"
+  ]
+}

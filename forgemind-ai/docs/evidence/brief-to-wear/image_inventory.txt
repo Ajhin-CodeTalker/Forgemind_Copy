@@ -1,0 +1,53 @@
+# Test Image Inventory
+Date: 2026-11-01
+
+## CHARACTER IMAGES (Anime Art)
+Location: chracters_datasets/character_images/
+
+luck voltia - black clover: 6 files
+  - luck-voltia_reference_1.jpg
+  - luck-voltia_reference_2.jpg
+  - luck-voltia_reference_3.jpg
+  - luck-voltia_reference_4.jpg
+  - luck-voltia_reference_5.jpg
+  - luck-voltia_reference_6.jpg
+
+asta - black clover: 0 files
+gojo satoru - jujutsu kaisen: 0 files
+raiden shogun - genshin impact: 0 files
+spider-man - marvel: 0 files
+
+**SUMMARY**: Only 1 character (Luck Voltia) has reference images. 
+**BLOCKER**: Missing 2+ non-Luck anime character references.
+
+## COSPLAY PHOTOS (Real People)
+Location: chracters_datasets/cosplay_matches/luck voltia - black clover/
+
+variant-1-standard-uniform: 3 files
+  - cosplay-1.jpg
+  - cosplay-2.jpg
+  - cosplay-3.jpg
+
+variant-2-battle-ready: 3 files
+  - cosplay-1.jpg
+  - cosplay-2.jpg
+  - cosplay-3.jpg
+
+variant-3-casual-look: 3 files
+  - cosplay-1.jpg
+  - cosplay-2.jpg
+  - cosplay-3.jpg
+
+**SUMMARY**: 9 real cosplay photos available (all Luck Voltia character).
+
+## OTHER DIRECTORIES CHECKED
+- marketplace_datasets: Huge dataset (>3M chars output), not suitable for test images
+- eval_images: Contains only manifest.csv + metadata, no actual images
+- test_photos: Does NOT exist
+- datasets: Does NOT exist at parent level
+
+## TEST PLAN
+Total usable images: 15 (6 anime + 9 real cosplay)
+- Run on all 6 Luck anime references
+- Sample 3-5 real cosplay photos (variety of variants)
+- Missing: Non-Luck anime characters for cross-character validation

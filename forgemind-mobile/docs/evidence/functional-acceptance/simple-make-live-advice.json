@@ -1,0 +1,115 @@
+{
+  "http": 200,
+  "status": "available",
+  "data": {
+    "approaches": [
+      {
+        "piece": "p0",
+        "approach": "MAKE",
+        "reason": "The tunic is not owned and the user has indicated a 'make' approach. Making allows full control over fit and style, fits within the beginner skill level with simple construction steps, and avoids unnecessary purchase costs."
+      }
+    ],
+    "tasks": [
+      {
+        "key": "p0_design_pattern",
+        "piece": "p0",
+        "title": "Design pattern and measurements",
+        "phase": "design",
+        "hours": null,
+        "dependencies": [],
+        "materials": [],
+        "tools": [
+          "ruler",
+          "paper",
+          "pencil"
+        ]
+      },
+      {
+        "key": "p0_acquire_fabric",
+        "piece": "p0",
+        "title": "Acquire suitable fabric",
+        "phase": "procurement",
+        "hours": null,
+        "dependencies": [
+          "p0_design_pattern"
+        ],
+        "materials": [
+          "fabric (cotton or linen, approx. 1.5 m)"
+        ],
+        "tools": []
+      },
+      {
+        "key": "p0_cut_fabric",
+        "piece": "p0",
+        "title": "Cut fabric pieces according to pattern",
+        "phase": "construction",
+        "hours": null,
+        "dependencies": [
+          "p0_acquire_fabric"
+        ],
+        "materials": [
+          "fabric (cut pieces)"
+        ],
+        "tools": [
+          "fabric scissors",
+          "rotary cutter (optional)",
+          "cutting mat"
+        ]
+      },
+      {
+        "key": "p0_sew_tunic",
+        "piece": "p0",
+        "title": "Sew tunic pieces together",
+        "phase": "construction",
+        "hours": null,
+        "dependencies": [
+          "p0_cut_fabric"
+        ],
+        "materials": [
+          "thread (matching fabric)",
+          "fabric pieces"
+        ],
+        "tools": [
+          "sewing machine",
+          "hand needle",
+          "pins"
+        ]
+      },
+      {
+        "key": "p0_finish_edges",
+        "piece": "p0",
+        "title": "Finish edges (hem, neckline)",
+        "phase": "finishing",
+        "hours": null,
+        "dependencies": [
+          "p0_sew_tunic"
+        ],
+        "materials": [
+          "fabric",
+          "thread"
+        ],
+        "tools": [
+          "sewing machine",
+          "hand needle",
+          "iron"
+        ]
+      },
+      {
+        "key": "p0_fitting_test",
+        "piece": "p0",
+        "title": "Fit test and adjustments",
+        "phase": "testing",
+        "hours": null,
+        "dependencies": [
+          "p0_finish_edges"
+        ],
+        "materials": [],
+        "tools": [
+          "mirror",
+          "measuring tape"
+        ]
+      }
+    ]
+  },
+  "attempts": 1
+}

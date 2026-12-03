@@ -1,0 +1,3 @@
+// Opens a fresh, visible browser. No credentials, tokens or pre-seeded sessions.
+const {chromium}=require('C:/Users/Alord/AppData/Local/npm-cache/_npx/e41f203b7505f1fb/node_modules/playwright-core');
+(async()=>{const browser=await chromium.launch({headless:false,args:['--remote-debugging-port=9225','--remote-debugging-address=127.0.0.1']});const page=await browser.newPage();await page.goto('http://localhost:8081/projects',{waitUntil:'domcontentloaded',timeout:120000});console.log('Authenticated deletion test window opened. Sign in with an existing account.');await new Promise(resolve=>browser.on('disconnected',resolve));})().catch(e=>{console.error('test_browser_launch_failed: '+e.message);process.exitCode=1;});

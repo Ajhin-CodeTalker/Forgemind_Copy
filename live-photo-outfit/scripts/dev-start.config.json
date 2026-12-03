@@ -1,0 +1,5 @@
+{
+  "extractionServicePort": 5000,
+  "extractionServicePath": "../../forgemind-ai",
+  "expoPort": 8081
+}

@@ -1,0 +1,128 @@
+{
+  "source": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Copy_Working_Body_Parts\\3D_Model_Female_V2_Garments.blend",
+  "objects": [
+    {
+      "name": "Accessory_Gloves",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "SOLIDIFY",
+          "target": null
+        }
+      ],
+      "vertexGroups": 0
+    },
+    {
+      "name": "Body",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "ARMATURE",
+          "target": "FM_Armature"
+        }
+      ],
+      "vertexGroups": 23
+    },
+    {
+      "name": "Bottom_LongSkirt",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "SOLIDIFY",
+          "target": null
+        }
+      ],
+      "vertexGroups": 0
+    },
+    {
+      "name": "Bottom_Pants",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "SOLIDIFY",
+          "target": null
+        }
+      ],
+      "vertexGroups": 0
+    },
+    {
+      "name": "Bottom_Shorts",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "SOLIDIFY",
+          "target": null
+        }
+      ],
+      "vertexGroups": 0
+    },
+    {
+      "name": "Bottom_Skirt",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "SOLIDIFY",
+          "target": null
+        }
+      ],
+      "vertexGroups": 0
+    },
+    {
+      "name": "Dress_Long",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "SOLIDIFY",
+          "target": null
+        }
+      ],
+      "vertexGroups": 0
+    },
+    {
+      "name": "Footwear_Boots",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "SOLIDIFY",
+          "target": null
+        }
+      ],
+      "vertexGroups": 0
+    },
+    {
+      "name": "Top_LongSleeve",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "SOLIDIFY",
+          "target": null
+        }
+      ],
+      "vertexGroups": 0
+    },
+    {
+      "name": "Top_Tank",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "SOLIDIFY",
+          "target": null
+        }
+      ],
+      "vertexGroups": 0
+    },
+    {
+      "name": "Top_TShirt",
+      "type": "MESH",
+      "modifiers": [
+        {
+          "type": "SOLIDIFY",
+          "target": null
+        }
+      ],
+      "vertexGroups": 0
+    }
+  ],
+  "saved": false,
+  "comparison": "Working mesh modifier/group metadata only. Exported original GLB skins and WEIGHTS_0 separately measured in fit/*.json. Modifier linkage is not exported skinning."
+}

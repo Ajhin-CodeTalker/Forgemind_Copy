@@ -1,0 +1,35 @@
+{
+  "character": "Luck Voltia",
+  "status": "UNVERIFIED",
+  "labelStatus": "draft",
+  "schemaAttributes": "tools/wigs/wig_schema.json#/properties/attributes",
+  "purpose": "Image-backed labels only. Not a generation preset; unclear values intentionally remain outside numeric preset fields.",
+  "sourceImages": [
+    "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_1.jpg",
+    "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_2.jpg",
+    "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_3.jpg",
+    "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_4.jpg",
+    "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_5.jpg",
+    "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_6.jpg"
+  ],
+  "sourceHashesEvidence": "docs/evidence/wig-app/label-sources.json",
+  "attributes": {
+    "overallLength": "unclear",
+    "volume": "unclear",
+    "silhouette": "spiky",
+    "parting": "unclear",
+    "fringeType": "swept",
+    "structure": "loose",
+    "tipShape": "sharp"
+  },
+  "confidence": {
+    "overallLength": "low",
+    "volume": "low",
+    "silhouette": "high",
+    "parting": "low",
+    "fringeType": "med",
+    "structure": "med",
+    "tipShape": "high"
+  },
+  "observations": "Short-looking layered locks, outward pointed silhouette, irregular forehead fringe across all six front/three-quarter images. Slight central separation and sweep vary by drawing, so scalp parting is unclear. Rear structure is not shown. No calibrated numeric overallLength or volume inferred from pictures. Color/accessories excluded."
+}

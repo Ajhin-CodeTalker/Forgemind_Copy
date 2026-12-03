@@ -1,0 +1,239 @@
+PAGE 1
+How ForgeMind works
+AI-powered planning from idea to build
+1
+Sign In
+2
+Short Brief:
+skill, budget,
+date, owned
+items
+3
+Choose
+Character or
+Upload Image
+4
+AI Reads
+Image
+5
+Check
+Pieces
+6
+See on
+3D Model
+7
+Plan Budget
+and Materials
+8
+My
+Projects
+1
+Budget
+Guidance
+2
+Character
+Suggestion
+3
+Attire and
+Materials
+4
+Purple =
+user screens actions
+Teal =
+AI actions
+Amber =
+user decisions
+Grey =
+data/storage
+Task
+Planning
+PAGE 2
+AI Budget Guidance and
+Adaptive Re-planning
+AI actions
+User decisions
+AI proposes,
+user decides
+Project Brief +
+Confirmed Pieces
+2
+AI Suggests
+Spending Ceiling
+per Part
+3
+User Reviews and
+Adjusts
+5
+User Logs
+Cost
+Over
+Ceiling?
+Update
+Totals
+Yes
+AI Recomputes Budget
++ Shows 4 Options
+c. Choose
+Cheaper Option
+d. Accept
+Overspend
+User Chooses
+Option
+8
+Budget Context
+Updated
+Ceilings
+Saved
+Data / storage
+b. Raise Total Budget
+User actions
+a. Rebalance
+No
+6
+4
+7
+1
+PAGE 3
+Character Suggestion and
+Resource-Based Customization
+User actions
+AI actions
+User decisions
+Data / storage
+↔
+vned It
+Budget
+Skill
+Deadline
+2
+AI Ranks
+Characters/Variants
+with Reasons
+3
+User
+Picks One
+5
+3D Base Body
+Shows Owned
+and Missing Pieces
+6
+User Customizes:
+Wear Owned Recolor
+Accept or Reject
+Approxated Piece
+7
+Save to
+My Project
+Character
+Not in Library
+4a
+Upload
+Reference
+Image
+4b
+AI Proposes
+Colors
+and Tags
+4c
+User
+Confirms
+Reject/Smashen
+jApponsimilxoi
+Wear Owned
+MISSING
+OWNED
+Recolor
+PAGE 4
+Attire Analysis and Materials
+Recommendation
+AI identifies pieces and suggests
+materials. You confirm, refine, and save.
+AI actions
+User decisions
+User Uploads
+Reference Image
+Consent Screen:
+“Image sent to AIˮ
+AI Detects Pieces
+with Colors and
+Confidence
+User Confirms or
+Fixes Each Piece
+Exact Match
+Found?
+Show as
+matched
+Yes
+AI Recommends
+Materials per Piece
++ Buy-or-Make
+Direction
+Label “Approximatedˮ
++ User Decides: 
+Use Anyway or Skip
+Declined
+Stop and
+Offer Manual
+Entry
+Accepted
+User Saves
+to Project
+Data / storage
+User actions
+No
+No
+4
+5
+7
+6
+2
+3
+1
+PAGE 5
+Dynamic Task Planning
+Plan is
+generated per
+project, not fixed
+User actions
+AI actions
+User decisions
+ Confirmed Look
++ Inventory + Budget
++ Deadline
+2
+AI Generates Tasks,
+Order, Effort Estimate
+3
+User Views Plan
+User Edits, Reorders,
+Adds, or Rejects Tasks
+5
+AI Regenerates Affected
+Tasks, Costs, Readiness
+6
+Updated Plan
+7
+Loop Back to
+User Views Plan
+Data / storage
+4
+1
+PAGE 6
+Human Control and
+Data Rules
+1
+AI only suggests;
+user confirms results
+2
+Consent before
+sending any
+image or text
+3
+Fixed catalog
+data, computed
+reasoning
+User actions
+AI actions
+User decisions
+Exception: automatic listing block in marketplace
+Data / storage

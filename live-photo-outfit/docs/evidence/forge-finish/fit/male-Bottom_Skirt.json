@@ -1,0 +1,50 @@
+{
+  "gender": "male",
+  "file": "Bottom_Skirt_Male.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\Male_Model\\Bottom_Skirt_Male.glb",
+  "sha256": "197f9ef6db3bdb3e6a41477bbd42ce02078028f9e80300ea17f8b92867f28499",
+  "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+  "vertices": 1464,
+  "inside": 0,
+  "minGapMM": 10.590430927329216,
+  "maxGapMM": 256.63381739598975,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 0.2028301886792453,
+  "supportVertices": 212,
+  "supportRegionMinimumY": 0.9649366557598114,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.94985,
+    0.54132,
+    0.54132
+  ],
+  "targetMin": 0.54132,
+  "targetMax": 0.94985,
+  "bbox": {
+    "min": [
+      -0.47960910201072693,
+      0.5698261857032776,
+      -0.3342064917087555
+    ],
+    "max": [
+      0.47942671179771423,
+      1.0088378190994263,
+      0.292333722114563
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "pelvis",
+      "shin.L",
+      "shin.R"
+    ],
+    "maxGapMM": 320,
+    "intentionalFlare": true
+  },
+  "pass": true,
+  "status": "passed"
+}

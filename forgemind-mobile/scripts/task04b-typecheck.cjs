@@ -1,0 +1,11 @@
+const fs=require('node:fs'), {spawnSync}=require('node:child_process');
+const evidenceDir=process.env.FORGEMIND_UI_EVIDENCE_DIR||'docs/evidence/task04b';
+fs.mkdirSync(evidenceDir,{recursive:true});
+const fd=fs.openSync(evidenceDir+'/typecheck.txt','w');
+const started=Date.now();
+const run=spawnSync(process.execPath,['node_modules/typescript/bin/tsc','--noEmit','--incremental','false','--pretty','false'],{stdio:['ignore',fd,fd],timeout:300000,windowsHide:true});
+fs.closeSync(fd);
+const result={exit_code:run.status,signal:run.signal,error_code:run.error?.code??null,elapsed_seconds:(Date.now()-started)/1000};
+fs.writeFileSync(evidenceDir+'/typecheck-status.json',JSON.stringify(result,null,2));
+console.log(JSON.stringify(result));
+process.exitCode=run.status??1;

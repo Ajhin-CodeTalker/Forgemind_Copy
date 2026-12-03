@@ -1,0 +1,206 @@
+Project overview
+COSPLAY PROJECT
+planning
+Manual UI acceptance costume
+Manual UI acceptance costume
+Skill: beginner
+Review components
+Edit project brief
+Open planning
+Choose character
+Project summary
+Local spending only. Server spending is unavailable until the guidance ledger loads.
+Total budget
+₱5,000.00
+Actual spending
+₱0.00
+Remaining budget
+₱5,000.00
+Deadline
+2026-12-25
+Project readiness
+0%
+AI planning tools
+Use the available planning screens. The full AI helpers are still coming soon.
+
+Budget Guidance
+Review your budget, spending and item allocations.
+Planning available · AI coming soon
+Open budget planning
+
+Character and Resource Matching
+Find costume options that suit your available resources.
+Coming soon
+
+Attire and Materials
+Review the pieces and materials in your costume.
+Coming soon
+
+Build and Task Planning
+Review component tasks before approving any changes.
+Planning available · AI coming soon
+Open full planner
+Project components
+Review each costume piece, mark what you own and choose how to get the rest.
+Draft: 0 pieces · Owned: 0 · Missing: 0
+Edit components
+Add component
+An image is optional. Add or edit pieces manually in Check pieces.
+Task overview
+0 completed · 0 overdue · 0 upcoming or unscheduled
+Task progress: 0/0 completed
+No tasks yet. Add your first task below or review component tasks in Planning.
+Open full planner
+Linked Event
+Link to a confirmed event to track milestones and build an itinerary
+Link Event
+Readiness
+0%
+Tasks: 0/0 done (0%)
+Components still in progress: 0
+Budget: 0% utilized
+Each Own it component scores 1. Each other component scores its Done tasks divided by all its tasks (0 if none). Average every component and round to a whole percent.
+3D Preview
+Male
+Female
+Front
+Side
+Back
+Show reference look
+Off
+3D pieces are simple colored shapes, not exact copies.
+Drag to rotate. Pinch to zoom.
+Showing your cached inventory.
+You have no items yet. Add some in My Items.
+Top
+Empty
+Choose
+Bottom
+Empty
+Choose
+Shoes
+Empty
+Choose
+Gloves
+Empty
+Choose
+Wig
+Empty
+Choose
+More tools
+⌄
+Not shown in 3D yet
+Accessory, Blindfold, Ear cuff, Prop accessory, Belt. These still count in the checklist and budget.
+Tasks
+0/0
+No tasks yet — add the first one below.
+Add Task
+Budget
+Budget unavailable: Sign in to use budget guidance.. No server spending total is assumed.
+Local budget entries. Open Planning for confirmed-component allocations.
+OPEN BUDGET PLANNING
+Stated budget
+₱5,000.00
+Planned items
+₱0.00
+Spent
+₱0.00
+Remaining
+₱5,000.00
+Add local budget line item
+Material
+Labor
+Tool
+Other
+Add Budget Item
+Characters
+
+My Items
+All
+Free 0
+Committed 0
+My Inventory
+0 item(s)
+
+No owned items yet
+Log your first piece of attire to start building your inventory.
+LOG AN OWNED ITEM
+Marketplace
+
+Join the Marketplace
+To buy, sell, and trade cosplay items, you need to register as a marketplace participant.
+
+Browse and list cosplay items
+
+Propose trades with fairness assessment
+
+Request commissions from crafters
+
+Chat with other participants
+Register for Marketplace
+
+Your registration will be reviewed by event organizers. This helps ensure a safe and trusted marketplace.
+Profile
+UR
+UI review fixture
+task04b-ui@example.test
+
+Cosplayer
+AI image consent
+Choose how Check pieces uses our own AI service. This choice is saved for this account on this device. Gemini still asks each time.
+Current choice: Ask
+ASK
+Ask before sending a new reference image.
+Allowed
+Send new reference images without asking again.
+Declined
+Do not send reference images. Enter pieces by hand.
+BODY REPRESENTATION
+
+Base body
+Female
+MARKETPLACE ACCESS
+
+Verification Status
+Not Submitted
+Verification required to sell or trade items.
+APP INFO
+
+Version
+FE-5.5-prep (Organizer Profile)
+
+Mode
+Demo (mock data)
+Diagnostics & Reset Data
+
+🚀 3D Preview Test (Sprint 0)
+
+SHAREABLE CARDS
+Generate and share your profile or event itinerary with QR codes
+Create Shareable Card
+
+APPEARANCE HUB
+Customize your app's color theme and visual preferences
+Customize Theme
+
+COSPLAY DIARY
+Personal photo journal for your completed cosplay projects
+View Your Diary
+
+Log Out
+Reset Onboarding (Delete All Accounts)
+
+
+Home
+
+
+Characters
+
+
+My Items
+
+
+Marketplace
+
+
+Profile

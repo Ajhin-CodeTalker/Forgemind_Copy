@@ -1,0 +1,1090 @@
+PAGE 1
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+FORGEMIND
+Consolidated Project
+Review & Change-Tracking Report
+System concept • Four AI cores • Workflow • Current implementation • Decisions • Documentation
+Prepared from the available ForgeMind PDFs, the later Core 4 completion report, and the discussion in this chat
+Report date: 11 November 2026
+PAGE 2
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+Executive Summary
+ForgeMind is an AI-assisted cosplay project planning application intended to help a user move from a 
+character idea or reference image to a realistic, editable plan for budget, materials, construction, tasks, and 
+event preparation.
+The central operating principle is: AI suggests; the user decides; ForgeMind updates only the affected parts of 
+the project. The four AI components are Budget Guidance, Character Suggestion and Resource Matching, 
+Attire Analysis and Materials, and Build Approach with Dynamic Task Planning. They are intended to share 
+one project context rather than operate as disconnected assistants.
+The documents describe the intended design, while the November 11 session report records an earlier 
+implementation checkpoint and the later JOB 4C report records a subsequent Core 4 implementation and test 
+result. These statuses are kept separate in this report to avoid treating a planned feature as implemented or 
+treating a web test as proof of Android/iOS readiness.
+The earlier document-management recommendation was to retain three distinct reference types—agent 
+operating instructions, the master system framework, and flowcharts—and archive redundant or narrower 
+copies. On re-checking the accessible files, the separate file named “ForgeMind Agent Framework(3).pdf” was 
+not independently surfaced. The agent-operation rules that can be verified are present in the Master System 
+Framework and the November 11 Session Report. This report does not invent the contents of a missing file.
+Key conclusions
+ Keep one authoritative Master System Framework, one current Flowcharts document, and one current 
+agent/session operating guide. Do not maintain duplicate master PDFs as competing sources of truth.
+ Archive the duplicate updated master framework and the standalone Build Approach flowchart as 
+convenience/reference copies, not as active master documents.
+ Maintain HANDOFF.md, PROGRESS-TRACKER.md, CHANGELOG.md, and dated session reports as the 
+living record of actual changes.
+ The design requires shared project context, explicit user approval for important decisions, honest 
+uncertainty labels, backend-validated financial calculations, and selective re-planning that preserves 
+completed and unrelated work.
+ The later JOB 4C report states Core 4 is implemented and verified on the tested web path; Android and iOS 
+device acceptance remains pending, and history is local-only with no cross-device sync.
+1. Scope, Sources, and Evidence Rules
+This report consolidates the ForgeMind materials available in the current conversation and the follow-up file 
+retrieval. It includes the six-page Flowcharts PDF, the 13-page Master System Framework, the six-page 
+November 11 Session Report, the one-page Build Approach Planning diagram, the later JOB 4C Core 4 
+acceptance report, and the document-organization recommendation discussed in chat.
+The source set includes repeated/duplicate file versions. Repeated copies are not treated as separate 
+requirements. Where two reports describe different project states, both are retained with their dates/stages 
+and the discrepancy is called out.
+Evidence labels used in this report
+Label Meaning
+DESIGN / PROPOSED A requirement or workflow described as intended behavior. It is not proof that code already implements it.
+REPORTED IMPLEMENTED A session or completion report says the feature was built.
+PAGE 3
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+TEST-REPORTED A report records a specific test result. It is not an independent re-run in this report.
+UNVERIFIED / PENDING The source explicitly says the item was not tested, not decided, or still needs confirmation.
+RECOMMENDATION A documentation or process recommendation made in the discussion, not an existing system fact.
+Source inventory
+Source Coverage Use in this report
+ForgeMind Master System Framework 
+(13 pages)
+Purpose, confirmed decisions, user 
+journey, four cores, shared context, 
+dashboard, evaluation, reuse rules, 
+permanent rules, prompt rules, stages.
+Primary functional and architectural 
+reference.
+ForgeMind Flowcharts (6 pages)
+End-to-end flow, budget, 
+character/resource matching, 
+attire/materials, dynamic task planning, 
+human-control/data rules.
+Visual cross-check of the intended 
+workflow.
+ForgeMind Session Report (11 Nov 2026, 
+6 pages)
+Implementation checkpoint, Figma, 
+provider decision, demo freeze, 
+technical baseline, risks, open decisions, 
+next jobs.
+Time-specific project status and 
+operational instructions.
+Build Approach Planning (1 page)
+Saved project  approach →
+recommendation  user confirmation → →  
+phased plan  review/edit  → →
+regeneration.
+Focused visual reference for Core 4; 
+substantially overlaps the master and 
+flowcharts.
+JOB 4C Core 4 Acceptance & Functional 
+Completion (11 Nov 2026)
+Five approaches, six-step workflow, 
+proposal history, selective re-planning, 
+tests, persistence, limits.
+Later reported implementation state for 
+Core 4.
+ForgeMind Agent Framework(3).pdf
+Named in the earlier recommendation, 
+but a separate copy was not 
+independently located in the accessible 
+file retrieval.
+Do not assume its full contents; use 
+verifiable operating rules in the Master 
+Framework and Session Report until 
+located.
+2. Product Purpose and Core Principle
+ForgeMind is an AI-assisted cosplay project planning system. It supports a cosplayer from the initial 
+character/costume idea through component identification, resource matching, budget planning, materials and 
+sourcing, construction approach, task scheduling, and event readiness.
+The system should account for the user's skills, budget, time, owned items, available tools, access to materials, 
+comfort, mobility, and intended event whenever those details are supplied. It must not assume that all users 
+are making the same costume; recommendations and tasks must come from the current project's confirmed 
+information.
+The governing principle is human control: AI proposes options and explanations; the user confirms important 
+choices. The system should not silently save an AI proposal as a user decision or take an external action such 
+as buying an item or contacting a seller without explicit user action.
+3. Master User Journey
+Phase User / system activity Required behavior
+1. Start project and brief User starts a new project; types a Support text-only, image-only where 
+PAGE 4
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+character/costume description, uploads 
+a reference image, or uses both. Enters 
+budget, deadline, skill level, inventory, 
+materials, tools and other resources.
+applicable, or combined entry. Use the 
+user's currency; store money safely as 
+pesos and centavos where applicable. 
+Allow multiple reference images where 
+supported.
+2. Consent and analysis
+If image analysis is requested, present 
+consent before sending the image to an 
+AI service. Analyze text/image using 
+existing services where suitable.
+If consent is declined, do not send the 
+image; offer manual entry. Identify 
+visible components and show 
+confidence/uncertainty. Do not 
+represent approximations as exact 
+matches.
+3. Confirm project context
+User reviews detected components and 
+confirms or corrects character, pieces, 
+budget, deadline, skills, inventory and 
+other context.
+Allow user to rename, correct, add, 
+remove and confirm components. Do 
+not proceed with an invalid or missing 
+project brief.
+4. Automatic recommendations
+After briefing and component review 
+are confirmed, prepare 
+recommendations automatically.
+Show readable suggestion cards and 
+next steps in the project dashboard. The 
+user should not need to manually create 
+the initial task list.
+5. Build approach and task plan
+Recommend Make, Buy, Alter or 
+Commission per confirmed component, 
+then create a complete initial plan.
+Explain recommendations using 
+resources, skills, budget and deadline. 
+Include order, dependencies, effort, 
+materials, tools, cost and target dates 
+when enough information exists. User 
+reviews before plan is confirmed.
+6. Dashboard and ongoing updates
+User views project state, edits plan, 
+records purchases and completed work, 
+and changes project inputs as needed.
+Update only affected components/tasks; 
+preserve completed work, unrelated 
+choices and user edits. Explain what 
+changed and why. Warn and offer 
+alternatives if budget/deadline becomes 
+unrealistic.
+4. The Four Connected AI Cores
+The four cores are not separate assistants. They share one project context and must use current, confirmed 
+information from the other cores.
+Core 1 — AI Budget Guidance
+Purpose: help the user allocate the available budget across costume components and keep the overall project 
+within the amount the user has available.
+ Suggest a spending ceiling for each component based on total budget and project needs.
+ Display estimated cost, confirmed cost, actual spending, and remaining budget separately.
+ Account for owned items so the system does not recommend buying something again without a reason.
+ When a component exceeds its suggested ceiling, present choices: find a cheaper option, rebalance other 
+allocations, increase the total budget, or accept the higher cost.
+ Recalculate totals only when the user confirms a financial decision.
+ Keep unknown prices marked as unknown or estimates; never invent a confirmed price.
+Expected outputs: suggested allocations, per-component ceilings, expense records, remaining budget, 
+overspending warnings, and alternatives.
+Flowchart detail: the project brief and confirmed pieces feed AI spending-ceiling suggestions; the user 
+reviews/adjusts; ceilings are saved; the user logs costs; the system checks whether a ceiling was exceeded. If 
+PAGE 5
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+not, totals update. If yes, AI recomputes the budget and presents four options—rebalance, raise total budget, 
+choose a cheaper option, or accept overspending—then the user chooses and the budget context is updated.
+Core 2 — AI Character Suggestion and Resource Matching
+Purpose: help users choose a character or costume version practical for their resources and goals.
+ Use the description/reference, preferences, budget, skills, owned items, tools and deadline.
+ If the user has not selected a character, suggest candidates and explain why each may fit.
+ Consider costume complexity, resource compatibility, estimated cost, time, comfort and mobility.
+ Show owned pieces, missing pieces, possible substitutions and customization options.
+ Let the user choose a candidate or continue with their own described/uploaded character.
+ Do not force a new recommendation when the target character is already known.
+Expected outputs: character options and reasons, resource match, missing components, customization 
+suggestions, and a user-confirmed character configuration.
+Flowchart detail: budget, skill and deadline inform AI ranking of characters/variants with reasons; the user 
+picks one. The system shows a 3D base body and owned/missing pieces. If the character is not in the library, 
+the user can upload a reference image, AI proposes colors/tags, and the user confirms. The user may wear 
+owned pieces, recolor, accept or reject approximated pieces, then save to My Project.
+Core 3 — AI Attire Analysis and Materials
+Purpose: understand costume pieces and recommend suitable materials, tools and sourcing options.
+ Use confirmed costume components from image and text analysis.
+ Recommend materials per component, including alternatives based on items the user already owns.
+ Consider material type, thickness, flexibility, durability, finish, skill level, tools and safe handling.
+ Support component-specific searches for wigs, fabric, foam, footwear, accessories and other items.
+ Show source, price, seller and availability only when returned by a real catalog or search source.
+ Support Make, Buy, Alter and Commission as possible sourcing/build directions; let the user compare and 
+confirm.
+Expected outputs: component descriptions, material suggestions, tools, alternatives, product search results, 
+and confirmed sourcing choices.
+Flowchart detail: user uploads a reference image; a consent screen says the image will be sent to AI. If 
+declined, stop image processing and offer manual entry. If accepted, AI detects pieces, colors and confidence. 
+The user confirms or fixes each piece. An exact match is shown as matched; otherwise the result is labelled 
+approximated and the user decides whether to use or skip it. AI then recommends materials per piece and 
+Buy-or-Make direction; the user saves to the project.
+Core 4 — AI Build Approach and Dynamic Task Planning
+Purpose: decide how each component should be handled and create a practical project plan that changes 
+safely when the project changes.
+ Recommend Make, Buy, Alter or Commission for each confirmed component; the later JOB 4C report also 
+identifies OWN as a fifth supported approach.
+ Explain the recommendation using budget, skill, time, tools, material access and construction difficulty.
+ Generate a complete initial task plan after enough project details and component decisions are confirmed.
+ Create only relevant phases/tasks, such as research, design, sourcing, mock-up, construction, finishing, 
+fitting, testing, repairs and packing.
+ Set task order and dependencies; for example, final painting should not be scheduled before surface 
+preparation.
+PAGE 6
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+ Estimate time and cost only when enough information exists; label uncertain estimates.
+ Allow users to add, edit, delete, reorder, reject and complete tasks.
+ When a component changes, update only its related tasks/dependencies and preserve completed, 
+unrelated, manual and user-edited work.
+Expected outputs: build approach per component, initial task plan, schedule, dependencies, materials, tools, 
+estimated effort and updated plan.
+The one-page Build Approach Planning diagram shows: saved project look/inventory/budget/deadline  user →
+opens Planning  AI proposes approach per piece  user confirms or changes  AI builds phased plan  user → → → →
+views and edits/reorders/adds/rejects  AI regenerates tasks, costs and readiness when budget, inventory or →
+deadline changes. Buy/Commission connects to marketplace listings; Make connects to materials and safety 
+notes.
+The five approaches later reported in JOB 4C are: OWN (verification/readiness only), MAKE (construction), 
+BUY (sourcing/purchasing), ALTER (modification/fitting), and COMMISSION (coordination/communication).
+5. Cross-Core Shared Project Context
+All four cores must read and update the same project information so recommendations do not rely on stale or 
+conflicting details.
+Shared record Information stored
+Project profile Project name, description, selected character, deadline and total budget.
+Images and consent Image references, consent choice, analysis status and permitted processing details.
+Costume components Detected and user-confirmed pieces, descriptions, colors, confidence and status.
+User inventory Owned clothes, materials, tools, quantities and condition where known.
+Budget and expenses Allocations, ceilings, estimates, confirmed prices and actual spending.
+Materials and products Catalog items, specifications, sources, search results and selected options.
+Build approaches Make/Buy/Alter/Commission decisions, plus OWN where supported, and explanations.
+Tasks and dependencies Task status, dates, order, dependencies, duration and related component.
+Project history User decisions, changes, approvals and plan revisions.
+Recommended technical approach
+ Structured database for project information, confirmed choices, budget records, tasks and revisions.
+ Computer vision for image analysis and visible costume-component identification, reusing suitable 
+existing models/services.
+ LLM for explaining recommendations, comparing approaches and generating contextual suggestions.
+ Backend code—not generated prose—for money calculations, limit validation and totals.
+ Planning logic to generate tasks/dependencies from confirmed requirements and schedule them against 
+the deadline.
+ Explicit user approval before saving important choices.
+PAGE 7
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+6. Dynamic Update Rules and Preservation
+Changed input Affected information to update
+Total budget Allocations, remaining amount and affected cost recommendations.
+One component's budget That component's options and any affected overall allocation.
+Inventory Material needs, purchase recommendations and affected build approaches.
+Material or product Related cost, sourcing and construction tasks.
+Build approach Tasks for that component, dependencies, cost and schedule.
+Deadline Task dates, durations, feasibility and buffer time.
+Task completion Progress and tasks that depend on the completed work.
+Do not regenerate everything for a small change. Preserve completed tasks, unrelated choices and user edits. 
+If the system cannot safely determine what changed, explain the issue and ask before replacing information.
+Illustrative example from the Master Framework
+The framework gives an illustrative project with a ₱3,000 budget, a 14-day deadline, beginner skill level, a 
+black wig, a white shirt and black shoes. For a purple wig, compare buying a purple wig with altering the 
+owned black wig. For the white top, consider using or altering the owned shirt rather than buying another. 
+For a missing black skirt, compare buying with making it from suitable fabric. For boots, check whether 
+owned black shoes are an acceptable visual and practical substitute.
+If the user changes the wig ceiling from ₱500 to ₱800, update the wig allocation, check the remaining budget 
+and refresh related wig options/purchasing tasks without erasing skirt tasks or completed work. If the skirt 
+changes from MAKE to BUY, remove or mark obsolete only the uncompleted fabrication tasks, create product-
+search/purchase tasks, update cost/schedule, and ask the user to review and confirm.
+7. Additional Cosplay Planning Considerations
+Reference library and costume breakdown
+ Allow multiple reference images, including front, back, side and close-up detail views.
+ Record colors, textures, layers, closures and small accessories where identifiable.
+ Include clothing, armor, props, wigs, footwear, accessories, underlayers, modesty layers and fasteners 
+where relevant.
+Materials, tools and safety
+Possible materials include EVA foam, thermoplastics, fabric, foam clay, cardboard, PVC, resin, electronics, 
+paints, primers and adhesives. Possible tools include craft knives, cutting mats, heat guns, rotary tools, sewing 
+machines, glue guns, sandpaper, measuring tools and protective equipment. Material advice must consider 
+safe handling, ventilation, heat, dust, adhesives and the user's experience. General temperature, chemical or 
+safety advice must not be presented as universal; use product instructions and appropriate safety guidance.
+Marketplace and sourcing
+ Support new, secondhand, handmade and commissioned items where reliable sources exist.
+ Show seller details, listing price, condition, reviews, shipping and links only when verified by the source.
+ Encourage checking measurements, seller history, payment protection, delivery timing and item 
+condition.
+PAGE 8
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+ ForgeMind may create a purchase/commission task but must not buy or contact a seller without explicit 
+user action.
+Event and convention preparation
+When the user provides an event date, planning may include costume test wear, mobility/comfort checks, 
+repair-kit preparation, packing, transport and convention-rule checks. Group cosplay may include character 
+assignments, shared materials, group communication, photoshoot coordination and backup plans. Add these 
+only when relevant to the user's stated goal.
+8. Proposed Dashboard and Evaluation
+Dashboard area What it should show
+Project overview Character/costume goal, reference images, deadline and overall status.
+AI suggestions Readable recommendation cards, suggested next steps, and accept/edit/reject controls.
+Budget Total budget, allocated amount, spent amount, remaining amount and warnings.
+Costume components Owned, missing, selected, purchased, in-progress and completed items.
+Materials and shopping Recommended materials, product search, selected listings and purchase status.
+Build approach Make/Buy/Alter/Commission decisions for each component; OWN where available.
+Task plan Phases, task list, dates, dependencies, progress and edits.
+Readiness Transparent progress summary based on confirmed components and tasks.
+Possible evaluation measures
+Component Evaluation measures proposed
+Budget Guidance Calculation correctness, total-budget compliance, usefulness of alternatives and correct updates after changes.
+Character Suggestion Relevance, resource compatibility, budget suitability and user/expert ratings.
+Attire Analysis Precision, recall, F1-score and user-confirmed component accuracy on a labelled test set.
+Materials Recommendation Material suitability, catalog match quality, source accuracy and expert/user ratings.
+Task Planning Task relevance, dependency correctness, schedule feasibility, preservation of completed tasks and user acceptance.
+The Master Framework suggests comparing dynamic task generation with a simple fixed-template baseline if 
+the thesis needs to demonstrate the value of context-based planning. The test set and evaluation method 
+should be clearly defined.
+9. Existing Application and Implementation Constraints
+The Master Framework says the November 9 changelog describes an existing Expo/React Native application, 
+backend, Python/Flask AI service, database, image-consent and analysis paths, character catalog, budget work, 
+PAGE 9
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+inventory-backed 3D preview and local task-generation logic. The design instruction is to extend these 
+foundations rather than assume they are absent.
+Existing foundation Instruction
+Projects and briefing screens Keep current navigation and extend existing screens where suitable.
+Image consent and review Reuse the existing consent and component-confirmation flow; do not create duplicate consent.
+Local image pipeline and Gemini Inspect both paths and their limits; do not assume one is automatically a fallback for the other.
+Budget backend work Verify authenticated persistence and live UI before expanding.
+Character catalog and matcher Inspect existing catalog/matching services before adding new ones.
+3D preview and assets Keep planning usable even when a particular 3D asset is unavailable.
+Existing task generation Extend it into context-based planning; do not replace it without evidence.
+Permanent system rules
+ Human decisions: AI suggests; the user confirms important choices before they are saved or acted on.
+ No fake information: do not invent product prices, sellers, availability, material specifications, image 
+matches or completed tests.
+ Clear uncertainty: label estimates, approximations and low-confidence detections.
+ Consent: do not send images to an external AI service before the required consent choice; preserve a 
+manual option if image processing is declined or unavailable.
+ Budget safety: use backend calculations and validate totals; generated text must not silently change 
+confirmed financial records.
+ Editable results: let users add, edit, delete, reorder, accept or reject suggestions and tasks.
+ Safe re-planning: update affected work only and preserve completed/unrelated work.
+ Existing code first: inspect current source, services, database and dependencies before building.
+ Honest testing: separate tests that passed from live browser, phone, provider and database behavior that 
+remains unverified.
+10. Coding-Agent Prompt, Dependency and Session Rules
+Required prompt structure
+Prompt section Instruction
+1. Task State exactly what to inspect or build.
+2. Existing system Name relevant existing screens, files, services and behavior to inspect/reuse.
+3. Expected behavior Describe the user journey from first action to final result.
+4. User controls List what the user can add, edit, delete, accept, reject and confirm.
+5. Connections Explain which other cores and project records must update.
+6. Dependencies Inspect first; reuse existing packages; install only missing compatible libraries.
+7. Protection rules State what must not be replaced, deleted, reset or changed.
+8. Tests Give exact test cases and define success.
+9. Report List changed files, packages, tests, failures, remaining risks 
+PAGE 10
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+and unverified behavior.
+Dependency and installation rules
+ Inspect package.json, lockfiles, Python requirements, environment files and current service setup first.
+ Check whether an existing library/service already provides the capability.
+ Reuse working dependencies; do not install a duplicate package without a clear reason.
+ Install only genuinely missing packages compatible with current Expo, React Native, Node.js and Python 
+versions.
+ Use the correct package manager and record package name, version, purpose and installation result.
+ Never expose API keys or secrets in mobile code, source control or logs.
+ Run focused tests and relevant typechecks; distinguish baseline failures from newly introduced failures.
+Session process
+ Finish the flow design first; do not send implementation prompts before the flow and existing-system 
+audit are approved.
+ Start a dedicated coding-agent session for implementation while retaining the same project workspace 
+and Git branch.
+ Begin with a read-only audit of source code, dependencies, database, services, tests and changelog.
+ Review the audit before approving an implementation plan.
+ Implement one major feature at a time, test it and document the result.
+ Do not run two coding agents against the same working files at the same time.
+11. November 11 Session Report — Earlier Checkpoint
+The November 11, 2026 (Asia/Manila) Session Report records the state before the demo-readiness audit. At 
+that checkpoint, the four cores were described as partial and none was proven complete. This is an earlier 
+checkpoint, not the later Core 4 JOB 4C completion result.
+Application stack and state at that checkpoint
+ Application: Expo / React Native / TypeScript, Node + PostgreSQL backend, Python AI service.
+ Figma Step 1 (colors, typography and shared Button/Input/Card/StatusBadge) was built and committed as 
+79aef53 on branch task/demo-and-figma; it had not been pushed.
+ Figma Steps 2–6 (navigation and screen layouts) were not built; the app retained its old screen structure 
+with the new visual skin.
+ Migration 031 was not applied; Migration 032 was not applied.
+ No image upload to an AI service had been approved; no human review was enabled.
+Figma decisions and gaps
+ Figma was the official visual reference, but the four AI cores were the priority; implement the Figma 
+design only after the demo path works.
+ The coding agent's Figma plan covered visual work but said little about the four cores.
+ Figma inspection was incomplete because the Starter-plan limit blocked four main screens—New Project, 
+Project Workspace, Materials and Plan Updated—and most state variants.
+ Figma sample values conflicted ($680 vs $620; 5/12 vs 42%); actual displayed values must come from 
+stored data.
+PAGE 11
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+ Navigation was unresolved: Figma showed four destinations (Home, Projects, Plan, You), while the app 
+had five tabs.
+Figma Step 1 review and owner screen check
+ Step 1 scope was respected; TypeScript stayed at the 50-diagnostic baseline.
+ Regression suites were unchanged: pure 183 pass / 1 known fail, foundation-ui 5, four-core-planning 11, 
+web-linking 20.
+ Earlier uncommitted edits to Button.tsx and CHANGELOG.md were preserved.
+ Full-app visual check was not done; production font hook and real ThemeProvider were untested; 
+Android and iPhone were not run.
+ Owner checked Home on localhost:8081; text, tabs and status chips were readable. Possible right-edge 
+clipping on cards, button and My Projects row needed checking at 390px and 320px widths.
+AI provider decision
+Gemini was the current provider and was not to be switched without approval. Groq was proposed later as a 
+second provider behind an adapter, only after the demo and after verification. Third-party Groq information 
+conflicted; official documentation needed to confirm vision model, image limits, JSON mode, free-tier limits 
+and data retention. The consent screen must name whichever service receives an image, with privacy and 
+Data Privacy Act considerations.
+Demo scope freeze
+ Do not switch providers, apply Migration 031, or rebuild navigation before the demo.
+ Show unknown prices as “unknown.”
+ Use the browser at http://localhost:8081 for the demo; a phone cannot reach the PC if .env points to 
+localhost.
+ Gemini timeout fallback: manual entry or offline Task 07 results.
+ Port 3000 restart denied: start using the “arise” script.
+ If local image models are blocked, show the written description and pieces through the Gemini or offline 
+path.
+ For partial Cores 1 and 4, demonstrate what works and explain what remains.
+Jobs and progress at the checkpoint
+Job Status / details
+JOB 1 — Safe point
+Done. Backup at docs/evidence/backup-2026-11-11/ with full 
+diff of 45 modified files and list/copies of 71+ untracked files; 
+backup not tracked by Git. Branch task/demo-and-figma 
+created; nothing pushed. Commit 79aef53 contains 84 
+files/about 88k lines, mostly evidence logs and browser fixture 
+bundle; no models, .env or keys. About 45 modified and 71+ 
+untracked files from Tasks 02–07 remained uncommitted and 
+were listed in PROGRESS-TRACKER.md. AGENTS.md Expo v58 
+docs link fix was proposed and approved.
+JOB 2 — Dependency audit
+Done; no installs. Versions: Node 24.19.0, Python 3.14.7, Expo 
+58.0.17, React Native 0.88.0, React 19.3.0. Expo install check 
+found 12 small version mismatches; notable expo-audio 57.0.5 
+should be 58.x and affects voice entry only; no pre-demo 
+changes. Active .venv (used by “arise”) imported torch, 
+transformers, mediapipe, flask and PIL; other venv was 
+empty/unused. Gemini flag true, key present, database 
+forgemind_dev. Node 24 exceeds Expo 58 minimum 22.13; no 
+PAGE 12
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+change.
+JOB 3 — Demo-readiness audit
+Next action at report end. Read-only audit of four cores on 
+localhost:8081, extraction service health on port 5055, Home 
+at 390px and 320px, and dark mode. Output ranked table with 
+demo blockers first; then stop for owner review.
+JOB 4 — Demo blocker fixes Planned only after JOB 3 review; fix demo blockers only.
+JOB 5 — Demo script Planned after fixes; then stop for review.
+JOB 6 — Figma implementation After demo; implement in groups and re-test demo path after each group.
+JOB 7 — Finish four cores After demo; complete the four cores, revisit Migration 031 and evaluate Groq.
+Risks and actions
+Risk Recorded action
+.env was opened by the agent; it contains database password, 
+Gemini key and Groq key.
+Never open .env again; use presence-only checks. Confirm it is 
+gitignored and absent from backup/commit. Rotate keys after 
+demo if they were exposed in shared locations.
+45 modified and 71+ untracked files from prior tasks create 
+loss risk. Backed up; commit separately after demo.
+Step 1 changed global tokens used across about 174 files; only 
+component fixture tested.
+Walk the real app in JOB 3 at 390px and 320px, light and dark 
+modes; report only.
+Possible right-edge clipping on Home. Check in JOB 3; report only.
+Figma access limit blocks remaining frames. Upgrade/wait for reset or export missing screens/specs into repository.
+Two HANDOFF files exist: docs/HANDOFF.md and repository 
+root. Merge into docs/HANDOFF.md; delete nothing during merge.
+AGENTS.md pointed to Expo v57 docs. Fixed to Expo v58; approved.
+Open owner decisions
+1. Whether to apply Migration 031 for persistent material pricing; the session report says Core 1 cannot 
+finish without it.
+2. Whether to keep five tabs or move to Figma's four destinations.
+3. Core order after the demo: Core 3 first (session report recommendation because other cores read its 
+pieces) or Budget first (the agent framework order).
+4. Which single reference image to approve for the demo; without one, use manual/offline path.
+5. When to evaluate Groq and whether it replaces Gemini or only backs it up.
+6. Whether the Figma file is the same file or a new one; prompt references file key 
+23gHEhf4ikacM9zOqymcAQ.
+12. Later JOB 4C — Core 4 Acceptance and Functional Completion
+A separate later report dated November 11, 2026 records JOB 4C as COMPLETE on branch task/demo-and-
+figma, based on base commit 79aef53. It reports 165 modified files carried forward from prior tasks and four 
+new files for JOB 4C (ProposalHistoryPanel plus three test suites). This is a later status than the earlier Session 
+Report checkpoint.
+Reported Core 4 functionality
+ Five approaches work: OWN, MAKE, BUY, ALTER and COMMISSION.
+PAGE 13
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+ OWN generates verification/readiness tasks only, not purchase or construction tasks unless repairs are 
+explicitly needed.
+ Proposal History UI shows the last 10 decisions with date/time, affected components, accepted/rejected 
+status, summary and approach information where available.
+ The six-step workflow is implemented and tested.
+ Selective re-planning preserves unrelated tasks, manual work and completed tasks.
+ Decision history persists through AsyncStorage across app restarts.
+ The report states no blocking issues and no architectural changes required; work was ready for owner 
+review.
+Proposal History Panel
+New component: forgemind-mobile/src/components/ProposalHistoryPanel.tsx. It displays the last 10 decisions 
+per project/account, including formatted date/time, component names, accepted/rejected status, a brief 
+proposal summary and approach information where available. Entries are collapsible; loading, error and 
+empty states are supported. It uses getProposalHistory() from proposalHistory.ts, refreshes after accept/reject, 
+isolates account/project data, and is designed not to crash the UI on errors. It was integrated at the bottom of 
+DynamicPlanPanel.tsx and follows theme colors, typography, spacing, Collapsible patterns and dark mode.
+OWN approach behavior
+The report says the backend schema accepts OWN, the prompt instructs verification-only tasks, and the 
+owned:true flag is passed correctly. Expected checks include inspecting condition, checking fit/measurements, 
+verifying completeness, confirming event readiness and identifying necessary repairs. The AI prompt 
+explicitly avoids purchasing/construction tasks for OWN pieces unless repairs are needed.
+Five approach outputs
+Approach Expected task type JOB 4C report
+OWN
+Inspect condition, fit/measurements, 
+completeness, readiness and repairs if 
+needed.
+Verified; 5 OWN tests reported passing.
+MAKE Design, preparation, construction and assembly. Verified.
+BUY Sourcing, purchasing and delivery. Verified.
+ALTER Planning, modification and fitting. Verified.
+COMMISSION Preparation, communication, coordination and waiting. Verified.
+Six-step workflow and user path
+7. Choose an approach using the five approach buttons.
+8. Review the information/context through buildAdviceInput().
+9. Generate recommendations using the Generate action.
+10. Review proposed changes and task differences in a confirmation modal.
+11. Accept or reject the proposal.
+12. Apply the decision and update the project through decideProposal().
+The reported end-to-end path is: user selects an approach  system saves it to reference review  user clicks → →
+Generate  consent modal appears if consent is not already recorded  user approves AI consent  Gemini → → →
+receives verified context  advice/proposed approaches appear  user reviews changes  accepts or rejects → → → →  
+decision is persisted to history  tasks are applied or left unchanged  history panel refreshes.→ →
+PAGE 14
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+Selective re-planning preservation
+ Changing MAKE to BUY affects only the selected jacket component.
+ Changing BUY to OWN affects only the selected boots component.
+ Completed tasks are not regenerated.
+ User-edited tasks are not auto-replaced.
+ Manual tasks are preserved.
+ Unrelated components remain unchanged.
+ Dependency graph remains valid after changes.
+ Rejecting a proposal leaves all tasks unchanged.
+Reported test results
+Test group Reported result
+Four-core planning suite 14/14 pass (including OWN and workflow tests).
+Baseline suite 183/183 pass, with one expected fail noted in the report.
+OWN verification tests 5/5 pass.
+Five-approach tests 7/7 pass.
+Selective re-planning tests 3/3 pass.
+UI component tests 3/3 pass.
+Backend typecheck 0 errors.
+Mobile typecheck No new errors related to JOB 4C changes.
+The four new test files are reported as test-own-verification.mjs, test-five-approaches.mjs, test-selective-
+replanning.mjs and test-history-ui.mjs.
+Responsive/browser/device status and limitations
+The JOB 4C report records browser acceptance at 390px (mobile-sized browser), 768px (tablet) and 1366px 
+(desktop), with no history-panel overflow, proper Collapsible behavior, readable/scrollable history and clean 
+modal display. Dark mode is handled through theme context. These are browser viewport checks, not proof of 
+native Android or iOS device acceptance.
+ Android and iOS device testing remains pending; the report marks those rows as designed, not tested.
+ No cross-device sync: history is stored locally only, by owner-approved design.
+ OWN verification still depends on AI quality; the user must review output.
+ Changing approach requires the user to click Generate; regeneration is manual, not automatic.
+ Proposal replay and history export are future enhancements, not completed features.
+ The report recommends clearer visual distinction for OWN pieces, such as a badge or icon.
+Files changed in JOB 4C
+ forgemind-mobile/src/components/DynamicPlanPanel.tsx — history panel integration and refresh trigger.
+ forgemind-mobile/src/components/ProposalHistoryPanel.tsx — new proposal history UI component.
+ forgemind-mobile/scripts/test-own-verification.mjs — new five-test suite.
+ forgemind-mobile/scripts/test-five-approaches.mjs — new seven-test suite.
+ forgemind-mobile/scripts/test-selective-replanning.mjs — new three-test suite.
+ forgemind-mobile/scripts/test-history-ui.mjs — new three-test suite.
+The report says 165 previously modified files were preserved, and that backend buildAdvice.ts, 
+ProjectsContext.tsx and proposalHistory.ts were already in place from JOB 4B. At the report's end, there were 
+no new commits; work was staged and ready for git add/git commit. No package installation, database 
+migration, schema change, service restart or cross-core integration was required for JOB 4C.
+PAGE 15
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+13. Documentation Decision — What to Keep and Archive
+The purpose of document cleanup is to prevent conflicting instructions and preserve a reliable history. Keep 
+one authoritative document per role; archive duplicates and narrower extracts without deleting them 
+immediately.
+Document / reference Decision Reason
+ForgeMind Master System Framework 
+(latest authoritative copy) KEEP
+Primary functional/architectural 
+specification for what ForgeMind should 
+do.
+ForgeMind Flowcharts (latest version) KEEP
+Visual overview of end-to-end flow and 
+all four cores, plus human-control/data 
+rules.
+Agent operating guide / framework KEEP if the separate file is confirmed
+Should explain how a coding agent 
+reads, works, tests, reports and hands 
+off. The separately named PDF was not 
+independently surfaced in this retrieval; 
+verified rules are also in the Master 
+Framework and Session Report.
+ForgeMind_Master_System_Framework_
+Updated(2).pdf ARCHIVE if byte-identical duplicate
+Earlier discussion identified it as a 
+duplicate of the master. Keep only one 
+active master copy; do not delete until 
+hash/contents are confirmed in the 
+user's folder.
+Build Approach Planning(3).pdf ARCHIVE as a secondary reference
+One-page Core 4 diagram is already 
+covered by Flowcharts page 5 and 
+Master Framework Part 4. Retain if 
+useful for presentations, but not as a 
+separate source of truth.
+ForgeMind Session Report KEEP in dated session reports
+It records decisions, risks, technical 
+baselines, open questions and the point-
+in-time status; it is history, not a 
+replacement for the master 
+specification.
+Recommended folder structure
+FORGEMIND/
+  MASTER DOCUMENTATION/
+    FORGEMIND MASTER SYSTEM FRAMEWORK.pdf
+    FORGEMIND FLOWCHARTS.pdf
+    FORGEMIND AGENT OPERATING GUIDE.pdf  (only after confirming the actual file)
+  CHANGE TRACKING/
+    HANDOFF.md
+    PROGRESS-TRACKER.md
+    CHANGELOG.md
+  SESSION REPORTS/
+    SESSION-YYYY-MM-DD-01.pdf or .md
+    SESSION-YYYY-MM-DD-02.pdf or .md
+  ARCHIVE/
+    superseded master copies
+    standalone Core 4 flowchart
+PAGE 16
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+14. Change-Tracking Procedure
+The living tracking documents are more important than keeping many static PDFs. Use them consistently so 
+each future coding session can resume without guessing.
+Record What it must contain When to update
+HANDOFF.md
+Current branch/commit; current app 
+state; completed and pending work; 
+important constraints; exact next action; 
+known blockers; links to latest reports.
+At the end of every session and after 
+material state changes.
+PROGRESS-TRACKER.md
+Jobs/milestones; status (not started/in 
+progress/blocked/done); owner decision 
+needed; evidence; test state; 
+dependencies.
+Whenever a job starts, changes status or 
+is completed.
+CHANGELOG.md
+Date; task/job; user-visible and technical 
+changes; files changed; 
+migrations/packages; tests; compatibility 
+notes.
+After every completed job/change set.
+Dated session report
+What was reviewed, decisions made, 
+actions performed, evidence, tests, 
+failures, risks, unverified behavior and 
+next steps.
+Every agent session; never overwrite 
+prior reports.
+Recommended reporting format for every change
+13. Task ID and objective.
+14. Starting state: branch, commit, working-tree state and relevant baseline.
+15. Inspection performed before editing.
+16. Files created, modified, moved or deleted.
+17. Packages/services/database changes (or explicitly “none”).
+18. User-visible behavior before and after.
+19. Tests run with exact results.
+20. What was not tested: Android, iOS, provider, browser, database, or other environments.
+21. Known risks, limitations and owner decisions required.
+22. New commit/hash if committed; otherwise state that work is uncommitted/staged.
+23. Exact next action.
+Use the Session Report's claim labels consistently: EXECUTED-VERIFIED, REVIEWED, and UNVERIFIED. Do not 
+present a reviewed plan as implemented or a test result as a real-device pass.
+15. Consolidated Rules That Must Not Be Lost
+ No image or text is sent to an AI service before the applicable consent screen; no specific file is uploaded 
+without approval.
+ Consent must identify the service receiving the image.
+ No secrets in chat, code, Git, backups or logs. Use presence-only checks for environment secrets; never 
+print secret values.
+ Unknown prices remain “unknown”; do not invent prices, suppliers, product availability or completed 
+tests.
+ AI suggests; user decides. Important choices are confirmed before saving or external action.
+ Only affected components/tasks update. Preserve completed tasks, manual tasks, user-edited tasks and 
+unrelated decisions.
+PAGE 17
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+ Financial totals are calculated and validated in backend logic, not trusted to generated text.
+ Inspect and reuse existing code/services before adding or installing dependencies.
+ No package installation without an audit and approval; use versions compatible with the current 
+Expo/React Native/Node/Python stack.
+ No Migration 031/032, provider switch or navigation rebuild before the demo under the November 11 
+freeze decision.
+ Do not use Alert.alert; do not put hooks in loops; limit dashboard cards to two with “See all (N)” per the 
+session's hard rules.
+ Test only on http://localhost:8081 for the recorded demo setup.
+ Keep TypeScript at the recorded 50-diagnostic baseline unless an approved task changes that baseline.
+ Report Android and iPhone separately; do not claim iPhone pass without a real iPhone test.
+ Do not run two coding agents against the same working files simultaneously.
+16. Outstanding Decisions and Next Actions
+Owner decisions still recorded as open in the Session Report
+24. Migration 031: decide whether to apply it for persistent material pricing; the report says Core 1 cannot 
+finish without it.
+25. Navigation: decide whether to retain five tabs or use Figma's four destinations.
+26. Core order after demo: decide between Core 3 first (session report recommendation) or Budget first (agent 
+framework order).
+27. Demo reference image: approve one specific image or use manual/offline path.
+28. Groq evaluation: choose timing and whether Groq is a backup or replacement; Gemini remains current 
+until proven otherwise.
+29. Figma source: confirm whether file key 23gHEhf4ikacM9zOqymcAQ refers to the correct existing file or 
+whether a new file is intended.
+Recommended immediate next actions based on the combined record
+30. Confirm the current Git state and commit the staged JOB 4C work after owner review; do not assume the 
+completion report's staged work was committed.
+31. Run real Android and iOS acceptance tests; record each platform separately.
+32. Perform the remaining demo-readiness and full-app visual checks described in the Session Report, 
+including 390px and 320px widths, light/dark modes and extraction service health, if they have not since 
+been completed.
+33. Verify .env is gitignored and excluded from backups/commits without opening or printing its contents; 
+rotate any credentials that may have been exposed in shared locations.
+34. Resolve the duplicate HANDOFF files by consolidating into docs/HANDOFF.md without deleting 
+information during the merge.
+35. Update PROGRESS-TRACKER.md, CHANGELOG.md and HANDOFF.md to reflect the latest verified state; 
+retain the dated session reports.
+36. Only after the demo and owner approval, resume Figma implementation in groups and re-test the demo 
+path after each group.
+37. Plan remaining Core 1/3 work and Migration 031 based on the owner's decision; evaluate Groq from 
+official documentation only after the demo.
+PAGE 18
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+17. Important Status Reconciliation and Limitations
+The November 11 Session Report and the later JOB 4C completion report are different checkpoints. The first 
+says all four cores were partial and that the agent was waiting to start JOB 3 (demo-readiness audit). The later 
+JOB 4C report says Core 4 was implemented and verified, with its work staged and ready for owner review. 
+This report preserves both statements rather than treating them as contradictory facts about the same 
+moment.
+The later JOB 4C report labels Core 4 “production ready,” but its own limitations state that Android/iOS device 
+testing was not completed, history does not sync across devices, OWN verification depends on AI and 
+regeneration requires a manual user click. Therefore, the defensible wording is: Core 4 was reported 
+implemented and passed the listed tests and browser acceptance checks; native mobile acceptance and the 
+listed limitations remain open.
+The accessible source retrieval did not independently locate a distinct file named “ForgeMind Agent 
+Framework(3).pdf,” although the previous answer recommended one. The Master System Framework and 
+Session Report contain substantial agent rules and operating instructions, so those are summarized here. If a 
+separate Agent Framework file exists in the user's folder, its exact content should be checked before finalizing 
+the master folder.
+The Master Framework is explicitly labelled a planning/design-stage document and says it is not a claim that 
+every proposed feature is implemented. Treat its requirements as intended behavior unless a dated 
+implementation report or test evidence supports a stronger status.
+18. Final Consolidated Recommendation
+Use the Master System Framework as the authoritative definition of the product, Flowcharts as the visual 
+explanation, and a confirmed agent operating guide as the rules for coding sessions. Keep dated session 
+reports as immutable history. Archive duplicate and narrow reference PDFs instead of deleting them. Use 
+HANDOFF.md, PROGRESS-TRACKER.md and CHANGELOG.md to track actual project changes continuously.
+Most importantly, keep design requirements, implementation claims, test evidence and pending work clearly 
+separated. This is the best way to preserve every decision while preventing older plans or duplicated PDFs 
+from being mistaken for the current system.
+Appendix A — Short Glossary
+Term Meaning in this project
+Core
+One of the four connected AI capabilities: budget, 
+character/resource matching, attire/materials, or build/task 
+planning.
+Shared project context The common project records read and updated by all four cores.
+Selective re-planning Regenerate only the tasks and costs affected by a change; preserve completed, manual, edited and unrelated work.
+OWN
+Use an item the user already owns; create 
+verification/readiness tasks rather than purchase/construction 
+tasks unless repairs are needed.
+Figma Step 1 Shared visual tokens and foundational UI components: colors, typography, Button, Input, Card and StatusBadge.
+JOB 4C Core 4 acceptance and functional-completion work described in the later report.
+Migration 031 Migration identified by the Session Report as related to 
+PAGE 19
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+persistent material pricing; decision remained open at that 
+checkpoint.
+Task 07
+Offline task results referenced as a fallback for the demo; the 
+available Session Report does not provide the full Task 07 
+specification.
+Source note: This report summarizes the contents and status claims of the available ForgeMind documents. It does not independently 
+inspect the codebase, rerun tests, verify provider limits, or validate the current Git state.
+PAGE 20
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+ADDENDUM — FIGMA REFERENCES AND  
+CONTINUATION HISTORY
+Version 2 supplement • 11 November 2026
+19. Official Figma Design References
+The following links are the exact Figma references recorded in the project task material. The Figma file is the 
+visual authority for the mobile application's interface. Keep these URLs in the master report and in the project 
+handoff so future agents do not have to reconstruct or guess them.
+ Figma Design File: https://www.figma.com/design/23gHEhf4ikacM9zOqymcAQ/Untitled?node-id=0-1
+ Figma Dev Mode: https://www.figma.com/design/23gHEhf4ikacM9zOqymcAQ/Untitled?node-id=0-
+1&m=dev&t=yQYesbFpvccy1N8l-1
+ Figma Prototype: https://www.figma.com/proto/23gHEhf4ikacM9zOqymcAQ/Untitled?node-id=0-
+1&t=yQYesbFpvccy1N8l-1
+ Figma Embed: https://embed.figma.com/design/23gHEhf4ikacM9zOqymcAQ/Untitled?node-id=0-1&embed-
+host=share
+Figma file key: 23gHEhf4ikacM9zOqymcAQ. Root node: 0-1. File title recorded in the links: Untitled.
+19.1 Recorded inspection coverage and access limits
+ Previous design inspection covered the foundations/components, 14 principal screens, 34 scenario 
+variants, and structural metadata for 49 top-level frames.
+ Detailed design context was retrieved for only 10 principal screens. The remaining screens/states were not 
+fully inspected.
+ The November 11 technical review records that the design, prototype and embed URLs were attempted 
+through the available web reader but were inaccessible there. This is a tool-access limitation, not proof 
+that the Figma file itself is unavailable to the owner.
+ The earlier implementation notes identify Starter-plan inspection limits affecting New Project, Project 
+Workspace, Materials and Plan Updated, plus most state variants. Do not invent missing layouts or claim 
+exact visual compliance for inaccessible frames.
+ When access is available, re-open the Figma file and inspect the actual frames, components, 
+measurements, assets and variants before implementing or changing those screens.
+19.2 Figma design system recorded in the project
+Colors:
+ Primary #6546E8; Deep #4930B5; Lavender #F1EDFF; Background #FAF9FF; Ink #201B36; Muted #716A85.
+ Success #18765A; Warning #946016; Surface #FFFFFF; Border #E8E4F1.
+Typography: Inter.
+ Display 32/38 bold; Heading 24/30 bold; Section 18/24 semibold.
+ Body 14/21 regular; Label 14/20 semibold; Small 12/18 medium; Micro 10/14 semibold.
+Spacing scale: 4, 8, 12, 16, 24, 32 and 48 px.
+ Buttons: 48 px; inputs: 52 px; minimum touch target: 44 px.
+ Cards: 16 px radius; hero surfaces: 24 px radius.
+PAGE 21
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+ Reference viewport: 390 × 844 px. Respect native safe areas; do not add fake status bars or duplicate home 
+indicators.
+ Use the approved Figma assets locally. Do not rely on temporary image URLs or screenshot images of the 
+design.
+19.3 Figma screen inventory
+38. Home
+39. Projects
+40. New Project
+41. Reference Added
+42. Project Workspace
+43. Costume Breakdown
+44. Materials
+45. Budget
+46. Timeline
+47. Material Comparison
+48. Task Detail
+49. Review AI Plan
+50. Plan Updated
+51. Your Space
+Additional reachable states and scenario variants must be inspected from Figma rather than inferred from 
+this principal-screen list.
+19.4 Approved mobile navigation direction
+The approved Figma navigation has four main destinations:
+ Home
+ Projects
+ Plan
+ You
+Reuse existing screens where appropriate: Home = ProjectsScreen; Projects = AllProjectsScreen; Plan = 
+selected project or project chooser; You = ProfileScreen. Keep Characters, Owned Items, Marketplace, 
+organizer functionality, account settings and privacy settings reachable through nested navigation/shortcuts. 
+Update nested navigation and web linking together; do not break existing routes.
+The user later confirmed that the four-tab navigation was visible in the browser at localhost:8081. A supplied 
+screenshot showed Home, Projects, Plan and You. This is user-provided visual confirmation of the four-tab 
+navigation, not proof that all 14 Figma screens are complete or visually identical.
+20. Mobile Application Identity and Testing Standard
+Official title:
+FORGEMIND: AN AI-ASSISTED MOBILE APPLICATION FOR COSPLAY PROJECT PLANNING, RESOURCE 
+MANAGEMENT, MARKETPLACE TRADING, AND EVENT COORDINATION
+ForgeMind is a mobile application. All architecture, UX, implementation prompts, acceptance criteria and 
+preservation rules must prioritize Android/iOS and the existing React Native/Expo application. Do not 
+redesign it as a web-first product.
+PAGE 22
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+The user's standard browser testing address is http://localhost:8081. This is the local Expo web/browser testing 
+surface used to inspect the mobile app's current implementation. Browser testing at 8081 is useful and 
+required in the current workflow, but it does not replace Android and iOS device acceptance. Record browser, 
+Android and iOS results separately.
+The project context records Expo 58.0.17, React Native 0.88.0, React 19.3.0 and Node 24.19.0 at the November 
+11 checkpoint. Treat these as dated checkpoint values; verify current workspace versions before changing 
+dependencies.
+21. Continuation History After the Earlier Session Checkpoint
+21.1 JOB 4B — Core 4 implementation report supplied by the owner
+The owner supplied a JOB 4B completion report dated November 11, 2026. It reported these three approved 
+decisions and implementations:
+ OWN remains a fifth approach alongside MAKE, BUY, ALTER and COMMISSION. OWN pieces should 
+receive verification/readiness tasks (inspect condition, check fit/measurements, verify completeness), not 
+purchase or construction tasks.
+ Proposal history is local-only using AsyncStorage, retaining the last 10 decisions per account/project with 
+decision, components, approach and timestamp. No cross-device sync was intended.
+ The workflow is six steps: choose approach; review info; generate recommendations; review changes; 
+approve/reject; apply and update. The report says the existing UI already followed this flow and did not 
+require a redesign.
+The supplied JOB 4B report listed 14/14 four-core planning tests passing, 183 passing pure tests with one 
+known expected failure, and backend TypeScript check with zero errors. These are reported results from that 
+supplied report, not independently rerun in this addendum.
+Reported limitations: history is local-only; OWN tasks are AI-generated suggestions and need review; changing 
+to OWN does not automatically regenerate; history was initially not visible in the UI.
+21.2 JOB 4C — Core 4 acceptance and history UI report supplied in conversation
+A subsequent agent response reported a ProposalHistoryPanel component added to DynamicPlanPanel, with 
+refresh after accept/reject, plus new test suites for OWN verification, five approaches, selective re-planning 
+and history UI. It reported 14/14 four-core tests and 183/183 baseline tests, with 18 additional tests across the 
+new suites. Treat these as agent-reported results until confirmed against the actual repository and runtime.
+The report also claimed production readiness, but the defensible status remains: Core 4 was reported 
+implemented and passed the listed tests; actual Android/iOS acceptance, cross-device history sync and live 
+end-to-end AI quality were not established by that report. No commit was confirmed in the supplied 
+conversation.
+21.3 Automatic task generation from the project briefing
+The user's intended experience: after a user adds an image in the project briefing and completes the required 
+review/confirmation, ForgeMind should prepare/generate the relevant task plan automatically, consistent 
+with the Master System Framework. The user does not want the task-generation journey to depend on 
+discovering and manually pressing the Generate button in the Build & Tasks screen.
+A later read-only inspection response reported that the shared project context, four core services, backend 
+build-proposal endpoint, component confirmation flow and DynamicPlanPanel already existed, but no 
+PAGE 23
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+automatic event orchestration connected briefing confirmation to task proposal generation. It proposed an 
+orchestration function, a completion signal/flag and an automatically presented review/approval proposal.
+Important: that was an agent's inspection conclusion, not a verified implementation. Do not assume automatic 
+task generation is already built. The correct next step is to inspect current source and trace the real mobile 
+flow from image selection  briefing/reference review  component confirmation  shared project context  → → → →
+four-core orchestration  task proposal  user review/approval  selective application. Preserve consent, → → →
+user approval and all existing tasks. Do not silently apply AI proposals or change budget/expenses.
+21.4 Task 09 Figma navigation and Batch 1 work
+ The user approved the four-tab Figma navigation: Home / Projects / Plan / You, while preserving all 
+existing functionality. Characters, Owned Items and Marketplace must remain accessible through nested 
+navigation or shortcuts; do not delete their screens/routes.
+ An agent reported creation/use of CosplayerTabNavigator-v2, ProjectChooserStackNavigator, 
+ProjectListStackNavigator and ProjectChooserScreen, and an updated RootNavigator. A later screenshot 
+from localhost:8081 confirmed the four visible tabs.
+ Batch 1 Home Screen work was reported as four styling corrections in ProjectsScreen.tsx: greeting 
+changed from small caption styling to h1/32 px and primary text color; readiness bar changed from 8 px 
+to 4 px and from purple fill to border/gray track. These changes were described as styling-only, with no 
+logic changes.
+ The user asked which files to retain so every change can be tracked. Keep one current master reference, 
+PROGRESS-TRACKER.md, HANDOFF.md, CHANGELOG.md, and dated implementation/acceptance reports. 
+Archive duplicate/obsolete reports rather than deleting unique evidence. Each job should identify 
+changed files, tests, screenshots, unresolved issues and Git commit.
+The Batch 1 styling changes and the navigation work were reported by the agent. The user should verify the 
+current appearance at localhost:8081 against the actual Figma Home frame. A screenshot of the older Projects 
+page showed a purple header, contest/community/meetup cards, a large start-project button and an empty 
+project area; it should not be treated as the approved Figma design unless that exact frame confirms it.
+22. Current Working Rules and Non-Negotiable Preservation
+ Caveman-style coding prompts: comprehensive, direct, simple words, short commands and explicit stop 
+points. Before every implementation prompt, state whether it belongs in the same agent session or a new 
+session.
+ Design and review the system flow before sending implementation prompts. Do not skip read-only 
+inspection and owner review.
+ Existing project continuation only. No rebuild, invented architecture, destructive cleanup or replacement 
+of working features.
+ No source edits, migrations, package installs, service restarts, commits or pushes unless the current task 
+explicitly authorizes them.
+ Preserve existing user changes, uncommitted work, evidence and backups. Check Git status before and 
+after each job.
+ No .env contents, API keys, tokens or passwords in logs, screenshots, reports or commits. Check secret 
+presence safely without printing values.
+ Keep Gemini as the existing provider unless the owner explicitly approves a provider change. Groq is an 
+additional provider candidate only; its API key must remain secret in backend environment configuration. 
+Do not enable or replace providers without approval.
+ Require explicit per-send consent before sending user images to an external AI provider. Do not bypass 
+consent or imply that local selection means upload approval.
+PAGE 24
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+ Preserve completed, manually created, edited and unrelated tasks during selective re-planning. Rejecting 
+a proposal must leave existing tasks unchanged.
+ Unknown prices, quantities, fit and availability must remain unknown. Do not invent them or convert 
+suggestions into confirmed facts.
+ Use localhost:8081 for the user's normal browser testing. Also plan separate Android and iOS acceptance; 
+web testing alone is not native acceptance.
+ Do not claim a feature is implemented, working, production-ready or Figma-compliant based only on a 
+plan, source inspection, synthetic fixture or agent narrative. Label evidence as reported, reviewed, 
+executed or owner-confirmed.
+23. Status Snapshot and What Must Be Re-verified
+Area Evidence status Required interpretation
+Mobile product identity Confirmed by owner Mobile application; Android/iOS 
+priority.
+Local test surface Confirmed by owner localhost:8081 is the standard 
+browser test surface.
+Figma file references Recorded Exact design, Dev Mode, 
+Prototype and Embed URLs are 
+included above.
+Four-tab navigation Owner screenshot confirmed Home / Projects / Plan / You 
+visible at localhost:8081.
+Figma Step 1 foundation Reported committed Commit 79aef53 on task/demo-
+and-figma; not pushed at earlier 
+checkpoint.
+Batch 1 Home corrections Agent-reported Verify against the Figma frame 
+and current browser.
+Core 4 JOB 4B/4C Agent-reported Inspect current code, Git diff, tests 
+and UI before relying on 
+completion claims.
+Automatic briefing-to-task 
+orchestration
+Not verified / likely outstanding Trace current source; user 
+expects automatic preparation 
+after briefing image 
+review/confirmation.
+All 14 Figma screens Not verified complete Figma inspection incomplete; 
+verify screen-by-screen.
+Android/iOS native acceptance Not established Must be tested and recorded 
+separately.
+Current Git and runtime state Must be rechecked Older reports are checkpoints, not 
+current live status.
+24. Recommended Resume Sequence
+52. Read this master report, the current forgemind-mobile/docs/PROGRESS-TRACKER.md, HANDOFF.md, 
+CHANGELOG.md and the latest dated reports.
+PAGE 25
+FORGEMIND  |  CONSOLIDATED PROJECT REPORT
+Consolidated from the available ForgeMind documents and discussion  •  11 November 2026
+53. Check current branch, HEAD, modified files, untracked files and backup status. Do not reset, clean or 
+overwrite anything.
+54. Open localhost:8081 and record the actual four-tab navigation and current Home screen. Confirm the 
+exact running workspace/branch.
+55. Obtain accessible Figma frame screenshots/design context for the next screen group. Compare one screen 
+at a time; do not invent missing Figma details.
+56. Audit the automatic task-generation journey read-only from briefing image submission and confirmation 
+through all four cores and task proposal review.
+57. Present findings and a small implementation plan. Wait for owner approval before code changes.
+58. Implement one approved batch, preserve existing behavior, run focused tests and regression tests, inspect 
+localhost:8081, and report exact changed files and evidence.
+59. Update PROGRESS-TRACKER.md, HANDOFF.md and CHANGELOG.md. Keep dated reports as history. Do 
+not push or commit unless explicitly approved.
+Version 2 note: This addendum adds Figma URLs, recorded design specifications, navigation confirmation, 
+subsequent JOB 4B/4C claims, automatic task-generation intent, testing standard and continuation rules to the 
+existing consolidated report. It preserves the earlier report rather than replacing its historical checkpoints. 
+Agent-reported implementation claims remain clearly distinguished from independently verified runtime 
+behavior.

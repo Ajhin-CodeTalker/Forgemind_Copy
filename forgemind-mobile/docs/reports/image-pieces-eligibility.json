@@ -1,0 +1,14 @@
+{
+  "sourceAvailability": "billing_blocked",
+  "provider": "groq",
+  "credentialConfigured": true,
+  "billing": "unknown",
+  "reason": "project_billing_unverified",
+  "registered": true,
+  "checks": {
+    "notProduction": true,
+    "groqBillingDeclaredFree": false,
+    "groqSelected": true,
+    "groqEnabled": true
+  }
+}

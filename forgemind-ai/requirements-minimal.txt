@@ -1,0 +1,17 @@
+# Minimal AI setup - faster install with pre-built wheels
+
+# Core Framework
+Flask
+flask-cors
+
+# Image Processing (pre-built wheels available)
+opencv-python
+Pillow
+
+# Machine Learning
+scikit-learn
+numpy
+pandas
+
+# Testing
+pytest

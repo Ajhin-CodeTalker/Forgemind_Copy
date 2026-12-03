@@ -1,0 +1,92 @@
+[
+  {
+    "gender": "Male",
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\Wigs_V2_Male_Final.blend",
+    "roots": [
+      {
+        "name": "Wig_Template_V2_Male",
+        "bone": "head",
+        "worldIdentityError": 2.384185791015625e-07,
+        "hidden": false,
+        "children": 5
+      },
+      {
+        "name": "Wig_Spiky_Short_V2_Male",
+        "bone": "head",
+        "worldIdentityError": 4.76837158203125e-07,
+        "hidden": true,
+        "children": 5
+      },
+      {
+        "name": "Wig_Bob_V2_Male",
+        "bone": "head",
+        "worldIdentityError": 4.76837158203125e-07,
+        "hidden": true,
+        "children": 5
+      },
+      {
+        "name": "Wig_Ponytail_V2_Male",
+        "bone": "head",
+        "worldIdentityError": 4.76837158203125e-07,
+        "hidden": true,
+        "children": 5
+      },
+      {
+        "name": "Wig_Long_Straight_V2_Male",
+        "bone": "head",
+        "worldIdentityError": 4.76837158203125e-07,
+        "hidden": true,
+        "children": 5
+      }
+    ],
+    "bodyLocked": true,
+    "rest": true,
+    "generatorEmbedded": true,
+    "pass": true
+  },
+  {
+    "gender": "Female",
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\Wigs_V2_Female_Final.blend",
+    "roots": [
+      {
+        "name": "Wig_Template_V2_Female",
+        "bone": "head",
+        "worldIdentityError": 1.4156103134155273e-07,
+        "hidden": false,
+        "children": 5
+      },
+      {
+        "name": "Wig_Spiky_Short_V2_Female",
+        "bone": "head",
+        "worldIdentityError": 2.384185791015625e-07,
+        "hidden": true,
+        "children": 5
+      },
+      {
+        "name": "Wig_Bob_V2_Female",
+        "bone": "head",
+        "worldIdentityError": 2.384185791015625e-07,
+        "hidden": true,
+        "children": 5
+      },
+      {
+        "name": "Wig_Ponytail_V2_Female",
+        "bone": "head",
+        "worldIdentityError": 2.384185791015625e-07,
+        "hidden": true,
+        "children": 5
+      },
+      {
+        "name": "Wig_Long_Straight_V2_Female",
+        "bone": "head",
+        "worldIdentityError": 2.384185791015625e-07,
+        "hidden": true,
+        "children": 5
+      }
+    ],
+    "bodyLocked": true,
+    "rest": true,
+    "generatorEmbedded": true,
+    "pass": true
+  }
+]

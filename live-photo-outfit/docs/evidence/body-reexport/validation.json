@@ -1,0 +1,396 @@
+[
+  {
+    "gender": "Male",
+    "pass": true,
+    "file": "..\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\3D_Model_Male_V2_rigged.glb",
+    "sha256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+    "oldAppHash": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+    "joints": [
+      {
+        "name": "root",
+        "bindError": 0,
+        "contractGap": 0.0000037832895246166666,
+        "sourceRestGap": 0,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "pelvis",
+        "bindError": 3.756815591948737e-8,
+        "contractGap": 0.0000037968870805600456,
+        "sourceRestGap": 5.093170329928398e-10,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "spine_01",
+        "bindError": 7.937369472799105e-8,
+        "contractGap": 0.0000029663911180092325,
+        "sourceRestGap": 1.4950726651540808e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "spine_02",
+        "bindError": 2.511297292340231e-7,
+        "contractGap": 0.0000028945803394996746,
+        "sourceRestGap": 2.9887226817766755e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "spine_03",
+        "bindError": 3.521787725890846e-7,
+        "contractGap": 0.000004068719624637841,
+        "sourceRestGap": 1.5679106415157137e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "neck",
+        "bindError": 2.9897520592570004e-7,
+        "contractGap": 0.0000046409061081822,
+        "sourceRestGap": 2.498623311435023e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "head",
+        "bindError": 3.548865603608675e-7,
+        "contractGap": 0.0000047467699985939995,
+        "sourceRestGap": 1.3885158463321642e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "clavicle.L",
+        "bindError": 5.179137616551088e-7,
+        "contractGap": 0.0000035351294605379985,
+        "sourceRestGap": 8.597431968406396e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "upperarm.L",
+        "bindError": 4.772649266904239e-7,
+        "contractGap": 0.000004909835253665305,
+        "sourceRestGap": 6.713230927987872e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "forearm.L",
+        "bindError": 5.583585789281642e-7,
+        "contractGap": 0.000007067289674712128,
+        "sourceRestGap": 8.005970002245852e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "hand.L",
+        "bindError": 5.361481791865685e-7,
+        "contractGap": 0.000006438464299217847,
+        "sourceRestGap": 1.6511547740660233e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "clavicle.R",
+        "bindError": 5.179137616551088e-7,
+        "contractGap": 0.0000035351294605379985,
+        "sourceRestGap": 8.597431968406396e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "upperarm.R",
+        "bindError": 4.772649266904239e-7,
+        "contractGap": 0.000004909835253665305,
+        "sourceRestGap": 6.713230927987872e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "forearm.R",
+        "bindError": 5.583585789281642e-7,
+        "contractGap": 0.000007067289674712128,
+        "sourceRestGap": 8.005970002245852e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "hand.R",
+        "bindError": 5.361481791865685e-7,
+        "contractGap": 0.000006438464299217847,
+        "sourceRestGap": 1.6511547740660233e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "thigh.L",
+        "bindError": 9.953418981800688e-7,
+        "contractGap": 0.000005639006098746382,
+        "sourceRestGap": 4.8746375932049044e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "shin.L",
+        "bindError": 9.899027464121968e-7,
+        "contractGap": 0.0000057255909667773725,
+        "sourceRestGap": 1.3617053271721287e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "foot.L",
+        "bindError": 9.826115339474465e-7,
+        "contractGap": 0.000005090581791285299,
+        "sourceRestGap": 2.578216324381709e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "toe.L",
+        "bindError": 9.826116523698796e-7,
+        "contractGap": 0.0000030020583471982457,
+        "sourceRestGap": 2.481062078847989e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "thigh.R",
+        "bindError": 9.953418981800688e-7,
+        "contractGap": 0.000005639006098746382,
+        "sourceRestGap": 4.8746375932049044e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "shin.R",
+        "bindError": 9.899027464121968e-7,
+        "contractGap": 0.0000057255909667773725,
+        "sourceRestGap": 1.3617053271721287e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "foot.R",
+        "bindError": 9.826115339474465e-7,
+        "contractGap": 0.000005090581791285299,
+        "sourceRestGap": 2.578216324381709e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "toe.R",
+        "bindError": 9.826116523698796e-7,
+        "contractGap": 0.0000030020583471982457,
+        "sourceRestGap": 2.481062078847989e-7,
+        "oldWorldDelta": 0
+      }
+    ],
+    "bbox": {
+      "min": [
+        -0.44411110051162445,
+        -0.00020992554048939306,
+        -0.1783778436052582
+      ],
+      "max": [
+        0.44392870993712275,
+        1.8999104275104468,
+        0.17811030758404345
+      ]
+    },
+    "oldBBox": {
+      "min": [
+        -0.44411110051162445,
+        -0.00020992554048939306,
+        -0.1783778436052582
+      ],
+      "max": [
+        0.44392870993712275,
+        1.8999104275104468,
+        0.17811030758404345
+      ]
+    },
+    "vertices": 10002,
+    "proves": "Embedded verifier passed; reset pose bases identity; exported bind matrices and joint heads match reset source and contract; configured coarse A-stance directions pass.",
+    "doesNotProve": "Anatomical skeleton quality, garment fit, weights during animation, or exact visual likeness."
+  },
+  {
+    "gender": "Female",
+    "pass": true,
+    "file": "..\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\3D_Model_Female_V2_rigged.glb",
+    "sha256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+    "oldAppHash": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+    "joints": [
+      {
+        "name": "root",
+        "bindError": 0,
+        "contractGap": 0.000005491714044715116,
+        "sourceRestGap": 0,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "pelvis",
+        "bindError": 3.628459754878577e-8,
+        "contractGap": 0.000005532952914584922,
+        "sourceRestGap": 1.883745426312089e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "spine_01",
+        "bindError": 3.772629320053511e-8,
+        "contractGap": 0.000004870374735448595,
+        "sourceRestGap": 1.1084034876230478e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "spine_02",
+        "bindError": 5.1103135279007006e-8,
+        "contractGap": 0.000005888733108205252,
+        "sourceRestGap": 1.3391199613266974e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "spine_03",
+        "bindError": 5.92532970467019e-8,
+        "contractGap": 0.000004867844382554418,
+        "sourceRestGap": 8.113209765460512e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "neck",
+        "bindError": 7.093228504562177e-8,
+        "contractGap": 0.000005278599219194788,
+        "sourceRestGap": 4.939488635723461e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "head",
+        "bindError": 2.869169613006761e-7,
+        "contractGap": 0.0000065886460290153,
+        "sourceRestGap": 4.483394057170062e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "clavicle.L",
+        "bindError": 1.9834592945855434e-7,
+        "contractGap": 0.000003556267562423245,
+        "sourceRestGap": 3.022364501305311e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "upperarm.L",
+        "bindError": 3.1427717075288575e-7,
+        "contractGap": 0.000004061164359638103,
+        "sourceRestGap": 3.8433191252092545e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "forearm.L",
+        "bindError": 3.1837506946769123e-7,
+        "contractGap": 0.000006250922074034187,
+        "sourceRestGap": 1.3616705581093462e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "hand.L",
+        "bindError": 3.1716522556901605e-7,
+        "contractGap": 0.0000046414231592522,
+        "sourceRestGap": 1.7281772882383062e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "clavicle.R",
+        "bindError": 1.9834592945855434e-7,
+        "contractGap": 0.000003556267562423245,
+        "sourceRestGap": 3.022364501305311e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "upperarm.R",
+        "bindError": 3.1427717075288575e-7,
+        "contractGap": 0.000004061164359638103,
+        "sourceRestGap": 3.8433191252092545e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "forearm.R",
+        "bindError": 3.1837506946769123e-7,
+        "contractGap": 0.000006250922074034187,
+        "sourceRestGap": 1.3616705581093462e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "hand.R",
+        "bindError": 3.1716522556901605e-7,
+        "contractGap": 0.0000046414231592522,
+        "sourceRestGap": 1.7281772882383062e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "thigh.L",
+        "bindError": 1.7551023438755475e-7,
+        "contractGap": 0.000005375038409290521,
+        "sourceRestGap": 4.7077670847107705e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "shin.L",
+        "bindError": 2.4960562228226735e-7,
+        "contractGap": 0.000005953563304515692,
+        "sourceRestGap": 1.003462710118372e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "foot.L",
+        "bindError": 2.9499106041219747e-7,
+        "contractGap": 0.000004827622709199572,
+        "sourceRestGap": 1.276621015653426e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "toe.L",
+        "bindError": 3.1078676729356935e-7,
+        "contractGap": 0.000006614735364750101,
+        "sourceRestGap": 8.629248009418092e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "thigh.R",
+        "bindError": 1.7551023438755475e-7,
+        "contractGap": 0.000005375038409290521,
+        "sourceRestGap": 4.7077670847107705e-8,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "shin.R",
+        "bindError": 2.4960562228226735e-7,
+        "contractGap": 0.000005953563304515692,
+        "sourceRestGap": 1.003462710118372e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "foot.R",
+        "bindError": 2.9499106041219747e-7,
+        "contractGap": 0.000004827622709199572,
+        "sourceRestGap": 1.276621015653426e-7,
+        "oldWorldDelta": 0
+      },
+      {
+        "name": "toe.R",
+        "bindError": 3.1078676729356935e-7,
+        "contractGap": 0.000006614735364750101,
+        "sourceRestGap": 8.629248009418092e-8,
+        "oldWorldDelta": 0
+      }
+    ],
+    "bbox": {
+      "min": [
+        -0.43314762786266114,
+        -0.0001152156326458165,
+        -0.16318354880511157
+      ],
+      "max": [
+        0.4328672179471691,
+        1.8998849285300126,
+        0.16341805455434252
+      ]
+    },
+    "oldBBox": {
+      "min": [
+        -0.43314762786266114,
+        -0.0001152156326458165,
+        -0.16318354880511157
+      ],
+      "max": [
+        0.4328672179471691,
+        1.8998849285300126,
+        0.16341805455434252
+      ]
+    },
+    "vertices": 10002,
+    "proves": "Embedded verifier passed; reset pose bases identity; exported bind matrices and joint heads match reset source and contract; configured coarse A-stance directions pass.",
+    "doesNotProve": "Anatomical skeleton quality, garment fit, weights during animation, or exact visual likeness."
+  }
+]

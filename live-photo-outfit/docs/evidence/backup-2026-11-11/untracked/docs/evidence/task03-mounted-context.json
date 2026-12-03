@@ -1,0 +1,214 @@
+{
+  "account": "task03-1794221000793@forgemind.test",
+  "project": {
+    "project_id": "proj-1794221225845-yp1ifs1uxvh",
+    "user_id": "task03-1794221000793@forgemind.test",
+    "character_id": "char-jujutsu-kaisen-gojo",
+    "variant_id": "var-gojo-s2-uniform",
+    "project_name": "Project 2026-11-09 - ₱5000",
+    "stated_budget": 5000,
+    "stated_skill_level": "beginner",
+    "start_date": "2026-11-09",
+    "target_completion_date": "2026-12-20",
+    "linked_event_id": null,
+    "opted_in_readiness_sharing": false,
+    "status": "planning",
+    "created_at": "2026-11-09T10:47:05.845Z",
+    "updated_at": "2026-11-09T11:04:26.418Z",
+    "brief_status": "look_confirmed",
+    "owned_items": "Blue fabric",
+    "reference_brief_id": "brief-1794221225852-omjcv13b10o",
+    "change_history": [
+      {
+        "proposal_id": "proposal-1794221875070-3xx7q6vyknh",
+        "status": "rejected",
+        "reason": "Reconcile tasks with the confirmed component approaches. Completed and manual work remains in history.",
+        "component_ids": [
+          "accessory-1794221794421-wibamons7de"
+        ],
+        "task_ids": [
+          "generated:proj-1794221225845-yp1ifs1uxvh:accessory-1794221794421-wibamons7de:make"
+        ],
+        "at": "2026-11-09T10:58:04.739Z"
+      },
+      {
+        "proposal_id": "proposal-1794221886167-cc3fyt83ouh",
+        "status": "accepted",
+        "reason": "Reconcile tasks with the confirmed component approaches. Completed and manual work remains in history.",
+        "component_ids": [
+          "accessory-1794221794421-wibamons7de"
+        ],
+        "task_ids": [
+          "generated:proj-1794221225845-yp1ifs1uxvh:accessory-1794221794421-wibamons7de:make"
+        ],
+        "at": "2026-11-09T10:58:06.671Z"
+      }
+    ]
+  },
+  "briefing": {
+    "character_name": "Task03 Fictional Clockwork Mage",
+    "skill_level": "beginner",
+    "budget": 5000,
+    "target_date": "2026-12-20",
+    "reference_mode": "manual",
+    "preferences": [
+      "Comfortable; fictional character"
+    ],
+    "available_tools": [
+      "Scissors",
+      "Sewing machine"
+    ],
+    "available_resources": [
+      "Blue fabric"
+    ],
+    "brief_id": "brief-1794221225852-omjcv13b10o",
+    "status": "brief_saved",
+    "created_at": "2026-11-09T10:47:05.852Z",
+    "updated_at": "2026-11-09T11:04:26.418Z",
+    "project_id": "proj-1794221225845-yp1ifs1uxvh",
+    "reference_image": ""
+  },
+  "description": "Task03 Fictional Clockwork Mage",
+  "tools": [
+    "Scissors",
+    "Sewing machine"
+  ],
+  "resources": [
+    "Blue fabric"
+  ],
+  "preferences": [
+    "Comfortable; fictional character"
+  ],
+  "selected_character": {
+    "character_id": "char-jujutsu-kaisen-gojo",
+    "name": "Gojo Satoru",
+    "variant_name": "Season 2 Uniform",
+    "source": "catalog"
+  },
+  "confirmed_components": [
+    {
+      "id": "accessory-1794221794421-wibamons7de",
+      "originalAI": null,
+      "source": "user",
+      "userCorrections": [
+        {
+          "at": "2026-11-09T10:57:03.383Z",
+          "previous": {
+            "type": "accessory",
+            "name": "accessory",
+            "colors": [],
+            "style": "",
+            "material": "",
+            "notes": "",
+            "plan": "buy"
+          },
+          "value": {
+            "type": "top",
+            "name": "Task03 cape",
+            "colors": [],
+            "style": "",
+            "material": "",
+            "notes": "",
+            "plan": "make"
+          }
+        }
+      ],
+      "value": {
+        "type": "top",
+        "name": "Task03 cape",
+        "colors": [],
+        "style": "",
+        "material": "",
+        "notes": "",
+        "plan": "make"
+      }
+    }
+  ],
+  "reference": {
+    "brief_id": "brief-1794221225852-omjcv13b10o",
+    "image": null,
+    "local_consent": "ask",
+    "hosted_consent": "required_per_send"
+  },
+  "inventory": [],
+  "budget": {
+    "actual_centavos": 100000,
+    "remaining_centavos": 400000,
+    "plan_id": "8782fc5f-6c4d-4ce0-84e0-5c322e5495af"
+  },
+  "planning": {
+    "tasks": [
+      {
+        "task_id": "generated:proj-1794221225845-yp1ifs1uxvh:accessory-1794221794421-wibamons7de:make",
+        "project_id": "proj-1794221225845-yp1ifs1uxvh",
+        "generated": true,
+        "component_id": "accessory-1794221794421-wibamons7de",
+        "task_type": "make",
+        "task_description": "Make/dye Top",
+        "due_date": "2026-11-22",
+        "difficulty_rating": 3,
+        "task_order": 1,
+        "status": "completed",
+        "actual_completion_date": "2026-11-09",
+        "history": [],
+        "created_at": "2026-11-09T10:58:06.167Z",
+        "updated_at": "2026-11-09T11:03:57.741Z"
+      },
+      {
+        "task_id": "task-1794222215462",
+        "project_id": "proj-1794221225845-yp1ifs1uxvh",
+        "task_description": "Task03 manual keepsake",
+        "task_order": 2,
+        "difficulty_rating": null,
+        "technique_tags": null,
+        "estimated_time_hours": null,
+        "actual_completion_date": null,
+        "actual_time_spent_hours": null,
+        "status": "pending",
+        "created_at": "2026-11-09T11:03:35.462Z",
+        "updated_at": "2026-11-09T11:03:35.462Z"
+      }
+    ],
+    "approaches": [
+      {
+        "component_id": "accessory-1794221794421-wibamons7de",
+        "approach": "make"
+      }
+    ],
+    "dependencies": [
+      {
+        "task_id": "generated:proj-1794221225845-yp1ifs1uxvh:accessory-1794221794421-wibamons7de:make",
+        "dependencies": []
+      },
+      {
+        "task_id": "task-1794222215462",
+        "dependencies": []
+      }
+    ],
+    "durations": [
+      {
+        "task_id": "generated:proj-1794221225845-yp1ifs1uxvh:accessory-1794221794421-wibamons7de:make",
+        "hours": null
+      },
+      {
+        "task_id": "task-1794222215462",
+        "hours": null
+      }
+    ],
+    "requirements": [
+      {
+        "task_id": "generated:proj-1794221225845-yp1ifs1uxvh:accessory-1794221794421-wibamons7de:make",
+        "materials": [],
+        "tools": []
+      },
+      {
+        "task_id": "task-1794222215462",
+        "materials": [],
+        "tools": []
+      }
+    ]
+  },
+  "warnings": [
+    "This local project has no verified backend project UUID. Budget is linked on this device only."
+  ]
+}

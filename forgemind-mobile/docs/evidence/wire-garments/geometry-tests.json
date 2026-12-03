@@ -1,0 +1,138 @@
+{
+  "method": "Real GLTFLoader; all garment vertices vs V2 bind-pose body MeshBVH. Inside requires odd deduplicated intersections along all three rays. Bounds/gaps are geometric evidence, not visual fit certification. Does not detect every possible triangle intersection.",
+  "garments": [
+    {
+      "id": "accessory-gloves",
+      "loads": true,
+      "vertices": 5906,
+      "inside": 95,
+      "minGapMM": 0.0106291619722277,
+      "maxGapMM": 13.000292290761049,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "FAILED_CLIPPING_GATE"
+    },
+    {
+      "id": "bottom-longskirt",
+      "loads": true,
+      "vertices": 1460,
+      "inside": 0,
+      "minGapMM": 21.534221590543083,
+      "maxGapMM": 296.6848436181675,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "VISUAL_NOT_RUN"
+    },
+    {
+      "id": "bottom-pants",
+      "loads": true,
+      "vertices": 6644,
+      "inside": 0,
+      "minGapMM": 2.3637277241874304,
+      "maxGapMM": 33.99761620303475,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "VISUAL_NOT_RUN"
+    },
+    {
+      "id": "bottom-shorts",
+      "loads": true,
+      "vertices": 2918,
+      "inside": 0,
+      "minGapMM": 2.3655156256455574,
+      "maxGapMM": 33.93270651657694,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "VISUAL_NOT_RUN"
+    },
+    {
+      "id": "bottom-skirt",
+      "loads": true,
+      "vertices": 1464,
+      "inside": 0,
+      "minGapMM": 10.590430927329216,
+      "maxGapMM": 256.63381739598975,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "VISUAL_NOT_RUN"
+    },
+    {
+      "id": "dress-long",
+      "loads": true,
+      "vertices": 8652,
+      "inside": 0,
+      "minGapMM": 2.00080071214396,
+      "maxGapMM": 296.6848436181675,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "VISUAL_NOT_RUN"
+    },
+    {
+      "id": "footwear-boots",
+      "loads": true,
+      "vertices": 5988,
+      "inside": 0,
+      "minGapMM": 7.931604865423795,
+      "maxGapMM": 37.989554845883156,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "VISUAL_NOT_RUN"
+    },
+    {
+      "id": "top-longsleeve",
+      "loads": true,
+      "vertices": 9584,
+      "inside": 0,
+      "minGapMM": 5.9998656150775656,
+      "maxGapMM": 41.85915951072449,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "VISUAL_NOT_RUN"
+    },
+    {
+      "id": "top-tshirt",
+      "loads": true,
+      "vertices": 7284,
+      "inside": 0,
+      "minGapMM": 2.002973012977991,
+      "maxGapMM": 39.965091946834164,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "VISUAL_NOT_RUN"
+    },
+    {
+      "id": "top-tank",
+      "loads": true,
+      "vertices": 4786,
+      "inside": 0,
+      "minGapMM": 2.690960406314919,
+      "maxGapMM": 37.96601205142333,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "VISUAL_NOT_RUN"
+    },
+    {
+      "id": "footwear-legwarmers",
+      "loads": true,
+      "vertices": 5004,
+      "inside": 0,
+      "minGapMM": 9.82316835018068,
+      "maxGapMM": 10.000067866159444,
+      "recolor": true,
+      "materialIsolation": true,
+      "hideShow": true,
+      "aligned": "VISUAL_NOT_RUN"
+    }
+  ],
+  "forcedMissingLoad": "ENOENT observed; React fallback runtime not yet tested"
+}

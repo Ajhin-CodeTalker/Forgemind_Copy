@@ -1,0 +1,259 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "analysis_status": {
+      "type": "string",
+      "enum": [
+        "completed",
+        "uncertain",
+        "no_costume"
+      ]
+    },
+    "overall_description": {
+      "type": "string"
+    },
+    "style": {
+      "type": "string"
+    },
+    "color_palette": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "layering": {
+      "type": "string"
+    },
+    "distinctive_features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "component_name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "review_type": {
+            "type": "string",
+            "enum": [
+              "wig",
+              "top",
+              "bottom",
+              "gloves",
+              "shoes",
+              "accessory"
+            ]
+          },
+          "visual_description": {
+            "type": "string"
+          },
+          "observed_details": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "inferred_details": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "primary_color": {
+            "type": "string"
+          },
+          "secondary_colors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "texture": {
+            "type": "string"
+          },
+          "silhouette": {
+            "type": "string"
+          },
+          "layering": {
+            "type": "string"
+          },
+          "construction_features": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "visible_closures": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "uncertainties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "materials": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "material_name": {
+                  "type": "string"
+                },
+                "purpose": {
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "properties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "alternatives": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "suitability": {
+                  "type": "string",
+                  "enum": [
+                    "high",
+                    "medium",
+                    "low"
+                  ]
+                },
+                "source_status": {
+                  "type": "string",
+                  "enum": [
+                    "suggested"
+                  ]
+                }
+              },
+              "required": [
+                "material_name",
+                "purpose",
+                "reason",
+                "properties",
+                "alternatives",
+                "suitability",
+                "source_status"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "construction_methods": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "required_tools": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "difficulty": {
+            "type": "string",
+            "enum": [
+              "beginner",
+              "intermediate",
+              "advanced",
+              "unknown"
+            ]
+          },
+          "difficulty_reason": {
+            "type": "string"
+          },
+          "estimated_cost": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "enum": [
+              null
+            ]
+          }
+        },
+        "required": [
+          "component_name",
+          "category",
+          "review_type",
+          "visual_description",
+          "observed_details",
+          "inferred_details",
+          "primary_color",
+          "secondary_colors",
+          "texture",
+          "silhouette",
+          "layering",
+          "construction_features",
+          "visible_closures",
+          "confidence",
+          "uncertainties",
+          "materials",
+          "construction_methods",
+          "required_tools",
+          "difficulty",
+          "difficulty_reason",
+          "estimated_cost"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "missing_or_uncertain_details": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "user_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "analysis_status",
+    "overall_description",
+    "style",
+    "color_palette",
+    "layering",
+    "distinctive_features",
+    "components",
+    "missing_or_uncertain_details",
+    "user_questions"
+  ],
+  "additionalProperties": false
+}

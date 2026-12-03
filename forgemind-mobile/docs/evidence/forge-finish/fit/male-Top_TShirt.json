@@ -1,0 +1,47 @@
+{
+  "gender": "male",
+  "file": "Top_TShirt_Male.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\Male_Model\\Top_TShirt_Male.glb",
+  "sha256": "46616a26aa639ec89b69ee1034a663e9362f700a8df67aef53b4368ea01ca23a",
+  "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+  "vertices": 7284,
+  "inside": 0,
+  "minGapMM": 2.002973012977991,
+  "maxGapMM": 39.965091946834164,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 0.7165019220208677,
+  "supportVertices": 7284,
+  "supportRegionMinimumY": 1.0089521408081055,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.94985,
+    1.65289
+  ],
+  "targetMin": 0.94985,
+  "targetMax": 1.65289,
+  "bbox": {
+    "min": [
+      -0.3330208957195282,
+      1.0089521408081055,
+      -0.20556122064590454
+    ],
+    "max": [
+      0.33251428604125977,
+      1.631983995437622,
+      0.15797467529773712
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "pelvis",
+      "neck:tail"
+    ],
+    "maxGapMM": 80
+  },
+  "pass": true,
+  "status": "passed"
+}

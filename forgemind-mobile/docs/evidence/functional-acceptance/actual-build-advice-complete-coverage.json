@@ -1,0 +1,209 @@
+{
+  "http": 200,
+  "status": "available",
+  "data": {
+    "approaches": [
+      {
+        "piece": "p0",
+        "approach": "ALTER",
+        "reason": "User has no existing top and budget allows alteration; altering a purchased linen tunic is cheaper than making from scratch and fits within the ceiling."
+      },
+      {
+        "piece": "p1",
+        "approach": "OWN",
+        "reason": "Item is already owned; only verification needed before use."
+      },
+      {
+        "piece": "p2",
+        "approach": "BUY",
+        "reason": "Wig is not owned and budget permits purchase; buying is fastest to meet the deadline."
+      },
+      {
+        "piece": "p3",
+        "approach": "ALTER",
+        "reason": "Bottom can be altered from existing material; alteration fits budget and timeline better than making anew."
+      },
+      {
+        "piece": "p4",
+        "approach": "COMMISSION",
+        "reason": "Decorative staff likely requires specialized craftsmanship; commissioning ensures quality within allocated budget."
+      }
+    ],
+    "tasks": [
+      {
+        "key": "t0_inspect_boots",
+        "piece": "p1",
+        "title": "Inspect boots for condition and fit",
+        "phase": "Verification",
+        "hours": null,
+        "dependencies": [],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t1_measure_tunic",
+        "piece": "p0",
+        "title": "Measure existing linen and body dimensions",
+        "phase": "Preparation",
+        "hours": 2,
+        "dependencies": [],
+        "materials": [],
+        "tools": [
+          "Sewing kit",
+          "Scissors"
+        ]
+      },
+      {
+        "key": "t2_cut_tunic_fabric",
+        "piece": "p0",
+        "title": "Cut linen to tunic pattern",
+        "phase": "Construction",
+        "hours": 3,
+        "dependencies": [
+          "t1_measure_tunic"
+        ],
+        "materials": [
+          "Linen fabric"
+        ],
+        "tools": [
+          "Sewing kit",
+          "Scissors"
+        ]
+      },
+      {
+        "key": "t3_sew_tunic",
+        "piece": "p0",
+        "title": "Sew pieces together and finish edges",
+        "phase": "Construction",
+        "hours": 4,
+        "dependencies": [
+          "t2_cut_tunic_fabric"
+        ],
+        "materials": [
+          "Thread"
+        ],
+        "tools": [
+          "Sewing kit"
+        ]
+      },
+      {
+        "key": "t4_fit_test_tunic",
+        "piece": "p0",
+        "title": "Fit test and final adjustments",
+        "phase": "Finishing",
+        "hours": 1,
+        "dependencies": [
+          "t3_sew_tunic"
+        ],
+        "materials": [],
+        "tools": [
+          "Sewing kit"
+        ]
+      },
+      {
+        "key": "t5_order_wig",
+        "piece": "p2",
+        "title": "Place order for yellow wig",
+        "phase": "Acquisition",
+        "hours": 0.5,
+        "dependencies": [],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t6_measure_trousers",
+        "piece": "p3",
+        "title": "Measure required trouser length and waist",
+        "phase": "Preparation",
+        "hours": 1.5,
+        "dependencies": [],
+        "materials": [],
+        "tools": [
+          "Sewing kit",
+          "Scissors"
+        ]
+      },
+      {
+        "key": "t7_cut_trousers_fabric",
+        "piece": "p3",
+        "title": "Cut fabric for alteration",
+        "phase": "Construction",
+        "hours": 2,
+        "dependencies": [
+          "t6_measure_trousers"
+        ],
+        "materials": [
+          "Fabric (if needed)"
+        ],
+        "tools": [
+          "Scissors"
+        ]
+      },
+      {
+        "key": "t8_sew_trousers",
+        "piece": "p3",
+        "title": "Sew adjustments and hem",
+        "phase": "Construction",
+        "hours": 3,
+        "dependencies": [
+          "t7_cut_trousers_fabric"
+        ],
+        "materials": [
+          "Thread"
+        ],
+        "tools": [
+          "Sewing kit"
+        ]
+      },
+      {
+        "key": "t9_fit_test_trousers",
+        "piece": "p3",
+        "title": "Fit test and final stitching",
+        "phase": "Finishing",
+        "hours": 1,
+        "dependencies": [
+          "t8_sew_trousers"
+        ],
+        "materials": [],
+        "tools": [
+          "Sewing kit"
+        ]
+      },
+      {
+        "key": "t10_contact_artisan_staff",
+        "piece": "p4",
+        "title": "Contact artisan for staff commission",
+        "phase": "Commissioning",
+        "hours": 0.5,
+        "dependencies": [],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t11_design_approval_staff",
+        "piece": "p4",
+        "title": "Approve design mock‑up and materials",
+        "phase": "Commissioning",
+        "hours": 1,
+        "dependencies": [
+          "t10_contact_artisan_staff"
+        ],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t12_receive_staff",
+        "piece": "p4",
+        "title": "Receive finished staff and perform final inspection",
+        "phase": "Delivery",
+        "hours": 0.5,
+        "dependencies": [
+          "t11_design_approval_staff"
+        ],
+        "materials": [],
+        "tools": []
+      }
+    ]
+  },
+  "attempts": 1
+}

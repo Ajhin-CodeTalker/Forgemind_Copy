@@ -1,0 +1,890 @@
+{
+  "plan": {
+    "id": "3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "owner_user_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+    "project_id": null,
+    "currency": "PHP",
+    "created_at": "2026-11-13T05:21:50.724Z",
+    "updated_at": "2026-11-13T05:23:29.736Z"
+  },
+  "state": {
+    "slots": {
+      "component:accessory-1794547227802-t5opaa3m99": {
+        "cap": 125000,
+        "type": "wig",
+        "label": "Yellow wig",
+        "spent": 0,
+        "bought": false,
+        "locked": false,
+        "status": "unknown",
+        "planned": null,
+        "estimate": null,
+        "component_id": "accessory-1794547227802-t5opaa3m99"
+      },
+      "component:accessory-1794547229242-qwq68z1o5e": {
+        "cap": 75000,
+        "type": "accessories",
+        "label": "Decorative staff",
+        "spent": 0,
+        "bought": false,
+        "locked": false,
+        "status": "unknown",
+        "planned": null,
+        "estimate": null,
+        "component_id": "accessory-1794547229242-qwq68z1o5e"
+      },
+      "component:accessory-1794547209735-fsrm3fac0or": {
+        "cap": 150000,
+        "type": "top",
+        "label": "Blue tunic",
+        "spent": 200000,
+        "bought": false,
+        "locked": false,
+        "status": "over",
+        "planned": null,
+        "estimate": null,
+        "component_id": "accessory-1794547209735-fsrm3fac0or"
+      },
+      "component:accessory-1794547226991-2dnex2pjkzf": {
+        "cap": 0,
+        "type": "footwear",
+        "label": "Black boots",
+        "spent": 0,
+        "bought": true,
+        "locked": false,
+        "status": "ok",
+        "planned": 0,
+        "estimate": null,
+        "component_id": "accessory-1794547226991-2dnex2pjkzf"
+      },
+      "component:accessory-1794547228444-pgiy8o7dhcd": {
+        "cap": 100000,
+        "type": "bottom",
+        "label": "Black trousers",
+        "spent": 0,
+        "bought": false,
+        "locked": false,
+        "status": "unknown",
+        "planned": null,
+        "estimate": null,
+        "component_id": "accessory-1794547228444-pgiy8o7dhcd"
+      }
+    },
+    "currency": "PHP",
+    "expenses": [
+      {
+        "id": "expense-v2",
+        "label": "Blue tunic",
+        "amount": 17500,
+        "deleted": true,
+        "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+      },
+      {
+        "id": "expense-v5",
+        "label": "Blue tunic",
+        "amount": 200000,
+        "deleted": false,
+        "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+      }
+    ],
+    "resources": {
+      "owned": [],
+      "skill": "beginner",
+      "deadline": "2026-12-20",
+      "local_project_id": "proj-1794547142494-tszmetug20a"
+    },
+    "contingency": 50000,
+    "budget_total": 500000,
+    "ledger_version": 5,
+    "reserved_overrun": 0
+  },
+  "version": 5,
+  "history": [
+    {
+      "plan_id": "3cb781f1-24d3-4aae-a352-a14756ed64c9",
+      "version": 1,
+      "kind": "create",
+      "before_state": null,
+      "after_state": {
+        "slots": {
+          "component:accessory-1794547227802-t5opaa3m99": {
+            "cap": 125000,
+            "type": "wig",
+            "label": "Yellow wig",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547227802-t5opaa3m99"
+          },
+          "component:accessory-1794547229242-qwq68z1o5e": {
+            "cap": 75000,
+            "type": "accessories",
+            "label": "Decorative staff",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547229242-qwq68z1o5e"
+          },
+          "component:accessory-1794547209735-fsrm3fac0or": {
+            "cap": 150000,
+            "type": "top",
+            "label": "Blue tunic",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547209735-fsrm3fac0or"
+          },
+          "component:accessory-1794547226991-2dnex2pjkzf": {
+            "cap": 0,
+            "type": "footwear",
+            "label": "Black boots",
+            "spent": 0,
+            "bought": true,
+            "locked": false,
+            "status": "ok",
+            "planned": 0,
+            "estimate": null,
+            "component_id": "accessory-1794547226991-2dnex2pjkzf"
+          },
+          "component:accessory-1794547228444-pgiy8o7dhcd": {
+            "cap": 100000,
+            "type": "bottom",
+            "label": "Black trousers",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547228444-pgiy8o7dhcd"
+          }
+        },
+        "currency": "PHP",
+        "resources": {
+          "owned": [],
+          "skill": "beginner",
+          "deadline": "2026-12-20",
+          "local_project_id": "proj-1794547142494-tszmetug20a"
+        },
+        "contingency": 50000,
+        "budget_total": 500000,
+        "ledger_version": 1,
+        "reserved_overrun": 0
+      },
+      "reason": "Create plan",
+      "actor_user_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+      "created_at": "2026-11-13T05:21:50.724Z"
+    },
+    {
+      "plan_id": "3cb781f1-24d3-4aae-a352-a14756ed64c9",
+      "version": 2,
+      "kind": "spend",
+      "before_state": {
+        "slots": {
+          "component:accessory-1794547227802-t5opaa3m99": {
+            "cap": 125000,
+            "type": "wig",
+            "label": "Yellow wig",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547227802-t5opaa3m99"
+          },
+          "component:accessory-1794547229242-qwq68z1o5e": {
+            "cap": 75000,
+            "type": "accessories",
+            "label": "Decorative staff",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547229242-qwq68z1o5e"
+          },
+          "component:accessory-1794547209735-fsrm3fac0or": {
+            "cap": 150000,
+            "type": "top",
+            "label": "Blue tunic",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547209735-fsrm3fac0or"
+          },
+          "component:accessory-1794547226991-2dnex2pjkzf": {
+            "cap": 0,
+            "type": "footwear",
+            "label": "Black boots",
+            "spent": 0,
+            "bought": true,
+            "locked": false,
+            "status": "ok",
+            "planned": 0,
+            "estimate": null,
+            "component_id": "accessory-1794547226991-2dnex2pjkzf"
+          },
+          "component:accessory-1794547228444-pgiy8o7dhcd": {
+            "cap": 100000,
+            "type": "bottom",
+            "label": "Black trousers",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547228444-pgiy8o7dhcd"
+          }
+        },
+        "currency": "PHP",
+        "resources": {
+          "owned": [],
+          "skill": "beginner",
+          "deadline": "2026-12-20",
+          "local_project_id": "proj-1794547142494-tszmetug20a"
+        },
+        "contingency": 50000,
+        "budget_total": 500000,
+        "ledger_version": 1,
+        "reserved_overrun": 0
+      },
+      "after_state": {
+        "slots": {
+          "component:accessory-1794547227802-t5opaa3m99": {
+            "cap": 125000,
+            "type": "wig",
+            "label": "Yellow wig",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547227802-t5opaa3m99"
+          },
+          "component:accessory-1794547229242-qwq68z1o5e": {
+            "cap": 75000,
+            "type": "accessories",
+            "label": "Decorative staff",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547229242-qwq68z1o5e"
+          },
+          "component:accessory-1794547209735-fsrm3fac0or": {
+            "cap": 150000,
+            "type": "top",
+            "label": "Blue tunic",
+            "spent": 25000,
+            "bought": false,
+            "locked": false,
+            "status": "ok",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547209735-fsrm3fac0or"
+          },
+          "component:accessory-1794547226991-2dnex2pjkzf": {
+            "cap": 0,
+            "type": "footwear",
+            "label": "Black boots",
+            "spent": 0,
+            "bought": true,
+            "locked": false,
+            "status": "ok",
+            "planned": 0,
+            "estimate": null,
+            "component_id": "accessory-1794547226991-2dnex2pjkzf"
+          },
+          "component:accessory-1794547228444-pgiy8o7dhcd": {
+            "cap": 100000,
+            "type": "bottom",
+            "label": "Black trousers",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547228444-pgiy8o7dhcd"
+          }
+        },
+        "currency": "PHP",
+        "expenses": [
+          {
+            "id": "expense-v2",
+            "label": "Blue tunic",
+            "amount": 25000,
+            "deleted": false,
+            "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+          }
+        ],
+        "resources": {
+          "owned": [],
+          "skill": "beginner",
+          "deadline": "2026-12-20",
+          "local_project_id": "proj-1794547142494-tszmetug20a"
+        },
+        "contingency": 50000,
+        "budget_total": 500000,
+        "ledger_version": 2,
+        "reserved_overrun": 0
+      },
+      "reason": "add_expense: component:accessory-1794547209735-fsrm3fac0or",
+      "actor_user_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+      "created_at": "2026-11-13T05:22:32.754Z"
+    },
+    {
+      "plan_id": "3cb781f1-24d3-4aae-a352-a14756ed64c9",
+      "version": 3,
+      "kind": "plan_edit",
+      "before_state": {
+        "slots": {
+          "component:accessory-1794547227802-t5opaa3m99": {
+            "cap": 125000,
+            "type": "wig",
+            "label": "Yellow wig",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547227802-t5opaa3m99"
+          },
+          "component:accessory-1794547229242-qwq68z1o5e": {
+            "cap": 75000,
+            "type": "accessories",
+            "label": "Decorative staff",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547229242-qwq68z1o5e"
+          },
+          "component:accessory-1794547209735-fsrm3fac0or": {
+            "cap": 150000,
+            "type": "top",
+            "label": "Blue tunic",
+            "spent": 25000,
+            "bought": false,
+            "locked": false,
+            "status": "ok",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547209735-fsrm3fac0or"
+          },
+          "component:accessory-1794547226991-2dnex2pjkzf": {
+            "cap": 0,
+            "type": "footwear",
+            "label": "Black boots",
+            "spent": 0,
+            "bought": true,
+            "locked": false,
+            "status": "ok",
+            "planned": 0,
+            "estimate": null,
+            "component_id": "accessory-1794547226991-2dnex2pjkzf"
+          },
+          "component:accessory-1794547228444-pgiy8o7dhcd": {
+            "cap": 100000,
+            "type": "bottom",
+            "label": "Black trousers",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547228444-pgiy8o7dhcd"
+          }
+        },
+        "currency": "PHP",
+        "expenses": [
+          {
+            "id": "expense-v2",
+            "label": "Blue tunic",
+            "amount": 25000,
+            "deleted": false,
+            "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+          }
+        ],
+        "resources": {
+          "owned": [],
+          "skill": "beginner",
+          "deadline": "2026-12-20",
+          "local_project_id": "proj-1794547142494-tszmetug20a"
+        },
+        "contingency": 50000,
+        "budget_total": 500000,
+        "ledger_version": 2,
+        "reserved_overrun": 0
+      },
+      "after_state": {
+        "slots": {
+          "component:accessory-1794547227802-t5opaa3m99": {
+            "cap": 125000,
+            "type": "wig",
+            "label": "Yellow wig",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547227802-t5opaa3m99"
+          },
+          "component:accessory-1794547229242-qwq68z1o5e": {
+            "cap": 75000,
+            "type": "accessories",
+            "label": "Decorative staff",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547229242-qwq68z1o5e"
+          },
+          "component:accessory-1794547209735-fsrm3fac0or": {
+            "cap": 150000,
+            "type": "top",
+            "label": "Blue tunic",
+            "spent": 17500,
+            "bought": false,
+            "locked": false,
+            "status": "ok",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547209735-fsrm3fac0or"
+          },
+          "component:accessory-1794547226991-2dnex2pjkzf": {
+            "cap": 0,
+            "type": "footwear",
+            "label": "Black boots",
+            "spent": 0,
+            "bought": true,
+            "locked": false,
+            "status": "ok",
+            "planned": 0,
+            "estimate": null,
+            "component_id": "accessory-1794547226991-2dnex2pjkzf"
+          },
+          "component:accessory-1794547228444-pgiy8o7dhcd": {
+            "cap": 100000,
+            "type": "bottom",
+            "label": "Black trousers",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547228444-pgiy8o7dhcd"
+          }
+        },
+        "currency": "PHP",
+        "expenses": [
+          {
+            "id": "expense-v2",
+            "label": "Blue tunic",
+            "amount": 17500,
+            "deleted": false,
+            "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+          }
+        ],
+        "resources": {
+          "owned": [],
+          "skill": "beginner",
+          "deadline": "2026-12-20",
+          "local_project_id": "proj-1794547142494-tszmetug20a"
+        },
+        "contingency": 50000,
+        "budget_total": 500000,
+        "ledger_version": 3,
+        "reserved_overrun": 0
+      },
+      "reason": "edit_expense: expense-v2",
+      "actor_user_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+      "created_at": "2026-11-13T05:22:51.483Z"
+    },
+    {
+      "plan_id": "3cb781f1-24d3-4aae-a352-a14756ed64c9",
+      "version": 4,
+      "kind": "plan_edit",
+      "before_state": {
+        "slots": {
+          "component:accessory-1794547227802-t5opaa3m99": {
+            "cap": 125000,
+            "type": "wig",
+            "label": "Yellow wig",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547227802-t5opaa3m99"
+          },
+          "component:accessory-1794547229242-qwq68z1o5e": {
+            "cap": 75000,
+            "type": "accessories",
+            "label": "Decorative staff",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547229242-qwq68z1o5e"
+          },
+          "component:accessory-1794547209735-fsrm3fac0or": {
+            "cap": 150000,
+            "type": "top",
+            "label": "Blue tunic",
+            "spent": 17500,
+            "bought": false,
+            "locked": false,
+            "status": "ok",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547209735-fsrm3fac0or"
+          },
+          "component:accessory-1794547226991-2dnex2pjkzf": {
+            "cap": 0,
+            "type": "footwear",
+            "label": "Black boots",
+            "spent": 0,
+            "bought": true,
+            "locked": false,
+            "status": "ok",
+            "planned": 0,
+            "estimate": null,
+            "component_id": "accessory-1794547226991-2dnex2pjkzf"
+          },
+          "component:accessory-1794547228444-pgiy8o7dhcd": {
+            "cap": 100000,
+            "type": "bottom",
+            "label": "Black trousers",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547228444-pgiy8o7dhcd"
+          }
+        },
+        "currency": "PHP",
+        "expenses": [
+          {
+            "id": "expense-v2",
+            "label": "Blue tunic",
+            "amount": 17500,
+            "deleted": false,
+            "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+          }
+        ],
+        "resources": {
+          "owned": [],
+          "skill": "beginner",
+          "deadline": "2026-12-20",
+          "local_project_id": "proj-1794547142494-tszmetug20a"
+        },
+        "contingency": 50000,
+        "budget_total": 500000,
+        "ledger_version": 3,
+        "reserved_overrun": 0
+      },
+      "after_state": {
+        "slots": {
+          "component:accessory-1794547227802-t5opaa3m99": {
+            "cap": 125000,
+            "type": "wig",
+            "label": "Yellow wig",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547227802-t5opaa3m99"
+          },
+          "component:accessory-1794547229242-qwq68z1o5e": {
+            "cap": 75000,
+            "type": "accessories",
+            "label": "Decorative staff",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547229242-qwq68z1o5e"
+          },
+          "component:accessory-1794547209735-fsrm3fac0or": {
+            "cap": 150000,
+            "type": "top",
+            "label": "Blue tunic",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547209735-fsrm3fac0or"
+          },
+          "component:accessory-1794547226991-2dnex2pjkzf": {
+            "cap": 0,
+            "type": "footwear",
+            "label": "Black boots",
+            "spent": 0,
+            "bought": true,
+            "locked": false,
+            "status": "ok",
+            "planned": 0,
+            "estimate": null,
+            "component_id": "accessory-1794547226991-2dnex2pjkzf"
+          },
+          "component:accessory-1794547228444-pgiy8o7dhcd": {
+            "cap": 100000,
+            "type": "bottom",
+            "label": "Black trousers",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547228444-pgiy8o7dhcd"
+          }
+        },
+        "currency": "PHP",
+        "expenses": [
+          {
+            "id": "expense-v2",
+            "label": "Blue tunic",
+            "amount": 17500,
+            "deleted": true,
+            "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+          }
+        ],
+        "resources": {
+          "owned": [],
+          "skill": "beginner",
+          "deadline": "2026-12-20",
+          "local_project_id": "proj-1794547142494-tszmetug20a"
+        },
+        "contingency": 50000,
+        "budget_total": 500000,
+        "ledger_version": 4,
+        "reserved_overrun": 0
+      },
+      "reason": "delete_expense: expense-v2",
+      "actor_user_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+      "created_at": "2026-11-13T05:22:51.863Z"
+    },
+    {
+      "plan_id": "3cb781f1-24d3-4aae-a352-a14756ed64c9",
+      "version": 5,
+      "kind": "spend",
+      "before_state": {
+        "slots": {
+          "component:accessory-1794547227802-t5opaa3m99": {
+            "cap": 125000,
+            "type": "wig",
+            "label": "Yellow wig",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547227802-t5opaa3m99"
+          },
+          "component:accessory-1794547229242-qwq68z1o5e": {
+            "cap": 75000,
+            "type": "accessories",
+            "label": "Decorative staff",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547229242-qwq68z1o5e"
+          },
+          "component:accessory-1794547209735-fsrm3fac0or": {
+            "cap": 150000,
+            "type": "top",
+            "label": "Blue tunic",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547209735-fsrm3fac0or"
+          },
+          "component:accessory-1794547226991-2dnex2pjkzf": {
+            "cap": 0,
+            "type": "footwear",
+            "label": "Black boots",
+            "spent": 0,
+            "bought": true,
+            "locked": false,
+            "status": "ok",
+            "planned": 0,
+            "estimate": null,
+            "component_id": "accessory-1794547226991-2dnex2pjkzf"
+          },
+          "component:accessory-1794547228444-pgiy8o7dhcd": {
+            "cap": 100000,
+            "type": "bottom",
+            "label": "Black trousers",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547228444-pgiy8o7dhcd"
+          }
+        },
+        "currency": "PHP",
+        "expenses": [
+          {
+            "id": "expense-v2",
+            "label": "Blue tunic",
+            "amount": 17500,
+            "deleted": true,
+            "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+          }
+        ],
+        "resources": {
+          "owned": [],
+          "skill": "beginner",
+          "deadline": "2026-12-20",
+          "local_project_id": "proj-1794547142494-tszmetug20a"
+        },
+        "contingency": 50000,
+        "budget_total": 500000,
+        "ledger_version": 4,
+        "reserved_overrun": 0
+      },
+      "after_state": {
+        "slots": {
+          "component:accessory-1794547227802-t5opaa3m99": {
+            "cap": 125000,
+            "type": "wig",
+            "label": "Yellow wig",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547227802-t5opaa3m99"
+          },
+          "component:accessory-1794547229242-qwq68z1o5e": {
+            "cap": 75000,
+            "type": "accessories",
+            "label": "Decorative staff",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547229242-qwq68z1o5e"
+          },
+          "component:accessory-1794547209735-fsrm3fac0or": {
+            "cap": 150000,
+            "type": "top",
+            "label": "Blue tunic",
+            "spent": 200000,
+            "bought": false,
+            "locked": false,
+            "status": "over",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547209735-fsrm3fac0or"
+          },
+          "component:accessory-1794547226991-2dnex2pjkzf": {
+            "cap": 0,
+            "type": "footwear",
+            "label": "Black boots",
+            "spent": 0,
+            "bought": true,
+            "locked": false,
+            "status": "ok",
+            "planned": 0,
+            "estimate": null,
+            "component_id": "accessory-1794547226991-2dnex2pjkzf"
+          },
+          "component:accessory-1794547228444-pgiy8o7dhcd": {
+            "cap": 100000,
+            "type": "bottom",
+            "label": "Black trousers",
+            "spent": 0,
+            "bought": false,
+            "locked": false,
+            "status": "unknown",
+            "planned": null,
+            "estimate": null,
+            "component_id": "accessory-1794547228444-pgiy8o7dhcd"
+          }
+        },
+        "currency": "PHP",
+        "expenses": [
+          {
+            "id": "expense-v2",
+            "label": "Blue tunic",
+            "amount": 17500,
+            "deleted": true,
+            "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+          },
+          {
+            "id": "expense-v5",
+            "label": "Blue tunic",
+            "amount": 200000,
+            "deleted": false,
+            "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+          }
+        ],
+        "resources": {
+          "owned": [],
+          "skill": "beginner",
+          "deadline": "2026-12-20",
+          "local_project_id": "proj-1794547142494-tszmetug20a"
+        },
+        "contingency": 50000,
+        "budget_total": 500000,
+        "ledger_version": 5,
+        "reserved_overrun": 0
+      },
+      "reason": "add_expense: component:accessory-1794547209735-fsrm3fac0or",
+      "actor_user_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+      "created_at": "2026-11-13T05:23:29.736Z"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+﻿/** Expo Go has no installed cross-platform pixel reader; the consented scan may supply colors. */
+export async function readPhotoColor(_uri: string): Promise<{ color: string | null; label: string | null; cutout: { widthRatio?: number; heightRatio?: number; pixelCount?: number; topColor?: string | null; bottomColor?: string | null; colors?: string[] } | null }> { return { color: null, label: null, cutout: null }; }

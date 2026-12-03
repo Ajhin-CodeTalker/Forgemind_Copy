@@ -1,0 +1,234 @@
+{
+  "components": [
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "long",
+          "score": 26.05893
+        },
+        {
+          "label": "ponytail",
+          "score": 24.77087
+        },
+        {
+          "label": "pigtails",
+          "score": 24.71773
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#1E1A33",
+          "palette_id": "black",
+          "share": 0.17538
+        },
+        {
+          "hex": "#130F27",
+          "palette_id": "black",
+          "share": 0.16904
+        },
+        {
+          "hex": "#261937",
+          "palette_id": "black",
+          "share": 0.13207
+        }
+      ],
+      "style": "long",
+      "type": "wig",
+      "warnings": [],
+      "zone": [
+        0.42572062084257206,
+        0.18382352941176472,
+        0.6164079822616408,
+        0.4676470588235294
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "blouse",
+          "score": 25.88895
+        },
+        {
+          "label": "bodysuit",
+          "score": 25.7115
+        },
+        {
+          "label": "armor",
+          "score": 25.40777
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#331427",
+          "palette_id": "black",
+          "share": 0.06895
+        },
+        {
+          "hex": "#8F022D",
+          "palette_id": "red-dark",
+          "share": 0.06801
+        },
+        {
+          "hex": "#440417",
+          "palette_id": "black",
+          "share": 0.04345
+        }
+      ],
+      "style": "blouse",
+      "type": "top",
+      "warnings": [],
+      "zone": [
+        0.4057649667405765,
+        0.3382352941176471,
+        0.6008869179600886,
+        0.47352941176470587
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "gauntlets",
+          "score": 25.3983
+        },
+        {
+          "label": "wrist-length",
+          "score": 23.79608
+        },
+        {
+          "label": "fingerless",
+          "score": 23.25018
+        }
+      ],
+      "colors": [],
+      "style": "gauntlets",
+      "type": "gloves",
+      "warnings": [
+        "Hand regions can include skin or nearby clothing. Please check.",
+        "Segmentation has no glove class; glove presence/color is not established. Please review manually.",
+        "Slot mask is missing or small; color/presence is uncertain.",
+        "No unmasked color pixels. Please check."
+      ],
+      "zone": [
+        0.188470066518847,
+        0.5080882352941176,
+        0.9423503325942351,
+        0.6779411764705883
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "skirt",
+          "score": 27.98169
+        },
+        {
+          "label": "dress",
+          "score": 27.51254
+        },
+        {
+          "label": "tights",
+          "score": 27.03724
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#A7BEC3",
+          "palette_id": "silver",
+          "share": 0.12652
+        },
+        {
+          "hex": "#9CABB1",
+          "palette_id": "silver",
+          "share": 0.09987
+        },
+        {
+          "hex": "#948E99",
+          "palette_id": "gray",
+          "share": 0.07196
+        }
+      ],
+      "style": "skirt",
+      "type": "bottom",
+      "warnings": [],
+      "zone": [
+        0.38137472283813745,
+        0.47352941176470587,
+        0.6274944567627494,
+        0.5882352941176471
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "armored-boots",
+          "score": 23.6423
+        },
+        {
+          "label": "heels",
+          "score": 23.62295
+        },
+        {
+          "label": "boots",
+          "score": 23.53986
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#49282B",
+          "palette_id": "gray-dark",
+          "share": 0.08704
+        },
+        {
+          "hex": "#321324",
+          "palette_id": "black",
+          "share": 0.0715
+        },
+        {
+          "hex": "#835F64",
+          "palette_id": "gray",
+          "share": 0.0712
+        }
+      ],
+      "style": "armored-boots",
+      "type": "shoes",
+      "warnings": [],
+      "zone": [
+        0.4124168514412417,
+        0.7529411764705882,
+        0.5853658536585366,
+        0.9558823529411765
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [],
+      "colors": [],
+      "style": null,
+      "type": "accessory",
+      "warnings": [
+        "No style vocabulary for accessory.",
+        "Slot mask is missing or small; color/presence is uncertain.",
+        "No unmasked color pixels. Please check."
+      ],
+      "zone": [
+        0.376940133037694,
+        0.23014705882352943,
+        0.753880266075388,
+        0.3536764705882353
+      ]
+    }
+  ],
+  "image": {
+    "height": 680,
+    "width": 451
+  },
+  "method": "segmentation",
+  "mode": "full",
+  "schema_version": 1,
+  "warnings": []
+}

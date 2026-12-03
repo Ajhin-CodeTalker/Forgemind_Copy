@@ -1,0 +1,19 @@
+{
+  "checked": 3717,
+  "changed": [
+    "forgemind-backend\\.env.example",
+    "forgemind-backend\\CHANGELOG.md",
+    "forgemind-backend\\docs\\HANDOFF.md",
+    "forgemind-backend\\src\\ai\\providers\\boundedTransport.ts",
+    "forgemind-backend\\src\\ai\\providerFactory.ts",
+    "forgemind-backend\\src\\ai\\geminiAdapter.ts",
+    "forgemind-backend\\src\\ai\\applicationProvider.ts",
+    "forgemind-backend\\docs\\PROGRESS.md",
+    "forgemind-ai\\src\\api.py",
+    "forgemind-ai\\src\\photo_categorizer.py",
+    "forgemind-ai\\src\\transcriber.py"
+  ],
+  "missing": [],
+  "mobileChanged": [],
+  "generatedDistChanged": []
+}

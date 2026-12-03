@@ -1,0 +1,7 @@
+{
+  "activeCandidate": "primary",
+  "candidates": {
+    "primary": { "model": "gemini-3.5-flash", "status": "unconfirmed" },
+    "fallback": { "model": "gemini-3.6-flash", "status": "unconfirmed" }
+  }
+}

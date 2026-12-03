@@ -1,0 +1,158 @@
+{
+  "id": "template",
+  "gender": "Female",
+  "status": "ready",
+  "proceduralFirstDraft": true,
+  "labelStatus": "UNVERIFIED",
+  "checks": {
+    "triBudget": true,
+    "insideVerts": true,
+    "minimumGap": true,
+    "layers": true,
+    "sway": true,
+    "material": true,
+    "headParent": true,
+    "bbox": true
+  },
+  "layers": [
+    {
+      "name": "Wig_Cap",
+      "tris": 998,
+      "vertices": 520,
+      "insideVerts": 0,
+      "minGap": 0.00599976722151041,
+      "swayMin": 0.0,
+      "swayMax": 0.0,
+      "material": [
+        "Wig_Hair"
+      ]
+    },
+    {
+      "name": "Wig_Back",
+      "tris": 1792,
+      "vertices": 924,
+      "insideVerts": 0,
+      "minGap": 0.00599977420642972,
+      "swayMin": 0.0,
+      "swayMax": 1.0,
+      "material": [
+        "Wig_Hair"
+      ]
+    },
+    {
+      "name": "Wig_Mid",
+      "tris": 1792,
+      "vertices": 924,
+      "insideVerts": 0,
+      "minGap": 0.0059998175129294395,
+      "swayMin": 0.0,
+      "swayMax": 1.0,
+      "material": [
+        "Wig_Hair"
+      ]
+    },
+    {
+      "name": "Wig_Top",
+      "tris": 1792,
+      "vertices": 924,
+      "insideVerts": 0,
+      "minGap": 0.009631642140448093,
+      "swayMin": 0.0,
+      "swayMax": 1.0,
+      "material": [
+        "Wig_Hair"
+      ]
+    },
+    {
+      "name": "Wig_Fringe",
+      "tris": 1024,
+      "vertices": 528,
+      "insideVerts": 0,
+      "minGap": 0.031525444239377975,
+      "swayMin": 0.0,
+      "swayMax": 1.0,
+      "material": [
+        "Wig_Hair"
+      ]
+    }
+  ],
+  "tris": 7398,
+  "insideVerts": 0,
+  "minGap": 0.00599976722151041,
+  "landmarks": {
+    "center": [
+      0.0003412999212741852,
+      -0.0038629435002803802,
+      1.7733079195022583
+    ],
+    "radius": [
+      0.10135380923748016,
+      0.12054659426212311,
+      0.12657690048217773
+    ],
+    "bounds": [
+      [
+        -0.10101251304149628,
+        -0.12440954148769379,
+        1.6467310190200806
+      ],
+      [
+        0.10169511288404465,
+        0.11668365448713303,
+        1.899884819984436
+      ]
+    ],
+    "hairline": 1.8188756036758422,
+    "ears": 1.7555871534347534,
+    "jaw": 1.661920247077942,
+    "neck": [
+      0.0,
+      0.01849794201552868,
+      1.5198848247528076
+    ],
+    "headMatrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.03385142236948013,
+        -0.9994270205497742,
+        0.0005455389618873596
+      ],
+      [
+        0.0,
+        0.9994268417358398,
+        -0.033851414918899536,
+        1.652884840965271
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "sourceHashBefore": "ae8b7cfed33b98f4674705097940181a67691bee6e2580e131ea3b3d0a8f3695",
+  "sourceHashAfter": "ae8b7cfed33b98f4674705097940181a67691bee6e2580e131ea3b3d0a8f3695",
+  "bbox": [
+    [
+      -0.12853464484214783,
+      -0.1492471694946289,
+      1.6921406984329224
+    ],
+    [
+      0.1292172372341156,
+      0.14048908650875092,
+      1.9304025173187256
+    ]
+  ],
+  "limitation": "Vertex inside/gap gate; triangle crossings and visual target require separate review.",
+  "presetFile": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\tools\\wigs\\preset_template_attempt2.json",
+  "presetSha256": "562f328457148ca63df6a64bb1c1dce119a411a2ba59c3bab8032687a2f2ba00",
+  "configSha256": "f15f331f0752908f559f5151e5d01d9427cc486b40221a53dccf775d4c4785c3"
+}

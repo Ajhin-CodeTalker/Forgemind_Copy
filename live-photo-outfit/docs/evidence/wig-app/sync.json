@@ -1,0 +1,42 @@
+{
+  "ready": 6,
+  "excluded": 4,
+  "entries": [
+    {
+      "id": "bob-female",
+      "source": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\bob-female-attempt-2.glb",
+      "sha256": "64ed7db974cfcd20e5cd771f419f2fb3e6fc5e5123253015181d45daa4da9df0",
+      "file": "bob-female-64ed7db974cf.glb"
+    },
+    {
+      "id": "bob-male",
+      "source": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\bob-male-attempt-2.glb",
+      "sha256": "6a2ef39acee56bdd71c24838a4fe6247dddeefc4d9d927b691f0bdf55eb4ec4d",
+      "file": "bob-male-6a2ef39acee5.glb"
+    },
+    {
+      "id": "long_straight-female",
+      "source": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\long_straight-female-attempt-2.glb",
+      "sha256": "bf0b996ddcaf2a59730310a7a87ad137e79a878b76ae448c862a2f0b87d770c9",
+      "file": "long_straight-female-bf0b996ddcaf.glb"
+    },
+    {
+      "id": "long_straight-male",
+      "source": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\long_straight-male-attempt-2.glb",
+      "sha256": "10b6f61b32b6b18f7d75842976a9de06fecc4e80cd30119a66ea3293bf679946",
+      "file": "long_straight-male-10b6f61b32b6.glb"
+    },
+    {
+      "id": "template-female",
+      "source": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\template-female-attempt-2.glb",
+      "sha256": "1987719243180f68031a02d573d89e26be387269afbfdfc12e6261f55ab35929",
+      "file": "template-female-198771924318.glb"
+    },
+    {
+      "id": "template-male",
+      "source": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\template-male-attempt-2.glb",
+      "sha256": "dad0c490bdb63d4728d5f9f65177c7f8239c42107f5be573a75064c4ef2770ee",
+      "file": "template-male-dad0c490bdb6.glb"
+    }
+  ]
+}

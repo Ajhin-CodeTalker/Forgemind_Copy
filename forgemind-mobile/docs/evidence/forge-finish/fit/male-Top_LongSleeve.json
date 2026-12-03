@@ -1,0 +1,51 @@
+{
+  "gender": "male",
+  "file": "Top_LongSleeve_Male.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\Male_Model\\Top_LongSleeve_Male.glb",
+  "sha256": "064d7971870f569d8ee9db43e339b3650f29c743dfdce4cd297aa379107c730a",
+  "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+  "vertices": 9584,
+  "inside": 0,
+  "minGapMM": 5.9998656150775656,
+  "maxGapMM": 41.85915951072449,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 0.7751460767946577,
+  "supportVertices": 9584,
+  "supportRegionMinimumY": 0.9479148983955383,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.94985,
+    1.65289,
+    0.97327,
+    0.97327
+  ],
+  "targetMin": 0.94985,
+  "targetMax": 1.65289,
+  "bbox": {
+    "min": [
+      -0.4498923122882843,
+      0.9479148983955383,
+      -0.20556138455867767
+    ],
+    "max": [
+      0.4557991623878479,
+      1.6319836378097534,
+      0.15797458589076996
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "pelvis",
+      "neck:tail",
+      "hand.L",
+      "hand.R"
+    ],
+    "maxGapMM": 80
+  },
+  "pass": true,
+  "status": "passed"
+}

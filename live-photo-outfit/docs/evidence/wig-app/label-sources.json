@@ -1,0 +1,48 @@
+[
+  {
+    "folder": "asta - black clover",
+    "images": []
+  },
+  {
+    "folder": "gojo satoru - jujutsu kaisen",
+    "images": []
+  },
+  {
+    "folder": "luck voltia - black clover",
+    "images": [
+      {
+        "file": "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_1.jpg",
+        "sha256": "c16d5cca738762f513abc347d0e92538c349ccd63d2cf4ec761366f93577b73f"
+      },
+      {
+        "file": "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_2.jpg",
+        "sha256": "8f484e5f2227091fd3fcbb3ce0b5381d4d33939987a9752aa3c866dcc70ba0bb"
+      },
+      {
+        "file": "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_3.jpg",
+        "sha256": "1bd74fbf9b4a3092e8fbab85044e08919e0ca454ecda262711f6b4998ff863fd"
+      },
+      {
+        "file": "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_4.jpg",
+        "sha256": "555278accd8338b926e79e5a2ebe9687bdb8e53148d6bd0bee54288309ee7268"
+      },
+      {
+        "file": "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_5.jpg",
+        "sha256": "78d0bca88eab8b084aa6ddc5beebd347a678e7c7b8b8da4646e8b84dc425a77d"
+      },
+      {
+        "file": "forgemind-ai/chracters_datasets/character_images/luck voltia - black clover/luck-voltia_reference_6.jpg",
+        "sha256": "49940ac2302ffb19f36a56f6a55cc86bb573156111d809fa096c48247188e8b5"
+      }
+    ],
+    "review": "View originals directly; Pillow not installed."
+  },
+  {
+    "folder": "raiden shogun - genshin impact",
+    "images": []
+  },
+  {
+    "folder": "spider-man - marvel",
+    "images": []
+  }
+]

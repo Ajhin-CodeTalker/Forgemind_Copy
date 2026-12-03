@@ -1,0 +1,845 @@
+PAGE 1
+FORGEMIND
+AN AI-ASSISTED MOBILE APPLICATION FOR COSPLAY PROJECT PLANNING,
+RESOURCE MANAGEMENT, MARKETPLACE TRADING, AND EVENT COORDINATION
+Cavite State University – Bacoor City Campus
+Department of Computer Studies
+Author(s)  •  November 2026
+PAGE 2
+Project Overview
+ Scope, users, and research objective
+FORGEMIND is an educational research prototype that unifies planning, resources, trading, and event coordination in one mobile system.
+Its design objective is traceable, human-governed AI assistance—not autonomous decision-making.
+01
+PROJECT PLANNING
+02
+RESOURCE MANAGEMENT
+03
+MARKETPLACE TRADING
+04
+EVENT COORDINATION
+Roles  —  Cosplayer  •  Event Organizer  •  Holder
+PAGE 3
+Research Framework & Thesis Structure
+ Four-domain traceability across five chapters
+1  Problem & Background
+ 2  Related Literature & Studies
+ 3  Research Methodology
+ 4  Results & Discussion
+ 5  Summary, Conclusions,
+Recommendations
+TRACEABILITY SPINE
+Project Planning  •  Resource Management  •  Marketplace Trading  •  Event Coordination
+PAGE 4
+Main System Conceptual Framework
+ Figure 1. System-level conceptual model
+FORGEMIND
+AI-assisted, human-governed
+Cosplay Project
+Planning
+Resource
+Management
+Marketplace
+Trading
+Event
+Coordination
+Cosplayer
+ Event Organizer
+ Holder
+C1 Budget
+ C2 Character
+C3 Attire
+ C4 Tasks
+PAGE 5
+Four-Domain System Framework
+ Figure 2. Modules and submodules
+PROJECT PLANNING
+Character suggestion
+Attire visualization
+Task planning
+Progress tracking
+RESOURCE MANAGEMENT
+Inventory
+Budgeting
+Expense monitoring
+Material recommendations
+MARKETPLACE TRADING
+Listing screening
+Holder verification
+Structured offers
+Transaction chat
+EVENT COORDINATION
+Logistics tracking
+Commitments
+Contest classification
+Dashboards
+PAGE 6
+AI Core Integration Framework
+ Decision support remains bounded by user review
+CORE 1
+Budget guidance + adaptive re-
+planning
+CORE 2
+Character suggestion + resource
+customization
+CORE 3
+Attire analysis + materials
+recommendation
+CORE 4
+Build approach + dynamic task
+planning
+USER REVIEW BOUNDARY
+AI proposes • user validates • system records rationale
+PROPOSED DESIGN
+PAGE 7
+Overall System Architecture
+ Figure 4. Layered architecture
+PRESENTATION  |  Mobile UI • dashboards
+APPLICATION  |  Four domain modules
+AI ASSISTANCE  |  Four bounded cores
+BUSINESS LOGIC  |  Validation • workflows
+DATA  |  Database • records
+EXTERNAL SERVICES  |  AI APIs • speech • notifications
+IMPLEMENTED EVIDENCE
+PROPOSED DESIGN
+PAGE 8
+Input–Process–Output Framework
+ Figure 5. Cross-domain transformation
+INPUT
+Voice
+Text
+Photo
+Typed data
+PROCESS
+AI cores
+Domain modules
+Business rules
+Validation
+OUTPUT
+Project plans
+Resource suggestions
+Marketplace offers
+Event schedules
+PAGE 9
+System Context Diagram
+ Figure 6. Boundary, actors, and interfaces
+FORGEMIND SYSTEM BOUNDARY
+Planning • Resources
+Trading • Events
+Cosplayer
+Event Organizer
+Holder
+AI Services
+Voice Recognition
+Notification Services
+PAGE 10
+SDLC Framework
+ Table 1. Stages, deliverables, and gates
+Planning
+ Requirements
+ Design
+ Development
+ Integration
+ Testing & QA
+ UAT
+ Deployment
+ Maintenance
+Stage
+ Primary activity
+ Deliverable / acceptance gate
+ Status
+Planning–Design
+ Scope, elicitation, models
+ Approved requirements + design baseline
+ Evidence
+Development–Integration
+ Build modules; connect services
+ Integrated increment; review complete
+ Mixed
+Testing–UAT
+ Verify and validate
+ Passed critical cases; user acceptance
+ Planned
+Deployment–Maintenance
+ Release, monitor, improve
+ Deployment record + change log
+ Proposed
+PAGE 11
+UML Use Case Diagram
+ Figure 7. Role-based system behavior
+Cosplayer
+Event Organizer
+Holder
+Plan cosplay project
+ Manage inventory & budget
+ Browse / submit offer
+Track progress
+ Create event
+ Assign logistics
+Classify contest
+ Create listing
+ Verify holder
+Negotiate in chat
+ Complete transaction
+ Receive notifications
+PAGE 12
+UML Activity Diagram — AI-Assisted Cosplay Project Planning
+ Figure 8. Activity flow
+Start
+ Choose input
+voice • text • photo
+ Suggest character
+ Review match
+ Analyze attire
+Generate tasks
+ Track progress
+ Re-plan if needed
+ End
+PAGE 13
+UML Activity Diagram — Resource Management
+ Figure 9. Activity flow
+Start
+ Open inventory
+ Set budget
+ Log expense
+ Check variance
+Recommend material
+ Approve change
+ Update records
+ End
+PAGE 14
+UML Activity Diagram — Marketplace Trading
+ Figure 10. Activity flow
+Start
+ Create listing
+ Screen content
+ Verify Holder
+ Publish
+Structure offer
+ Negotiate
+ Confirm trade
+ End
+PAGE 15
+UML Activity Diagram — Event Coordination
+ Figure 11. Activity flow
+Start
+ Create event
+ Classify contest
+ Assign logistics
+ Collect commitments
+Monitor status
+ Notify changes
+ Update dashboard
+ End
+PAGE 16
+Data Flow Diagram — Level 0
+ Figure 12. Major processes and stores
+1.0 Project Planning
+ 2.0 Resource Management
+3.0 Marketplace Trading
+ 4.0 Event Coordination
+External Entities
+3 user roles
+D1 System Data
+projects • trades • events
+PAGE 17
+Data Flow Diagram — Level 1
+ Figure 13. Internal domain processes
+DOMAIN 1
+1.1 Capture brief
+1.2 Generate plan
+1.3 Track progress
+DOMAIN 2
+2.1 Inventory
+2.2 Budget
+2.3 Expenses
+DOMAIN 3
+3.1 Screen listing
+3.2 Verify Holder
+3.3 Offer/chat
+DOMAIN 4
+4.1 Logistics
+4.2 Commitments
+4.3 Dashboard
+D1 Users  |  D2 Projects  |  D3 Resources  |  D4 Listings  |  D5 Events
+PAGE 18
+DFD Level 2 — Selected Modules
+ Figure 14. Marketplace + event decomposition
+3.1 Capture listing
+ 4.1 Create event
+3.2 Screen content
+ 4.2 Classify contest
+3.3 Verify Holder
+ 4.3 Assign logistics
+3.4 Publish
+ 4.4 Record commitments
+3.5 Offer / chat
+ 4.5 Monitor
+3.6 Complete transaction
+ 4.6 Notify / report
+DATA STORES
+Listings
+Transactions
+Events
+Assignments
+PAGE 19
+Entity Relationship Diagram
+ Figure 15. Logical data model
+USER
+PK user_id
+role • profile
+PROJECT
+PK project_id
+FK user_id
+status • budget
+TASK
+PK task_id
+FK project_id
+RESOURCE
+PK resource_id
+FK project_id
+HOLDER
+PK holder_id
+FK user_id
+LISTING
+PK listing_id
+FK holder_id
+OFFER
+PK offer_id
+FK listing_id
+EVENT
+PK event_id
+FK organizer_id
+ASSIGNMENT
+PK assignment_id
+FK event_id
+PAGE 20
+Database Architecture
+ Figure 16. Schemas, indexing, and lifecycle
+IDENTITY
+users
+roles
+holders
+PROJECTS
+projects
+tasks
+resources
+expenses
+MARKET
+listings
+offers
+messages
+transactions
+EVENTS
+events
+contests
+assignments
+commitments
+INDEXING STRATEGY  •  PK/FK indexes  •  status + owner composites  •  event date  •  listing search fields
+IMPLEMENTED TABLES
+ PROPOSED TABLES
+PAGE 21
+UML Class Diagram
+ Figure 17. Domain classes and AI services
+User
++id +role
++authenticate()
+Project
++status +budget
++updateProgress()
+Resource
++qty +cost
++reserve()
+Listing
++status +price
++screen()
+Offer
++terms +state
++negotiate()
+Event
++date +status
++coordinate()
+Task
++due +state
++complete()
+AIService
++coreType
++recommend()
+Notification
++channel
++send()
+PAGE 22
+UML Sequence Diagram — Character Suggestion
+ Figure 18. Core use-case interaction
+Cosplayer
+ Mobile UI
+ Planning Service
+ AI Core 2
+ Resource Store
+Submit preferences / inputs
+Validate request
+Read available resources
+Request ranked suggestions
+Return rationale + confidence
+Present options
+User reviews and selects
+PAGE 23
+System Flowchart
+ Figure 19. End-to-end operation
+Authenticate
+ Select domain
+ Capture input
+ Validate
+ Run business logic
+Request AI support?
+ Review suggestion
+ Commit update
+ Persist records
+ Notify / display output
+PAGE 24
+Component Diagram
+ Figure 20. Software modules and interfaces
+Mobile Client
+UI • state • capture
+API Gateway
+auth • routing
+Domain Services
+planning • resources
+market • events
+AI Orchestrator
+cores 1–4
+Data Access
+repositories
+External Adapters
+AI • speech • notify
+PAGE 25
+Deployment Diagram
+ Figure 21. Hardware and software nodes
+DEVICE NODE
+Android / iOS
+FORGEMIND mobile app
+APPLICATION NODE
+API + domain services
+AI orchestration
+DATA NODE
+Relational database
+object storage
+EXTERNAL AI NODE
+model APIs
+speech recognition
+MESSAGING NODE
+push notifications
+email service
+PAGE 26
+State Transition Diagrams
+ Figure 22. Project, listing, and event lifecycles
+PROJECT
+ Draft
+ Planned
+ In progress
+ Blocked
+ Completed
+LISTING
+ Draft
+ Screening
+ Published
+ Negotiating
+ Closed
+EVENT
+ Draft
+ Open
+ Assigned
+ Live
+ Archived
+PAGE 27
+Event Coordination Workflow
+ Figure 23. Logistics and notification control loop
+Define event
+ Classify contest
+ Create logistics plan
+ Assign owners
+ Collect commitments
+Monitor status
+ Detect variance
+ Notify stakeholders
+ Resolve issue
+ Refresh dashboard
+PAGE 28
+Marketplace Trading Workflow
+ Figure 24. Moderated transaction flow
+Create listing
+ Automated screening
+ Holder verification
+ Publish
+ Receive offer
+Structure terms
+ Transaction chat
+ Accept / reject
+ Complete trade
+PAGE 29
+AI Core Integration Diagram
+ Figure 25. Technical decision-support topology
+AI ORCHESTRATOR
+request routing
+context assembly
+policy + audit
+Core 1
+Budget / re-plan
+Core 2
+Character suggestion
+Core 3
+Attire / materials
+Core 4
+Build / tasks
+DOMAIN DATA STORES + AUDIT LOG
+PAGE 30
+Functional Requirements
+ Table 2. Requirements by module and role
+ID
+ Module
+ Requirement
+ Primary role
+ Status
+FR-01
+ Planning
+ Capture voice, text, photo, or typed project input
+ Cosplayer
+ Implemented
+FR-02
+ Planning
+ Generate and revise task plan with user approval
+ Cosplayer
+ Proposed
+FR-03
+ Resources
+ Track inventory, budget, and expenses
+ Cosplayer
+ Implemented
+FR-04
+ Marketplace
+ Screen listing and verify Holder
+ Holder
+ Proposed
+FR-05
+ Marketplace
+ Support structured offers and transaction chat
+ Cosplayer / Holder
+ Proposed
+FR-06
+ Events
+ Assign logistics and monitor commitments
+ Organizer
+ Implemented
+FR-07
+ Events
+ Classify contests and update dashboards
+ Organizer
+ Proposed
+FR-08
+ Cross-domain
+ Send status and exception notifications
+ All
+ Implemented
+FR-09
+ AI
+ Store recommendation rationale and user decision
+ Cosplayer
+ Proposed
+FR-10
+ Security
+ Enforce role-based authorization
+ All
+ Implemented
+PAGE 31
+Non-Functional Requirements
+ Table 3. Quality attributes and measures
+ID
+ Attribute
+ Specification / acceptance measure
+ Priority
+NFR-01
+ Performance
+ Common screens respond within 2 s under target load
+ High
+NFR-02
+ Security
+ RBAC, encrypted transit, protected credentials, audit trail
+ Critical
+NFR-03
+ Privacy
+ Collect minimum data; explicit consent for photos and voice
+ Critical
+NFR-04
+ Usability
+ Core workflow completion without external instruction
+ High
+NFR-05
+ Reliability
+ Recoverable writes; no partial transaction completion
+ High
+NFR-06
+ Accessibility
+ Readable contrast, scalable labels, alternative input paths
+ High
+NFR-07
+ Maintainability
+ Modular services with documented interfaces and tests
+ Medium
+NFR-08
+ Explainability
+ AI advice includes rationale and remains overridable
+ High
+NFR-09
+ Scalability
+ Independent scaling of domain and AI services
+ Medium
+NFR-10
+ Compatibility
+ Supported contemporary mobile OS versions
+ Medium
+PAGE 32
+User Roles & Permissions
+ Table 4. Role-capability matrix
+Capability
+ Cosplayer
+ Event Organizer
+ Holder
+Create and manage cosplay project
+ Create / edit
+ View shared
+ No
+Inventory, budget, expenses
+ Create / edit
+ No
+ No
+Browse listings and make offers
+ Yes
+ No
+ Yes
+Create and manage listings
+ Limited
+ No
+ Yes
+Verify Holder profile
+ No
+ No
+ Submit evidence
+Create and classify event
+ View / join
+ Create / edit
+ View
+Assign logistics and commitments
+ Respond
+ Manage
+ Respond
+View dashboards
+ Personal
+ Event-wide
+ Marketplace
+Receive notifications
+ Yes
+ Yes
+ Yes
+Approve AI recommendations
+ Own projects
+ Event support
+ Listing support
+PAGE 33
+System Modules & Submodules
+ Table 5. Functional decomposition
+Module
+ Submodule
+ Primary function
+ AI support
+Project Planning
+ Character suggestion
+ Match preferences and feasible resources
+ Core 2
+Project Planning
+ Attire / task planning
+ Analyze attire; build adaptive work plan
+ Cores 3–4
+Resource Management
+ Inventory + budget
+ Track availability, cost, and variance
+ Core 1
+Resource Management
+ Recommendations
+ Suggest materials under constraints
+ Core 3
+Marketplace
+ Listing governance
+ Screen content; verify Holder
+ Boundary rules
+Marketplace
+ Offers + chat
+ Structure terms and preserve transaction context
+ Assisted
+Event Coordination
+ Logistics + commitments
+ Assign, confirm, monitor, escalate
+ Assisted
+Event Coordination
+ Classification + dashboard
+ Organize contest data and status reporting
+ Assisted
+Cross-domain
+ Notifications
+ Deliver changes, deadlines, and exceptions
+ Rules
+Cross-domain
+ Audit and rationale
+ Record recommendation, approval, and change
+ All cores
+PAGE 34
+Test Case Specifications
+ Table 6. Verification evidence and planned tests
+TC
+ Function
+ Test input / action
+ Expected result
+ Status
+TC-01
+ Authentication
+ Valid and invalid role credentials
+ Correct access; invalid attempt rejected
+ Implemented
+TC-02
+ Project input
+ Submit text, voice, and photo paths
+ Normalized project brief saved
+ Mixed
+TC-03
+ Task plan
+ Approve AI-generated plan
+ Tasks created with rationale
+ Proposed
+TC-04
+ Budget
+ Log expense above threshold
+ Variance shown; re-plan offered
+ Implemented
+TC-05
+ Listing
+ Submit prohibited or incomplete listing
+ Listing held for correction
+ Proposed
+TC-06
+ Holder verification
+ Submit complete evidence
+ Verification state updated
+ Proposed
+TC-07
+ Offer flow
+ Negotiate and accept structured offer
+ Transaction record locked
+ Proposed
+TC-08
+ Event assignment
+ Assign owner and collect commitment
+ Dashboard reflects response
+ Implemented
+TC-09
+ Notification
+ Trigger deadline exception
+ Correct recipients notified
+ Implemented
+TC-10
+ Authorization
+ Attempt cross-role restricted action
+ Action denied and audited
+ Implemented
+PAGE 35
+Requirements Traceability Matrix
+ Table 7. Requirement-to-design-to-test linkage
+Req.
+ Design component
+ Data entity
+ Test
+ Chapter evidence
+ Status
+FR-01
+ Input capture + Planning Service
+ Project
+ TC-02
+ Ch. 3 / Fig. 9
+ Mixed
+FR-02
+ AI Cores 1, 2, 4
+ Task / Audit
+ TC-03
+ Ch. 3 / Fig. 3
+ Proposed
+FR-03
+ Resource module
+ Resource / Expense
+ TC-04
+ Ch. 4 / Table 6
+ Implemented
+FR-04
+ Listing screening + verification
+ Holder / Listing
+ TC-05–06
+ Ch. 3 / Fig. 14
+ Proposed
+FR-05
+ Offer + transaction chat
+ Offer / Message
+ TC-07
+ Ch. 3 / Fig. 24
+ Proposed
+FR-06
+ Event workflow
+ Assignment / Commitment
+ TC-08
+ Ch. 4 / Fig. 23
+ Implemented
+FR-08
+ Notification adapter
+ Notification
+ TC-09
+ Ch. 4 / Fig. 20
+ Implemented
+FR-10
+ Auth + RBAC
+ User / Role
+ TC-10
+ Ch. 3 / Table 4
+ Implemented
+PAGE 36
+Project Development Timeline
+ Table 8. SDLC milestones, 2025–2026
+Phase
+ Q3 ’25
+ Q4 ’25
+ Q1 ’26
+ Q2 ’26
+ Q3 ’26
+ Q4 ’26
+Planning
+ ●
+ ●
+Requirements
+ ●
+System Design
+ ●
+ ●
+Development
+ ●
+Integration
+ ●
+ ●
+Testing & QA
+ ●
+UAT
+ ●
+ ●
+Deployment
+ ●
+Thesis Finalization
+ ●
+Milestone gates: requirements baseline → design review → integrated build → QA exit → user acceptance → final defense
+PAGE 37
+THANK YOU
+Questions & Discussion
+FORGEMIND  •  Cavite State University – Bacoor City Campus  •  November 2026

@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Wigs V2 procedural first draft preset",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "version",
+    "attributes",
+    "layers"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]+$"
+    },
+    "version": {
+      "const": 1
+    },
+    "attributes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "overallLength",
+        "volume",
+        "silhouette",
+        "parting",
+        "fringeType",
+        "structure",
+        "tipShape"
+      ],
+      "properties": {
+        "overallLength": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 4
+        },
+        "volume": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 3
+        },
+        "silhouette": {
+          "type": "string",
+          "enum": [
+            "spiky",
+            "straight",
+            "wavy",
+            "curly"
+          ]
+        },
+        "parting": {
+          "type": "string",
+          "enum": [
+            "center",
+            "left",
+            "right",
+            "none"
+          ]
+        },
+        "fringeType": {
+          "type": "string",
+          "enum": [
+            "center-parted",
+            "straight",
+            "swept",
+            "none"
+          ]
+        },
+        "structure": {
+          "type": "string",
+          "enum": [
+            "loose",
+            "ponytail",
+            "twin-tails",
+            "bun"
+          ]
+        },
+        "tipShape": {
+          "type": "string",
+          "enum": [
+            "soft-point",
+            "sharp",
+            "round",
+            "blunt"
+          ]
+        }
+      }
+    },
+    "layers": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "lockCount",
+          "length",
+          "width",
+          "taper",
+          "rootOffset",
+          "tilt",
+          "spread",
+          "curl",
+          "seed",
+          "rootPolar",
+          "azimuthStart",
+          "azimuthEnd",
+          "clearance"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "^Wig_[A-Za-z]+$"
+          },
+          "lockCount": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "length": {
+            "type": "number",
+            "minimum": 0.1,
+            "maximum": 4
+          },
+          "width": {
+            "type": "number",
+            "minimum": 0.01,
+            "maximum": 2
+          },
+          "taper": {
+            "type": "number",
+            "minimum": 0.01,
+            "maximum": 1
+          },
+          "rootOffset": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.1
+          },
+          "tilt": {
+            "type": "number",
+            "minimum": -2,
+            "maximum": 2
+          },
+          "spread": {
+            "type": "number",
+            "minimum": -2,
+            "maximum": 2
+          },
+          "curl": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "seed": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "rootPolar": {
+            "type": "number",
+            "minimum": 0.01,
+            "maximum": 2
+          },
+          "azimuthStart": {
+            "type": "number",
+            "minimum": -6.3,
+            "maximum": 6.3
+          },
+          "azimuthEnd": {
+            "type": "number",
+            "minimum": -6.3,
+            "maximum": 6.3
+          },
+          "clearance": {
+            "type": "number",
+            "minimum": 0.001,
+            "maximum": 0.1
+          }
+        }
+      }
+    }
+  },
+  "$comment": "Extensible through versioned properties. Color and accessories deliberately excluded. Layer length/width use measured head height/radius; offsets/clearance metres; angles radians. Seed zero is deterministic, no randomness. Cap is generated separately."
+}

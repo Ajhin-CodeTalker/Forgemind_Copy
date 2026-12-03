@@ -1,0 +1,291 @@
+{
+  "workflow_completed": true,
+  "results": [
+    {
+      "name": "Real development account registered",
+      "status": "PASS"
+    },
+    {
+      "name": "Real session issued",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing session rejected by current route",
+      "status": "PASS"
+    },
+    {
+      "name": "Budget plan created through actual UI and PostgreSQL",
+      "status": "PASS"
+    },
+    {
+      "name": "Read-only assessment displays unknown prices",
+      "status": "PASS"
+    },
+    {
+      "name": "Decline sends no provider analysis request",
+      "status": "PASS"
+    },
+    {
+      "name": "Allowed request shows real disabled-provider fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual expense saved via existing confirmation and ledger",
+      "status": "PASS"
+    },
+    {
+      "name": "Expense history displayed from persisted ledger",
+      "status": "PASS"
+    },
+    {
+      "name": "All four overspend choices shown using actual backend calculation",
+      "status": "PASS"
+    },
+    {
+      "name": "Financial impact shown separately from actual expense records",
+      "status": "PASS"
+    },
+    {
+      "name": "Character matching UI renders real catalog scores",
+      "status": "PASS"
+    },
+    {
+      "name": "No-match manual alternative shown",
+      "status": "PASS"
+    },
+    {
+      "name": "Character selection explicitly approved and stored locally",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual existing material catalog suggestions returned",
+      "status": "PASS"
+    },
+    {
+      "name": "Approved material recorded with original suggestion/correction history retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Manual task creation retained in redesigned workspace",
+      "status": "PASS"
+    },
+    {
+      "name": "Build consent decline sends no build request",
+      "status": "PASS"
+    },
+    {
+      "name": "Build generation unavailable is explicit, no fake task plan substituted",
+      "status": "PASS"
+    },
+    {
+      "name": "budget no document overflow at 320",
+      "status": "PASS"
+    },
+    {
+      "name": "character no document overflow at 320",
+      "status": "PASS"
+    },
+    {
+      "name": "attire no document overflow at 320",
+      "status": "PASS"
+    },
+    {
+      "name": "build no document overflow at 320",
+      "status": "PASS"
+    },
+    {
+      "name": "budget no document overflow at 390",
+      "status": "PASS"
+    },
+    {
+      "name": "character no document overflow at 390",
+      "status": "PASS"
+    },
+    {
+      "name": "attire no document overflow at 390",
+      "status": "PASS"
+    },
+    {
+      "name": "build no document overflow at 390",
+      "status": "PASS"
+    },
+    {
+      "name": "budget no document overflow at 768",
+      "status": "PASS"
+    },
+    {
+      "name": "character no document overflow at 768",
+      "status": "PASS"
+    },
+    {
+      "name": "attire no document overflow at 768",
+      "status": "PASS"
+    },
+    {
+      "name": "build no document overflow at 768",
+      "status": "PASS"
+    },
+    {
+      "name": "budget no document overflow at 1366",
+      "status": "PASS"
+    },
+    {
+      "name": "character no document overflow at 1366",
+      "status": "PASS"
+    },
+    {
+      "name": "attire no document overflow at 1366",
+      "status": "PASS"
+    },
+    {
+      "name": "build no document overflow at 1366",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved budget plan reloaded after browser restart",
+      "status": "PASS"
+    },
+    {
+      "name": "Manual tasks persist after browser reload",
+      "status": "PASS"
+    },
+    {
+      "name": "Real persisted expense remains exactly PHP 1000",
+      "status": "PASS"
+    },
+    {
+      "name": "Stale analysis version rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "No browser runtime errors",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task06-1794311601903",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task06-1794311601903",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task06-1794311601903",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/",
+      "method": "POST"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3/feasibility",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3/analyze",
+      "method": "POST"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3/set_actual_total",
+      "method": "POST"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3/history",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3/set_actual_total",
+      "method": "POST"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3/rebalance",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3/set_actual_total",
+      "method": "POST"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/api/outfit/materials",
+      "method": "POST"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/build-proposal",
+      "method": "POST"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/98828a6d-01a8-485f-9639-eb217ec456a3",
+      "method": "GET"
+    }
+  ],
+  "acceptance_server_port": 63003,
+  "original_port_3000": "unchanged; stale route blocker",
+  "synthetic_records_retained": true
+}

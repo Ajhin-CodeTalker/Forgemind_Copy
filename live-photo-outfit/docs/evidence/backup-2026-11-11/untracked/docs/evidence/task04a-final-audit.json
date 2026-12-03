@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "development logical schema and all table content signatures still match baseline",
+      "status": "PASS"
+    },
+    {
+      "name": "clone and restore retain exact original rows columns and constraints",
+      "status": "PASS"
+    },
+    {
+      "name": "clone and restore indexes routines triggers views and sequence states match",
+      "status": "PASS"
+    },
+    {
+      "name": "source indexes routines triggers and views preserved with explicit cast normalization",
+      "status": "PASS"
+    },
+    {
+      "name": "clone backup archive still matches verified SHA256",
+      "status": "PASS"
+    },
+    {
+      "name": "no CREATEDB or superuser privileges granted",
+      "status": "PASS"
+    }
+  ],
+  "role": {
+    "current_user": "forgemind_app",
+    "rolcreatedb": false,
+    "rolsuper": false
+  },
+  "source_table_owners": [
+    {
+      "tableowner": "forgemind_app",
+      "tables": 53
+    }
+  ],
+  "additional_schema_counts": {
+    "indexes": 217,
+    "routines": 0,
+    "triggers": 0,
+    "views": 0,
+    "sequences": 1
+  },
+  "archive_acl": "C:\\Users\\Alord\\AppData\\Local\\Temp\\forgemind-task04a-6eLNjM\\clone-backup.dump LAPTOP-6M69GMJP\\CodexSandboxUsers:(I)(M)\n                                                                             S-1-5-21-2464216976-3326487096-1942080287-1807360514:(I)(M)\n                                                                             NT AUTHORITY\\SYSTEM:(I)(F)\n                                                                             BUILTIN\\Administrators:(I)(F)\n                                                                             LAPTOP-6M69GMJP\\Alord:(I)(F)\n\nSuccessfully processed 1 files; Failed processing 0 files\r\n"
+}

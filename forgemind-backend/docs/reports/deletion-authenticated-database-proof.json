@@ -1,0 +1,43 @@
+{
+  "original_records_unchanged": true,
+  "original": {
+    "projects": {
+      "count": 4,
+      "digest": "4d0a0ee060344856c90a7fdc9e1b29c08a74b1a247a93f913c4055e6d13b026f"
+    },
+    "tasks": {
+      "count": 8,
+      "digest": "a3b6d079d1b75a4e01ccb5d67ed62cdddd227be1681652049ba17fa1034d0763"
+    },
+    "ledger": {
+      "count": 31,
+      "digest": "4b5dc5e74d889992a07bcd6de42937d5ad392496c8cc41b989f477982c78b654"
+    },
+    "catalog": {
+      "count": 11,
+      "digest": "fd4d2230b4b1f86c027d535cc73cfef9ce7e228cb4fc57e4e43ac562b0423bf3"
+    },
+    "reviewers": {
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "projects": [
+    {
+      "alias": "disposable-delete-1794546686641-list",
+      "owner_matches": true,
+      "alias_matches": true,
+      "archived": true,
+      "tombstones": 1,
+      "retained_tasks": 1
+    },
+    {
+      "alias": "disposable-delete-1794546686641-dashboard",
+      "owner_matches": true,
+      "alias_matches": true,
+      "archived": true,
+      "tombstones": 1,
+      "retained_tasks": 1
+    }
+  ]
+}

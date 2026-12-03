@@ -1,0 +1,80 @@
+{
+  "synthetic": true,
+  "live_provider": false,
+  "results": [
+    {
+      "name": "No automatic analysis on opening reference",
+      "pass": true
+    },
+    {
+      "name": "Decline sends zero images",
+      "pass": true
+    },
+    {
+      "name": "No send without artwork attestation",
+      "pass": true
+    },
+    {
+      "name": "Explicit consent invokes intercepted fixture only",
+      "pass": true
+    },
+    {
+      "name": "Analysis does not overwrite confirmed components",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 360",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 375",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 1366",
+      "pass": true
+    },
+    {
+      "name": "Add-only draft preserves stable existing component",
+      "pass": true
+    },
+    {
+      "name": "Rename/material substitution retain AI provenance and correction history",
+      "pass": true
+    },
+    {
+      "name": "Canceled confirmation stays draft",
+      "pass": true
+    },
+    {
+      "name": "Explicit final confirmation persists",
+      "pass": true
+    },
+    {
+      "name": "Reopen retains overview and user values",
+      "pass": true
+    },
+    {
+      "name": "Offline analysis failure preserves confirmed values",
+      "pass": true
+    },
+    {
+      "name": "No uncaught browser errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "interceptedAnalysisRequests": 2
+}

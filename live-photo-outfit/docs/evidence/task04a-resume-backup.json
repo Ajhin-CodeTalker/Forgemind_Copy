@@ -1,0 +1,45 @@
+{
+  "status": "BLOCKED",
+  "checks": [
+    {
+      "name": "source is expected loopback development database",
+      "status": "PASS"
+    },
+    {
+      "name": "forgemind_task04a_clone_20261109 owner and CONNECT",
+      "status": "PASS"
+    },
+    {
+      "name": "forgemind_task04a_clone_20261109 is empty and schema writable",
+      "status": "PASS"
+    },
+    {
+      "name": "forgemind_task04a_restore_20261109 owner and CONNECT",
+      "status": "PASS"
+    },
+    {
+      "name": "forgemind_task04a_restore_20261109 is empty and schema writable",
+      "status": "PASS"
+    },
+    {
+      "name": "read-only development snapshot archived",
+      "status": "PASS"
+    },
+    {
+      "name": "restore target is explicitly disposable",
+      "status": "PASS"
+    }
+  ],
+  "version": "PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35228, 64-bit",
+  "role": {
+    "current_user": "forgemind_app",
+    "rolcreatedb": false,
+    "rolsuper": false
+  },
+  "archive_directory": "C:\\Users\\Alord\\AppData\\Local\\Temp\\forgemind-task04a-6eLNjM",
+  "tools": {
+    "dump": "pg_dump (PostgreSQL) 18.6",
+    "restore": "pg_restore (PostgreSQL) 18.6"
+  },
+  "error": "clone schema constraints and every table count/content match source snapshot"
+}

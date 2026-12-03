@@ -1,0 +1,44 @@
+PAGE 1
+Build Approach and Task Planning
+AI proposes, user decides. Plan is generated per project, not fixed.
+Saved project:
+look, inventory,
+budget, deadline
+User opens
+Planning
+AI proposes
+approach per piece
+User confirms
+or changes choice
+AI builds
+phased plan
+User
+views plan
+User edits, reorders,
+adds, rejects
+AI regenerates
+tasks, costs, readiness
+Buy / Commission
+Link to marketplace
+listings
+Make
+Materials +
+safety note
+User screens
+AI actions
+User decisions
+Budget, inventory,
+or deadline changes
+Legend
+Purple:
+Amber:
+Grey:
+Teal:
+Data
+6.
+8.
+3.
+5.
+4.
+1.
+2.

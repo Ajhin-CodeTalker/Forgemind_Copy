@@ -1,0 +1,400 @@
+{
+  "results": [
+    {
+      "fixture": "simple",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": true,
+      "elapsed_ms": 4968,
+      "expected_labels": [
+        "wig",
+        "top",
+        "bottom",
+        "shoes"
+      ],
+      "expected_label_status": "pending_owner_human_review",
+      "components": [
+        {
+          "name": "Solid Blue Tunic",
+          "category": "top",
+          "review_type": "top",
+          "color": "#1143c9",
+          "confidence": "high",
+          "uncertainties": [
+            "Whether it features long or short sleeves",
+            "Type of neckline",
+            "Back closure or side openings"
+          ]
+        },
+        {
+          "name": "Black Standard Trousers",
+          "category": "bottom",
+          "review_type": "bottom",
+          "color": "#111111",
+          "confidence": "high",
+          "uncertainties": [
+            "Whether they are part of a jumpsuit or separate trousers",
+            "Presence of side pockets or belt loops"
+          ]
+        },
+        {
+          "name": "Dark Charcoal Block Boots",
+          "category": "shoes",
+          "review_type": "shoes",
+          "color": "#1a1a1a",
+          "confidence": "high",
+          "uncertainties": [
+            "Specific boot style",
+            "Any visible lacing or buckles"
+          ]
+        },
+        {
+          "name": "Block-Style Short Blonde Hair",
+          "category": "wig",
+          "review_type": "wig",
+          "color": "#ffcc00",
+          "confidence": "high",
+          "uncertainties": [
+            "Length of the back of the hair"
+          ]
+        }
+      ],
+      "global_uncertainty": [
+        "No arms or hands are visible in the main figure's pose",
+        "No background or context indicating a specific fictional setting",
+        "The image appears to be a minimalist or 'pixel-art' style representation of a human form"
+      ],
+      "old_contract_accepts": true
+    },
+    {
+      "fixture": "layered",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": false,
+      "code": "rate_limited",
+      "elapsed_ms": 127,
+      "expected_labels": [
+        "wig",
+        "outerwear",
+        "top",
+        "bottom",
+        "shoes"
+      ],
+      "expected_label_status": "pending_owner_human_review"
+    },
+    {
+      "fixture": "armor",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": false,
+      "code": "rate_limited",
+      "elapsed_ms": 155,
+      "expected_labels": [
+        "armor",
+        "gloves",
+        "boots"
+      ],
+      "expected_label_status": "pending_owner_human_review"
+    },
+    {
+      "fixture": "dress-accessories",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": false,
+      "code": "rate_limited",
+      "elapsed_ms": 138,
+      "expected_labels": [
+        "dress",
+        "necklace",
+        "earrings",
+        "shoes"
+      ],
+      "expected_label_status": "pending_owner_human_review"
+    },
+    {
+      "fixture": "small-details",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": false,
+      "code": "rate_limited",
+      "elapsed_ms": 139,
+      "expected_labels": [
+        "belt",
+        "bag",
+        "gloves",
+        "neckwear"
+      ],
+      "expected_label_status": "pending_owner_human_review"
+    },
+    {
+      "fixture": "obstructed",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": false,
+      "code": "rate_limited",
+      "elapsed_ms": 138,
+      "expected_labels": [
+        "visible upper garment",
+        "uncertainty for hidden lower costume"
+      ],
+      "expected_label_status": "pending_owner_human_review"
+    },
+    {
+      "fixture": "full-body",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": false,
+      "code": "rate_limited",
+      "elapsed_ms": 144,
+      "expected_labels": [
+        "wig",
+        "top",
+        "bottom",
+        "boots",
+        "staff"
+      ],
+      "expected_label_status": "pending_owner_human_review"
+    },
+    {
+      "fixture": "low-resolution",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 64,
+      "height": 80,
+      "ok": false,
+      "code": "rate_limited",
+      "elapsed_ms": 159,
+      "expected_labels": [
+        "top",
+        "bottom",
+        "footwear; uncertain fine details"
+      ],
+      "expected_label_status": "pending_owner_human_review"
+    },
+    {
+      "fixture": "layered",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": true,
+      "elapsed_ms": 1830,
+      "expected_labels": [
+        "wig",
+        "outerwear",
+        "top",
+        "bottom",
+        "shoes"
+      ],
+      "expected_label_status": "pending_owner_human_review",
+      "components": [
+        {
+          "name": "Blunt-Cut Yellow Hair",
+          "category": "wig",
+          "review_type": "wig",
+          "color": "#FFC021",
+          "confidence": "high",
+          "uncertainties": [
+            "No underlying hair cap, mesh, or construction is visible in the artwork.",
+            "Artwork shows no hair texture or layering technology."
+          ]
+        }
+      ],
+      "global_uncertainty": [
+        "Back view of the entire outfit is not depicted.",
+        "No fasteners, zippers, or ties are visible on any of the clothing items.",
+        "Fibers, weights and thicknesses of the illustrated panels cannot be determined from flat vector graphics."
+      ],
+      "old_contract_accepts": false,
+      "attempt_at": "2026-11-13T03:40:36.126Z"
+    },
+    {
+      "fixture": "armor",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": false,
+      "code": "rate_limited",
+      "retry_after_ms": 5000,
+      "elapsed_ms": 129,
+      "expected_labels": [
+        "armor",
+        "gloves",
+        "boots"
+      ],
+      "expected_label_status": "pending_owner_human_review",
+      "attempt_at": "2026-11-13T03:40:36.257Z"
+    },
+    {
+      "fixture": "armor",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": false,
+      "code": "unsupported_capability",
+      "retry_after_ms": null,
+      "elapsed_ms": 843,
+      "expected_labels": [
+        "armor",
+        "gloves",
+        "boots"
+      ],
+      "expected_label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rules": {
+        "confirmed_expected": "Count only clearly visible components as confirmed expected labels.",
+        "layered": "Count individual garments separately only when visually distinguishable.",
+        "small_details": "Count belt, bag, gloves and neckwear separately only when each is visually distinguishable.",
+        "obstructed": "Lower garments remain uncertain or not visible; do not require their identification.",
+        "low_resolution": "Do not penalize missing fine details that cannot reasonably be identified at the supplied resolution.",
+        "comparison": "Use the same reviewed reference and visibility rules across compared implementations. Successful schema validation is not recognition accuracy; provider failures are availability outcomes."
+      },
+      "attempt_at": "2026-11-13T04:12:31.475Z"
+    },
+    {
+      "fixture": "dress-accessories",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": true,
+      "elapsed_ms": 6409,
+      "expected_labels": [
+        "dress",
+        "necklace",
+        "earrings",
+        "shoes"
+      ],
+      "expected_label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rules": {
+        "confirmed_expected": "Count only clearly visible components as confirmed expected labels.",
+        "layered": "Count individual garments separately only when visually distinguishable.",
+        "small_details": "Count belt, bag, gloves and neckwear separately only when each is visually distinguishable.",
+        "obstructed": "Lower garments remain uncertain or not visible; do not require their identification.",
+        "low_resolution": "Do not penalize missing fine details that cannot reasonably be identified at the supplied resolution.",
+        "comparison": "Use the same reviewed reference and visibility rules across compared implementations. Successful schema validation is not recognition accuracy; provider failures are availability outcomes."
+      },
+      "components": [
+        {
+          "name": "Short Blonde Hair",
+          "category": "wig",
+          "review_type": "wig",
+          "color": "Gold Yellow",
+          "confidence": "high",
+          "uncertainties": [
+            "Specific hair parting is not visible",
+            "Whether the hair is a wig, extension, or a simple headband accessory"
+          ]
+        },
+        {
+          "name": "Round Yellow Earrings",
+          "category": "accessory",
+          "review_type": "accessory",
+          "color": "Gold Yellow",
+          "confidence": "high",
+          "uncertainties": [
+            "Whether these are earrings or decorative pin-attached ornaments",
+            "Exact depth or curvature of the items"
+          ]
+        },
+        {
+          "name": "Yellow Chest Brooch/Badge",
+          "category": "accessory",
+          "review_type": "accessory",
+          "color": "Gold Yellow",
+          "confidence": "high",
+          "uncertainties": [
+            "Whether it is an actual fastener/belt part or a decorative embroidery",
+            "Diameter of the piece compared to the body"
+          ]
+        },
+        {
+          "name": "Red Tunic",
+          "category": "dress/tunic",
+          "review_type": "top",
+          "color": "Crimson Red",
+          "confidence": "high",
+          "uncertainties": [
+            "Location of the main zipper or closure (back vs sides)",
+            "Thickness of the lining",
+            "Whether it is a two-piece set or a one-piece dress"
+          ]
+        },
+        {
+          "name": "Blue Long Sleeves/Overalls Straps",
+          "category": "accessory/sleeve",
+          "review_type": "accessory",
+          "color": "Royal Blue",
+          "confidence": "high",
+          "uncertainties": [
+            "Whether these are connected to the red tunic or are a separate vest/strap piece",
+            "How the piece is secured at the waist"
+          ]
+        },
+        {
+          "name": "Black Platform/Flat Shoes",
+          "category": "footwear",
+          "review_type": "shoes",
+          "color": "Black",
+          "confidence": "high",
+          "uncertainties": [
+            "Presence of a back heel or ankle strap",
+            "Material of the shoe (suede, leather, or mesh)"
+          ]
+        }
+      ],
+      "global_uncertainty": [
+        "The specific neckline of the red tunic is hidden by the hair shape",
+        "No belt or waist-cinching mechanism is visible",
+        "The texture of the materials is unknown (e.g., is it silk or a matte fabric?)",
+        "Whether the blue layer is a vest, an apron, or straps"
+      ],
+      "old_contract_accepts": true,
+      "attempt_at": "2026-11-13T04:12:37.891Z"
+    },
+    {
+      "fixture": "small-details",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "width": 256,
+      "height": 320,
+      "ok": false,
+      "code": "rate_limited",
+      "retry_after_ms": 26000,
+      "elapsed_ms": 146,
+      "expected_labels": [
+        "belt",
+        "bag",
+        "gloves",
+        "neckwear"
+      ],
+      "expected_label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rules": {
+        "confirmed_expected": "Count only clearly visible components as confirmed expected labels.",
+        "layered": "Count individual garments separately only when visually distinguishable.",
+        "small_details": "Count belt, bag, gloves and neckwear separately only when each is visually distinguishable.",
+        "obstructed": "Lower garments remain uncertain or not visible; do not require their identification.",
+        "low_resolution": "Do not penalize missing fine details that cannot reasonably be identified at the supplied resolution.",
+        "comparison": "Use the same reviewed reference and visibility rules across compared implementations. Successful schema validation is not recognition accuracy; provider failures are availability outcomes."
+      },
+      "attempt_at": "2026-11-13T04:12:38.040Z"
+    }
+  ],
+  "accuracy_claim": false,
+  "reason": "Owner reviewed high-level labels with visibility rules; comparative evaluation remains incomplete. Earlier Gemini request unavailable; no head-to-head model accuracy claim."
+}

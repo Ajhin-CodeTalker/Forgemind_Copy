@@ -1,0 +1,136 @@
+$ node --require ./tests/dispatch-no-network.cjs --import tsx --test tests/dispatch-policy.test.ts tests/task08b-providers.test.ts tests/four-core-provider-regression.test.ts tests/task06-build-provider.test.ts tests/task-g1-groq-vision.test.ts tests/final-vision-remediation.test.ts tests/nov13-vision-regression.test.ts tests/task-c1-consent-guard.test.ts
+✔ strict defaults and malformed flags fail closed (2.7515ms)
+✔ unknown billing cannot be enabled by flags; paid approval and fallback stay independent (10.001ms)
+✔ all live construction paths block before fetch, even with configured credentials and permissive flags (7.8834ms)
+✔ offline purpose requires an injected transport for either provider (0.3732ms)
+✔ injected mock output still passes the existing validation path (1.8364ms)
+Unexpected network attempts: 2
+✖ tests\dispatch-policy.test.ts (291.4179ms)
+[groq-provider-rejection] {"status":400,"code":"json_validate_failed","operation":"build_proposal","format":"json_schema","generation_parseable":false,"generation_root":null}
+✔ costume schema uses supported closed required objects, arrays, enum and nullable fields (9.89ms)
+✔ vision uses supported JSON object mode with exact schema and both validators (13.2081ms)
+✔ JSON mode still rejects malformed/schema-invalid/unverified monetary outputs without retry (2.7522ms)
+✔ text planning keeps strict structured output (2.0019ms)
+Unexpected network attempts: 2
+✖ tests\final-vision-remediation.test.ts (288.807ms)
+✔ Groq planning works without any Gemini key or enable flag (15.194ms)
+✔ budget explanations use the selected Groq provider independently (1.3783ms)
+✔ missing selected credentials, disabled and invalid providers cannot send (0.3326ms)
+✔ declining consent makes no Groq request (0.2342ms)
+Unexpected network attempts: 2
+✖ tests\four-core-provider-regression.test.ts (303.9213ms)
+✔ a consumed call window recovers rather than disabling vision for the process lifetime (2.0925ms)
+✔ visible pieces do not require invented construction materials; low confidence can retain uncertainty (0.9355ms)
+✔ costume breakdown can decode a low-resolution illustration without relaxing legacy photo matching (6.9744ms)
+Unexpected network attempts: 2
+✖ tests\nov13-vision-regression.test.ts (467.5839ms)
+✔ C1.a: Backend consent guard - image request without consent rejected before network (1.9165ms)
+✔ C1.b: Provider config returns correct provider (0.7873ms)
+✔ C1.c: Health endpoint provider detection (0.592ms)
+Unexpected network attempts: 2
+✖ tests\task-c1-consent-guard.test.ts (262.8979ms)
+✔ G1.a: Groq WITH image request builds proper OpenAI-style content array (5.7957ms)
+✔ G1.b: Groq text-only request uses text model (no image) (0.9708ms)
+✔ G1.c: Parse response with reasoning text before JSON (0.4589ms)
+✔ G1.d: Groq 429 rate limit returns fallback_to_manual via costume route (0.3949ms)
+✔ G1.e: Groq 503 unavailable returns fallback_to_manual via costume route (0.4296ms)
+✔ G1.f: Provider config selects correct models (0.1434ms)
+✔ G1.g: Key never appears in logs or responses (0.8263ms)
+Unexpected network attempts: 2
+✖ tests\task-g1-groq-vision.test.ts (282.9312ms)
+✔ build provider boundary respects declined/revoked consent and disabled configuration (1.196ms)
+✔ structured build output is independently validated before returning proposal data (2.1231ms)
+✔ invalid JSON and valid JSON with invalid task references are rejected (0.8699ms)
+✔ build requests are rate limited per authenticated owner (1.0012ms)
+✔ build provider timeout returns no fabricated proposal (5.0608ms)
+Unexpected network attempts: 2
+✖ tests\task06-build-provider.test.ts (268.1163ms)
+✔ gemini: structured output, semantic validator and bounded provider payload (3.9974ms)
+✔ gemini: rejects not-json (0.7609ms)
+✔ gemini: rejects {} (0.4941ms)
+✔ gemini: rejects {"answer":42} (0.3707ms)
+✔ gemini: rejects {"answer":"ok","extra":true} (0.4448ms)
+✔ gemini: semantic validation cannot be bypassed by valid schema (0.5243ms)
+✔ gemini: missing credential sends nothing (0.1728ms)
+✔ gemini: HTTP 401 is redacted without reading error bodies (0.4131ms)
+✔ gemini: HTTP 403 is redacted without reading error bodies (0.434ms)
+✔ gemini: HTTP 404 is redacted without reading error bodies (0.4061ms)
+✔ gemini: HTTP 429 is redacted without reading error bodies (0.5348ms)
+✔ gemini: HTTP 503 is redacted without reading error bodies (0.2209ms)
+✔ gemini: network exceptions never leak credentials (0.7624ms)
+✔ gemini: hard timeout aborts a nonresponsive transport (11.693ms)
+✔ gemini: cancellation before send and during body read (0.7733ms)
+✔ gemini: streaming byte cap stops oversized response before JSON parsing (4.6815ms)
+✔ gemini: request/text caps and unsupported schema fail closed (6.806ms)
+✔ gemini: refusals, truncation and tool calls fail (0.4517ms)
+✔ gemini: process attempt ceiling and busy guard prevent dispatch (0.7136ms)
+✔ gemini: cancellation interrupts a pending stream and discards late output (0.5793ms)
+✔ groq: structured output, semantic validator and bounded provider payload (0.9458ms)
+✔ groq: rejects not-json (0.2998ms)
+✔ groq: rejects {} (0.2799ms)
+✔ groq: rejects {"answer":42} (0.1953ms)
+✔ groq: rejects {"answer":"ok","extra":true} (0.2444ms)
+✔ groq: semantic validation cannot be bypassed by valid schema (2.1013ms)
+✔ groq: missing credential sends nothing (0.091ms)
+✔ groq: HTTP 401 is redacted without reading error bodies (0.2455ms)
+✔ groq: HTTP 403 is redacted without reading error bodies (0.1859ms)
+✔ groq: HTTP 404 is redacted without reading error bodies (0.1541ms)
+✔ groq: HTTP 429 is redacted without reading error bodies (0.1174ms)
+✔ groq: HTTP 503 is redacted without reading error bodies (0.1215ms)
+✔ groq: network exceptions never leak credentials (0.5015ms)
+✔ groq: hard timeout aborts a nonresponsive transport (22.898ms)
+✔ groq: cancellation before send and during body read (0.7889ms)
+✔ groq: streaming byte cap stops oversized response before JSON parsing (0.6715ms)
+✔ groq: request/text caps and unsupported schema fail closed (4.1693ms)
+✔ groq: refusals, truncation and tool calls fail (0.3796ms)
+✔ groq: process attempt ceiling and busy guard prevent dispatch (0.1059ms)
+✔ groq: cancellation interrupts a pending stream and discards late output (0.4355ms)
+✔ Gemini default; Groq disabled for application, even when explicitly enabled; invalid configuration closed (0.6877ms)
+✔ Groq invalid model never dispatches, no implicit model switch (0.2683ms)
+✔ costume schema translation preserves independent contract, repeated pieces and null costs (2.0228ms)
+Unexpected network attempts: 2
+✖ tests\task08b-providers.test.ts (334.2575ms)
+ℹ tests 82
+ℹ suites 0
+ℹ pass 74
+ℹ fail 8
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 508.1728
+
+✖ failing tests:
+
+test at tests\dispatch-policy.test.ts:1:1
+✖ tests\dispatch-policy.test.ts (291.4179ms)
+  'test failed'
+
+test at tests\final-vision-remediation.test.ts:1:1
+✖ tests\final-vision-remediation.test.ts (288.807ms)
+  'test failed'
+
+test at tests\four-core-provider-regression.test.ts:1:1
+✖ tests\four-core-provider-regression.test.ts (303.9213ms)
+  'test failed'
+
+test at tests\nov13-vision-regression.test.ts:1:1
+✖ tests\nov13-vision-regression.test.ts (467.5839ms)
+  'test failed'
+
+test at tests\task-c1-consent-guard.test.ts:1:1
+✖ tests\task-c1-consent-guard.test.ts (262.8979ms)
+  'test failed'
+
+test at tests\task-g1-groq-vision.test.ts:1:1
+✖ tests\task-g1-groq-vision.test.ts (282.9312ms)
+  'test failed'
+
+test at tests\task06-build-provider.test.ts:1:1
+✖ tests\task06-build-provider.test.ts (268.1163ms)
+  'test failed'
+
+test at tests\task08b-providers.test.ts:1:1
+✖ tests\task08b-providers.test.ts (334.2575ms)
+  'test failed'
+
+EXIT 1

@@ -1,0 +1,145 @@
+Project Dashboard
+Wearing verification project
+Unknown character
+planning
+Skill: intermediate
+Confirmed components
+Linked Event
+Link to a confirmed event to track milestones and build an itinerary
+Link Event
+Readiness
+20%
+Tasks: 0/0 done (0%)
+Components still in progress: 4
+Budget: 0% utilized
+Each Own it component scores 1. Each other component scores its Done tasks divided by all its tasks (0 if none). Average every component and round to a whole percent.
+3D Preview
+Body type
+Male
+FEMALE
+Front
+Side
+Back
+Target look: Off
+Target look from your reference – not owned
+Low confidence - please check
+Drag to rotate. Pinch to zoom.
+Compare looks
+Look A is owned items worn now. Look B adds one hypothetical target piece. A/B uses one 3D viewer.
+Compare missing Wig
+Saved looks
+Saved per project.
+SAVE CURRENT LOOK
+UNDO
+Outfit updated.
+Showing your cached inventory.
+Wear full costume
+Remove all
+Top: Shown
+Garment
+Use style
+Dress Long
+Top LongSleeve
+Top TShirt
+Top Tank
+Color: #12AB34
+Apply color
+Sleeve:
+None
+Short
+Long
+Neckline:
+Crew
+Off-shoulder
+Bottom: Shown
+Garment
+Use style
+Bottom LongSkirt
+Bottom Pants
+Bottom Shorts
+Bottom Skirt
+Color: #12AB34
+Apply color
+Length:
+Shorts
+Knee
+Ankle
+Shape:
+Fitted
+Skirt
+Shoes: Shown
+Garment
+Use style
+Footwear Boots
+Color: #12AB34
+Apply color
+Gloves: Shown
+Garment
+Use style
+Accessory Gloves
+Color: #12AB34
+Apply color
+Wig: Empty
+Your wardrobe
+All
+Top
+Bottom
+Shoes
+Gloves
+Wig
+Top
+Reference: white · no style · medium band
+White shirt · Worn
+Bottom
+Reference: black · no style · medium band
+Black pants · Worn
+Shoes
+Reference: black · no style · medium band
+Black boots · Worn
+Gloves
+Reference: black · no style · medium band
+Black gloves · Worn
+Wig
+Reference: silver · no style · medium band
+Silver wig
+Red wig
+Reference targets use supplied extractor output.
+Not shown in 3D yet
+Accessory, Blindfold, Ear cuff, Prop accessory, Belt. These remain in the checklist and budget.
+Blindfold — Not shown in 3D yet
+Shown in 3D: Top, Bottom, Shoes, Gloves, Wig.
+3D pieces are simple colored shapes, not exact replicas of your items.
+Tasks
+0/0
+No tasks yet — add the first one below.
+Add Task
+Budget
+Stated budget
+₱5,000.00
+Planned items
+₱0.00
+Spent
+₱0.00
+Remaining
+₱5,000.00
+Add budget line item
+Material
+Labor
+Tool
+Other
+Add Budget Item
+
+
+Home
+
+
+Characters
+
+
+My Items
+
+
+Marketplace
+
+
+Profile

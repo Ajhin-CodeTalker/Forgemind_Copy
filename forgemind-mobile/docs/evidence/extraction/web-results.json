@@ -1,0 +1,23 @@
+{
+  "fixture": "Synthetic full-body diagram; cached test account/inventory. Real local service unless a test explicitly intercepts it.",
+  "results": [
+    {
+      "id": "T2",
+      "status": "RAN PASS",
+      "platform": "Expo web / PhoneFrame"
+    },
+    {
+      "id": "T3",
+      "status": "RAN PASS",
+      "platform": "Expo web / PhoneFrame"
+    },
+    {
+      "id": "T1-synthetic-and-T4",
+      "status": "FAILED",
+      "error": "TimeoutError: Waiting failed: 60000ms exceeded\n    at new WaitTask (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/node_modules/puppeteer-core/lib/puppeteer/common/WaitTask.js:46:34)\n    at IsolatedWorld.waitForFunction (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/node_modules/puppeteer-core/lib/puppeteer/api/Realm.js:49:26)\n    at CdpFrame.waitForFunction (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/node_modules/puppeteer-core/lib/puppeteer/api/Frame.js:585:43)\n    at CdpFrame.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/node_modules/puppeteer-core/lib/puppeteer/util/decorators.js:101:27)\n    at CdpPage.waitForFunction (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:1542:37)\n    at waitText (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/tools/extraction-web-test.mjs:45:32)\n    at file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/tools/extraction-web-test.mjs:80:45\n    at async run (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/tools/extraction-web-test.mjs:50:9)\n    at async file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/tools/extraction-web-test.mjs:77:3"
+    }
+  ],
+  "pageErrors": [],
+  "stages": [],
+  "cancelRequestAborted": true
+}

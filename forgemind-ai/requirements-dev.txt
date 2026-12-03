@@ -1,0 +1,5 @@
+# ForgeMind AI - Development Dependencies
+# Pinned versions verified with Python 3.14.7
+
+# Testing
+pytest==9.1.1

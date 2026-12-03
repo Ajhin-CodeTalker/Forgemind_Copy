@@ -1,0 +1,282 @@
+{
+  "http": 200,
+  "body": {
+    "status": "available",
+    "provider": "groq",
+    "model": "qwen/qwen3.8-27b",
+    "analysis": {
+      "schema_version": 1,
+      "analysis_status": "completed",
+      "overall_description": "The costume consists of a simplified, geometric outfit featuring a royal blue tunic-like upper garment with a hood, paired with solid black trousers and black boots. The ensemble is defined by flat, matte colors and distinct blocky shapes without visible patterns or textures. A straight, light brown staff with a teal-blue circular head is used as a prop, reinforcing a minimalist or stylized fantasy aesthetic.",
+      "style": "Minimalist, flat-design, fantasy or stylized costuming",
+      "color_palette": [
+        "Royal Blue",
+        "Black",
+        "Light Brown",
+        "Yellow-Gold",
+        "Teal-Blue"
+      ],
+      "layering": "The apparel is worn in a single primary layer for both upper and lower body. There are no visible underlayers, belts, or physical accessories layered over the clothing.",
+      "distinctive_features": [
+        "Flat royal blue garment with integrated hood structure",
+        "Straight-leg, uniform black trousers",
+        "Prop staff with a contrasting spherical head"
+      ],
+      "components": [
+        {
+          "component_name": "Blue Tunic",
+          "category": "Tunic",
+          "review_type": "top",
+          "visual_description": "A one-piece upper garment in flat royal blue. The silhouette is boxy with square shoulders and simple dropped sleeves. A rectangular hood in the same blue fabric sits on the back of the head.",
+          "observed_details": [
+            "Solid royal blue color",
+            "Straight horizontal hemline",
+            "Geometric, square construction",
+            "No visible stitching or decorative trims"
+          ],
+          "inferred_details": [
+            "Intended to be worn over the torso",
+            "Flat, matte finish"
+          ],
+          "primary_color": "Royal Blue",
+          "secondary_colors": [],
+          "texture": "Matte, smooth",
+          "silhouette": "Boxy and straight",
+          "layering": "Outer layer of the upper body",
+          "construction_features": [
+            "Geometric paneling",
+            "Straight hem"
+          ],
+          "visible_closures": [],
+          "confidence": "high",
+          "uncertainties": [
+            "Material weight is indeterminate due to flat rendering",
+            "Sleeve length may extend below the visible arm area"
+          ],
+          "materials": [
+            {
+              "material_name": "Quilting Cotton",
+              "purpose": "Primary fabric for the tunic",
+              "reason": "Provides excellent shape retention and structure for a boxy silhouette",
+              "properties": [
+                "Matte finish",
+                "Holds a crisp hem",
+                "Easy to sew"
+              ],
+              "alternatives": [
+                "Cotton Twill",
+                "Canvas"
+              ],
+              "suitability": "high",
+              "source_status": "suggested"
+            }
+          ],
+          "construction_methods": [
+            "Sewing straight panels",
+            "Creating a t-shirt style neckline",
+            "Topstitching or flat-fell seams"
+          ],
+          "required_tools": [
+            "Sewing kit",
+            "Measuring tape"
+          ],
+          "difficulty": "beginner",
+          "difficulty_reason": "Simple geometric patterns with no complex darts or curves",
+          "estimated_cost": null
+        },
+        {
+          "component_name": "Black Trousers",
+          "category": "Trousers",
+          "review_type": "bottom",
+          "visual_description": "Full-length legs in a uniform, deep black. The pants appear to be a standard fit, extending from the waist to the mid-foot.",
+          "observed_details": [
+            "Flat black color",
+            "Simple tube-like leg shape",
+            "Direct transition to footwear at the ankles"
+          ],
+          "inferred_details": [
+            "Basic straight-leg cut",
+            "Standard waistband construction"
+          ],
+          "primary_color": "Black",
+          "secondary_colors": [],
+          "texture": "Matte, non-reflective",
+          "silhouette": "Straight",
+          "layering": "Primary bottom garment",
+          "construction_features": [
+            "Straight legs"
+          ],
+          "visible_closures": [],
+          "confidence": "high",
+          "uncertainties": [
+            "Fabric drape and specific waistband height are obscured by the tunic"
+          ],
+          "materials": [
+            {
+              "material_name": "Matte Polyester Blend",
+              "purpose": "Main trouser fabric",
+              "reason": "Resists wrinkling and maintains the intended solid color without sheen",
+              "properties": [
+                "Durable",
+                "Wrinkle-resistant",
+                "Flat look"
+              ],
+              "alternatives": [
+                "Matte Denim",
+                "Gabardine"
+              ],
+              "suitability": "high",
+              "source_status": "suggested"
+            }
+          ],
+          "construction_methods": [
+            "Drafting a basic block (pattern) for the legs",
+            "Sewing hems at the ankle",
+            "Attaching a simple elastic or drawstring waistband"
+          ],
+          "required_tools": [
+            "Sewing kit",
+            "Measuring tape",
+            "Scissors"
+          ],
+          "difficulty": "beginner",
+          "difficulty_reason": "Standard two-piece bottom construction with straight seams",
+          "estimated_cost": null
+        },
+        {
+          "component_name": "Black Boots",
+          "category": "Boots",
+          "review_type": "shoes",
+          "visual_description": "Blocky footwear featuring a flat, wide sole and a high upper that covers the ankle.",
+          "observed_details": [
+            "Geometric rectangular sole",
+            "Flat profile",
+            "High-cut design"
+          ],
+          "inferred_details": [
+            "Constructed or modified footwear allowing for a wide, flat base"
+          ],
+          "primary_color": "Black",
+          "secondary_colors": [],
+          "texture": "Matte, smooth",
+          "silhouette": "Bloked or boxy",
+          "layering": "Worn on the feet",
+          "construction_features": [
+            "Flat, wide foundation"
+          ],
+          "visible_closures": [],
+          "confidence": "high",
+          "uncertainties": [
+            "Unclear if these are real boots or platform-style modifications"
+          ],
+          "materials": [
+            {
+              "material_name": "Faux Leather or High-density EVA",
+              "purpose": "Upper and sole material",
+              "reason": "Allows for the creation of wide, flat soles if a consistent base is needed",
+              "properties": [
+                "Rigid structure",
+                "Mass-producible look"
+              ],
+              "alternatives": [
+                "Thick Canvas with Heavy Duty Sole"
+              ],
+              "suitability": "high",
+              "source_status": "suggested"
+            }
+          ],
+          "construction_methods": [
+            "Modifying existing boots to achieve a wider, flatter profile",
+            "Foam sculpting for the sole (if not using a ready-made base)"
+          ],
+          "required_tools": [
+            "Scissors",
+            "Sewing kit"
+          ],
+          "difficulty": "intermediate",
+          "difficulty_reason": "Achieving the specific wide, flat geometric profile may require footwear modification",
+          "estimated_cost": null
+        },
+        {
+          "component_name": "Staff Prop",
+          "category": "Staff",
+          "review_type": "accessory",
+          "visual_description": "A straight, slender vertical pole in a light brown or wood tone, topped with a small, circular teal-blue orb.",
+          "observed_details": [
+            "Uniform thickness throughout the shaft",
+            "Spherical attachment at the head",
+            "Wood-like and metallic/glass-like color contrast"
+          ],
+          "inferred_details": [
+            "Likely a decorative wand or walking stick"
+          ],
+          "primary_color": "Light Brown",
+          "secondary_colors": [
+            "Teal-Blue"
+          ],
+          "texture": "Smooth, cylindrical",
+          "silhouette": "Linear and vertical",
+          "layering": "Held accessory",
+          "construction_features": [
+            "Straight shaft",
+            "Weighted or ornamented head"
+          ],
+          "visible_closures": [
+            "Seamless join between shaft and head"
+          ],
+          "confidence": "high",
+          "uncertainties": [
+            "Unknown material weight or balance"
+          ],
+          "materials": [
+            {
+              "material_name": "Foam Pipe or Wooden Dowel",
+              "purpose": "Main structure of the staff",
+              "reason": "Provides the necessary length and strength while remaining lightweight",
+              "properties": [
+                "Rigid",
+                "Lightweight"
+              ],
+              "alternatives": [
+                "Rattankan",
+                "Bamboo"
+              ],
+              "suitability": "high",
+              "source_status": "suggested"
+            }
+          ],
+          "construction_methods": [
+            "Selecting a pre-finished dowel (if possible)",
+            "Adhering a sculpted sphere to the top",
+            "Painting the shaft if a wooden texture is not pre-colored"
+          ],
+          "required_tools": [
+            "Scissors"
+          ],
+          "difficulty": "beginner",
+          "difficulty_reason": "Requires minimal crafting if a pre-colored staff is sourced",
+          "estimated_cost": null
+        }
+      ],
+      "missing_or_uncertain_details": [
+        "The underside of the hood is not visible",
+        "Whether the staff head is hollow or solid is unknown",
+        "Specific waistband structure of the trousers is unclear"
+      ],
+      "user_questions": [
+        "Does the blue garment have a distinct hood piece or is it a one-piece cape?",
+        "Can you confirm the staff head color is teal or a darker cyan?"
+      ]
+    },
+    "usage": {
+      "attempts": 1,
+      "estimated_cost": null,
+      "cost_status": "unknown"
+    }
+  },
+  "attempts": 1,
+  "flags": {
+    "consent": false,
+    "art": false
+  }
+}

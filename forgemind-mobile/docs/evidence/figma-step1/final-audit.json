@@ -1,0 +1,28 @@
+{
+  "changelogTailByteIdentical": true,
+  "buttonExistingChangesPreserved": true,
+  "componentDeclarations": [
+    {
+      "file": "src/components/buttons/Button.tsx",
+      "publicDeclarationsUnchanged": true
+    },
+    {
+      "file": "src/components/inputs/Input.tsx",
+      "publicDeclarationsUnchanged": true
+    },
+    {
+      "file": "src/components/cards/Card.tsx",
+      "publicDeclarationsUnchanged": true
+    },
+    {
+      "file": "src/components/badges/StatusBadge.tsx",
+      "publicDeclarationsUnchanged": true
+    }
+  ],
+  "tsc": {
+    "before": 50,
+    "after": 50,
+    "newFileCodeDiagnostics": [],
+    "comparison": "Same file/diagnostic-code multiplicities; existing color literal mismatch wording and colors.ts line number shift reflect changed tokens. Raw full diagnostics retained."
+  }
+}

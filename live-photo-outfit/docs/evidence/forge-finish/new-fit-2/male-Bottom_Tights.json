@@ -1,0 +1,49 @@
+{
+  "gender": "male",
+  "file": "Bottom_Tights_Male.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Male\\Bottom_Tights_Male.glb",
+  "sha256": "d907442f51a628675f8373c45c7d7adf28a1fdbb698b5e881e6ab79c12fab435",
+  "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+  "vertices": 25801,
+  "inside": 164,
+  "minGapMM": 0.025600198477086188,
+  "maxGapMM": 10.000241613738,
+  "triangleCrossingPairs": 356,
+  "supportFraction": 1,
+  "supportVertices": 25801,
+  "supportRegionMinimumY": 0.06683861464262009,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.0665,
+    1.007
+  ],
+  "targetMin": 0.0665,
+  "targetMax": 1.007,
+  "bbox": {
+    "min": [
+      -0.45408618450164795,
+      0.06683861464262009,
+      -0.1812949776649475
+    ],
+    "max": [
+      0.45388609170913696,
+      1.0101429224014282,
+      0.1394300013780594
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "bottom",
+    "mode": "shell",
+    "range": [
+      0.035,
+      0.53
+    ],
+    "maxGapMM": 60
+  },
+  "pass": false,
+  "status": "failed"
+}

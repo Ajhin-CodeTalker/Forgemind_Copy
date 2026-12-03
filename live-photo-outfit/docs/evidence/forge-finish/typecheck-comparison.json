@@ -1,0 +1,7 @@
+{
+  "baseline": 25,
+  "current": 25,
+  "added": [],
+  "removed": [],
+  "warning": "Read only after typecheck process exits. Comparison includes unrelated pre-existing untracked source."
+}

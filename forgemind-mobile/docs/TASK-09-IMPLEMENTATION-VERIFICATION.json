@@ -1,0 +1,87 @@
+{
+  "task": "TASK-09: Navigation Restructuring (4-tab design)",
+  "status": "In Progress",
+  "complete": false,
+  "startedAt": "2025-01-16T00:00:00Z",
+  "iteration": 1,
+  "steps": {
+    "1_create_cosplayer_tab_navigator_v2": {
+      "name": "CREATE CosplayerTabNavigator-v2.tsx",
+      "status": "In Progress",
+      "details": "Create new 4-tab navigator (Home, Projects, Plan, You)"
+    },
+    "2_update_root_navigator": {
+      "name": "UPDATE RootNavigator.tsx",
+      "status": "Pending",
+      "details": "Switch from CosplayerTabNavigator to v2"
+    },
+    "3_create_project_chooser_screen": {
+      "name": "CREATE ProjectChooserScreen",
+      "status": "Pending",
+      "details": "New entry point for Plan tab"
+    },
+    "4_update_project_stack": {
+      "name": "UPDATE ProjectStackNavigator",
+      "status": "Pending",
+      "details": "Remove dashboard/planning routes, update callbacks"
+    },
+    "5_create_project_chooser_stack": {
+      "name": "CREATE ProjectChooserStackNavigator",
+      "status": "Pending",
+      "details": "Stack for Plan tab (ProjectChooser, dashboard, planning)"
+    },
+    "6_update_project_dashboard_callbacks": {
+      "name": "UPDATE ProjectDashboardScreen callbacks",
+      "status": "Pending",
+      "details": "Navigate within Plan stack"
+    },
+    "7_update_match_results": {
+      "name": "UPDATE MatchResultsScreen",
+      "status": "Pending",
+      "details": "Change navigate('Projects') to navigate('Home')"
+    },
+    "8_update_all_projects_behavior": {
+      "name": "UPDATE AllProjectsScreen",
+      "status": "Pending",
+      "details": "Cross-tab jump to Plan on project select"
+    },
+    "9_profile_stack_no_change": {
+      "name": "VERIFY ProfileStackNavigator (You tab)",
+      "status": "Pending",
+      "details": "Relabel from Profile to You; no code changes"
+    },
+    "10_check_organizer_nav": {
+      "name": "CHECK OrganizerTabNavigator",
+      "status": "Pending",
+      "details": "Verify no cross-tab references"
+    },
+    "11_full_navigation_test": {
+      "name": "TEST All Routes & Navigation",
+      "status": "Pending",
+      "details": "Run full test suite; verify all 4 tabs, routes reachable"
+    },
+    "12_update_deep_linking": {
+      "name": "UPDATE webLinking.ts (if needed)",
+      "status": "Pending",
+      "details": "Update deep link routes for new tab names"
+    },
+    "13_preserve_old_navigator": {
+      "name": "PRESERVE CosplayerTabNavigator.tsx",
+      "status": "Pending",
+      "details": "Keep original as reference"
+    },
+    "14_verify_organizer_unchanged": {
+      "name": "VERIFY Organizer role still works",
+      "status": "Pending",
+      "details": "Test dual-role user switching"
+    },
+    "15_screenshots_and_report": {
+      "name": "CREATE Screenshots & Report",
+      "status": "Pending",
+      "details": "Document navigation changes"
+    }
+  },
+  "compilation_errors": [],
+  "test_results": [],
+  "notes": "First iteration: Starting with Step 1"
+}

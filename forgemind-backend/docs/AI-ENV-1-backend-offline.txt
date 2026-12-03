@@ -1,0 +1,585 @@
+﻿AI-ENV-1 backend offline checks - 2026-11-07
+COMMAND: npm.cmd run test:planning
+
+> forgemind-backend@0.1.0 test:planning
+> ts-node tests/planning-engine.test.ts
+
+✔ estimate: missing price (6.1605ms)
+✔ estimate: known range (2.5656ms)
+✔ estimate: owned without prices (0.1951ms)
+✔ unknown excluded visibly, shipping separate and tools deduplicated (0.6271ms)
+✔ exact allocation 1 (1.0325ms)
+✔ exact allocation 5 (0.1498ms)
+✔ exact allocation 0 (0.1221ms)
+✔ exact allocation 9007199254740991 (0.1359ms)
+✔ money rejects -1 (0.5213ms)
+✔ money rejects 1.5 (0.2007ms)
+✔ money rejects NaN (0.1475ms)
+✔ money rejects Infinity (0.085ms)
+✔ money rejects 9007199254740992 (0.067ms)
+✔ unsupported currency rejected (0.1103ms)
+✔ invalid config slotWeights {} (0.1146ms)
+✔ invalid config slotWeights {"wig":-1} (0.0813ms)
+✔ invalid config contingencyPercent 101 (0.0992ms)
+✔ invalid config overspendWarningPercent 1.1 (0.1059ms)
+✔ invalid config rebalanceMode "random" (0.0819ms)
+✔ invalid config currencies ["USD"] (0.0722ms)
+✔ invalid config aiFields ["photos"] (0.1171ms)
+✔ invalid config aiFields ["slots","slots"] (0.0835ms)
+✔ null config rejected (0.104ms)
+✔ invalid skill config rejected (0.1212ms)
+✔ default wig cap near 50000 using configured weights and reserve (0.8494ms)
+✔ odd total exact caps, zero owned cap and fixed locks (0.1819ms)
+✔ material ranges adjust caps (0.2868ms)
+✔ conflicting owned lock and impossible locks fail clearly (0.1946ms)
+✔ overspend provides four options, immutable updates and protected slots (1.3932ms)
+✔ impossible rebalance explicit and never reduces spent floor (0.4602ms)
+✔ planned cost marks over and editable slot gets increased cap (0.4865ms)
+✔ priority protects higher priority donors; capacity saturation stays exact (0.5369ms)
+✔ warning follows configured threshold (0.164ms)
+✔ AI context deterministic, strips names photos and owned objects (0.669ms)
+✔ resource free text and impossible dates cannot cross AI boundary (0.2601ms)
+✔ number guard handles decimals and scientific notation (0.666ms)
+✔ number guard: Budget 300,000 centavos. (0.1765ms)
+✔ number guard: Spend 987654 centavos. (0.1784ms)
+✔ number guard: Budget 3000 PHP. (0.1335ms)
+✔ number guard: No numbers here. (0.1172ms)
+✔ number guard: Spend -50000. (0.1105ms)
+✔ number guard: 50,000 cap. (0.1298ms)
+✔ bad unit, reversed range and fractional quantities rejected (0.308ms)
+✔ unknown donor policy floors and exact impossible shortfall (0.4837ms)
+✔ donor percent config validated (0.3451ms)
+✔ raise total exact, immutable, protected and idempotent (0.8022ms)
+✔ accept overspend flag validates, stays immutable and reaches AI context (0.6106ms)
+✔ known-cost donors retain max spent and planned even with unknown donation disabled (0.3637ms)
+✔ unknown donor rounding and restrictive percentage produce exact shortfall (0.3799ms)
+✔ raise total covers mixed editable and protected overruns including existing reserve exactly (0.6448ms)
+ℹ tests 50
+ℹ suites 0
+ℹ pass 50
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 75.613
+EXIT: 0
+COMMAND: npm.cmd run test:moderation
+
+> forgemind-backend@0.1.0 test:moderation
+> ts-node tests/moderation.test.ts
+
+✔ blocked cases are rejected with the expected code (65.4383ms)
+✔ allowed cases pass, guarding against false positives (21.8317ms)
+✔ a violation names the field that tripped, never the term (9.0232ms)
+✔ display name applies language rules and ignores relevance (0.7805ms)
+✔ normalization folds the obfuscations it claims to (1.1638ms)
+✔ moderation is pure: same input, same output (0.9509ms)
+✔ over-long fields are ignored by moderation, not crashed on (0.4493ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 109.6114
+EXIT: 0
+COMMAND: npm.cmd run test:moderation-data
+
+> forgemind-backend@0.1.0 test:moderation-data
+> ts-node tests/moderation-data.test.ts
+
+✔ the generated term list loaded and matches its recorded size (1.8343ms)
+✔ every term compiles and lands in exactly one index bucket (0.2708ms)
+✔ synthetic cosplay listings are still allowed (38.4743ms)
+✔ synthetic seller display names are still allowed (1.1516ms)
+✔ the index folds text and terms the same way the matcher already did (0.5236ms)
+✔ a multi-word term needs its words next to each other (0.3151ms)
+✔ screening the same listing twice gives the same answer (12.0797ms)
+✔ an allowed result carries no codes, no fields and no copy (12.2355ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 76.392
+EXIT: 0
+COMMAND: npm.cmd run test:rules
+
+> forgemind-backend@0.1.0 test:rules
+> ts-node tests/marketplace-rules.test.ts
+
+✔ only a verified role may post (1.6288ms)
+✔ sell and commission need seller or both (0.4137ms)
+✔ a trade is open to any verified role (0.1959ms)
+✔ an unverified or roleless account posts nothing (0.1809ms)
+✔ service categories only take commissions (1.1145ms)
+✔ item categories take sell and trade only (0.1783ms)
+✔ an unknown category is treated as an item category, not a free pass (0.1872ms)
+✔ allowedPostTypes is the intersection of role and category (0.638ms)
+✔ the public seller name prefers the seller display name and never an email (0.2161ms)
+✔ exactly three post types are accepted (0.2956ms)
+✔ the four retired post types are recognised as retired, not as nonsense (0.218ms)
+✔ a retired post type is a 400 that names the type and the three that exist (1.3732ms)
+✔ sell needs a price greater than zero (0.6708ms)
+✔ commission needs a starting rate greater than zero (0.3022ms)
+✔ trade needs both items and its estimated value is optional (0.5821ms)
+✔ a commission does not need a condition and gets the storage default (0.3226ms)
+✔ a sell still needs a condition, because a thing on a shelf has one (0.1702ms)
+✔ the legacy transaction_type still maps onto its three surviving values (0.1411ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 21.595
+EXIT: 0
+COMMAND: npm.cmd run test:image
+
+> forgemind-backend@0.1.0 test:image
+> tsx tests/test_image_processing.mts
+
+=== JPEG Dimension Reading ===
+=== PNG Dimension Reading ===
+=== EXIF Orientation Parsing ===
+=== EXIF Orientation Application ===
+=== Deterministic Resize ===
+  Golden hash (100x100 -> 50x50): 7ec7f3235d2270e1878982704c7c76bceec147247aac4c5b5db5f6bda83b04b7
+=== Golden Tests (SHA-256 hashes) ===
+  Golden hash (JPEG 64x64 red): 0d6fec348423d65383a7856a656ad2f5769206ed24015a5a0dd3fdc44633c781
+  Golden hash (PNG 80x80 blue): 3d0b6a59830f584627ec9d8144bc997ecd819ed29888fef19e9acb2a975e2ff0
+  Golden hash (JPEG 48x32 rotated 90° CW): d59f488947c5b01d46fe94a803d5b3a0e296e7cfbfe7c761f1a0bd577de2402e
+✓ Read JPEG dimensions
+✓ Reject oversized JPEG dimensions (decompression bomb guard)
+✓ Read PNG dimensions
+✓ EXIF orientation 1 (normal)
+✓ EXIF orientation 6 (rotate 90° CW)
+✓ EXIF orientation 3 (rotate 180°)
+✓ EXIF orientation 8 (rotate 270° CW)
+✓ No EXIF returns 1
+✓ Truncated EXIF returns 1
+✓ Garbage bytes return 1
+✓ Apply orientation 6 (90° CW)
+✓ Apply orientation 1 (no change)
+✓ Resize 100x100 to 50x50 (determinism)
+✓ Resize non-square preserves aspect ratio
+✓ No resize if already smaller
+✓ Golden: JPEG decode 64x64 red
+✓ Golden: PNG decode 80x80 blue
+✓ Golden: Rotated JPEG with orientation 6
+=== Summary ===
+Passed: 18
+Failed: 0
+ALL TESTS PASSED
+EXIT: 0
+COMMAND: npm.cmd run test:extractor
+
+> forgemind-backend@0.1.0 test:extractor
+> tsx tests/test_outfit_extractor.mts
+
+=== Extractor Determinism (run twice, byte-identical JSON) ===
+  Extracted outfit: {"version":"1.0.0","slots":{"top":{"present":true,"color":"gold","keywords":[],"confidence":"high"},"bottom":{"present":true,"color":"purple","keywords":[],"confidence":"high"},"shoes":{"present":true...
+=== Validation ===
+=== Known Weak Cases (documented limits) ===
+✓ Determinism: solid red 512x512
+✓ Determinism: outfit bands 512x512
+✓ Determinism: non-square 1920x1080
+✓ Extracted outfit passes validation
+✓ Extracted outfit has exactly 5 slots
+✓ Color IDs are from palette
+✓ Confidence is low/medium/high
+✓ Small image (64x64) still deterministic
+✓ Cropped image (missing regions)
+=== Summary ===
+Passed: 9
+Failed: 0
+ALL TESTS PASSED
+EXIT: 0
+COMMAND: npm.cmd run test:resolver
+
+> forgemind-backend@0.1.0 test:resolver
+> tsx tests/test_outfit_resolver.mts
+
+PASS shirt library match
+PASS t-shirt match
+PASS long sleeve match
+PASS tank match
+PASS compatible keywords
+PASS pants match
+PASS female pants match
+PASS shorts match
+PASS skirt match
+PASS boots match
+PASS capri generator
+PASS female capri generator
+PASS blocked female top
+PASS blocked gloves
+PASS unsupported armor
+PASS unknown keyword
+PASS unknown mixed keyword
+PASS conflicting sleeve
+PASS conflicting bottoms
+PASS empty keywords
+PASS null keywords
+PASS nonstring keyword
+PASS unknown color
+PASS null color
+PASS low confidence
+PASS unknown confidence
+PASS medium confidence
+PASS absent beats saved outfit
+PASS missing slot drops saved top
+PASS invalid presence
+PASS unknown body
+PASS object body never coerced
+PASS object confidence never coerced
+PASS future version
+PASS unmapped cape
+PASS null input
+PASS array input
+PASS empty input
+PASS null slots
+PASS null slot
+PASS wig unsupported remains approximate
+PASS reject malformed contract 1
+PASS reject malformed contract 2
+PASS reject malformed contract 3
+PASS reject malformed contract 4
+PASS reject malformed contract 5
+PASS reject malformed contract 6
+PASS reject malformed contract 7
+PASS reject malformed contract 8
+PASS reject malformed contract 9
+PASS reject malformed contract 10
+PASS reject malformed contract 11
+PASS reject malformed contract 12
+PASS reject malformed contract 13
+PASS reject malformed contract 14
+Passed: 55
+Failed: 0
+ALL TESTS PASSED
+EXIT: 0
+COMMAND: npm.cmd run test:vlm
+
+> forgemind-backend@0.1.0 test:vlm
+> tsx tests/test_vlm.mts
+
+PASS reject null, retry bounded
+PASS reject empty, retry bounded
+PASS reject JSON null, retry bounded
+PASS reject object instead of JSON, retry bounded
+PASS reject array root, retry bounded
+PASS reject truncated, retry bounded
+PASS reject markdown, retry bounded
+PASS reject extra root, retry bounded
+PASS reject missing version, retry bounded
+PASS reject wrong version, retry bounded
+PASS reject null pieces, retry bounded
+PASS reject null piece, retry bounded
+PASS reject unknown slot value, retry bounded
+PASS reject unknown name, retry bounded
+PASS reject unknown type, retry bounded
+PASS reject cross-slot type, retry bounded
+PASS reject unknown length, retry bounded
+PASS reject cross-slot length, retry bounded
+PASS reject unknown sleeve, retry bounded
+PASS reject unknown neckline, retry bounded
+PASS reject unknown fit, retry bounded
+PASS reject unknown color, retry bounded
+PASS reject color id instead of word, retry bounded
+PASS reject no colors, retry bounded
+PASS reject null colors, retry bounded
+PASS reject too many colors, retry bounded
+PASS reject duplicate colors, retry bounded
+PASS reject numeric color, retry bounded
+PASS reject invalid confidence, retry bounded
+PASS reject extra piece, retry bounded
+PASS reject duplicate slots, retry bounded
+PASS reject oversized, retry bounded
+PASS reject too many pieces, retry bounded
+PASS reject wrong-slot sleeve, retry bounded
+PASS reject missing slot, retry bounded
+PASS reject missing pieceName, retry bounded
+PASS reject missing type, retry bounded
+PASS reject missing length, retry bounded
+PASS reject missing sleeve, retry bounded
+PASS reject missing neckline, retry bounded
+PASS reject missing fit, retry bounded
+PASS reject missing colorWords, retry bounded
+PASS reject missing modelConfidence, retry bounded
+PASS drop box negative, keep piece without retry
+PASS drop box too large, keep piece without retry
+PASS drop box overflows, keep piece without retry
+PASS drop box zero, keep piece without retry
+PASS drop box extra, keep piece without retry
+PASS drop box missing, keep piece without retry
+PASS drop box null, keep piece without retry
+PASS drop box nonnumeric, keep piece without retry
+PASS drop infinite box coordinate, keep piece without retry
+PASS drop box array, keep piece without retry
+PASS drop box pixel scale, keep piece without retry
+PASS drop box height zero, keep piece without retry
+PASS drop box vertical overflow, keep piece without retry
+PASS bad box cannot bypass unknown slot value
+PASS bad box cannot bypass unknown name
+PASS bad box cannot bypass unknown type
+PASS bad box cannot bypass cross-slot type
+PASS bad box cannot bypass unknown length
+PASS bad box cannot bypass cross-slot length
+PASS bad box cannot bypass unknown sleeve
+PASS bad box cannot bypass unknown neckline
+PASS bad box cannot bypass unknown fit
+PASS bad box cannot bypass unknown color
+PASS bad box cannot bypass color id instead of word
+PASS bad box cannot bypass no colors
+PASS bad box cannot bypass null colors
+PASS bad box cannot bypass too many colors
+PASS bad box cannot bypass duplicate colors
+PASS bad box cannot bypass numeric color
+PASS bad box cannot bypass invalid confidence
+PASS bad box cannot bypass extra piece
+PASS bad box cannot bypass duplicate slots
+PASS bad box cannot bypass too many pieces
+PASS bad box cannot bypass wrong-slot sleeve
+PASS bad box cannot bypass missing slot
+PASS bad box cannot bypass missing pieceName
+PASS bad box cannot bypass missing type
+PASS bad box cannot bypass missing length
+PASS bad box cannot bypass missing sleeve
+PASS bad box cannot bypass missing neckline
+PASS bad box cannot bypass missing fit
+PASS bad box cannot bypass missing colorWords
+PASS bad box cannot bypass missing modelConfidence
+PASS mapper revalidation drops a bad box without mutating its caller
+PASS valid full-image box retained unchanged and absent box has no drop
+PASS end-to-end shirt match
+PASS end-to-end capri generate
+PASS end-to-end unknown name approximate
+PASS end-to-end unknown type approximate
+PASS end-to-end unknown color approximate
+PASS end-to-end unknown confidence approximate
+PASS end-to-end low confidence approximate
+PASS end-to-end conflict approximate
+PASS boxes side channel and mapper immutability
+PASS unmapped gloves
+PASS unmapped armor
+PASS unmapped unsupported cape/fur-wrap sentinel
+PASS hosted consent rejected (undefined/undefined)
+PASS hosted consent rejected (boolean/false)
+PASS hosted consent rejected (string/true)
+PASS hosted consent rejected (number/1)
+PASS hosted consent rejected (object/null)
+PASS consent true still no hosted implementation/call
+PASS off default and env mode
+PASS invalid mode
+PASS off no calls
+PASS invalid then valid retries once
+PASS valid empty observation
+PASS reject image empty bytes
+PASS reject image oversize bytes
+PASS reject image wrong MIME
+PASS reject image MIME mismatch
+PASS reject image invalid bytes
+PASS reject image null bytes
+PASS reject image truncated PNG
+PASS pixel bomb rejected before decode
+PASS valid JPEG accepted offline
+PASS null request returns structured failure
+PASS adapter cannot mutate caller image
+PASS timeout aborts and does not retry
+PASS provider errors sanitized
+PASS prompt clothing-only and image text isolation
+Passed: 125
+Failed: 0
+ALL TESTS PASSED
+EXIT: 0
+COMMAND: npm.cmd run test:gemini-adapter
+
+> forgemind-backend@0.1.0 test:gemini-adapter
+> tsx tests/test_gemini_adapter.mts
+
+PASS 503 then 503 then success uses 2s and 4s backoff
+PASS 503 exhaustion returns sanitized service-busy after exactly two retries
+PASS 429 retries and honors Retry-After seconds
+PASS Retry-After HTTP date
+PASS invalid or shorter Retry-After preserves exponential minimum
+PASS other 4xx and 5xx never retry
+PASS network exception is sanitized and never retried
+PASS transport requires exact true and nonblank key
+PASS process cap counts every attempt and stops at ten
+PASS retry cannot exceed remaining process budget
+PASS concurrent call returns service_busy and lock releases
+PASS exceptions containing a synthetic key are sanitized without logging
+Passed: 12
+EXIT: 0
+COMMAND: npm.cmd run test:photo-route
+
+> forgemind-backend@0.1.0 test:photo-route
+> tsx tests/test_photo_route.mts
+
+PASS missing attestation
+PASS false attestation
+PASS wrong-case attestation
+PASS missing consent
+PASS false consent
+PASS bad body
+PASS missing body
+PASS missing file
+PASS false PNG signature
+PASS MIME/signature mismatch
+PASS WebP explicitly unsupported by existing decoder
+PASS oversize
+PASS small dimensions
+PASS truncated PNG
+PASS missing key is generic 503 after image checks
+PASS default production transport remains disabled
+PASS injected transport cannot bypass disabled flag
+PASS cap reached returns service_busy without transport
+PASS busy process returns service_busy without transport
+PASS exact request shape uses original PNG and guarded prompt with no schema field
+PASS blocked returns vlm_invalid_response
+PASS blocked-rating returns vlm_invalid_response
+PASS no-candidates returns vlm_invalid_response
+PASS no-parts returns vlm_invalid_response
+PASS bad-finish returns vlm_invalid_response
+PASS missing-finish returns vlm_invalid_response
+PASS bad-envelope-json returns vlm_invalid_response
+PASS marker returns vlm_invalid_response
+PASS validator-reject returns vlm_invalid_response
+PASS diagnostics retain only allowlisted provider metadata and counts
+PASS untrusted finish and block values never enter diagnostics
+PASS validator diagnostic names slot without its value
+PASS validator diagnostic names pieceName without its value
+PASS validator diagnostic names type without its value
+PASS validator diagnostic names length without its value
+PASS validator diagnostic names sleeve without its value
+PASS validator diagnostic names neckline without its value
+PASS validator diagnostic names fit without its value
+PASS validator diagnostic names colorWords without its value
+PASS validator diagnostic names modelConfidence without its value
+PASS safe success log counts dropped box: not_object
+PASS safe success log counts dropped box: bad_keys
+PASS safe success log counts dropped box: not_number
+PASS safe success log counts dropped box: out_of_range
+PASS safe success log counts dropped box: non_positive_size
+PASS safe success log counts dropped box: overflow
+PASS one reason per dropped box and count survives a later validator rejection
+PASS thought-only part rejected without logging its text
+PASS mock success response has all nine projected slots
+PASS valid JPEG decoded offline
+PASS female body preserved and blocked top not placed
+PASS invalid model JSON rejected without retry
+PASS 503 exhaustion returns service_busy
+PASS other 4xx not retried
+PASS transport exception sanitized
+Passed: 55
+EXIT: 0
+COMMAND: npm.cmd run test:photo-resolver
+
+> forgemind-backend@0.1.0 test:photo-resolver
+> tsx tests/test_photo_resolver.mts
+
+PASS dropped box leaves demo projection identical to absent box
+PASS high confidence policy
+PASS medium confidence policy
+PASS low confidence policy
+PASS nearest catalog fallback tier C for known but unsupported wig style when no ready wig exists
+PASS tier C chooses actual ready library piece for incompatible top evidence
+PASS tight capri generator only maps to tier B
+PASS outer blocked for Male; no fake coat or duplicated cape
+PASS outer blocked for Female; no fake coat or duplicated cape
+PASS female blocked top has no non-blocked alternative and remains null
+PASS blocked gloves never placed or faked
+PASS unknown sentinel never crashes; tier D note and no fabricated item
+PASS strict existing validator wins for {"slot":"outer"}
+PASS strict existing validator wins for {"slot":"book"}
+PASS strict existing validator wins for {"type":"cloak"}
+PASS strict existing validator wins for {"colorWords":["#broken"]}
+PASS strict existing validator wins for {"fit":"tight"}
+PASS unknown color sentinel is omitted and noted without weakening strict validation
+PASS unsupported dress schema leaves hidden empty and outer null
+PASS response validation rejects {"file":"unknown.glb"}
+PASS response validation rejects {"color":"#broken"}
+PASS response validation rejects {"source":"fallback","tier":"A"}
+PASS response validation rejects {"placed":true,"confidence":0.1}
+PASS response validation rejects {"candidates":["unknown-piece"]}
+PASS response rejects unknown slots
+PASS response rejects blocked files and body mismatch
+Passed: 26
+EXIT: 0
+COMMAND: npm.cmd run test:health
+
+> forgemind-backend@0.1.0 test:health
+> tsx tests/test_health.mts
+
+PASS missing key with ready database and flag undefined
+PASS missing key with ready database and flag false
+PASS missing key with ready database and flag True
+PASS missing key with ready database and flag true
+PASS missing key with invalid-password database and flag undefined
+PASS missing key with invalid-password database and flag false
+PASS missing key with invalid-password database and flag True
+PASS missing key with invalid-password database and flag true
+PASS missing key with unreachable database and flag undefined
+PASS missing key with unreachable database and flag false
+PASS missing key with unreachable database and flag True
+PASS missing key with unreachable database and flag true
+PASS blank key with ready database and flag undefined
+PASS blank key with ready database and flag false
+PASS blank key with ready database and flag True
+PASS blank key with ready database and flag true
+PASS blank key with invalid-password database and flag undefined
+PASS blank key with invalid-password database and flag false
+PASS blank key with invalid-password database and flag True
+PASS blank key with invalid-password database and flag true
+PASS blank key with unreachable database and flag undefined
+PASS blank key with unreachable database and flag false
+PASS blank key with unreachable database and flag True
+PASS blank key with unreachable database and flag true
+PASS present key with ready database and flag undefined
+PASS present key with ready database and flag false
+PASS present key with ready database and flag True
+PASS present key with ready database and flag true
+PASS present key with invalid-password database and flag undefined
+PASS present key with invalid-password database and flag false
+PASS present key with invalid-password database and flag True
+PASS present key with invalid-password database and flag true
+PASS present key with unreachable database and flag undefined
+PASS present key with unreachable database and flag false
+PASS present key with unreachable database and flag True
+PASS present key with unreachable database and flag true
+Passed: 36
+EXIT: 0
+COMMAND: npm.cmd run test:learning
+
+> forgemind-backend@0.1.0 test:learning
+> tsx tests/test_learning.mts
+
+PASS curated catalog has unique IDs, uses, cues, cost and craft notes
+PASS illustration fur and pants receive catalog-only ranked reasons at Low
+PASS empty cues do not invent observed evidence; photo cues remain uncalibrated
+PASS material inputs reject hallucinated slots/cues, duplicate IDs and extra fields
+PASS corrections require exact confirmation and versioned labels-only consent
+PASS malformed/oversized snapshots and ownership IDs are rejected
+PASS snapshots are independent and retain original versus corrected values
+PASS export excludes other users, expired records and unconfirmed output
+PASS every route requires a session before material reads or correction writes
+PASS materials endpoint returns drafts, handles invalid input without writes
+PASS policy states retention, no photo storage and no automatic training
+PASS unexpected correction fields return 400 with zero writes
+PASS unconfirmed requests cause zero writes; valid confirmed request persists once
+PASS other account cannot export or delete owner labels
+PASS export is parseable NDJSON with only confirmed labels and no owner identity
+PASS store failures return sanitized 503 without echoing submitted data
+PASS owner can delete one or all labels; invalid IDs do not delete anything
+PASS retention startup sweep physically removes expired labels
+Passed: 18
+EXIT: 0
+SUPPLEMENTAL COMMAND: ts-node tests/flow1-validation.test.ts
+21 passed, 0 failed (identity and local database guard; no DB connection)
+SUPPLEMENTAL COMMAND: node tests/flow1-script-cleanup.test.cjs
+2 cleanup scenarios passed (assertion failure and cleanup rollback; fake pools only)

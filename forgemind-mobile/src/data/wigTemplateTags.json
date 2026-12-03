@@ -1,0 +1,826 @@
+[
+  {
+    "id": "bob_curly",
+    "source": "name-inferred",
+    "length": "chin",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "curly"
+  },
+  {
+    "id": "bob_eyecover_goggles",
+    "source": "name-inferred",
+    "length": "chin",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "unknown"
+  },
+  {
+    "id": "bob_inward",
+    "source": "name-inferred",
+    "length": "chin",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "unknown"
+  },
+  {
+    "id": "bob_long_lob",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "unknown"
+  },
+  {
+    "id": "bob_messy",
+    "source": "name-inferred",
+    "length": "chin",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "messy"
+  },
+  {
+    "id": "bob_straight",
+    "source": "name-inferred",
+    "length": "chin",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "straight"
+  },
+  {
+    "id": "braid_back",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "braids",
+    "texture": "unknown"
+  },
+  {
+    "id": "braid_makima_low",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "braids",
+    "texture": "unknown"
+  },
+  {
+    "id": "braid_side",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "braids",
+    "texture": "unknown"
+  },
+  {
+    "id": "braid_twin",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "twin tails",
+    "texture": "unknown"
+  },
+  {
+    "id": "bun_low_chignon",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "buns",
+    "texture": "unknown"
+  },
+  {
+    "id": "bun_odango",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "buns",
+    "texture": "unknown"
+  },
+  {
+    "id": "bun_odango_tails",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "buns",
+    "texture": "unknown"
+  },
+  {
+    "id": "bun_top",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "buns",
+    "texture": "unknown"
+  },
+  {
+    "id": "bun_topknot",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "buns",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_antenna",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_blunt_bangs",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "straight",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_center_part",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "center part",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_curly",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "curly"
+  },
+  {
+    "id": "long_eyecover",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_flip_ends",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_floor_length",
+    "source": "name-inferred",
+    "length": "very long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_front_locks",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_hime_curved_sides",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_hime_cut",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_hime_thick_sides",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_layered",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_ojou_drills",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_rimuru_mask",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_samurai_half_up",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "half-up",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_side_part",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "side-swept",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_side_swept",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "side-swept",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_straight",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "straight"
+  },
+  {
+    "id": "long_wavy",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "wavy"
+  },
+  {
+    "id": "long_wavy_shoulder",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "wavy"
+  },
+  {
+    "id": "long_windswept",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "long_wispy_bangs",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "medium_flip_layers",
+    "source": "name-inferred",
+    "length": "shoulder",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "medium_shaggy_layers",
+    "source": "name-inferred",
+    "length": "shoulder",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "medium_wolf_cut",
+    "source": "name-inferred",
+    "length": "shoulder",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_beanie",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_beret",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_boy_cut",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_buzz_cut",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_crew_cut",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_curly",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "curly"
+  },
+  {
+    "id": "short_earmuffs",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_emo_fringe",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_eyecover_ahoge",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_messy",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "messy"
+  },
+  {
+    "id": "short_mullet",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_pixie",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_pompadour",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_side_part",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "side-swept",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "short_slick_back",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "swept back",
+    "shape": "unknown",
+    "texture": "straight"
+  },
+  {
+    "id": "short_soft_ahoge",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "special_afro_puff",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "special_dreadlocks",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "dreadlocks",
+    "texture": "unknown"
+  },
+  {
+    "id": "spiky_asta_headband",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_flame",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_gojo",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_grimm",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_hero_messy",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_mohawk",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_ninja_band",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_short_ahoge",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_swept",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_swept_back",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "swept back",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_upright",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "spiky_wild",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "tail_half_twin",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "twin tails",
+    "texture": "unknown"
+  },
+  {
+    "id": "tail_half_up_bun",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "buns",
+    "texture": "unknown"
+  },
+  {
+    "id": "tail_high_long_flow",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tail_high_ponytail",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "ponytail",
+    "texture": "unknown"
+  },
+  {
+    "id": "tail_low_ponytail",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "ponytail",
+    "texture": "unknown"
+  },
+  {
+    "id": "tail_side_ponytail",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "ponytail",
+    "texture": "unknown"
+  },
+  {
+    "id": "tail_twin",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "twin tails",
+    "texture": "unknown"
+  },
+  {
+    "id": "tail_twin_drills",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "twin tails",
+    "texture": "unknown"
+  },
+  {
+    "id": "tail_twin_shako",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "twin tails",
+    "texture": "unknown"
+  },
+  {
+    "id": "tail_twin_short",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "twin tails",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_cruella",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_dipdye_bob",
+    "source": "name-inferred",
+    "length": "chin",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_fire_spiky",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "tt_frame_long",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_galaxy_twin",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "twin tails",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_hutao",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_ice_long",
+    "source": "name-inferred",
+    "length": "long",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_inosuke",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_kagari",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_kaminari",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_kaneki",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_mitsuri",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_muichiro",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_nezuko",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_pastel_ponytail",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "ponytail",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_power_horns",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_shiro",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_stocking",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_streak_spiky",
+    "source": "name-inferred",
+    "length": "short",
+    "bangs": "unknown",
+    "shape": "spiky",
+    "texture": "spiky"
+  },
+  {
+    "id": "tt_sunset_wolf",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_todoroki",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_underlayer_bob",
+    "source": "name-inferred",
+    "length": "chin",
+    "bangs": "unknown",
+    "shape": "loose",
+    "texture": "unknown"
+  },
+  {
+    "id": "tt_yugi",
+    "source": "name-inferred",
+    "length": "unknown",
+    "bangs": "unknown",
+    "shape": "unknown",
+    "texture": "unknown"
+  }
+]

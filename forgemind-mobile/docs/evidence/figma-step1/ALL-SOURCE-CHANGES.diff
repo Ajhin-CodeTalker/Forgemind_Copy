@@ -1,0 +1,700 @@
+diff --git a/src/components/badges/StatusBadge.tsx b/src/components/badges/StatusBadge.tsx
+index 5b1d8ed..a1c3329 100644
+--- a/src/components/badges/StatusBadge.tsx
++++ b/src/components/badges/StatusBadge.tsx
+@@ -8,6 +8,7 @@ import React from 'react';
+ import { View, Text, StyleSheet } from 'react-native';
+ import { typography, spacing } from '../../theme';
+ import { useTheme, ThemeColors } from '../../contexts/ThemeContext';
++import { useComponentFont } from '../../theme/useComponentFont';
+ 
+ type BadgeStatus = 'active' | 'pending' | 'completed' | 'blocked' | 'cancelled' | 'verified' | 'rejected';
+ 
+@@ -18,6 +19,7 @@ interface StatusBadgeProps {
+ 
+ export const StatusBadge: React.FC<StatusBadgeProps> = ({ status, label }) => {
+   const { themeColors } = useTheme();
++  const fontFamily = useComponentFont();
+   
+   const getStatusColor = (status: BadgeStatus) => {
+     switch (status) {
+@@ -41,31 +43,31 @@ export const StatusBadge: React.FC<StatusBadgeProps> = ({ status, label }) => {
+   };
+ 
+   const statusColor = getStatusColor(status);
++  const statusBackground = ['active', 'completed', 'verified'].includes(status)
++    ? themeColors.successTint
++    : status === 'pending' ? themeColors.warningTint : themeColors.errorTint;
+   const displayLabel = label || getStatusLabel(status);
+ 
+   return (
+-    <View style={styles.container}>
+-      <View style={[styles.dot, { backgroundColor: statusColor }]} />
+-      <Text style={[styles.label, { color: statusColor }]}>{displayLabel}</Text>
++    <View style={[styles.container, { backgroundColor: statusBackground }]}>
++      <Text style={[styles.label, { color: statusColor, fontFamily }]}>{displayLabel}</Text>
+     </View>
+   );
+ };
+ 
+ const styles = StyleSheet.create({
+   container: {
++    alignSelf: 'flex-start',
++    minWidth: 0,
++    maxWidth: '100%',
++    borderRadius: 8,
+     flexDirection: 'row',
+     alignItems: 'center',
+-    paddingVertical: spacing.xs,
+-    paddingHorizontal: spacing.sm,
+-  },
+-  dot: {
+-    width: 8,
+-    height: 8,
+-    borderRadius: 4,
+-    marginRight: spacing.xs,
++    paddingVertical: 5,
++    paddingHorizontal: 10,
+   },
+   label: {
+     ...typography.caption,
+-    fontWeight: '600',
++    flexShrink: 1,
+   },
+ });
+diff --git a/src/components/buttons/Button.tsx b/src/components/buttons/Button.tsx
+index c207710..9a799cd 100644
+--- a/src/components/buttons/Button.tsx
++++ b/src/components/buttons/Button.tsx
+@@ -14,6 +14,7 @@ import {
+ } from 'react-native';
+ import { typography, borderRadius, spacing } from '../../theme';
+ import { useTheme, ThemeColors } from '../../contexts/ThemeContext';
++import { useComponentFont } from '../../theme/useComponentFont';
+ 
+ export type ButtonVariant = 'primary' | 'secondary' | 'tertiary' | 'destructive';
+ 
+@@ -39,21 +40,23 @@ export const Button: React.FC<ButtonProps> = ({
+   sentenceCase = false,
+ }) => {
+   const { themeColors } = useTheme();
++  const fontFamily = useComponentFont();
+ 
+   const dynamicStyles = getDynamicStyles(themeColors);
+ 
+   const containerStyle = [
+     styles.base,
+     dynamicStyles[variant],
+-    disabled && styles.disabled,
++    (disabled || loading) && dynamicStyles.disabled,
+     fullWidth && styles.fullWidth,
+     style,
+   ];
+ 
+   const textStyle = [
+     styles.text,
++    { fontFamily },
+     dynamicStyles[`${variant}Text` as keyof ReturnType<typeof getDynamicStyles>] as TextStyle,
+-    disabled && dynamicStyles.disabledText,
++    (disabled || loading) && dynamicStyles.disabledText,
+   ];
+ 
+   return (
+@@ -68,7 +71,7 @@ export const Button: React.FC<ButtonProps> = ({
+     >
+       {loading ? (
+         <ActivityIndicator
+-          color={variant === 'primary' || variant === 'destructive' ? themeColors.buttonPrimaryText : themeColors.text}
++          color={disabled || loading ? themeColors.textSecondary : variant === 'primary' || variant === 'destructive' ? themeColors.buttonPrimaryText : themeColors.text}
+         />
+       ) : (
+         <Text style={textStyle}>{variant === 'primary' && !sentenceCase ? title.toUpperCase() : title}</Text>
+@@ -88,12 +91,10 @@ const getDynamicStyles = (colors: ThemeColors) => ({
+   },
+   // Secondary: Outlined with border, text matches theme
+   secondary: {
+-    backgroundColor: 'transparent',
+-    borderWidth: 1,
+-    borderColor: colors.border,
++    backgroundColor: colors.buttonSecondary,
+   },
+   secondaryText: {
+-    color: colors.text,
++    color: colors.buttonSecondaryText,
+     ...typography.buttonText,
+   },
+   // Tertiary: Text-only, theme text color
+@@ -101,7 +102,7 @@ const getDynamicStyles = (colors: ThemeColors) => ({
+     backgroundColor: 'transparent',
+   },
+   tertiaryText: {
+-    color: colors.text,
++    color: colors.buttonSecondaryText,
+     ...typography.buttonText,
+   },
+   // Destructive: Uses accent (PINK) with proper contrast
+@@ -113,13 +114,18 @@ const getDynamicStyles = (colors: ThemeColors) => ({
+     ...typography.buttonText,
+   },
+   disabledText: {
+-    color: colors.disabled,
++    color: colors.textSecondary,
++  },
++  disabled: {
++    backgroundColor: colors.disabledSurface,
+   },
+ });
+ 
+ const styles = StyleSheet.create({
+   base: {
+-    borderRadius: borderRadius.md,
++    minWidth: 0,
++    flexShrink: 1,
++    borderRadius: borderRadius.control,
+     paddingVertical: spacing.md,
+     paddingHorizontal: spacing.xl,
+     alignItems: 'center',
+@@ -129,10 +135,9 @@ const styles = StyleSheet.create({
+   fullWidth: {
+     width: '100%',
+   },
+-  disabled: {
+-    opacity: 0.5,
+-  },
+   text: {
+     ...typography.buttonText,
++    flexShrink: 1,
++    textAlign: 'center',
+   },
+ });
+diff --git a/src/components/cards/Card.tsx b/src/components/cards/Card.tsx
+index ffe4b99..4c294f9 100644
+--- a/src/components/cards/Card.tsx
++++ b/src/components/cards/Card.tsx
+@@ -15,6 +15,7 @@ import {
+ import { typography, borderRadius, spacing } from '../../theme';
+ import { useTheme, ThemeColors } from '../../contexts/ThemeContext';
+ import { Tag } from '../tags';
++import { useComponentFont } from '../../theme/useComponentFont';
+ 
+ // Standard Card: White background, 12px rounded corners, 2px elevation shadow
+ interface StandardCardProps {
+@@ -31,7 +32,7 @@ export const StandardCard: React.FC<StandardCardProps> = ({ children, style, onP
+ 
+   if (onPress) {
+     return (
+-      <TouchableOpacity onPress={onPress} activeOpacity={0.8}>
++      <TouchableOpacity accessibilityRole="button" onPress={onPress} activeOpacity={0.8}>
+         {content}
+       </TouchableOpacity>
+     );
+@@ -57,7 +58,7 @@ export const ItemCard: React.FC<ItemCardProps> = ({
+   onPress,
+ }) => {
+   const { themeColors } = useTheme();
+-  const dynamicStyles = getDynamicStyles(themeColors);
++  const dynamicStyles = getDynamicStyles(themeColors, useComponentFont());
+   
+   return (
+     <TouchableOpacity style={[dynamicStyles.itemCard, styles.itemCard]} onPress={onPress} activeOpacity={0.8}>
+@@ -94,7 +95,7 @@ export const MatchCard: React.FC<MatchCardProps> = ({
+   onPress,
+ }) => {
+   const { themeColors } = useTheme();
+-  const dynamicStyles = getDynamicStyles(themeColors);
++  const dynamicStyles = getDynamicStyles(themeColors, useComponentFont());
+   
+   return (
+     <TouchableOpacity style={[dynamicStyles.matchCard, styles.matchCard]} onPress={onPress} activeOpacity={0.8}>
+@@ -115,35 +116,43 @@ export const MatchCard: React.FC<MatchCardProps> = ({
+   );
+ };
+ 
+-const getDynamicStyles = (colors: ThemeColors) => ({
++const getDynamicStyles = (colors: ThemeColors, fontFamily?: string) => ({
+   standardCard: {
+     backgroundColor: colors.card,
++    borderColor: colors.border,
+   },
+   itemCard: {
+     backgroundColor: colors.card,
++    borderColor: colors.border,
+   },
+   itemImage: {
+     backgroundColor: colors.surface,
+   },
+   itemTitle: {
++    fontFamily,
+     color: colors.textPrimary,
+   },
+   itemPrice: {
++    fontFamily,
+     color: colors.primary,
+   },
+   matchCard: {
+     backgroundColor: colors.card,
++    borderColor: colors.border,
+   },
+   matchThumbnail: {
+     backgroundColor: colors.surface,
+   },
+   characterName: {
++    fontFamily,
+     color: colors.textPrimary,
+   },
+   variantName: {
++    fontFamily,
+     color: colors.textSecondary,
+   },
+   componentCount: {
++    fontFamily,
+     color: colors.textSecondary,
+   },
+ });
+@@ -151,24 +160,28 @@ const getDynamicStyles = (colors: ThemeColors) => ({
+ const styles = StyleSheet.create({
+   // Standard Card
+   standardCard: {
++    minWidth: 0,
++    borderWidth: 1,
+     borderRadius: borderRadius.lg,
+     padding: spacing.lg,
+-    shadowColor: '#000',
+-    shadowOffset: { width: 0, height: 2 },
+-    shadowOpacity: 0.1,
+-    shadowRadius: 4,
+-    elevation: 2,
++    shadowColor: '#2E1F5C',
++    shadowOffset: { width: 0, height: 4 },
++    shadowOpacity: 0.035,
++    shadowRadius: 14,
++    elevation: 1,
+   },
+ 
+   // Item Card (Marketplace)
+   itemCard: {
++    minWidth: 0,
++    borderWidth: 1,
+     borderRadius: borderRadius.lg,
+     overflow: 'hidden',
+-    shadowColor: '#000',
+-    shadowOffset: { width: 0, height: 2 },
+-    shadowOpacity: 0.1,
+-    shadowRadius: 4,
+-    elevation: 2,
++    shadowColor: '#2E1F5C',
++    shadowOffset: { width: 0, height: 4 },
++    shadowOpacity: 0.035,
++    shadowRadius: 14,
++    elevation: 1,
+     marginBottom: spacing.md,
+   },
+   itemImage: {
+@@ -194,14 +207,16 @@ const styles = StyleSheet.create({
+ 
+   // Match Card (Character)
+   matchCard: {
++    minWidth: 0,
++    borderWidth: 1,
+     borderRadius: borderRadius.lg,
+     flexDirection: 'row',
+     overflow: 'hidden',
+-    shadowColor: '#000',
+-    shadowOffset: { width: 0, height: 2 },
+-    shadowOpacity: 0.1,
+-    shadowRadius: 4,
+-    elevation: 2,
++    shadowColor: '#2E1F5C',
++    shadowOffset: { width: 0, height: 4 },
++    shadowOpacity: 0.035,
++    shadowRadius: 14,
++    elevation: 1,
+     marginBottom: spacing.md,
+   },
+   matchThumbnail: {
+@@ -209,6 +224,7 @@ const styles = StyleSheet.create({
+     height: 100,
+   },
+   matchContent: {
++    minWidth: 0,
+     flex: 1,
+     padding: spacing.md,
+     justifyContent: 'space-between',
+diff --git a/src/components/inputs/Input.tsx b/src/components/inputs/Input.tsx
+index 17acaed..1c56e75 100644
+--- a/src/components/inputs/Input.tsx
++++ b/src/components/inputs/Input.tsx
+@@ -16,6 +16,7 @@ import {
+ import { typography, borderRadius, spacing } from '../../theme';
+ import { useTheme, ThemeColors } from '../../contexts/ThemeContext';
+ import { toProperCase, isAllLowercase } from '../../utils/textFormatting';
++import { useComponentFont } from '../../theme/useComponentFont';
+ 
+ // Text Input: Rounded 8px, border 1px, focus state with primary color border
+ interface TextInputFieldProps {
+@@ -45,7 +46,7 @@ export const TextInputField: React.FC<TextInputFieldProps> = ({
+ }) => {
+   const [isFocused, setIsFocused] = useState(false);
+   const { themeColors } = useTheme();
+-  const dynamicStyles = getDynamicStyles(themeColors);
++  const dynamicStyles = getDynamicStyles(themeColors, useComponentFont());
+ 
+   const handleTextChange = (text: string) => {
+     // Auto-apply proper case unless it's a password, email field, or numeric field
+@@ -61,6 +62,7 @@ export const TextInputField: React.FC<TextInputFieldProps> = ({
+     <View style={styles.container}>
+       {label ? <Text style={[dynamicStyles.label, styles.label]}>{label}</Text> : null}
+       <TextInput
++        accessibilityLabel={label || placeholder}
+         style={[
+           dynamicStyles.textInput,
+           styles.textInput,
+@@ -79,7 +81,7 @@ export const TextInputField: React.FC<TextInputFieldProps> = ({
+         onFocus={() => setIsFocused(true)}
+         onBlur={() => setIsFocused(false)}
+       />
+-      {error ? <Text style={[dynamicStyles.errorText, styles.errorText]}>{error}</Text> : null}
++      {error ? <Text accessibilityRole="alert" style={[dynamicStyles.errorText, styles.errorText]}>{error}</Text> : null}
+     </View>
+   );
+ };
+@@ -104,7 +106,7 @@ export const TextAreaField: React.FC<TextAreaFieldProps> = ({
+ }) => {
+   const [isFocused, setIsFocused] = useState(false);
+   const { themeColors } = useTheme();
+-  const dynamicStyles = getDynamicStyles(themeColors);
++  const dynamicStyles = getDynamicStyles(themeColors, useComponentFont());
+ 
+   const handleTextChange = (text: string) => {
+     // Auto-apply proper case to text areas only if all lowercase
+@@ -154,7 +156,7 @@ export const DropdownField: React.FC<DropdownFieldProps> = ({
+   error,
+ }) => {
+   const { themeColors } = useTheme();
+-  const dynamicStyles = getDynamicStyles(themeColors);
++  const dynamicStyles = getDynamicStyles(themeColors, useComponentFont());
+   
+   return (
+     <View style={styles.container}>
+@@ -186,7 +188,7 @@ export const PhotoUploadField: React.FC<PhotoUploadFieldProps> = ({
+   imageCount = 0,
+ }) => {
+   const { themeColors } = useTheme();
+-  const dynamicStyles = getDynamicStyles(themeColors);
++  const dynamicStyles = getDynamicStyles(themeColors, useComponentFont());
+   
+   return (
+     <View style={styles.container}>
+@@ -201,14 +203,16 @@ export const PhotoUploadField: React.FC<PhotoUploadFieldProps> = ({
+   );
+ };
+ 
+-const getDynamicStyles = (colors: ThemeColors) => ({
++const getDynamicStyles = (colors: ThemeColors, fontFamily?: string) => ({
+   label: {
++    fontFamily,
+     color: colors.textPrimary,
+   },
+   textInput: {
++    fontFamily,
+     color: colors.textPrimary,
+     borderColor: colors.border,
+-    backgroundColor: colors.background,
++    backgroundColor: colors.card,
+   },
+   textInputFocused: {
+     borderColor: colors.primary,
+@@ -216,17 +220,20 @@ const getDynamicStyles = (colors: ThemeColors) => ({
+   },
+   textInputError: {
+     borderColor: colors.error,
++    color: colors.error,
+   },
+   textArea: {
++    fontFamily,
+     color: colors.textPrimary,
+     borderColor: colors.border,
+-    backgroundColor: colors.background,
++    backgroundColor: colors.card,
+   },
+   dropdown: {
+     borderColor: colors.border,
+-    backgroundColor: colors.background,
++    backgroundColor: colors.card,
+   },
+   dropdownText: {
++    fontFamily,
+     color: colors.textPrimary,
+   },
+   dropdownPlaceholder: {
+@@ -240,9 +247,11 @@ const getDynamicStyles = (colors: ThemeColors) => ({
+     backgroundColor: colors.surface,
+   },
+   uploadText: {
++    fontFamily,
+     color: colors.textSecondary,
+   },
+   errorText: {
++    fontFamily,
+     color: colors.error,
+   },
+ });
+@@ -258,24 +267,29 @@ const styles = StyleSheet.create({
+   },
+   textInput: {
+     ...typography.body,
++    minHeight: 52,
++    minWidth: 0,
+     borderWidth: 1,
+-    borderRadius: borderRadius.md,
++    borderRadius: borderRadius.control,
+     paddingVertical: spacing.md,
+     paddingHorizontal: spacing.lg,
+   },
+   textArea: {
+     ...typography.body,
++    minWidth: 0,
+     borderWidth: 1,
+-    borderRadius: borderRadius.md,
++    borderRadius: borderRadius.control,
+     paddingVertical: spacing.md,
+     paddingHorizontal: spacing.lg,
+   },
+   dropdown: {
++    minHeight: 52,
++    minWidth: 0,
+     flexDirection: 'row',
+     justifyContent: 'space-between',
+     alignItems: 'center',
+     borderWidth: 1,
+-    borderRadius: borderRadius.md,
++    borderRadius: borderRadius.control,
+     paddingVertical: spacing.md,
+     paddingHorizontal: spacing.lg,
+   },
+diff --git a/src/theme/colors.ts b/src/theme/colors.ts
+index 82f340e..603fed8 100644
+--- a/src/theme/colors.ts
++++ b/src/theme/colors.ts
+@@ -98,6 +98,11 @@ export const darkColors = {
+   secondary: '#7258EA',
+   tertiary: '#E0489A',
+   error: '#FF6B7A',
++  // Shared component roles; retain the existing dark palette.
++  buttonSecondary: '#2A2650',
++  buttonSecondaryText: '#B4B0D2',
++  disabledSurface: '#2A2650',
++  errorTint: withAlpha('#FF6B7A', 0.20),
+ } as const;
+ 
+ // ============================================================================
+@@ -106,24 +111,24 @@ export const darkColors = {
+ 
+ export const lightColors = {
+   // Base
+-  background: '#FBFAFF',
+-  text: '#1B1836',
+-  textSecondary: '#5A5675',
++  background: '#FAF9FF',
++  text: '#201B36',
++  textSecondary: '#716A85',
+ 
+   // Surfaces
+-  card: '#F1EFFA',
+-  border: '#DCD8EE',
++  card: '#FFFFFF',
++  border: '#E8E4F1',
+   borderStrong: '#C5BFDC',
+   raised: '#FFFFFF',
+ 
+   // States
+   disabled: '#9A97B0',
+-  hover: withAlpha('#1B1836', 0.90),
+-  pressed: '#1B1836',
+-  selected: withAlpha('#5B3FD9', 0.10),
++  hover: withAlpha('#201B36', 0.90),
++  pressed: '#201B36',
++  selected: '#F1EDFF',
+ 
+   // Buttons
+-  buttonPrimary: '#5B3FD9',
++  buttonPrimary: '#6546E8',
+   buttonPrimaryText: '#FFFFFF',
+   buttonHighlight: '#D12C86',
+   buttonHighlightText: '#FFFFFF',
+@@ -140,46 +145,50 @@ export const lightColors = {
+   toggleKnobOn: '#14122B',
+ 
+   // Tab Bar
+-  tabBarBg: '#F1EFFA',
+-  tabBarBorder: '#DCD8EE',
+-  tabBarInactive: '#5A5675',
+-  tabBarActivePill: '#5B3FD9',
++  tabBarBg: '#FFFFFF',
++  tabBarBorder: '#E8E4F1',
++  tabBarInactive: '#716A85',
++  tabBarActivePill: '#6546E8',
+   tabBarActiveIcon: '#FFFFFF',
+-  tabBarActiveLabel: '#1B1836',
++  tabBarActiveLabel: '#201B36',
+ 
+   // Overlay
+   overlay: withAlpha('#14122B', 0.60),
+   popupCard: '#FFFFFF',
+-  popupBorder: '#DCD8EE',
+-  shadow: withAlpha('#14122B', 0.12),
++  popupBorder: '#E8E4F1',
++  shadow: withAlpha('#2E1F5C', 0.035),
+ 
+   // Text on colors
+   textOnPrimary: '#FFFFFF',
+   textOnAccent: '#FFFFFF',
+ 
+   // Legacy aliases - remove after migration
+-  primary: '#5B3FD9',
+-  primaryTint: withAlpha('#5B3FD9', 0.10),
+-  primaryLight: withAlpha('#5B3FD9', 0.20),
+-  primaryDark: '#4A2FB5',
+-  surface: '#F1EFFA',
++  primary: '#6546E8',
++  primaryTint: '#F1EDFF',
++  primaryLight: withAlpha('#6546E8', 0.20),
++  primaryDark: '#4930B5',
++  surface: '#F1EDFF',
+   surfaceDark: '#E7E3F6',
+-  borderLight: '#DCD8EE',
+-  textPrimary: '#1B1836',
++  borderLight: '#E8E4F1',
++  textPrimary: '#201B36',
+   textDisabled: '#9A97B0',
+-  focus: '#5B3FD9',
+-  success: '#17794C',
+-  successTint: withAlpha('#17794C', 0.10),
+-  warning: '#A85F00',
+-  warningTint: withAlpha('#A85F00', 0.10),
++  focus: '#6546E8',
++  success: '#18765A',
++  successTint: '#E9F7EF',
++  warning: '#946016',
++  warningTint: '#FFF4DD',
+   info: '#1F6FB5',
+   infoTint: withAlpha('#1F6FB5', 0.10),
+   backdrop: withAlpha('#14122B', 0.60),
+-  backgroundLight: '#FBFAFF',
++  backgroundLight: '#FAF9FF',
+   backgroundDark: '#14122B',
+-  secondary: '#5B3FD9',
++  secondary: '#6546E8',
+   tertiary: '#D12C86',
+-  error: '#C62839',
++  error: '#BA3955',
++  buttonSecondary: '#F1EDFF',
++  buttonSecondaryText: '#4930B5',
++  disabledSurface: '#E8E4F1',
++  errorTint: '#FFF0F3',
+ } as const;
+ 
+ // ============================================================================
+@@ -198,7 +207,7 @@ export const layout = {
+   },
+ 
+   // Screen
+-  screenPadding: 16,
++  screenPadding: 24,
+   headerHeight: 56,
+ 
+   // Rows
+@@ -207,7 +216,7 @@ export const layout = {
+ 
+   // Sizes
+   iconSize: 24,
+-  radiusCard: 12,
++  radiusCard: 16,
+   radiusPill: 999,
+   radiusToggle: 999,
+ 
+@@ -218,7 +227,7 @@ export const layout = {
+   // Typography
+   textTitle: 24,
+   textSection: 18,
+-  textBody: 16,
++  textBody: 14,
+   textSmall: 12,
+ 
+   // Gaps
+@@ -277,4 +286,4 @@ export const colors = new Proxy<ThemeColors>({} as ThemeColors, {
+     }
+     return undefined;
+   },
+-});
+\ No newline at end of file
++});
+diff --git a/src/theme/spacing.ts b/src/theme/spacing.ts
+index 8f9611d..a578484 100644
+--- a/src/theme/spacing.ts
++++ b/src/theme/spacing.ts
+@@ -16,7 +16,8 @@ export const spacing = {
+ export const borderRadius = {
+   sm: 4,
+   md: 8,
+-  lg: 12,
+-  xl: 20,
++  control: 12,
++  lg: 16,
++  xl: 24,
+   full: 9999,
+ } as const;
+diff --git a/src/theme/typography.ts b/src/theme/typography.ts
+index f3fc3f5..6210cf6 100644
+--- a/src/theme/typography.ts
++++ b/src/theme/typography.ts
+@@ -10,17 +10,17 @@ export const typography = {
+   h1: {
+     fontSize: 32,
+     fontWeight: '700' as TextStyle['fontWeight'], // Bold
+-    lineHeight: 40,
++    lineHeight: 38,
+   },
+   h2: {
+     fontSize: 24,
+-    fontWeight: '600' as TextStyle['fontWeight'], // Semibold
+-    lineHeight: 32,
++    fontWeight: '700' as TextStyle['fontWeight'], // Bold
++    lineHeight: 30,
+   },
+   h3: {
+-    fontSize: 20,
++    fontSize: 18,
+     fontWeight: '600' as TextStyle['fontWeight'], // Semibold
+-    lineHeight: 28,
++    lineHeight: 24,
+   },
+   bodyLarge: {
+     fontSize: 16,
+@@ -30,18 +30,23 @@ export const typography = {
+   body: {
+     fontSize: 14,
+     fontWeight: '400' as TextStyle['fontWeight'], // Regular
+-    lineHeight: 20,
++    lineHeight: 21,
+   },
+   caption: {
+     fontSize: 12,
+-    fontWeight: '400' as TextStyle['fontWeight'], // Regular
+-    lineHeight: 16,
++    fontWeight: '500' as TextStyle['fontWeight'], // Medium
++    lineHeight: 18,
+   },
+   buttonText: {
+     fontSize: 14,
+     fontWeight: '600' as TextStyle['fontWeight'], // Semibold
+     lineHeight: 20,
+   },
++  micro: {
++    fontSize: 10,
++    fontWeight: '600' as TextStyle['fontWeight'],
++    lineHeight: 14,
++  },
+ } as const;
+ 
+ export type TypographyVariant = keyof typeof typography;

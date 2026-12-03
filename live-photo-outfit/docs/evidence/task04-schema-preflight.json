@@ -1,0 +1,728 @@
+{
+  "read_only": true,
+  "environment": "loopback development database",
+  "tables": [
+    {
+      "table_name": "app_settings"
+    },
+    {
+      "table_name": "attire_usage_history"
+    },
+    {
+      "table_name": "audit_events"
+    },
+    {
+      "table_name": "budget_line_items"
+    },
+    {
+      "table_name": "calendar_entries"
+    },
+    {
+      "table_name": "characters"
+    },
+    {
+      "table_name": "chat_messages"
+    },
+    {
+      "table_name": "chat_threads"
+    },
+    {
+      "table_name": "commitment_change_log"
+    },
+    {
+      "table_name": "components"
+    },
+    {
+      "table_name": "contest_criteria"
+    },
+    {
+      "table_name": "contest_opt_ins"
+    },
+    {
+      "table_name": "diary_entries"
+    },
+    {
+      "table_name": "email_otp_requests"
+    },
+    {
+      "table_name": "event_participant_applications"
+    },
+    {
+      "table_name": "events"
+    },
+    {
+      "table_name": "group_meetups"
+    },
+    {
+      "table_name": "guest_logistics"
+    },
+    {
+      "table_name": "holder_verification_records"
+    },
+    {
+      "table_name": "inventory_item_history"
+    },
+    {
+      "table_name": "invite_meetup_participants"
+    },
+    {
+      "table_name": "invite_meetups"
+    },
+    {
+      "table_name": "item_ownership_history"
+    },
+    {
+      "table_name": "listing_photos"
+    },
+    {
+      "table_name": "listings"
+    },
+    {
+      "table_name": "live_location_sessions"
+    },
+    {
+      "table_name": "marketplace_strikes"
+    },
+    {
+      "table_name": "marketplace_user_status"
+    },
+    {
+      "table_name": "meetup_members"
+    },
+    {
+      "table_name": "offer_items"
+    },
+    {
+      "table_name": "outfit_corrections"
+    },
+    {
+      "table_name": "owned_attire"
+    },
+    {
+      "table_name": "permitted_categories"
+    },
+    {
+      "table_name": "pgmigrations"
+    },
+    {
+      "table_name": "planning_ledger"
+    },
+    {
+      "table_name": "planning_plans"
+    },
+    {
+      "table_name": "portfolio_photos"
+    },
+    {
+      "table_name": "project_milestones"
+    },
+    {
+      "table_name": "projects"
+    },
+    {
+      "table_name": "public_event_listings"
+    },
+    {
+      "table_name": "sessions"
+    },
+    {
+      "table_name": "structured_offers"
+    },
+    {
+      "table_name": "tasks"
+    },
+    {
+      "table_name": "trade_events"
+    },
+    {
+      "table_name": "trade_items"
+    },
+    {
+      "table_name": "trades"
+    },
+    {
+      "table_name": "transaction_milestones"
+    },
+    {
+      "table_name": "user_marketplace_participant_types"
+    },
+    {
+      "table_name": "user_notification_state"
+    },
+    {
+      "table_name": "users"
+    },
+    {
+      "table_name": "value_references"
+    },
+    {
+      "table_name": "variant_components"
+    },
+    {
+      "table_name": "variants"
+    }
+  ],
+  "columns": [
+    {
+      "table_name": "outfit_corrections",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "outfit_corrections",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "outfit_corrections",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "outfit_corrections",
+      "column_name": "expires_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "outfit_corrections",
+      "column_name": "data",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_ledger",
+      "column_name": "plan_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_ledger",
+      "column_name": "version",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_ledger",
+      "column_name": "kind",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_ledger",
+      "column_name": "before_state",
+      "data_type": "jsonb",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_ledger",
+      "column_name": "after_state",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_ledger",
+      "column_name": "reason",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_ledger",
+      "column_name": "actor_user_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_ledger",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "table_name": "planning_plans",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "table_name": "planning_plans",
+      "column_name": "owner_user_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_plans",
+      "column_name": "project_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_plans",
+      "column_name": "currency",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_plans",
+      "column_name": "budget_total",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_plans",
+      "column_name": "contingency",
+      "data_type": "bigint",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "planning_plans",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "table_name": "planning_plans",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "table_name": "projects",
+      "column_name": "project_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "table_name": "projects",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "character_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "variant_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "project_name",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "stated_budget",
+      "data_type": "numeric",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "stated_skill_level",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "start_date",
+      "data_type": "date",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "target_completion_date",
+      "data_type": "date",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "linked_event_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_name": "projects",
+      "column_name": "opted_in_readiness_sharing",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "column_default": "false"
+    },
+    {
+      "table_name": "projects",
+      "column_name": "status",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "column_default": "'planning'::character varying"
+    },
+    {
+      "table_name": "projects",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "table_name": "projects",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "task_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "project_id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "task_description",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "task_order",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "difficulty_rating",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "technique_tags",
+      "data_type": "jsonb",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "estimated_time_hours",
+      "data_type": "numeric",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "actual_completion_date",
+      "data_type": "date",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "actual_time_spent_hours",
+      "data_type": "numeric",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "status",
+      "data_type": "character varying",
+      "is_nullable": "NO",
+      "column_default": "'pending'::character varying"
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    }
+  ],
+  "constraints": [
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_budget_total_check",
+      "definition": "CHECK ((budget_total >= 0))"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_budget_total_not_null",
+      "definition": "NOT NULL budget_total"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_contingency_check",
+      "definition": "CHECK ((contingency >= 0))"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_contingency_not_null",
+      "definition": "NOT NULL contingency"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_created_at_not_null",
+      "definition": "NOT NULL created_at"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_currency_not_null",
+      "definition": "NOT NULL currency"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_id_not_null",
+      "definition": "NOT NULL id"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_owner_user_id_fkey",
+      "definition": "FOREIGN KEY (owner_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_owner_user_id_not_null",
+      "definition": "NOT NULL owner_user_id"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_pkey",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_project_id_fkey",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(project_id) ON DELETE SET NULL"
+    },
+    {
+      "table_name": "planning_plans",
+      "conname": "planning_plans_updated_at_not_null",
+      "definition": "NOT NULL updated_at"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_character_id_fkey",
+      "definition": "FOREIGN KEY (character_id) REFERENCES characters(character_id) ON DELETE RESTRICT"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_character_id_not_null",
+      "definition": "NOT NULL character_id"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_created_at_not_null",
+      "definition": "NOT NULL created_at"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_linked_event_id_fkey",
+      "definition": "FOREIGN KEY (linked_event_id) REFERENCES events(event_id) ON DELETE SET NULL"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_opted_in_readiness_sharing_not_null",
+      "definition": "NOT NULL opted_in_readiness_sharing"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_pkey",
+      "definition": "PRIMARY KEY (project_id)"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_project_id_not_null",
+      "definition": "NOT NULL project_id"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_project_name_not_null",
+      "definition": "NOT NULL project_name"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_start_date_not_null",
+      "definition": "NOT NULL start_date"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_stated_skill_level_check",
+      "definition": "CHECK (((stated_skill_level)::text = ANY ((ARRAY['beginner'::character varying, 'intermediate'::character varying, 'advanced'::character varying, 'expert'::character varying])::text[])))"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_stated_skill_level_not_null",
+      "definition": "NOT NULL stated_skill_level"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_status_check",
+      "definition": "CHECK (((status)::text = ANY ((ARRAY['planning'::character varying, 'in-progress'::character varying, 'completed'::character varying, 'abandoned'::character varying])::text[])))"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_status_not_null",
+      "definition": "NOT NULL status"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_updated_at_not_null",
+      "definition": "NOT NULL updated_at"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_user_id_fkey",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_user_id_not_null",
+      "definition": "NOT NULL user_id"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_variant_id_fkey",
+      "definition": "FOREIGN KEY (variant_id) REFERENCES variants(variant_id) ON DELETE RESTRICT"
+    },
+    {
+      "table_name": "projects",
+      "conname": "projects_variant_id_not_null",
+      "definition": "NOT NULL variant_id"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_created_at_not_null",
+      "definition": "NOT NULL created_at"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_difficulty_rating_check",
+      "definition": "CHECK (((difficulty_rating >= 1) AND (difficulty_rating <= 5)))"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_pkey",
+      "definition": "PRIMARY KEY (task_id)"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_project_id_fkey",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(project_id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_project_id_not_null",
+      "definition": "NOT NULL project_id"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_status_check",
+      "definition": "CHECK (((status)::text = ANY ((ARRAY['pending'::character varying, 'in-progress'::character varying, 'completed'::character varying, 'skipped'::character varying])::text[])))"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_status_not_null",
+      "definition": "NOT NULL status"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_task_description_not_null",
+      "definition": "NOT NULL task_description"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_task_id_not_null",
+      "definition": "NOT NULL task_id"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_task_order_not_null",
+      "definition": "NOT NULL task_order"
+    },
+    {
+      "table_name": "tasks",
+      "conname": "tasks_updated_at_not_null",
+      "definition": "NOT NULL updated_at"
+    }
+  ],
+  "ordinary_backend": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/planning/linked/task04-readonly-probe",
+      "status": 404,
+      "error": "not_found"
+    },
+    {
+      "method": "GET",
+      "path": "/planning/11111111-1111-4111-8111-111111111111",
+      "status": 401,
+      "error": "invalid_session"
+    },
+    {
+      "method": "POST",
+      "path": "/planning",
+      "status": 401,
+      "error": "invalid_session"
+    }
+  ]
+}

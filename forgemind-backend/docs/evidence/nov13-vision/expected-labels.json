@@ -1,0 +1,158 @@
+{
+  "label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+  "fixtures": [
+    {
+      "name": "simple",
+      "expected": [
+        "wig",
+        "top",
+        "bottom",
+        "shoes"
+      ],
+      "width": 256,
+      "height": 320,
+      "label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rule_keys": [
+        "confirmed_expected",
+        "comparison"
+      ]
+    },
+    {
+      "name": "layered",
+      "expected": [
+        "wig",
+        "outerwear",
+        "top",
+        "bottom",
+        "shoes"
+      ],
+      "width": 256,
+      "height": 320,
+      "label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rule_keys": [
+        "confirmed_expected",
+        "comparison",
+        "layered"
+      ]
+    },
+    {
+      "name": "armor",
+      "expected": [
+        "armor",
+        "gloves",
+        "boots"
+      ],
+      "width": 256,
+      "height": 320,
+      "label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rule_keys": [
+        "confirmed_expected",
+        "comparison"
+      ]
+    },
+    {
+      "name": "dress-accessories",
+      "expected": [
+        "dress",
+        "necklace",
+        "earrings",
+        "shoes"
+      ],
+      "width": 256,
+      "height": 320,
+      "label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rule_keys": [
+        "confirmed_expected",
+        "comparison"
+      ]
+    },
+    {
+      "name": "small-details",
+      "expected": [
+        "belt",
+        "bag",
+        "gloves",
+        "neckwear"
+      ],
+      "width": 256,
+      "height": 320,
+      "label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rule_keys": [
+        "confirmed_expected",
+        "comparison",
+        "small_details"
+      ]
+    },
+    {
+      "name": "obstructed",
+      "expected": [
+        "visible upper garment"
+      ],
+      "width": 256,
+      "height": 320,
+      "label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rule_keys": [
+        "confirmed_expected",
+        "comparison",
+        "obstructed"
+      ],
+      "uncertain_or_not_visible": [
+        "lower garments"
+      ]
+    },
+    {
+      "name": "full-body",
+      "expected": [
+        "wig",
+        "top",
+        "bottom",
+        "boots",
+        "staff"
+      ],
+      "width": 256,
+      "height": 320,
+      "label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rule_keys": [
+        "confirmed_expected",
+        "comparison"
+      ]
+    },
+    {
+      "name": "low-resolution",
+      "expected": [
+        "top",
+        "bottom",
+        "footwear"
+      ],
+      "width": 64,
+      "height": 80,
+      "label_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+      "scoring_rule_keys": [
+        "confirmed_expected",
+        "comparison",
+        "low_resolution"
+      ],
+      "not_scored": [
+        "fine details not reasonably identifiable at 64x80"
+      ]
+    }
+  ],
+  "reviewed_on": "2026-11-13",
+  "review_scope": "Owner accepted all eight high-level feature sets, subject to visibility and distinguishability. No accuracy improvement established.",
+  "scoring_rules": {
+    "confirmed_expected": "Count only clearly visible components as confirmed expected labels.",
+    "layered": "Count individual garments separately only when visually distinguishable.",
+    "small_details": "Count belt, bag, gloves and neckwear separately only when each is visually distinguishable.",
+    "obstructed": "Lower garments remain uncertain or not visible; do not require their identification.",
+    "low_resolution": "Do not penalize missing fine details that cannot reasonably be identified at the supplied resolution.",
+    "comparison": "Use the same reviewed reference and visibility rules across compared implementations. Successful schema validation is not recognition accuracy; provider failures are availability outcomes."
+  },
+  "ambiguity_notes": {
+    "layered": "Green strips may be panels or separate neckwear; score separate garments only when distinguishable. Do not require a particular unverified layer construction.",
+    "armor": "Gray shoulder/chest/hand/lower-leg blocks represent the high-level armor/glove/boot expectations; original materials and protective function are not observable.",
+    "dress-accessories": "The yellow chest disc has no clearly drawn chain. Necklace versus brooch/badge is ambiguous; accept an explicitly uncertain ornament description and do not force a necklace.",
+    "small-details": "Belt, bag outline, white hand blocks and red neck strip are separate only to the extent each can be distinguished at the supplied resolution.",
+    "obstructed": "The gray occluder is not a costume component; lower garments are not visible.",
+    "low-resolution": "No required fine accessories, seam, closure, texture or construction details."
+  }
+}

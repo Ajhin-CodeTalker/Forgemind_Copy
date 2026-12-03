@@ -1,0 +1,117 @@
+diff --git a/docs/evidence/figma-step1/Button.before.tsx.txt b/src/components/buttons/Button.tsx
+index 1bb1528..9a799cd 100644
+--- a/docs/evidence/figma-step1/Button.before.tsx.txt
++++ b/src/components/buttons/Button.tsx
+@@ -14,6 +14,7 @@ import {
+ } from 'react-native';
+ import { typography, borderRadius, spacing } from '../../theme';
+ import { useTheme, ThemeColors } from '../../contexts/ThemeContext';
++import { useComponentFont } from '../../theme/useComponentFont';
+ 
+ export type ButtonVariant = 'primary' | 'secondary' | 'tertiary' | 'destructive';
+ 
+@@ -39,21 +40,23 @@ export const Button: React.FC<ButtonProps> = ({
+   sentenceCase = false,
+ }) => {
+   const { themeColors } = useTheme();
++  const fontFamily = useComponentFont();
+ 
+   const dynamicStyles = getDynamicStyles(themeColors);
+ 
+   const containerStyle = [
+     styles.base,
+     dynamicStyles[variant],
+-    disabled && styles.disabled,
++    (disabled || loading) && dynamicStyles.disabled,
+     fullWidth && styles.fullWidth,
+     style,
+   ];
+ 
+   const textStyle = [
+     styles.text,
++    { fontFamily },
+     dynamicStyles[`${variant}Text` as keyof ReturnType<typeof getDynamicStyles>] as TextStyle,
+-    disabled && dynamicStyles.disabledText,
++    (disabled || loading) && dynamicStyles.disabledText,
+   ];
+ 
+   return (
+@@ -68,7 +71,7 @@ export const Button: React.FC<ButtonProps> = ({
+     >
+       {loading ? (
+         <ActivityIndicator
+-          color={variant === 'primary' || variant === 'destructive' ? themeColors.buttonPrimaryText : themeColors.text}
++          color={disabled || loading ? themeColors.textSecondary : variant === 'primary' || variant === 'destructive' ? themeColors.buttonPrimaryText : themeColors.text}
+         />
+       ) : (
+         <Text style={textStyle}>{variant === 'primary' && !sentenceCase ? title.toUpperCase() : title}</Text>
+@@ -88,12 +91,10 @@ const getDynamicStyles = (colors: ThemeColors) => ({
+   },
+   // Secondary: Outlined with border, text matches theme
+   secondary: {
+-    backgroundColor: 'transparent',
+-    borderWidth: 1,
+-    borderColor: colors.border,
++    backgroundColor: colors.buttonSecondary,
+   },
+   secondaryText: {
+-    color: colors.text,
++    color: colors.buttonSecondaryText,
+     ...typography.buttonText,
+   },
+   // Tertiary: Text-only, theme text color
+@@ -101,7 +102,7 @@ const getDynamicStyles = (colors: ThemeColors) => ({
+     backgroundColor: 'transparent',
+   },
+   tertiaryText: {
+-    color: colors.text,
++    color: colors.buttonSecondaryText,
+     ...typography.buttonText,
+   },
+   // Destructive: Uses accent (PINK) with proper contrast
+@@ -113,7 +114,10 @@ const getDynamicStyles = (colors: ThemeColors) => ({
+     ...typography.buttonText,
+   },
+   disabledText: {
+-    color: colors.disabled,
++    color: colors.textSecondary,
++  },
++  disabled: {
++    backgroundColor: colors.disabledSurface,
+   },
+ });
+ 
+@@ -121,7 +125,7 @@ const styles = StyleSheet.create({
+   base: {
+     minWidth: 0,
+     flexShrink: 1,
+-    borderRadius: borderRadius.md,
++    borderRadius: borderRadius.control,
+     paddingVertical: spacing.md,
+     paddingHorizontal: spacing.xl,
+     alignItems: 'center',
+@@ -131,9 +135,6 @@ const styles = StyleSheet.create({
+   fullWidth: {
+     width: '100%',
+   },
+-  disabled: {
+-    opacity: 0.5,
+-  },
+   text: {
+     ...typography.buttonText,
+     flexShrink: 1,
+
+diff --git a/docs/evidence/figma-step1/CHANGELOG.before.md b/CHANGELOG.md
+index 12f3ded..5181f68 100644
+--- a/docs/evidence/figma-step1/CHANGELOG.before.md
++++ b/CHANGELOG.md
+@@ -1,3 +1,9 @@
++## 2026-11-11 — Figma Step 1: theme and shared components
++
++- Applied Figma light palette, type scale and corner tokens while retaining dark mode. Adapted existing Button, Input, Card and StatusBadge props/logic; added local Inter loading and archived exact Figma foundation SVGs.
++- Validation and limits: see docs/reports/SESSION-2026-11-11-FIGMA-STEP1.md and docs/evidence/figma-step1. Shared-component browser fixture covers 320/360/390/768/1366 in light/dark; full-app and native acceptance remain unverified.
++- Navigation/screens/backend unchanged. No packages, migrations/schema changes, uploads, Gemini calls or production sample data. Stop here for owner review.
++
+ ## 2026-11-11 ? Task 07 offline costume-intelligence batch
+ 
+ - Added validated Gemini costume overview/component/material/construction proposals through existing consent, upload and review boundaries. Draft acceptance preserves IDs/history; final confirmation remains explicit. Confirmed details feed shared resource candidates and existing selective task planning.

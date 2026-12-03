@@ -1,0 +1,186 @@
+[
+  {
+    "id": "8782fc5f-6c4d-4ce0-84e0-5c322e5495af",
+    "project_id": null,
+    "budget_total": "500000",
+    "contingency": "100000",
+    "version": "1",
+    "kind": "create",
+    "reason": "Create plan",
+    "slots": {
+      "component:accessory-1794221794421-wibamons7de": {
+        "cap": 450000,
+        "type": "top",
+        "label": "Task03 cape",
+        "spent": 0,
+        "bought": false,
+        "locked": false,
+        "status": "unknown",
+        "planned": null,
+        "estimate": null,
+        "component_id": "accessory-1794221794421-wibamons7de"
+      }
+    }
+  },
+  {
+    "id": "27f7767b-2449-4745-95b5-e41a98cd8b3b",
+    "project_id": null,
+    "budget_total": "500000",
+    "contingency": "50000",
+    "version": "1",
+    "kind": "create",
+    "reason": "Create plan",
+    "slots": {
+      "component:race-cape": {
+        "cap": 450000,
+        "type": "top",
+        "label": "Task03 lock race",
+        "spent": 0,
+        "bought": false,
+        "locked": false,
+        "status": "unknown",
+        "planned": null,
+        "estimate": null,
+        "component_id": "race-cape"
+      }
+    }
+  },
+  {
+    "id": "8782fc5f-6c4d-4ce0-84e0-5c322e5495af",
+    "project_id": null,
+    "budget_total": "500000",
+    "contingency": "100000",
+    "version": "2",
+    "kind": "plan_edit",
+    "reason": "set_actual_total: component:accessory-1794221794421-wibamons7de",
+    "slots": {
+      "component:accessory-1794221794421-wibamons7de": {
+        "cap": 450000,
+        "type": "top",
+        "label": "Task03 cape",
+        "spent": 50000,
+        "bought": false,
+        "locked": false,
+        "status": "ok",
+        "planned": null,
+        "estimate": null,
+        "component_id": "accessory-1794221794421-wibamons7de"
+      }
+    }
+  },
+  {
+    "id": "8782fc5f-6c4d-4ce0-84e0-5c322e5495af",
+    "project_id": null,
+    "budget_total": "500000",
+    "contingency": "100000",
+    "version": "3",
+    "kind": "spend",
+    "reason": "add_expense: component:accessory-1794221794421-wibamons7de",
+    "slots": {
+      "component:accessory-1794221794421-wibamons7de": {
+        "cap": 450000,
+        "type": "top",
+        "label": "Task03 cape",
+        "spent": 80000,
+        "bought": false,
+        "locked": false,
+        "status": "ok",
+        "planned": null,
+        "estimate": null,
+        "component_id": "accessory-1794221794421-wibamons7de"
+      }
+    }
+  },
+  {
+    "id": "8782fc5f-6c4d-4ce0-84e0-5c322e5495af",
+    "project_id": null,
+    "budget_total": "500000",
+    "contingency": "100000",
+    "version": "4",
+    "kind": "plan_edit",
+    "reason": "set_actual_total: component:accessory-1794221794421-wibamons7de",
+    "slots": {
+      "component:accessory-1794221794421-wibamons7de": {
+        "cap": 450000,
+        "type": "top",
+        "label": "Task03 cape",
+        "spent": 100000,
+        "bought": false,
+        "locked": false,
+        "status": "ok",
+        "planned": null,
+        "estimate": null,
+        "component_id": "accessory-1794221794421-wibamons7de"
+      }
+    }
+  },
+  {
+    "id": "8782fc5f-6c4d-4ce0-84e0-5c322e5495af",
+    "project_id": null,
+    "budget_total": "500000",
+    "contingency": "100000",
+    "version": "5",
+    "kind": "plan_edit",
+    "reason": "set_confirmed_price: component:accessory-1794221794421-wibamons7de",
+    "slots": {
+      "component:accessory-1794221794421-wibamons7de": {
+        "cap": 450000,
+        "type": "top",
+        "label": "Task03 cape",
+        "spent": 100000,
+        "bought": false,
+        "locked": false,
+        "status": "ok",
+        "planned": 120000,
+        "estimate": null,
+        "component_id": "accessory-1794221794421-wibamons7de"
+      }
+    }
+  },
+  {
+    "id": "8782fc5f-6c4d-4ce0-84e0-5c322e5495af",
+    "project_id": null,
+    "budget_total": "500000",
+    "contingency": "100000",
+    "version": "6",
+    "kind": "plan_edit",
+    "reason": "set_ceiling: component:accessory-1794221794421-wibamons7de",
+    "slots": {
+      "component:accessory-1794221794421-wibamons7de": {
+        "cap": 400000,
+        "type": "top",
+        "label": "Task03 cape",
+        "spent": 100000,
+        "bought": false,
+        "locked": true,
+        "status": "ok",
+        "planned": 120000,
+        "estimate": null,
+        "component_id": "accessory-1794221794421-wibamons7de"
+      }
+    }
+  },
+  {
+    "id": "8782fc5f-6c4d-4ce0-84e0-5c322e5495af",
+    "project_id": null,
+    "budget_total": "500000",
+    "contingency": "100000",
+    "version": "7",
+    "kind": "plan_edit",
+    "reason": "set_actual_total: component:accessory-1794221794421-wibamons7de",
+    "slots": {
+      "component:accessory-1794221794421-wibamons7de": {
+        "cap": 400000,
+        "type": "top",
+        "label": "Task03 cape",
+        "spent": 100000,
+        "bought": false,
+        "locked": true,
+        "status": "ok",
+        "planned": 120000,
+        "estimate": null,
+        "component_id": "accessory-1794221794421-wibamons7de"
+      }
+    }
+  }
+]

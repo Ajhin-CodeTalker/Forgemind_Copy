@@ -1,0 +1,214 @@
+
+--- logisticsRules.checkCompletion / getMissingFields ---
+PASS  complete entry reports no missing fields
+PASS  complete entry isComplete is true
+PASS  whitespace-only arrival_date counts as missing
+PASS  whitespace-only stage_time_preference counts as missing (performer)
+PASS  plate_number not required when parking_needs is none
+PASS  plate_number required when parking_needs is valet
+PASS  entourage_size 0 counts as ANSWERED (not missing)
+PASS  entourage_size null counts as missing
+PASS  entourage_size 0 leaves the entry complete
+PASS  stage_time_preference not required for non-performers
+
+--- logisticsRules.getUrgency boundaries (today = 2026-09-24) ---
+PASS  +1 day  -> critical
+PASS  +3 days -> urgent
+PASS  +7 days -> reminder
+PASS  +8 days -> on_track
+PASS  +30 days -> on_track
+PASS  past deadline while incomplete -> critical with reason "Past deadline"
+PASS  today (0 days) -> critical
+PASS  complete entry ignores the deadline entirely
+PASS  incomplete entry used above really is incomplete
+
+--- offerRules.getAllowedOfferTypes ---
+PASS  physical goods category allows purchase + trade
+PASS  Commissions & Crafting Services allows commission only
+PASS  Photography Services allows commission only
+PASS  isOfferTypeAllowed rejects purchase on a commission category
+PASS  isOfferTypeAllowed accepts commission on a commission category
+
+--- listingScreener.screenListing ---
+PASS  "gun" in title is blocked
+PASS  "fire arm" (spaced) in description is blocked
+PASS  "firearm" is blocked
+PASS  mixed case "Real GUn" is blocked (case-insensitive)
+PASS  a normal wig listing passes
+FAIL  the shipped category list has 8 entries (the prompt expected 9)
+        expected 8
+        actual   7
+PASS  unknown category is blocked before the keyword check
+PASS  a blocked listing does not reveal which term tripped it
+
+--- formatCurrency.formatPHP ---
+PASS  0 -> ₱0.00
+PASS  1000 -> ₱1,000.00
+PASS  1234567 -> ₱1,234,567.00
+PASS  99.5 -> ₱99.50
+PASS  negative renders as ₱-50.00 (known sign-order defect, report only)
+PASS  every positive output is ₱ then grouped digits then 2 decimals
+PASS  ₱ is U+20B1, not a bare dollar sign
+
+--- colorNames.getColorName ---
+PASS  Known white palette_id returns White
+PASS  Known black palette_id returns Black
+PASS  Unknown palette_id falls back to nearest match
+PASS  Red hex with no palette_id returns a name
+PASS  purple hex ignores coarse blue palette id
+PASS  muted purple hex remains Purple
+PASS  pale purple is Lavender
+PASS  label maps to itself: White
+PASS  label maps to itself: Off-white
+PASS  label maps to itself: Cream
+PASS  label maps to itself: Beige
+PASS  label maps to itself: Light Gray
+PASS  label maps to itself: Silver
+PASS  label maps to itself: Gray
+PASS  label maps to itself: Dark Gray
+PASS  label maps to itself: Charcoal
+PASS  label maps to itself: Black
+PASS  label maps to itself: Red
+PASS  label maps to itself: Dark Red
+PASS  label maps to itself: Maroon
+PASS  label maps to itself: Burgundy
+PASS  label maps to itself: Orange
+PASS  label maps to itself: Peach
+PASS  label maps to itself: Yellow
+PASS  label maps to itself: Gold
+PASS  label maps to itself: Mustard
+PASS  label maps to itself: Light Green
+PASS  label maps to itself: Green
+PASS  label maps to itself: Dark Green
+PASS  label maps to itself: Olive
+PASS  label maps to itself: Mint
+PASS  label maps to itself: Teal
+PASS  label maps to itself: Cyan
+PASS  label maps to itself: Sky Blue
+PASS  label maps to itself: Blue
+PASS  label maps to itself: Navy
+PASS  label maps to itself: Dark Blue
+PASS  label maps to itself: Blue-gray
+PASS  label maps to itself: Lavender
+PASS  label maps to itself: Light Purple
+PASS  label maps to itself: Purple
+PASS  label maps to itself: Dark Purple
+PASS  label maps to itself: Violet
+PASS  label maps to itself: Pink
+PASS  label maps to itself: Light Pink
+PASS  label maps to itself: Hot Pink
+PASS  label maps to itself: Magenta
+PASS  label maps to itself: Brown
+PASS  label maps to itself: Light Brown
+PASS  label maps to itself: Tan
+PASS  display names are unique
+PASS  two black colors show higher-share swatch only
+PASS  unknown shares keep first swatch
+PASS  empty target colors produce no swatches
+PASS  empty card says No target colors
+
+--- warningMessages ---
+PASS  Known glove warning maps to plain text
+PASS  Known accessory style warning maps to plain text
+PASS  Known accessory review warning maps to plain text
+PASS  Unknown warning passes through unchanged
+PASS  getUniqueWarnings removes duplicates
+PASS  getUniqueWarnings maps each warning
+PASS  tolerant warning: segmentation has no glove class
+PASS  tolerant warning: hand regions can include skin
+PASS  tolerant warning: slot mask is missing or small
+PASS  tolerant warning: no slot mask
+PASS  tolerant warning: no unmasked color pixels
+PASS  tolerant warning: no style vocabulary for accessory
+PASS  tolerant warning: accessory components may include props or effects
+PASS  tolerant warning: style model unavailable
+PASS  tolerant warning: evaluation baseline has no style model
+PASS  exact AI glove warning maps
+PASS  three warnings mapping to same text render once
+PASS  unknown warning retains whitespace and case
+PASS  plain confidence words shared by cards and preview
+PASS  other rows collapse to one counted line
+PASS  empty unsupported items have no summary
+PASS  warning groups preserve piece order and deduplicate
+PASS  unknown grouped warning is unchanged
+PASS  empty warning groups
+PASS  no warnings for manual pieces
+PASS  grouped warning has piece-relative wording: segmentation has no glove class
+PASS  grouped warning has piece-relative wording: hand regions can include skin
+PASS  grouped warning has piece-relative wording: slot mask is missing or small
+PASS  grouped warning has piece-relative wording: no slot mask
+PASS  grouped warning has piece-relative wording: no unmasked color pixels
+PASS  grouped warning has piece-relative wording: no style vocabulary for accessory
+PASS  grouped warning has piece-relative wording: accessory components may include props or effects
+PASS  grouped warning has piece-relative wording: style model unavailable
+PASS  grouped warning has piece-relative wording: evaluation baseline has no style model
+
+--- dateHelpers (UTC+8 handling at 03:00) ---
+PASS  daysBetween is a plain calendar diff
+PASS  daysBetween is negative when reversed
+PASS  daysBetween same day is 0
+PASS  at 19:00Z the UTC slice is still the previous calendar day
+PASS  at +08:00 the same instant is already the next calendar day
+PASS  the two disagree, which is the bug to avoid
+PASS  getTodayLocal() does NOT use the UTC slice
+PASS  toLocalDateString-style local day is used, not toISOString
+PASS  isDateInPast is date-only, no clock time
+PASS  isDateTodayOrFuture rejects a past date
+PASS  formatCountdown past -> "Past"
+PASS  formatCountdown 0 days -> "Today"
+
+--- CommitmentLogContext diff: a no-op edit writes nothing ---
+PASS  addLogEntry is declared exactly once in the context
+PASS  addLogEntry maps the caller diff 1:1 and never adds a synthetic row
+PASS  LogisticsContext.tsx: guards on changes.length === 0 before logging
+PASS  LogisticsContext.tsx: returns success without logging when there are no changes
+PASS  LogisticsContext.tsx: declares changes as an empty array and fills it by comparison
+PASS  EventsContext.tsx: guards on changes.length === 0 before logging
+PASS  EventsContext.tsx: returns success without logging when there are no changes
+PASS  EventsContext.tsx: declares changes as an empty array and fills it by comparison
+PASS  one log row is produced per changed field
+PASS  the caller diffs each tracked field explicitly
+
+--- FLOW-1 next steps, identity, capabilities and navigation ---
+PASS  no brief statuses
+PASS  no brief first action
+PASS  brief saved statuses
+PASS  brief saved first action
+PASS  partial review statuses
+PASS  partial review first action
+PASS  confirmed, capability off statuses
+PASS  confirmed, capability off first action
+PASS  confirmed, capability on statuses
+PASS  confirmed, capability on first action
+PASS  budget saved statuses
+PASS  budget saved first action
+PASS  changed reference statuses
+PASS  changed reference first action
+PASS  wrong brief review statuses
+PASS  wrong brief review first action
+PASS  disabled budget has no action
+PASS  saved destination replaces confirm history
+PASS  invalid item name null
+PASS  invalid item name undefined
+PASS  invalid item name 
+PASS  invalid item name   
+PASS  invalid item name null
+PASS  invalid item name 4
+PASS  invalid category null
+PASS  invalid category 
+PASS  invalid category   
+PASS  invalid category null
+PASS  valid identity
+PASS  null-safe legacy item label
+PASS  backfilled title comes from stored evidence
+PASS  missing fields label
+PASS  real item name wins
+PASS  capability flag must be boolean
+
+================================
+passed: 183
+failed: 1
+
+failing assertions:
+  - the shipped category list has 8 entries (the prompt expected 9)
+================================

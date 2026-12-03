@@ -1,0 +1,50 @@
+{
+  "gender": "female",
+  "file": "Bottom_LongSkirt_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\Female_Models\\Bottom_LongSkirt_Female.glb",
+  "sha256": "a27647148d417ce65634d50735aa7cbb1a4f3ef8c7b0650356b02be3ac622409",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 1456,
+  "inside": 0,
+  "minGapMM": 18.56331638236504,
+  "maxGapMM": 279.64327020045414,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 0.0673076923076923,
+  "supportVertices": 208,
+  "supportRegionMinimumY": 0.9201939836144447,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.94988,
+    0.08538,
+    0.08538
+  ],
+  "targetMin": 0.08538,
+  "targetMax": 0.94988,
+  "bbox": {
+    "min": [
+      -0.41797178983688354,
+      0.13288475573062897,
+      -0.2839132845401764
+    ],
+    "max": [
+      0.4176913797855377,
+      1.0076727867126465,
+      0.22730886936187744
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "pelvis",
+      "foot.L",
+      "foot.R"
+    ],
+    "maxGapMM": 340,
+    "intentionalFlare": true
+  },
+  "pass": true,
+  "status": "passed"
+}

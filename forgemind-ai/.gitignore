@@ -1,0 +1,90 @@
+# Datasets and trained model artifacts
+datasets/
+models/
+chracters_datasets/
+marketplace_datasets/
+
+# Note: moderation/ is a Python package (source code), NOT ignored
+
+# Model artifacts (individual files)
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.onnx
+*.safetensors
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Media files (raw training data)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.mov
+*.flac
+*.ogg
+*.webm
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+api_out.log
+api_err.log
+flask.log
+train.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local reference model downloads (never commit weights)
+models/reference/
+dataset_paths.json
+
+garment_catalog/details/
+garment_catalog/sheets/

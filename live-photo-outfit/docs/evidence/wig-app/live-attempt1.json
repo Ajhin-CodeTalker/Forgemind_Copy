@@ -1,0 +1,52 @@
+{
+  "console": [],
+  "errors": [],
+  "results": [],
+  "url": "http://127.0.0.1:8097",
+  "fixture": "Declared cached account/inventory and confirmed review fixtures; no analysis service; external HTTP blocked.",
+  "wigs": [
+    {
+      "id": "bob-male",
+      "failure": "TimeoutError: Waiting failed: 25000ms exceeded",
+      "state": {
+        "error": "No R3F canvas store"
+      }
+    },
+    {
+      "id": "long_straight-male",
+      "failure": "TimeoutError: Waiting failed: 25000ms exceeded",
+      "state": {
+        "error": "No R3F canvas store"
+      }
+    },
+    {
+      "id": "template-male",
+      "failure": "TimeoutError: Waiting failed: 25000ms exceeded",
+      "state": {
+        "error": "No R3F canvas store"
+      }
+    },
+    {
+      "id": "bob-female",
+      "failure": "TimeoutError: Waiting failed: 25000ms exceeded",
+      "state": {
+        "error": "No R3F canvas store"
+      }
+    },
+    {
+      "id": "long_straight-female",
+      "failure": "TimeoutError: Waiting failed: 25000ms exceeded",
+      "state": {
+        "error": "No R3F canvas store"
+      }
+    },
+    {
+      "id": "template-female",
+      "failure": "TimeoutError: Waiting failed: 25000ms exceeded",
+      "state": {
+        "error": "No R3F canvas store"
+      }
+    }
+  ],
+  "blockedNotSelectable": true
+}

@@ -1,0 +1,49 @@
+{
+  "gender": "female",
+  "file": "Accessory_HighCollar_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Female\\Accessory_HighCollar_Female.glb",
+  "sha256": "9733dcbb83805703056cf37a252fe6f0592ceedde5e8fbafd60300de5e1b0809",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 156,
+  "inside": 24,
+  "minGapMM": 0.6014837324694459,
+  "maxGapMM": 104.6574120059713,
+  "triangleCrossingPairs": 73,
+  "supportFraction": 0.32051282051282054,
+  "supportVertices": 156,
+  "supportRegionMinimumY": 1.5010002851486206,
+  "floatPass": false,
+  "landmarkHeights": [
+    1.501,
+    1.5959999999999999
+  ],
+  "targetMin": 1.501,
+  "targetMax": 1.5959999999999999,
+  "bbox": {
+    "min": [
+      -0.24514999985694885,
+      1.5010002851486206,
+      -0.14526887238025665
+    ],
+    "max": [
+      0.24514999985694885,
+      1.59600031375885,
+      0.09128505736589432
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "top",
+    "mode": "collar",
+    "range": [
+      0.79,
+      0.84
+    ],
+    "maxGapMM": 80
+  },
+  "pass": false,
+  "status": "failed"
+}

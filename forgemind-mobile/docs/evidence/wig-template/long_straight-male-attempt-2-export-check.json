@@ -1,0 +1,158 @@
+{
+  "id": "long_straight",
+  "gender": "Male",
+  "status": "ready",
+  "proceduralFirstDraft": true,
+  "labelStatus": "UNVERIFIED",
+  "checks": {
+    "triBudget": true,
+    "insideVerts": true,
+    "minimumGap": true,
+    "layers": true,
+    "sway": true,
+    "material": true,
+    "headParent": true,
+    "bbox": true
+  },
+  "layers": [
+    {
+      "name": "Wig_Cap",
+      "tris": 998,
+      "vertices": 520,
+      "insideVerts": 0,
+      "minGap": 0.005999948363751173,
+      "swayMin": 0.0,
+      "swayMax": 0.0,
+      "material": [
+        "Wig_Hair"
+      ]
+    },
+    {
+      "name": "Wig_Back",
+      "tris": 1792,
+      "vertices": 924,
+      "insideVerts": 0,
+      "minGap": 0.005999967455863953,
+      "swayMin": 0.0,
+      "swayMax": 1.0,
+      "material": [
+        "Wig_Hair"
+      ]
+    },
+    {
+      "name": "Wig_Mid",
+      "tris": 1792,
+      "vertices": 924,
+      "insideVerts": 0,
+      "minGap": 0.008261383511126041,
+      "swayMin": 0.0,
+      "swayMax": 1.0,
+      "material": [
+        "Wig_Hair"
+      ]
+    },
+    {
+      "name": "Wig_Top",
+      "tris": 1792,
+      "vertices": 924,
+      "insideVerts": 0,
+      "minGap": 0.013026502914726734,
+      "swayMin": 0.0,
+      "swayMax": 1.0,
+      "material": [
+        "Wig_Hair"
+      ]
+    },
+    {
+      "name": "Wig_Fringe",
+      "tris": 1024,
+      "vertices": 528,
+      "insideVerts": 0,
+      "minGap": 0.03227897360920906,
+      "swayMin": 0.0,
+      "swayMax": 1.0,
+      "material": [
+        "Wig_Hair"
+      ]
+    }
+  ],
+  "tris": 7398,
+  "insideVerts": 0,
+  "minGap": 0.005999948363751173,
+  "landmarks": {
+    "center": [
+      -0.00048454105854034424,
+      -0.017978914082050323,
+      1.7724378108978271
+    ],
+    "radius": [
+      0.09418017417192459,
+      0.11115240305662155,
+      0.12747275829315186
+    ],
+    "bounds": [
+      [
+        -0.09466471523046494,
+        -0.12913131713867188,
+        1.6449650526046753
+      ],
+      [
+        0.09369563311338425,
+        0.09317348897457123,
+        1.899910569190979
+      ]
+    ],
+    "hairline": 1.8183280038833618,
+    "ears": 1.7545916247367859,
+    "jaw": 1.6602617835998534,
+    "neck": [
+      0.0,
+      0.04014306142926216,
+      1.5198864936828613
+    ],
+    "headMatrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.08860643208026886,
+        -0.996066689491272,
+        0.00019048899412155151
+      ],
+      [
+        0.0,
+        0.9960668087005615,
+        -0.08860640227794647,
+        1.6528948545455933
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "sourceHashBefore": "b0a6bc0d472fc6369d5fb511ad5a8fd1c43c2d7a2ed607654b7b75fe4c72fb3a",
+  "sourceHashAfter": "b0a6bc0d472fc6369d5fb511ad5a8fd1c43c2d7a2ed607654b7b75fe4c72fb3a",
+  "bbox": [
+    [
+      -0.12218839675188065,
+      -0.15504029393196106,
+      1.6200932264328003
+    ],
+    [
+      0.12121931463479996,
+      0.11721663177013397,
+      1.9304168224334717
+    ]
+  ],
+  "limitation": "Vertex inside/gap gate; triangle crossings and visual target require separate review.",
+  "presetFile": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\tools\\wigs\\long_straight_attempt2.json",
+  "presetSha256": "b7505479f9c7bce0c5b88a9813583ad2363eb208da8fe6d6b6dca2dd1cea1ef3",
+  "configSha256": "f15f331f0752908f559f5151e5d01d9427cc486b40221a53dccf775d4c4785c3"
+}

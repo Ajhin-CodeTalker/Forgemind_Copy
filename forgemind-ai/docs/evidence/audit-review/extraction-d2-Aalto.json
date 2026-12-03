@@ -1,0 +1,221 @@
+{
+  "components": [
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "pigtails",
+          "score": 25.52377
+        },
+        {
+          "label": "bangs",
+          "score": 25.3744
+        },
+        {
+          "label": "crew-cut",
+          "score": 25.28582
+        }
+      ],
+      "colors": [],
+      "style": "pigtails",
+      "type": "wig",
+      "warnings": [
+        "Slot mask is missing or small; color/presence is uncertain.",
+        "No unmasked color pixels. Please check."
+      ],
+      "zone": [
+        0.25727069351230425,
+        0.15883668903803133,
+        0.6532438478747203,
+        0.3270693512304251
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "coat",
+          "score": 26.49712
+        },
+        {
+          "label": "jacket",
+          "score": 26.46272
+        },
+        {
+          "label": "armor",
+          "score": 25.31523
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#1F201B",
+          "palette_id": "black",
+          "share": 0.46545
+        },
+        {
+          "hex": "#2C2D29",
+          "palette_id": "gray-dark",
+          "share": 0.24442
+        },
+        {
+          "hex": "#41413C",
+          "palette_id": "gray-dark",
+          "share": 0.04308
+        }
+      ],
+      "style": "coat",
+      "type": "top",
+      "warnings": [],
+      "zone": [
+        0.12527964205816555,
+        0.15883668903803133,
+        0.785234899328859,
+        0.901565995525727
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "wrist-length",
+          "score": 24.3123
+        },
+        {
+          "label": "elbow-length",
+          "score": 23.6328
+        },
+        {
+          "label": "armored-gloves",
+          "score": 23.53302
+        }
+      ],
+      "colors": [],
+      "style": "wrist-length",
+      "type": "gloves",
+      "warnings": [
+        "Hand regions can include skin or nearby clothing. Please check.",
+        "Segmentation has no glove class; glove presence/color is not established. Please review manually.",
+        "Slot mask is missing or small; color/presence is uncertain.",
+        "No unmasked color pixels. Please check."
+      ],
+      "zone": [
+        0.12527964205816555,
+        0.5121252796420581,
+        0.785234899328859,
+        0.6971812080536914
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "trousers",
+          "score": 25.79017
+        },
+        {
+          "label": "dress",
+          "score": 25.77494
+        },
+        {
+          "label": "cargo",
+          "score": 25.65736
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#1B1C18",
+          "palette_id": "black",
+          "share": 0.54177
+        },
+        {
+          "hex": "#151612",
+          "palette_id": "black",
+          "share": 0.15745
+        },
+        {
+          "hex": "#41433A",
+          "palette_id": "gray-dark",
+          "share": 0.06958
+        }
+      ],
+      "style": "trousers",
+      "type": "bottom",
+      "warnings": [],
+      "zone": [
+        0.3624161073825503,
+        0.5391498881431768,
+        0.6845637583892618,
+        1.0
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "sandals",
+          "score": 24.42547
+        },
+        {
+          "label": "armored-boots",
+          "score": 24.07909
+        },
+        {
+          "label": "flats",
+          "score": 23.85167
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#8F908C",
+          "palette_id": "gray",
+          "share": 0.55458
+        },
+        {
+          "hex": "#80817C",
+          "palette_id": "gray",
+          "share": 0.1761
+        },
+        {
+          "hex": "#21221D",
+          "palette_id": "black",
+          "share": 0.10996
+        }
+      ],
+      "style": "sandals",
+      "type": "shoes",
+      "warnings": [],
+      "zone": [
+        0.378076062639821,
+        0.46756152125279643,
+        0.4809843400447427,
+        0.5615212527964206
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [],
+      "colors": [],
+      "style": null,
+      "type": "accessory",
+      "warnings": [
+        "No style vocabulary for accessory.",
+        "Slot mask is missing or small; color/presence is uncertain.",
+        "No unmasked color pixels. Please check."
+      ],
+      "zone": [
+        0.2902684563758389,
+        0.20930648769574944,
+        0.6202460850111857,
+        0.3438926174496645
+      ]
+    }
+  ],
+  "image": {
+    "height": 447,
+    "width": 447
+  },
+  "method": "segmentation",
+  "mode": "full",
+  "schema_version": 1,
+  "warnings": []
+}

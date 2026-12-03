@@ -1,0 +1,830 @@
+[
+  {
+    "image": "luck-voltia_reference_1.jpg",
+    "result": {
+      "schema_version": 1,
+      "image": {
+        "width": 278,
+        "height": 676
+      },
+      "method": "fallback",
+      "mode": "full",
+      "components": [
+        {
+          "type": "wig",
+          "zone": [
+            0.26330935251798565,
+            0.03698224852071006,
+            0.8158273381294965,
+            0.22248520710059172
+          ],
+          "colors": [
+            {
+              "hex": "#FFFFFE",
+              "share": 0.35963,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#E4CFB1",
+              "share": 0.12821,
+              "palette_id": "tan"
+            },
+            {
+              "hex": "#D1B88C",
+              "share": 0.04026,
+              "palette_id": "tan"
+            }
+          ],
+          "style": "ponytail",
+          "candidates": [
+            {
+              "label": "ponytail",
+              "score": 25.26452
+            },
+            {
+              "label": "short",
+              "score": 25.2547
+            },
+            {
+              "label": "messy",
+              "score": 24.87226
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "top",
+          "zone": [
+            0.24489208633093523,
+            0.22248520710059172,
+            0.8342446043165467,
+            0.5285650887573965
+          ],
+          "colors": [
+            {
+              "hex": "#25201A",
+              "share": 0.10595,
+              "palette_id": "black"
+            },
+            {
+              "hex": "#21211A",
+              "share": 0.07845,
+              "palette_id": "black"
+            },
+            {
+              "hex": "#C4D9CC",
+              "share": 0.06411,
+              "palette_id": "gray-light"
+            }
+          ],
+          "style": "armor",
+          "candidates": [
+            {
+              "label": "armor",
+              "score": 23.73041
+            },
+            {
+              "label": "crop-top",
+              "score": 22.92041
+            },
+            {
+              "label": "cardigan",
+              "score": 22.8729
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "gloves",
+          "zone": [
+            0.07913669064748201,
+            0.42653846153846153,
+            1.0,
+            0.6305917159763315
+          ],
+          "colors": [
+            {
+              "hex": "#FFFFFF",
+              "share": 0.28702,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#C2DBCE",
+              "share": 0.24522,
+              "palette_id": "gray-light"
+            },
+            {
+              "hex": "#BAD9C9",
+              "share": 0.08778,
+              "palette_id": "gray-light"
+            }
+          ],
+          "style": "gauntlets",
+          "candidates": [
+            {
+              "label": "gauntlets",
+              "score": 24.51239
+            },
+            {
+              "label": "fingerless",
+              "score": 22.84759
+            },
+            {
+              "label": "gloves",
+              "score": 22.07147
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check.",
+            "Hand regions can include skin or nearby clothing. Please check."
+          ]
+        },
+        {
+          "type": "bottom",
+          "zone": [
+            0.26330935251798565,
+            0.5007396449704142,
+            0.8158273381294965,
+            0.8253698224852071
+          ],
+          "colors": [
+            {
+              "hex": "#FFFFFE",
+              "share": 0.30122,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#C2DCCF",
+              "share": 0.18671,
+              "palette_id": "gray-light"
+            },
+            {
+              "hex": "#2B4749",
+              "share": 0.10825,
+              "palette_id": "gray-dark"
+            }
+          ],
+          "style": "culottes",
+          "candidates": [
+            {
+              "label": "culottes",
+              "score": 28.04801
+            },
+            {
+              "label": "armor-legs",
+              "score": 27.77868
+            },
+            {
+              "label": "skirt",
+              "score": 27.464
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "shoes",
+          "zone": [
+            0.21726618705035972,
+            0.8253698224852071,
+            0.8618705035971223,
+            0.9644970414201184
+          ],
+          "colors": [
+            {
+              "hex": "#FFFFFE",
+              "share": 0.58889,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#A3915A",
+              "share": 0.08803,
+              "palette_id": "tan"
+            },
+            {
+              "hex": "#A48E59",
+              "share": 0.04116,
+              "palette_id": "tan"
+            }
+          ],
+          "style": "armored-boots",
+          "candidates": [
+            {
+              "label": "armored-boots",
+              "score": 29.48882
+            },
+            {
+              "label": "boots",
+              "score": 27.60749
+            },
+            {
+              "label": "sandals",
+              "score": 27.45256
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "accessory",
+          "zone": [
+            0.30935251798561153,
+            0.09263313609467455,
+            0.7697841726618705,
+            0.2410355029585799
+          ],
+          "colors": [
+            {
+              "hex": "#FEFEFD",
+              "share": 0.1825,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#E4D0B6",
+              "share": 0.12984,
+              "palette_id": "tan"
+            },
+            {
+              "hex": "#D1B88C",
+              "share": 0.04922,
+              "palette_id": "tan"
+            }
+          ],
+          "style": null,
+          "candidates": [],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check.",
+            "No style vocabulary for accessory."
+          ]
+        }
+      ],
+      "warnings": [
+        "Fixed proportion zones; person detection was not established. Please check."
+      ]
+    }
+  },
+  {
+    "image": "luck-voltia_reference_2.jpg",
+    "result": {
+      "schema_version": 1,
+      "image": {
+        "width": 800,
+        "height": 1200
+      },
+      "method": "fallback",
+      "mode": "full",
+      "components": [
+        {
+          "type": "wig",
+          "zone": [
+            0.24275256222547587,
+            0.1533203125,
+            0.7865300146412886,
+            0.294921875
+          ],
+          "colors": [
+            {
+              "hex": "#FFFFFF",
+              "share": 0.62914,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#E6C999",
+              "share": 0.07594,
+              "palette_id": "tan"
+            },
+            {
+              "hex": "#DDBD8C",
+              "share": 0.05072,
+              "palette_id": "tan"
+            }
+          ],
+          "style": "short",
+          "candidates": [
+            {
+              "label": "short",
+              "score": 24.53826
+            },
+            {
+              "label": "ponytail",
+              "score": 24.038
+            },
+            {
+              "label": "bun",
+              "score": 23.99725
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "top",
+          "zone": [
+            0.22462664714494876,
+            0.294921875,
+            0.8046559297218154,
+            0.528564453125
+          ],
+          "colors": [
+            {
+              "hex": "#FFFFFF",
+              "share": 0.24043,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#BADBCB",
+              "share": 0.14899,
+              "palette_id": "gray-light"
+            },
+            {
+              "hex": "#28211E",
+              "share": 0.06884,
+              "palette_id": "black"
+            }
+          ],
+          "style": "armor",
+          "candidates": [
+            {
+              "label": "armor",
+              "score": 27.11533
+            },
+            {
+              "label": "hoodie",
+              "score": 24.95772
+            },
+            {
+              "label": "crop-top",
+              "score": 24.86883
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "gloves",
+          "zone": [
+            0.06149341142020498,
+            0.45068359375,
+            0.9677891654465594,
+            0.6064453125
+          ],
+          "colors": [
+            {
+              "hex": "#BBDCCC",
+              "share": 0.25189,
+              "palette_id": "gray-light"
+            },
+            {
+              "hex": "#FFFFFF",
+              "share": 0.20811,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#739287",
+              "share": 0.05759,
+              "palette_id": "gray"
+            }
+          ],
+          "style": "gauntlets",
+          "candidates": [
+            {
+              "label": "gauntlets",
+              "score": 23.26503
+            },
+            {
+              "label": "armored-gloves",
+              "score": 21.90357
+            },
+            {
+              "label": "gloves",
+              "score": 21.22792
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check.",
+            "Hand regions can include skin or nearby clothing. Please check."
+          ]
+        },
+        {
+          "type": "bottom",
+          "zone": [
+            0.24275256222547587,
+            0.50732421875,
+            0.7865300146412886,
+            0.755126953125
+          ],
+          "colors": [
+            {
+              "hex": "#FFFFFF",
+              "share": 0.40734,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#BBDCCC",
+              "share": 0.20804,
+              "palette_id": "gray-light"
+            },
+            {
+              "hex": "#739187",
+              "share": 0.06292,
+              "palette_id": "gray"
+            }
+          ],
+          "style": "culottes",
+          "candidates": [
+            {
+              "label": "culottes",
+              "score": 26.02467
+            },
+            {
+              "label": "sweatpants",
+              "score": 25.95131
+            },
+            {
+              "label": "shorts",
+              "score": 25.68225
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "shoes",
+          "zone": [
+            0.19743777452415812,
+            0.755126953125,
+            0.8318448023426062,
+            0.861328125
+          ],
+          "colors": [
+            {
+              "hex": "#FFFFFF",
+              "share": 0.88253,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#AA914F",
+              "share": 0.03625,
+              "palette_id": "tan"
+            },
+            {
+              "hex": "#A8924F",
+              "share": 0.0144,
+              "palette_id": "tan"
+            }
+          ],
+          "style": "combat-boots",
+          "candidates": [
+            {
+              "label": "combat-boots",
+              "score": 21.58917
+            },
+            {
+              "label": "knee-high",
+              "score": 21.33991
+            },
+            {
+              "label": "platform",
+              "score": 21.20514
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "accessory",
+          "zone": [
+            0.28806734992679356,
+            0.19580078125,
+            0.7412152269399708,
+            0.30908203125
+          ],
+          "colors": [
+            {
+              "hex": "#FFFFFF",
+              "share": 0.51332,
+              "palette_id": "white"
+            },
+            {
+              "hex": "#E6C999",
+              "share": 0.08407,
+              "palette_id": "tan"
+            },
+            {
+              "hex": "#EBD1B5",
+              "share": 0.06924,
+              "palette_id": "tan"
+            }
+          ],
+          "style": null,
+          "candidates": [],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check.",
+            "No style vocabulary for accessory."
+          ]
+        }
+      ],
+      "warnings": [
+        "Fixed proportion zones; person detection was not established. Please check."
+      ]
+    }
+  },
+  {
+    "image": "luck-voltia_reference_3.jpg",
+    "result": {
+      "schema_version": 1,
+      "image": {
+        "width": 642,
+        "height": 644
+      },
+      "method": "fallback",
+      "mode": "full",
+      "components": [
+        {
+          "type": "wig",
+          "zone": [
+            0.2,
+            0.0,
+            0.8,
+            0.2
+          ],
+          "colors": [
+            {
+              "hex": "#5C6694",
+              "share": 0.32918,
+              "palette_id": "gray"
+            },
+            {
+              "hex": "#CCADA7",
+              "share": 0.15317,
+              "palette_id": "silver"
+            },
+            {
+              "hex": "#5A6186",
+              "share": 0.09377,
+              "palette_id": "gray"
+            }
+          ],
+          "style": "ponytail",
+          "candidates": [
+            {
+              "label": "ponytail",
+              "score": 25.59365
+            },
+            {
+              "label": "bun",
+              "score": 25.54387
+            },
+            {
+              "label": "spiky",
+              "score": 24.79644
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "top",
+          "zone": [
+            0.18,
+            0.2,
+            0.82,
+            0.53
+          ],
+          "colors": [
+            {
+              "hex": "#CFB5B3",
+              "share": 0.43304,
+              "palette_id": "silver"
+            },
+            {
+              "hex": "#5D6795",
+              "share": 0.13597,
+              "palette_id": "gray"
+            },
+            {
+              "hex": "#6875A1",
+              "share": 0.05245,
+              "palette_id": "gray"
+            }
+          ],
+          "style": "crop-top",
+          "candidates": [
+            {
+              "label": "crop-top",
+              "score": 24.50598
+            },
+            {
+              "label": "tank-top",
+              "score": 23.70135
+            },
+            {
+              "label": "armor",
+              "score": 22.34687
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "gloves",
+          "zone": [
+            0.0,
+            0.42,
+            1.0,
+            0.64
+          ],
+          "colors": [
+            {
+              "hex": "#CEB3B0",
+              "share": 0.33623,
+              "palette_id": "silver"
+            },
+            {
+              "hex": "#5F6A9A",
+              "share": 0.21348,
+              "palette_id": "gray"
+            },
+            {
+              "hex": "#707AA2",
+              "share": 0.16946,
+              "palette_id": "gray"
+            }
+          ],
+          "style": "wrist-length",
+          "candidates": [
+            {
+              "label": "wrist-length",
+              "score": 20.63074
+            },
+            {
+              "label": "fingerless",
+              "score": 20.41893
+            },
+            {
+              "label": "gloves",
+              "score": 20.20233
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check.",
+            "Hand regions can include skin or nearby clothing. Please check."
+          ]
+        },
+        {
+          "type": "bottom",
+          "zone": [
+            0.2,
+            0.5,
+            0.8,
+            0.85
+          ],
+          "colors": [
+            {
+              "hex": "#CCB1AE",
+              "share": 0.22387,
+              "palette_id": "silver"
+            },
+            {
+              "hex": "#BEA2A3",
+              "share": 0.16207,
+              "palette_id": "silver"
+            },
+            {
+              "hex": "#494D70",
+              "share": 0.14182,
+              "palette_id": "gray-dark"
+            }
+          ],
+          "style": "shorts",
+          "candidates": [
+            {
+              "label": "shorts",
+              "score": 29.68638
+            },
+            {
+              "label": "jeans",
+              "score": 28.30981
+            },
+            {
+              "label": "joggers",
+              "score": 28.11554
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "shoes",
+          "zone": [
+            0.15,
+            0.85,
+            0.85,
+            1.0
+          ],
+          "colors": [
+            {
+              "hex": "#664B56",
+              "share": 0.20568,
+              "palette_id": "gray-dark"
+            },
+            {
+              "hex": "#898FAC",
+              "share": 0.12344,
+              "palette_id": "gray"
+            },
+            {
+              "hex": "#7A809F",
+              "share": 0.10149,
+              "palette_id": "gray"
+            }
+          ],
+          "style": "heels",
+          "candidates": [
+            {
+              "label": "heels",
+              "score": 23.60026
+            },
+            {
+              "label": "sandals",
+              "score": 23.58619
+            },
+            {
+              "label": "boots",
+              "score": 23.58102
+            }
+          ],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check."
+          ]
+        },
+        {
+          "type": "accessory",
+          "zone": [
+            0.25,
+            0.06,
+            0.75,
+            0.22
+          ],
+          "colors": [
+            {
+              "hex": "#5D6896",
+              "share": 0.25594,
+              "palette_id": "gray"
+            },
+            {
+              "hex": "#CCADA7",
+              "share": 0.16221,
+              "palette_id": "silver"
+            },
+            {
+              "hex": "#C29D9A",
+              "share": 0.10144,
+              "palette_id": "silver"
+            }
+          ],
+          "style": null,
+          "candidates": [],
+          "band": "low",
+          "warnings": [
+            "Fixed proportion zones; person detection was not established. Please check.",
+            "No style vocabulary for accessory."
+          ]
+        }
+      ],
+      "warnings": [
+        "Fixed proportion zones; person detection was not established. Please check."
+      ]
+    }
+  }
+]

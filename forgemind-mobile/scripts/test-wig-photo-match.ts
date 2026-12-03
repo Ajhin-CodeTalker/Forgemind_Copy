@@ -1,0 +1,17 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { analyzeCutout } from '../src/utils/photoCutout';
+import { matchInventoryTemplate } from '../src/utils/inventoryTemplateMatcher';
+import { getColorName } from '../src/utils/colorNames';
+import { projectLook } from '../src/utils/projectLook';
+import { createEmptyOutfit } from '../src/utils/outfitStore';
+import { keepUserWigChoice } from '../src/utils/wigPhotoMatching';
+
+test('no photo evidence gives no automatic hair template, regardless of title',()=>{for(const body of ['female','male'] as const){assert.equal(matchInventoryTemplate({type:'wig',style:'bun_top'},body).template_key,null);}});
+test('different silhouette features select different shapes without a bun',()=>{for(const body of ['female','male'] as const){const one=matchInventoryTemplate({type:'wig',cutout:{wigFeatures:{length:'short',tails:0,bun:false,texture:'straight',confidence:1}}},body);const two=matchInventoryTemplate({type:'wig',cutout:{wigFeatures:{length:'long',tails:2,bun:false,confidence:1}}},body);assert.equal(one.template_key,null);assert.equal(two.template_key,null);assert.notEqual(one.suggestions?.[0],two.suggestions?.[0]);assert.ok(![...(one.suggestions||[]),...(two.suggestions||[])].some(x=>x?.includes('bun_')));}});
+test('an invalid automatic saved template cannot bypass no match',()=>{const outfit={...createEmptyOutfit(),templateSelections:{hair:{itemId:'w',piece:{type:'wig'},template:'hair/bun_top',source:'auto' as const,on:true}}};const item={attire_id:'w'} as any;const look=projectLook('female',outfit,null,[item],[{category:'hair',id:'bun_top',asset:1}] as any);assert.equal(look.entries.length,0);assert.ok(look.missing.includes('No close match'));});
+test('test_02 photo produces color and silhouette evidence',()=>{const program="from PIL import Image; import json; im=Image.open('test_inventory_images/test_02.jpg').convert('RGBA').resize((80,80)); print(json.dumps(list(im.tobytes())))"; const rgba=JSON.parse(execFileSync('..\\forgemind-ai\\.venv\\Scripts\\python.exe',['-c',program],{encoding:'utf8'}));const cutout=analyzeCutout(rgba,80,80)!;const match=matchInventoryTemplate({type:'wig',cutout},'female');console.log(JSON.stringify({features:cutout.wigFeatures,color:getColorName(undefined,cutout.mainColor!),match:match.template_key,alternatives:match.alternatives}));assert.equal(getColorName(undefined,cutout.mainColor!),'Light Blue');assert.equal(match.template_key,null);assert.ok(match.suggestions?.length);assert.ok(!match.suggestions.some(x=>x.includes('bun_')));});
+test('model labels map to hair templates, and bun is excluded without image evidence',()=>{for(const body of ['female','male'] as const){const match=matchInventoryTemplate({type:'wig',cutout:{wigFeatures:{length:'medium',tails:0,bun:false,confidence:.5,styleCandidates:[{label:'medium',score:30.94188},{label:'pigtails',score:30.44305},{label:'ponytail',score:30.31593},{label:'bun',score:31}]}}},body);assert.equal(match.template_key,null);assert.deepEqual(match.suggestions,['hair/medium_flip_layers','hair/tail_twin','hair/tail_high_ponytail']);}});
+
+test('rescan preserves a user wig choice',()=>{assert.equal(keepUserWigChoice({itemId:'wig',source:'user'},undefined,'wig'),true);assert.equal(keepUserWigChoice(undefined,{source:'user'},'wig'),true);assert.equal(keepUserWigChoice({itemId:'other',source:'user'},undefined,'wig'),false);});

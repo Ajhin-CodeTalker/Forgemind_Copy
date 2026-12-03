@@ -1,0 +1,266 @@
+﻿[
+    {
+        "Path":  "dist/health.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "E4AF08B053F621C19B4C1800F16FF3B19581AF84BC34A8D88774DCFB66EC650D",
+        "AfterSHA256":  "810EDC441F68D18A6F478EAAEF5900265CD2C12C53E7AB887A36C4431CDC8BAD"
+    },
+    {
+        "Path":  "dist/health.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "072BB242DFF6885C5784A88A43657D864B16260B8ABBD8D55C40450FF1EF61BE",
+        "AfterSHA256":  "07CF7EF14248127E60868FE24EF07B5F3F24555C5D3BD9D1E275CE9669B9DCA1"
+    },
+    {
+        "Path":  "dist/index.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "2C5BDAC5ADD67A71BC3059B99950B41A89C4C0A785DFAAD1EFEAC9A805320FDF",
+        "AfterSHA256":  "8DB2F7A6D4032C036325252138F9CC7AD144FF565848F55449BE09D0FB270F6C"
+    },
+    {
+        "Path":  "dist/index.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "DBF05DC37D014D18755F07265B0637C3E55F7EDCEFC59C9EAA72AC2076706889",
+        "AfterSHA256":  "DB78679BCE3C1C90EC2A6A5F57BCD6692B2072BA202993878908324859DDB9C3"
+    },
+    {
+        "Path":  "dist/ai/answerCache.js",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "B58D1EBC0F422354DC1D9DF85A30CA5B8D3CDA67B5ABE367010C43EBE4488E55"
+    },
+    {
+        "Path":  "dist/ai/answerCache.js.map",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "77D6F39C0A23353F3FCAD7F6E14250B70439E503176F65FFA21DC286DAE49C61"
+    },
+    {
+        "Path":  "dist/ai/answerShapes.js",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "C0E9DEFE983C14AF9FE6DC3AAA790681D620BC08574D6918D788B6B6ABA4B003"
+    },
+    {
+        "Path":  "dist/ai/answerShapes.js.map",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "20D29403377A2200212FC4E390C52D26191C1A11C2F387DE088E08D0CB8EDE6C"
+    },
+    {
+        "Path":  "dist/ai/applicationProvider.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "C8DBC1F59FD806E12BA8B168E69126BBE135748E2FB2AE151D06A28B198BD48F",
+        "AfterSHA256":  "4C0E8E47698FD53265D6AB96EB1C2B2BB3B0C9D96722E9D38344D80D7DE619B1"
+    },
+    {
+        "Path":  "dist/ai/applicationProvider.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "8BE39D05B280F1A3BF1FE2932FEACF73B2A52D64165642840830CCE55575FDFC",
+        "AfterSHA256":  "C42605BAC793FE17B92AE576E67D9F8A9EC92D7FC5F7057576D05D8BF09DCE2F"
+    },
+    {
+        "Path":  "dist/ai/costumeAnalysis.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "009037F59F140C60E147180F678A1EEC44ADA6F320385BF943A49B8006D2692C",
+        "AfterSHA256":  "619685091DA9BCDAA7252DF6D4922A319C6B04BD8DFA482A7E0BDE11B8455CE7"
+    },
+    {
+        "Path":  "dist/ai/costumeAnalysis.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "ED60B6CB5FF3946AD6B000E1D5E961AB1220E1D653A2477A30E0497262167F86",
+        "AfterSHA256":  "76B390B0F421AFC02838D10259418FBD8F7210DD7053584CA4EEC67D1A2B82D2"
+    },
+    {
+        "Path":  "dist/ai/costumeAvailability.js",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "77E934CBB733AD6B162F388F7791DA2A64704D28BEB12C96613ECB5DFFCFB449"
+    },
+    {
+        "Path":  "dist/ai/costumeAvailability.js.map",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "92275849B5AC4DC76F1D9B4E1DD47CC418CF9AACCDC911B8D135A9319ECE5288"
+    },
+    {
+        "Path":  "dist/ai/costumeRouter.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "726E06C1CF509324CCF036B6C7CAED09501E33B7D23B3C1B77A9D5480761CC5D",
+        "AfterSHA256":  "AE5FAB7C5BC7912BE32D739870AAEA5CC0ECF629C42A23680E0360D04FFCC78E"
+    },
+    {
+        "Path":  "dist/ai/costumeRouter.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "CCE3684886F8790B6BB4FFD77F3641FCC347F74DF1ED1807F33A50FDDB1CB6F4",
+        "AfterSHA256":  "D8FFC6DE44E4B43BB91130BEB2EA693F482712F6EF5BF7C1005A4A7C77242274"
+    },
+    {
+        "Path":  "dist/ai/dispatchPolicy.js",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "4C612BCD5B228FD808A8AC091D23C2378966833BE39A52A027C7A55DBAF757C7"
+    },
+    {
+        "Path":  "dist/ai/dispatchPolicy.js.map",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "4FC31FDA3F4A8ADDEE2D42D9ED083B568B4BD9DAC807CF4067EAB87AE2E275E4"
+    },
+    {
+        "Path":  "dist/ai/geminiAdapter.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "270D88E423677554F04145D192AE8A6ABF23F533A59AD0E3C0E231FE8EA2243A",
+        "AfterSHA256":  "F85126A3214365CE4B4D298C689987306026183A1FA5EF4EF2A1019AD7D19E7A"
+    },
+    {
+        "Path":  "dist/ai/geminiAdapter.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "6ABB23C99057A909AAA43E5A28A8827688E3ACAA35249B498F7C34BDD2A37B1A",
+        "AfterSHA256":  "E2817ACA1EE82E54EBCD56B986EFBA6078EB094737F02A870E6367A868E748F8"
+    },
+    {
+        "Path":  "dist/ai/groqCredentials.js",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "7E3732D7E0DC7E67CBD4917A97908AE183C09AE86DA9F8FA09412847A990D0EA"
+    },
+    {
+        "Path":  "dist/ai/groqCredentials.js.map",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "1A993613935C7910B99CE5593E616C02C070DAE015D4CE558A35D607B0355A5A"
+    },
+    {
+        "Path":  "dist/ai/mockAnswers.js",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "6F128ACF7162407CBD3ADCE355642E3D49EA3AF5181467A1D3D76A613102B1F9"
+    },
+    {
+        "Path":  "dist/ai/mockAnswers.js.map",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "B66FC0C46B3E8813ECC6E18DD4C06496C5C16DA6ACABD3D73DD38B3BD84B2FFB"
+    },
+    {
+        "Path":  "dist/ai/planningReasoning.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "901F8399244B26F4B8CBEA3C6510B7B199B80358DA900AE3F57FAE7EA9CD588E",
+        "AfterSHA256":  "5620451810A1E5D446F9F36C0B9A5EBC0699CDA885081451843928E36978688E"
+    },
+    {
+        "Path":  "dist/ai/planningReasoning.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "3857BA335429A4957428D54C678276A132F61538D4B76156B7581BB37818B8DF",
+        "AfterSHA256":  "993EF481FD89B848C761EB2C6FA7FF891DF00FE184844C4D6ECEE9C7C4C24E76"
+    },
+    {
+        "Path":  "dist/ai/providerEligibility.js",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "7FE97AB89F9A7752E82D2B82C467187F74F9B3FD9D42DEB678A3349E087E944D"
+    },
+    {
+        "Path":  "dist/ai/providerEligibility.js.map",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "2BD09F418F0DEB8550CA1A1A7EA80E34B1F51CC87B5525C9B7C1ED8BF9E289E6"
+    },
+    {
+        "Path":  "dist/ai/providerFactory.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "5A8D5031D0787435A5A914D30A68FCFAFD58A8ACF3C7594D67D9474BED729247",
+        "AfterSHA256":  "1041F1160A9D2AFB64C186F502DEE5DA554035B423FA0D1D9A41ECF8B24FEFA3"
+    },
+    {
+        "Path":  "dist/ai/providerFactory.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "229721DB19E69A4C04F0B82C34EC558EA9E073152B0AAE007402342BBD212E9E",
+        "AfterSHA256":  "CB3C67E3DAF13DFF0C6871216D80F419F286438F53EE9685248893090FB1A72B"
+    },
+    {
+        "Path":  "dist/ai/providerRouter.js",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "7E2ED2A545DFF3C96E761C2F652835F9EC264CD37C40657D1A15D7CAE6F259BB"
+    },
+    {
+        "Path":  "dist/ai/providerRouter.js.map",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "B3ACAB834FDE2141F9AA3F238DCBDDBC3EB744777959AD36C317B9C66B5B5DF8"
+    },
+    {
+        "Path":  "dist/ai/providers/boundedTransport.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "0DA158EBD78F41CC8AA1A779D1E849561DF444FE2FC0F0783F75AA8649FD7E7A",
+        "AfterSHA256":  "565936DF63249FD8483A4CCCA5135FE0614539E309215DE095E1AF5365701B91"
+    },
+    {
+        "Path":  "dist/ai/providers/boundedTransport.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "6B5A0D50E7E07F3C04F5AB4B1E8A5A4789037FD084826ABD946834C378C2F7C7",
+        "AfterSHA256":  "C5DD4012F49220CA6B7164D4D2171606A820A9E0DC026E08C85213F4356A2863"
+    },
+    {
+        "Path":  "dist/ai/providers/geminiProvider.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "DAEA7C373A543D6C010A3B80788DA9A0300FDE7C20A5AF0E6F7BC2BA43F27C4D",
+        "AfterSHA256":  "69EE1506255078F9216C7C9770F814140E7BD125F55BEC77554740EF8B289B56"
+    },
+    {
+        "Path":  "dist/ai/providers/geminiProvider.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "926C98C0AB2EB7C64C967B67B0428B71B263A4AF4F9E7FE73E01FCA6BC2CC493",
+        "AfterSHA256":  "2772D5362DA5F70C34079C5F421085120752F73ED41D729688C56C57B6187C68"
+    },
+    {
+        "Path":  "dist/ai/providers/groqProvider.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "9C82783C37920E3564FDAB85E6B6A7563A6A509BF50279B84C32F872376CC917",
+        "AfterSHA256":  "25BC3FCD54D3291B89B14D3EB1B1504D97D02C0C6CB08F4B32A1D377D0086596"
+    },
+    {
+        "Path":  "dist/ai/providers/groqProvider.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "F37B3A67300428CD048C4793DF095874BC9B4679EBA807817C3C1C184EFA6F63",
+        "AfterSHA256":  "808F86AD2076D0BC682A419C7FE93326DFCDFA6CB3C37D0C3BBD32B7DA26AA81"
+    },
+    {
+        "Path":  "dist/planning/assistant.js",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "C988086D47232DF3A634426B71CB3498FC18E1E0DBE57672C89303926EC4991A"
+    },
+    {
+        "Path":  "dist/planning/assistant.js.map",
+        "ExistedBefore":  false,
+        "BeforeSHA256":  null,
+        "AfterSHA256":  "9811BBEBD58B9CC62305B8B1B07CDE2DF5EACC5D21139AFE3BB65414B6E93439"
+    },
+    {
+        "Path":  "dist/planning/buildAdvice.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "07B536E8DBA406A06781009610E4E3B5D9639F755B64ED63FC17FDE2EA5C9DF8",
+        "AfterSHA256":  "798FD6A3F893DD7A39007FFA7AD41753780374D49A9970B7A62D668A0641D845"
+    },
+    {
+        "Path":  "dist/planning/buildAdvice.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "0D08A7F2A356596A917E5ADE9D781E926609BB354ECF71420E74CA0778DC7785",
+        "AfterSHA256":  "E454A9B8B2BEC310A974334173F70AA5F6F7A403F5F742864D32BE531DFB6999"
+    },
+    {
+        "Path":  "dist/planning/connectedContext.js",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "4E9C22A84FD475AB0C1F27359DFAF22ECEF82ED7D759F9C852CC95D3B79D7D66",
+        "AfterSHA256":  "B3D9331E0014DC2173BE4A8866C91DDE7F05F4556A86D329553DDB4267CAD927"
+    },
+    {
+        "Path":  "dist/planning/connectedContext.js.map",
+        "ExistedBefore":  true,
+        "BeforeSHA256":  "4AC4CF63FEEF5712361AFA42D1FAD4F2BE9DE734AC055A76D50A2E13113EE78F",
+        "AfterSHA256":  "B8E31DDF9066073D8A9319F1EA208A67E06515CEE2A472053A8D0BF27B64D916"
+    }
+]

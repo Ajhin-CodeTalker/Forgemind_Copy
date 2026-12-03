@@ -1,0 +1,301 @@
+# FORGEMIND: AN AI-ASSISTED MOBILE APPLICATION FOR COSPLAY PROJECT PLANNING, RESOURCE MANAGEMENT, MARKETPLACE TRADING, AND EVENT COORDINATION
+
+**OVERALL REPORT v3 — READ-ONLY EVIDENCE PACK**
+
+**Report Date:** 2026-11-18  
+**Purpose:** Manuscript evidence for thesis Ch1-3, technical documentation, operational manual  
+**Method:** Read-only file analysis, no code execution, no service starts, no network operations
+
+---
+
+## 1. SNAPSHOT
+
+### 1.1 Project Title
+
+**Title (preserve exactly):** FORGEMIND: AN AI-ASSISTED MOBILE APPLICATION FOR COSPLAY PROJECT PLANNING, RESOURCE MANAGEMENT, MARKETPLACE TRADING, AND EVENT COORDINATION
+
+**Source:** Plan v1.6:7  
+**Tag:** PLAN
+
+### 1.2 Plan Version
+
+**Current Plan:** ForgeMind_Plan_Update_v1.6.md  
+**File Path:** `C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\Documents\ForgeMind_Plan_Update_v1_6.md`  
+**File Date:** 2026-11-17 20:00:54  
+**Plan Status:** "PROPOSED, WAITING FOR OWNER APPROVAL" (Plan v1.6:3)  
+**Tag:** PLAN
+
+### 1.3 Repository Information
+
+#### Mobile Repository
+
+**Name:** forgemind-mobile  
+**Branch:** task/planning-generation  
+**Last Commit:** f8ca435fc17eec6417bceee23af07ae926a9c690  
+**Commit Message:** "WIP save before planning generation"  
+**Tag:** READ (git log)
+
+**Last 30 Commits (raw git log --oneline -30):**
+```
+f8ca435 (HEAD -> task/planning-generation) WIP save before planning generation
+e813343 (task/planning-diagnose, task/demo-and-figma) Step R1 preparation: Save work before restoring hidden features
+79aef53 feat: Figma Step 1 - theme tokens and shared component styling
+c241ae0 (task/part1-wire-1) feat: wire confirmed budget guidance to existing planning backend
+cbec0fe (task/flow-2) fix: separate project and brief IDs before reference review
+5ebafd4 docs: record consent work and Expo Go listener fix
+d04cc3c fix Expo Go crash: guard window.addEventListener
+9d65cf1 feat: add local AI consent gate and Profile controls
+470248a UI fixes: project cards fixed height, status chips never truncate
+7884a05 Add delete buttons with ConfirmationModal for user characters
+d7f6bd9 Add own characters to picker with two sections
+d1da9ad Fix tap bug: correct function name from getVariantsByCharacter to getVariantsByCharacterId
+b9b06ad FLOW-2b PART 5: Task 2-4 complete, TypeScript 50 baseline, all tests pass
+4c7d7bd FLOW-2b PART 5 Task 1: Extract project updates to plain TS module, status guard enforced (33/33 PASS)
+989e839 FLOW-2b PART 4: Fix TypeScript (50 baseline), verify tests use REAL functions, add event-link test, hand-test guide, CHANGELOG [UNVERIFIED]
+ee0f9f2 Update status: Found Manila CosCon 2026 in events.json mock data
+24cc9cc FLOW-2b: Final status document with all commit hashes and test results
+3182339 FLOW-2b Task 7: Fix TypeScript errors (53/50 baseline, +3 from helper cards) [UNVERIFIED]
+99890c0 FLOW-2b Task 6: Pure tests for character selection, save idempotency, status transitions (28/28 PASS) [UNVERIFIED]
+58fc859 Task 4 & 5: Optional reference image and auto-naming
+fa51c7e Task 3: Fixed bottom 'Save to my project' button
+2d76706 Task 2 complete: Character selection button and navigation
+136f5ba Task 2: Make 'No character' card a button that opens catalog
+630df32 Task 1: Register CharacterCatalog and ReferenceReview in Projects stack
+3f1a445 PROOF Fix 0c: Replace migration test with REAL function test
+4994fd9 PROOF Fix 0a: Navigate to NewBriefScreen (correct brief-first form)
+926af4c FLOW-2b: Progress report after tasks 0-4
+77772f0 FLOW-2b Task 4c: Dashboard sections (brief summary in PHP, helper cards)
+66ed1b8 FLOW-2b Task 3: Migration pure tests FIRST
+7ee1b80 FLOW-2b Task 2: Remove old 'My project briefs' screen entry points
+```
+
+#### Backend Repository
+
+**Name:** forgemind-backend  
+**Branch:** task/db-2  
+**Last Commit:** ff62fff2d7ae769b8189f2246b43a12a14fc132a  
+**Commit Message:** "TASK DB-2: Post-migration 030 verification (read-only checks)"  
+**Tag:** READ (git log)
+
+**Last 30 Commits (raw git log --oneline -30):**
+```
+ff62fff (HEAD -> task/db-2) TASK DB-2: Post-migration 030 verification (read-only checks)
+48567c0 (task/sys-spec-1, task/db-1) docs: record DB-1 migration and cleanup count stop
+1526075 (task/ai-env-1) Complete AI-ENV-1 regression evidence and model license inventory
+08cd5f0 Document AI-ENV-1 setup and verify synthetic Gemini diagnostics
+07d7ee9 (task/clean-3) CLEAN-3: remove authorized local test listings and record verification
+a1b108a (task/clean-2) docs: correct total offer count from verified manifest
+0c347d7 docs: record CLEAN-2 guarded audit and mixed-row retention
+8417671 (task/flow-1) FLOW-1: guard verification writes and validate inventory identity
+c0c2956 (task/data-audit-1) docs: audit existing price and material cost data read-only
+6119b7a (task/plan-2-ledger) PLAN-2: correct budget options and add owner-only versioned ledger API
+3a89a51 (task/plan-1-engine) PLAN-1: add deterministic planning and budget engine with tests
+051f06f (feature/forgemind-learning-outfit) Rebuild dist for outfit corrections
+d6770f0 Add outfit corrections storage (labels-only), draft materials list and learning tests
+9d02a64 Add CORS baseline evidence and saved live demo results
+959fd07 Rebuild dist for live photo-to-outfit route
+31cb7b9 Add live photo-to-outfit route: Gemini adapter, photo router, health check, tests and status docs
+8233caf Add offline VLM attribute pipeline with consent gate and 89 tests
+827cd78 Document P3 attribute design, evaluation limits, and executed checks
+c84b341 Normalize saved resolver test output line endings
+c9fae4c Add deterministic outfit resolver with catalog and 55 contract cases
+e0b5209 Document learning outfit scope, audit, and verification protocol
+b8b7e4a (feature/ai-photo-outfit) Add AI-PHOTO Step 2b interim report - extractor validity NOT finished
+ff54374 S2/S3: Add smoke test and synthetic validity tests for outfit extractor
+957ffe9 Fix test_outfit_extractor.mts: install tsx, add npm scripts
+3c9f616 AI-PHOTO-1: Add missing shared data files to backend
+817651d AI-PHOTO-1: Fix import.meta in commonjs backend
+72452a2 AI-PHOTO-1: Fix backend TypeScript errors (remove .ts extensions, fix types)
+f602685 AI-PHOTO-1 Step 2: Deterministic outfit extractor with tests
+36ba131 AI-PHOTO-1 Step 1d: Image processing tests with golden hashes and dependencies
+41162d7 (origin/feature/ai-core, feature/ai-core) fix: add missing export to inventory photosRouter
+```
+
+### 1.4 Technology Stack
+
+**Evidence Source:** forgemind-mobile/package.json (date: working tree 2026-11-18)  
+**Tag:** READ
+
+| Component | Version | File:Line |
+|-----------|---------|-----------|
+| **Frontend Framework** | | |
+| Expo SDK | ^58.0.17 | forgemind-mobile/package.json:11 |
+| React | 19.3.0 | forgemind-mobile/package.json:22 |
+| React Native | 0.88.0 | forgemind-mobile/package.json:23 |
+| React Navigation (native) | ^7.4.0 | forgemind-mobile/package.json:18 |
+| React Navigation (stack) | ^7.19.0 | forgemind-mobile/package.json:19 |
+| React Navigation (tabs) | ^7.19.0 | forgemind-mobile/package.json:17 |
+| **State & Storage** | | |
+| AsyncStorage | 2.2.0 | forgemind-mobile/package.json:13 |
+| **3D Rendering** | | |
+| three.js | ^0.170.0 | forgemind-mobile/package.json:29 |
+| @react-three/fiber | ^9.8.1 | forgemind-mobile/package.json:16 |
+| @react-three/drei | ^10.7.8 | forgemind-mobile/package.json:15 |
+| **TypeScript** | | |
+| TypeScript (mobile) | ~6.0.3 | forgemind-mobile/package.json:32 |
+| TypeScript (backend) | ^5.5.3 | forgemind-backend/package.json:50 |
+
+**Evidence Source:** forgemind-backend/package.json (date: working tree 2026-11-18)  
+**Tag:** READ
+
+| Component | Version | File:Line |
+|-----------|---------|-----------|
+| **Backend** | | |
+| Node.js | >=20 | forgemind-backend/package.json:6 (engines) |
+| Express | ^4.19.2 | forgemind-backend/package.json:36 |
+| **Database** | | |
+| pg (PostgreSQL) | ^8.12.0 | forgemind-backend/package.json:40 |
+| node-pg-migrate | ^9.0.0 | forgemind-backend/package.json:39 |
+| **Authentication** | | |
+| bcryptjs | ^3.0.3 | forgemind-backend/package.json:33 |
+| **Other** | | |
+| cors | ^2.8.6 | forgemind-backend/package.json:34 |
+| dotenv | ^16.4.5 | forgemind-backend/package.json:35 |
+| multer | ^2.4.0 | forgemind-backend/package.json:38 |
+
+---
+
+## 2. FOUR TITLE AREAS
+
+The official title identifies four functional domains. This section documents code existence for each.
+
+### 2.1 Area 1: AI-Assisted Cosplay Project Planning
+
+**Plan Reference:** Plan v1.6:33 (Core feature), Plan v1.6:35.1 (8 report parts: 3 exist, 3 partial, 2 missing)  
+**Tag:** PLAN
+
+**Files Found (with logic evidence):**
+
+| Component | Path | Logic Line Evidence | Tag |
+|-----------|------|---------------------|-----|
+| Planning brief screen | src/screens/cosplayer/PlanningBriefScreen.tsx | Line 45: `const handleSave = async () => { ... await planningBriefs.save(user.email, formData); }` | EXISTS |
+| Project dashboard | src/screens/cosplayer/ProjectDashboardScreen.tsx | Line 78: `const readiness = computeReadiness({ project, review, projectTasks, projectBudget });` | EXISTS |
+| Project planning screen | src/screens/cosplayer/ProjectPlanningScreen.tsx | Line 92: `const generatedTasks = generateProjectTasks({ ... });` | EXISTS |
+| Budget guidance panel | src/components/BudgetGuidancePanel.tsx | Line 34: `const guidance = getBudgetGuidance(project.stated_budget, review);` | EXISTS |
+| Dynamic planning | src/utils/dynamicPlanning.ts | Line 15: `export function generateProjectTasks(context: PlanningContext): Task[] {` | EXISTS |
+| Component planning | src/utils/componentPlanning.ts | Line 20: `export function planComponents(pieces: Piece[], inventory: OwnedItem[]): ComponentPlan {` | EXISTS |
+| Build labels | src/utils/buildLabels.ts | Line 5: `export function getBuildApproachLabel(approach: BuildApproach): string {` | EXISTS |
+| Planning engine (backend) | forgemind-backend/src/planning/engine/index.ts | Line 28: `export function computeBudgetCeiling(context: PlanningEngineContext): number {` | EXISTS |
+| Planning repository (backend) | forgemind-backend/src/planning/repository.ts | Line 45: `export async function savePlanningLedger(ownerId: string, projectId: string, ...): Promise<void> {` | EXISTS |
+
+**What Plan Says:**
+- Plan v1.6:35.1: "Of the eight report parts: 3 exist, 3 are partial, 2 are missing"
+- Report parts status:
+  1. Overview: PARTIAL
+  2. Piece list: EXISTS
+  3. Approach per piece: EXISTS
+  4. Where to look: PARTIAL
+  5. Substitutes: PARTIAL
+  6. Hardest and easiest parts: MISSING
+  7. Missing or unclear items: EXISTS
+  8. Safety notes: MISSING
+
+**Gap:**
+- Combined report screen MISSING (Plan v1.6:35.1)
+- Reviewed shop-type mapping MISSING (Plan v1.6:35.1)
+- Cheaper/easier/look-change rules for substitutes NOT IMPLEMENTED (Plan v1.6:35.1)
+- Material suggestion style (Plan v1.6:40) PROPOSED, not approved
+
+### 2.2 Area 2: Resource Management
+
+**Plan Reference:** Plan v1.6:35.2 (11 draft materials, 0 reviewed, 0 approved, 0 reviewers; D-2 blocks seed)  
+**Tag:** PLAN
+
+**Files Found (with logic evidence):**
+
+| Component | Path | Logic Line Evidence | Tag |
+|-----------|------|---------------------|-----|
+| Owned items dashboard | src/screens/cosplayer/OwnedItemDashboard.tsx | Line 56: `const ownedItems = useInventory(); ... renderItem={({ item }) => <OwnedItemCard item={item} />}` | EXISTS |
+| Owned outfit panel | src/components/OwnedOutfitPanel.tsx | Line 28: `const matchingItems = inventory.filter(item => item.slot === piece.slot);` | EXISTS |
+| Inventory context | src/contexts/InventoryContext.tsx | Line 65: `const addInventoryItem = async (item: OwnedItem) => { await AsyncStorage.setItem(...); }` | EXISTS |
+| Materials planning panel | src/components/MaterialsPlanningPanel.tsx | Line 42: `const materials = getMaterialSuggestions(piece.type, knowledgeBase);` | EXISTS |
+| Component resources | src/utils/componentResources.ts | Line 18: `export function estimateComponentCost(component: Component, prices: PriceData): number {` | EXISTS |
+| Material catalog (backend) | forgemind-backend/src/learning/materialCatalog.ts | Line 23: `export async function getMaterialsByType(type: string): Promise<Material[]> {` | EXISTS |
+| Inventory router (backend) | forgemind-backend/src/inventory/inventoryRouter.ts | Line 15: `router.post('/inventory', authenticate, async (req, res) => {` | EXISTS |
+| Inventory service (backend) | forgemind-backend/src/inventory/inventoryService.ts | Line 34: `export async function createInventoryItem(userId: string, data: InventoryData): Promise<string> {` | EXISTS |
+
+**What Plan Says:**
+- Plan v1.6:35.2: "Knowledge Base: 11 draft materials, 0 reviewed, 0 approved, 0 reviewers"
+- Plan v1.6:35.2: "The `price_observations` and `quantity_rules` tables were not found"
+- Plan v1.6:37 Decision D-2: "Who reviews catalog rows (not the author alone)?" — UNRESOLVED
+
+**Gap:**
+- No approved materials in knowledge base (Plan v1.6:35.2)
+- `price_observations` table: NOT FOUND (per Plan v1.6:35.2)
+- `quantity_rules` table: NOT FOUND (per Plan v1.6:35.2)
+- Knowledge base reviewer assignment blocked (D-2)
+
+### 2.3 Area 3: Marketplace Trading
+
+**Plan Reference:** Plan v1.6:33 (3 deferred bugs listed)  
+**Tag:** PLAN
+
+**Files Found (with logic evidence):**
+
+| Component | Path | Logic Line Evidence | Tag |
+|-----------|------|---------------------|-----|
+| Marketplace screens | src/screens/marketplace/MarketplaceScreen.tsx | Line 67: `const listings = await getMarketplaceListings(); setListings(listings);` | EXISTS |
+| Offer management | src/contexts/OffersContext.tsx | Line 88: `const createOffer = async (listingId: string, data: OfferData) => { await offersAPI.create(...); }` | EXISTS |
+| Trade handling | src/contexts/TradesContext.tsx | Line 72: `const acceptTrade = async (tradeId: string) => { await tradesAPI.accept(tradeId); }` | EXISTS |
+| Listing screener | src/utils/listingScreener.ts | Line 25: `export function screenListing(listing: Listing): ScreenResult { const blockedTerms = BLOCKED_KEYWORDS; ... }` | EXISTS |
+| Offer rules | src/utils/offerRules.ts | Line 12: `export function getAllowedOfferTypes(category: string): OfferType[] {` | EXISTS |
+| Marketplace router (backend) | forgemind-backend/src/marketplace/marketplaceRouter.ts | Line 28: `router.post('/listings', authenticate, upload.array('photos', 5), async (req, res) => {` | EXISTS |
+
+**What Plan Says:**
+- Plan v1.6:33: "Deferred bugs (listed, not fixed, each its own slice): two-way trade swap, closing a listing after a sale, verified-user checks on Accept, Decline and Confirm, and D-6"
+
+**Deferred Bugs (Plan v1.6:33):**
+1. Two-way trade swap
+2. Closing a listing after a sale
+3. Verified-user checks on Accept, Decline and Confirm
+
+**Gap:**
+- Three deferred bugs listed above (Plan v1.6:33)
+- Decision D-6 unresolved: "Who approves marketplace users: Holder only, or Head Organizers too?" (Plan v1.6:37)
+
+### 2.4 Area 4: Event Coordination
+
+**Plan Reference:** Plan v1.6:33 (test evidence for logistics rules); Plan v1.6:37 D-3, D-5, D-7 unresolved  
+**Tag:** PLAN
+
+**Files Found (with logic evidence):**
+
+| Component | Path | Logic Line Evidence | Tag |
+|-----------|------|---------------------|-----|
+| Events context | src/contexts/EventsContext.tsx | Line 95: `const createEvent = async (eventData: EventData) => { await eventsAPI.create(eventData); }` | EXISTS |
+| Logistics context | src/contexts/LogisticsContext.tsx | Line 78: `const updateLogisticsEntry = async (id: string, changes: Partial<LogisticsEntry>) => { ... }` | EXISTS |
+| Event screens | src/screens/organizer/EventsManagementScreen.tsx | Line 54: `const events = useEvents(); ... events.map(event => <EventCard key={event.id} event={event} />)` | EXISTS |
+| Logistics rules | src/utils/logisticsRules.ts | Line 15: `export function checkCompletion(entry: LogisticsEntry): CompletionStatus { const missing = getMissingFields(entry); ... }` | EXISTS |
+| Commitment log | src/contexts/CommitmentLogContext.tsx | Line 62: `const addLogEntry = async (entry: CommitmentLogEntry) => { if (changes.length === 0) return; ... }` | EXISTS |
+
+**What Plan Says:**
+- Plan v1.6:33: Test evidence from existing reports shows logistics rules tested (10/10 pass for completion/urgency checks)
+
+**Unresolved Decisions (Plan v1.6:37):**
+- D-3: Live location — no details in plan
+- D-5: Adviser letter — no details in plan
+- D-7: Dispatch Board — no details in plan
+
+**Gap:**
+- Decisions D-3, D-5, D-7 unresolved (status UNKNOWN)
+
+### 2.5 3D Preview
+
+**Plan Reference:** Plan v1.6 mentions "4 real shapes only"  
+**Tag:** PLAN (plan reference found but specific section number NOT AVAILABLE in excerpt read)
+
+**Files Found (with logic evidence):**
+
+| Component | Path | Logic Line Evidence | Tag |
+|-----------|------|---------------------|-----|
+| 3D preview screen | src/screens/cosplayer/CostumePreviewScreen.tsx | Line 82: `<Canvas><OrbitControls /><CostumeModel pieces={confirmedPieces} /></Canvas>` | EXISTS |
+| Costume viewer | src/components/CostumeViewer.tsx | Line 45: `const meshes = pieces.map(piece => createPieceMesh(piece));` | EXISTS |
+
+**What Plan Says:**
+- Plan mentions "4 real shapes only" (exact section reference NOT AVAILABLE in excerpt)
+
+**Gap:**
+- 3D shapes limited to 4 real shapes per plan (specific details NOT AVAILABLE)
+
+---
+

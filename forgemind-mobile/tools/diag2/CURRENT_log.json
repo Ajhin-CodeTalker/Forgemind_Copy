@@ -1,0 +1,198 @@
+{
+  "version": "CURRENT",
+  "canvasAnalysis": null,
+  "webglState": {
+    "error": "No canvas"
+  },
+  "errorBoundary": false,
+  "logs": [
+    {
+      "type": "log",
+      "text": "[api] backend base URL: http://localhost:3000 (source: window location; platform: web)"
+    },
+    {
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "type": "log",
+      "text": "[api] health ping http://localhost:3000/health -> reachable in 677 ms"
+    },
+    {
+      "type": "log",
+      "text": "═══════════════════════════════════════"
+    },
+    {
+      "type": "log",
+      "text": "DEBUG LOGGER AVAILABLE"
+    },
+    {
+      "type": "log",
+      "text": "═══════════════════════════════════════"
+    },
+    {
+      "type": "log",
+      "text": "Available commands in browser console:"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAllAccounts()"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logActiveSession()"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAccountByEmail(\"email\")"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAllAccessRequests()"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAccessRequestByUser(\"email\")"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.clearAllStorage()"
+    },
+    {
+      "type": "log",
+      "text": "═══════════════════════════════════════"
+    },
+    {
+      "type": "log",
+      "text": "[MarketplaceContext] Migrated legacy listings cache"
+    },
+    {
+      "type": "verbose",
+      "text": "[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o"
+    },
+    {
+      "type": "log",
+      "text": "[api] backend base URL: http://localhost:3000 (source: window location; platform: web)"
+    },
+    {
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "type": "log",
+      "text": "[api] health ping http://localhost:3000/health -> reachable in 252 ms"
+    },
+    {
+      "type": "log",
+      "text": "═══════════════════════════════════════"
+    },
+    {
+      "type": "log",
+      "text": "DEBUG LOGGER AVAILABLE"
+    },
+    {
+      "type": "log",
+      "text": "═══════════════════════════════════════"
+    },
+    {
+      "type": "log",
+      "text": "Available commands in browser console:"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAllAccounts()"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logActiveSession()"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAccountByEmail(\"email\")"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAllAccessRequests()"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAccessRequestByUser(\"email\")"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.clearAllStorage()"
+    },
+    {
+      "type": "log",
+      "text": "═══════════════════════════════════════"
+    },
+    {
+      "type": "verbose",
+      "text": "[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o"
+    },
+    {
+      "type": "log",
+      "text": "[api] backend base URL: http://localhost:3000 (source: window location; platform: web)"
+    },
+    {
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "type": "log",
+      "text": "[api] health ping http://localhost:3000/health -> reachable in 215 ms"
+    },
+    {
+      "type": "log",
+      "text": "═══════════════════════════════════════"
+    },
+    {
+      "type": "log",
+      "text": "DEBUG LOGGER AVAILABLE"
+    },
+    {
+      "type": "log",
+      "text": "═══════════════════════════════════════"
+    },
+    {
+      "type": "log",
+      "text": "Available commands in browser console:"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAllAccounts()"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logActiveSession()"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAccountByEmail(\"email\")"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAllAccessRequests()"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.logAccessRequestByUser(\"email\")"
+    },
+    {
+      "type": "log",
+      "text": "- await DebugLogger.clearAllStorage()"
+    },
+    {
+      "type": "log",
+      "text": "═══════════════════════════════════════"
+    },
+    {
+      "type": "verbose",
+      "text": "[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o"
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "url": "http://localhost:8081/preview-3d-test",
+  "timestamp": "2026-10-31T10:06:48.918Z"
+}

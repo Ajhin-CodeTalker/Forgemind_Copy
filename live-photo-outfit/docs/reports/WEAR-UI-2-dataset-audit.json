@@ -1,0 +1,115 @@
+[
+  {
+    "path": "..\\forgemind-ai\\datasets\\Simple Clothing Images (Public Domain)",
+    "subfolders": [
+      "archive",
+      "clothing-dataset-master"
+    ],
+    "images": 17280,
+    "glb": 0,
+    "blend": 0
+  },
+  {
+    "path": "..\\forgemind-ai\\chracters_datasets\\character_images",
+    "subfolders": [
+      "asta - black clover",
+      "gojo satoru - jujutsu kaisen",
+      "luck voltia - black clover",
+      "raiden shogun - genshin impact",
+      "spider-man - marvel"
+    ],
+    "images": 6,
+    "glb": 0,
+    "blend": 0
+  },
+  {
+    "path": "..\\forgemind-ai\\chracters_datasets\\character_images-20261102T020538Z-1-001",
+    "subfolders": [
+      "character_images"
+    ],
+    "images": 1092,
+    "glb": 0,
+    "blend": 0
+  },
+  {
+    "path": "..\\forgemind-ai\\chracters_datasets\\cosplay_matches",
+    "subfolders": [
+      "asta - black clover",
+      "gojo satoru - jujutsu kaisen",
+      "luck voltia - black clover",
+      "makima - chainsaw man",
+      "original character",
+      "raiden shogun - genshin impact",
+      "spider-man - marvel",
+      "veira - original character",
+      "zelda - breath of the wild"
+    ],
+    "images": 9,
+    "glb": 0,
+    "blend": 0
+  },
+  {
+    "path": "..\\forgemind-ai\\chracters_datasets\\cosplay_matches-20261102T021118Z-1-001",
+    "subfolders": [
+      "cosplay_matches"
+    ],
+    "images": 1425,
+    "glb": 0,
+    "blend": 0
+  },
+  {
+    "path": "..\\forgemind-ai\\chracters_datasets\\owned_attire",
+    "subfolders": [],
+    "images": 0,
+    "glb": 0,
+    "blend": 0
+  },
+  {
+    "path": "..\\forgemind-ai\\chracters_datasets\\ForgeMind_Female_Runtime_Assets_V3",
+    "subfolders": [
+      "accessories",
+      "bodies",
+      "garments",
+      "hair",
+      "other",
+      "props",
+      "reports"
+    ],
+    "images": 0,
+    "glb": 26,
+    "blend": 0
+  },
+  {
+    "path": "..\\forgemind-ai\\chracters_datasets\\ForgeMind_Male_Runtime_Assets_V9",
+    "subfolders": [
+      "accessories",
+      "bodies",
+      "contracts",
+      "garments",
+      "hair",
+      "other",
+      "props",
+      "reports",
+      "textures"
+    ],
+    "images": 0,
+    "glb": 146,
+    "blend": 0
+  },
+  {
+    "path": "..\\forgemind-ai\\chracters_datasets\\Wigs_V2_Shared",
+    "subfolders": [],
+    "images": 0,
+    "glb": 0,
+    "blend": 0
+  },
+  {
+    "path": "..\\forgemind-ai\\chracters_datasets\\Both_Model",
+    "subfolders": [
+      "forge_outfit_out"
+    ],
+    "images": 8,
+    "glb": 1,
+    "blend": 6
+  }
+]

@@ -1,0 +1,517 @@
+﻿ M .gitignore
+ M CHANGELOG.md
+ M assets/models/3D_Model_Male_V2_rigged.glb
+ M docs/HANDOFF.md
+ M docs/evidence/core-ui/browser-results.json
+ M docs/evidence/core-ui/build-dark.png
+ M docs/evidence/core-ui/build-workspace.png
+ M docs/evidence/core-ui/core-attire-1366.png
+ M docs/evidence/core-ui/core-attire-390.png
+ M docs/evidence/core-ui/core-attire-802.png
+ M docs/evidence/core-ui/core-budget-390.png
+ M docs/evidence/core-ui/core-build-1366.png
+ M docs/evidence/core-ui/core-build-320.png
+ M docs/evidence/core-ui/core-build-390.png
+ M docs/evidence/core-ui/core-build-802.png
+ M docs/evidence/core-ui/core-character-320.png
+ M docs/evidence/core-ui/core-character-802.png
+ M docs/evidence/core-ui/last-screen.png
+ M docs/evidence/core-ui/last-screen.txt
+ M docs/evidence/core-ui/projects-1366.png
+ M docs/evidence/core-ui/projects-802.png
+ M docs/evidence/task07-batch02/six-piece-workflow.json
+ M package.json
+ M scripts/core-ui-browser.cjs
+ M scripts/test-component-planning.mjs
+ M scripts/test-costume-analysis.mjs
+ M scripts/test-four-core-planning.mjs
+ M scripts/test-outfit-photo.ts
+ M scripts/test-planning-briefs.mjs
+ M scripts/test-planning-popup.cjs
+ M scripts/test-proposal-history.mjs
+ M scripts/test-task06-feasibility.mjs
+ M src/components/BlenderGarmentLoader.tsx
+ M src/components/BodyModel.tsx
+ M src/components/BudgetGuidancePanel.tsx
+ M src/components/CharacterRecommendationsPanel.tsx
+ M src/components/CostumeAnalysisDetails.tsx
+ M src/components/CostumeIntelligencePanel.tsx
+ M src/components/CostumeViewer.tsx
+ M src/components/CrossPlatformImage.tsx
+ M src/components/DynamicPlanPanel.tsx
+ M src/components/MaterialsPlanningPanel.tsx
+ M src/components/OutfitControls.tsx
+ M src/components/OwnedOutfitPanel.tsx
+ M src/components/PhotoOutfitCard.tsx
+ M src/components/Preview3D.tsx
+ M src/components/ProposalHistoryPanel.tsx
+ M src/components/V2CostumeDemo.tsx
+ M src/components/reference/Collapsible.tsx
+D  src/components/threeRuntime.native.ts
+A  src/components/threeRuntime.native.tsx
+ M src/config/bodyAssets.ts
+ M src/constants/consentText.ts
+ M src/contexts/OwnedAttireContext.tsx
+ M src/contexts/ProjectsContext.tsx
+ M src/contexts/UserCharactersContext.tsx
+ M src/data/bodyBounds.ts
+ M src/data/garmentAssets.ts
+ M src/data/garmentsManifest.json
+ M src/data/variantSpecifications.ts
+ M src/hooks/useOutfit.ts
+ M src/hooks/useProjectContext.ts
+ M src/navigation/ProjectChooserStackNavigator.tsx
+ M src/navigation/ProjectStackNavigator.tsx
+ M src/screens/Preview3DTestScreen.tsx
+ M src/screens/cosplayer/AllProjectsScreen.tsx
+ M src/screens/cosplayer/CharacterBrowseScreen.tsx
+ M src/screens/cosplayer/CreateCharacterScreen.tsx
+ M src/screens/cosplayer/CreateListingScreen.tsx
+ M src/screens/cosplayer/ItemConfirmationScreen.tsx
+ M src/screens/cosplayer/MakeOfferScreen.tsx
+ M src/screens/cosplayer/OfferDetailScreen.tsx
+ M src/screens/cosplayer/OwnedItemDashboard.tsx
+ M src/screens/cosplayer/OwnedItemDetail.tsx
+ M src/screens/cosplayer/PhotoEntryScreen.tsx
+ M src/screens/cosplayer/PlanningBriefScreen.tsx
+ M src/screens/cosplayer/ProjectDashboardScreen.tsx
+ M src/screens/cosplayer/ProjectPlanningScreen.tsx
+ M src/screens/cosplayer/ProjectsScreen.tsx
+ M src/screens/cosplayer/ReferenceReviewScreen.tsx
+ M src/screens/shared/ProfileScreen.tsx
+ M src/services/AiProviderService.ts
+ M src/services/BudgetGuidanceService.ts
+ M src/services/CostumeAnalysisService.ts
+ M src/services/FrameworkLearningService.ts
+ M src/services/OutfitPhotoService.ts
+ M src/services/OwnedItemPhotoService.ts
+ M src/services/PlanningBriefService.ts
+ M src/services/photoCategorization.ts
+ M src/types/owned-attire.ts
+ M src/types/planningBrief.ts
+ M src/types/projects.ts
+ M src/types/referenceExtraction.ts
+ M src/utils/blenderGarments.ts
+ M src/utils/budgetGuidance.ts
+ A src/utils/buildLabels.ts
+ M src/utils/characterRecommendations.ts
+ M src/utils/componentPlanning.ts
+ M src/utils/componentResources.ts
+ M src/utils/costumeAnalysis.ts
+ M src/utils/costumeReview.ts
+ M src/utils/dynamicPlanning.ts
+ M src/utils/frameworkLearning.ts
+ M src/utils/outfitPhoto.ts
+ M src/utils/photoUtils.ts
+ M src/utils/planningBriefs.ts
+ M src/utils/projectChangeProposals.ts
+ M src/utils/referenceReviews.ts
+ M src/utils/sharedProjectContext.ts
+ M tools/test_blender_garments.mts
+?? .codex-female-v3-export/_expo/static/js/web/index-18527d8648ee455ebf02369e2aa9b9fc.js
+?? .codex-female-v3-export/_expo/static/js/web/index-7f666d8eaabd83c14e0ebd3ff56fe84d.js
+?? .codex-female-v3-export/_expo/static/js/web/vision_bundle-ed4cede0137a8b8cb2cc8c27bb7a31fa.js
+?? .codex-female-v3-export/assets/assets/figma/foundations/InterVariable.7c80433dfb0d6e565327d9beeb774bac.ttf
+?? .codex-female-v3-export/assets/assets/models/3D_Model_Female.4934aa4cbc719779e0d1993889190d80.glb
+?? .codex-female-v3-export/assets/assets/models/3D_Model_Female_V2_rigged.c248dea693b8648d219132a0f86257f4.glb
+?? .codex-female-v3-export/assets/assets/models/3D_Model_Male.3378e28684b667cf5d84d6d40d5664a0.glb
+?? .codex-female-v3-export/assets/assets/models/3D_Model_Male_V2_rigged.c65eb4646c8aca05464b1001865d9928.glb
+?? .codex-female-v3-export/assets/assets/models/female-v3/3D_Model_Female.e23508c0efe4cc3a82cdd2a6729d4cec.glb
+?? .codex-female-v3-export/assets/assets/models/female-v3/Top_TShirt.d0c4b1ef9102217563710f07c2c3aeca.glb
+?? .codex-female-v3-export/assets/assets/models/garments/Wig_White_Cap_Female.04e4cbf2ef766635f9ecccdd60eac702.glb
+?? .codex-female-v3-export/assets/assets/models/garments/Wig_White_Cap_Male.5ed4a00ecc582af0c1ed2242c40777f9.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Bottom_LongSkirt_Female.9571020d17f4db0640257b1dc43ca007.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Bottom_LongSkirt_Male.fe847bf02e51e173de43fc23a7879854.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Bottom_Pants_Female.9ba88310e373f955b76b237abeed1c25.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Bottom_Pants_Male.a061c6e107a8b6af32f2bee1dbf6fdde.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Bottom_Shorts_Female.31ff46c526789bb27c19e549cfac6ddb.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Bottom_Shorts_Male.c516bc74acdb70e78a3a8f269fc6aa89.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Bottom_Skirt_Female.a51751bf9e4c2d64525791109d51c693.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Bottom_Skirt_Male.701ecfd3a2a5d3fff385fcfbd71cff9a.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Dress_Long_Male.3bd83457a93749c7c2d169c0214f1177.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/FM_hoodie_Male.08209031bc2257360a5720b3efd402d3.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Footwear_Boots_Female.2a459234bf4c325123c84adc0c0228f2.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Footwear_Boots_Male.ead36632178711d6e9c1a2c5c74d7587.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Footwear_LegWarmers_Female.8c440485e55417a9ebaee645ab22deeb.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Footwear_LegWarmers_Male.d31d81485d1a40c9ca5f3e9eae78e9f6.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Top_LongSleeve_Male.107b083fbb39b620ac905662a8032eed.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Top_TShirt_Male.2574c31dc1d9ff8cc731c40c8a8e1cb8.glb
+?? .codex-female-v3-export/assets/assets/models/garments/blender/Top_Tank_Male.4a3fcb55923ab84c51c7fcad69c68269.glb
+?? .codex-female-v3-export/assets/assets/models/wigs/bob-female-64ed7db974cf.8e81748a0c5394579c285c99caa923ea.glb
+?? .codex-female-v3-export/assets/assets/models/wigs/bob-male-6a2ef39acee5.ec07fda92417acf0b1cb9856a935a71f.glb
+?? .codex-female-v3-export/assets/assets/models/wigs/long_straight-female-bf0b996ddcaf.dd45152f9ac7b49bf4df9becc432c894.glb
+?? .codex-female-v3-export/assets/assets/models/wigs/long_straight-male-10b6f61b32b6.445b9e9c2de52d1dcbef395511561355.glb
+?? .codex-female-v3-export/assets/assets/models/wigs/template-female-198771924318.5d8020abc6130f2f97bf1903f9980188.glb
+?? .codex-female-v3-export/assets/assets/models/wigs/template-male-dad0c490bdb6.0da8f7f1026ff7d613d1233f86af9ee7.glb
+?? .codex-female-v3-export/assets/src/assets/in-app_logo.6d2e023fbd508701f18ba334438d2329.png
+?? .codex-female-v3-export/favicon.ico
+?? .codex-female-v3-export/index.html
+?? .codex-female-v3-export/metadata.json
+?? assets/models/female-v3/3D_Model_Female.glb
+?? assets/models/female-v3/Top_TShirt.glb
+?? assets/models/garments/blender/FM_hoodie_Male.glb
+?? docs/CORE-FLOW-TEST-GUIDE.md
+?? docs/evidence/core-flow-2026-11-15/backend-error.log
+?? docs/evidence/core-flow-2026-11-15/backend.log
+?? docs/evidence/core-flow-2026-11-15/browser-results.json
+?? docs/evidence/core-flow-2026-11-15/expo-error.log
+?? docs/evidence/core-flow-2026-11-15/expo.log
+?? docs/evidence/core-flow-2026-11-15/last-screen.png
+?? docs/evidence/core-flow-2026-11-15/last-screen.txt
+?? docs/evidence/core-flow-2026-11-15/local-tests.json
+?? docs/evidence/core-flow-2026-11-15/project-guide.png
+?? docs/evidence/core-flow-2026-11-15/runtime-health.json
+?? docs/evidence/core-flow-2026-11-15/typecheck-comparison.json
+?? docs/evidence/core-flow-2026-11-15/types-after.txt
+?? docs/evidence/core-flow-2026-11-15/types-before.txt
+?? docs/evidence/deletion-authenticated/after-deletion.png
+?? docs/evidence/deletion-authenticated/browser-results.json
+?? docs/evidence/deletion-authenticated/disposable-project-manifest.json
+?? docs/evidence/female-base-repair/candidate.png
+?? docs/evidence/female-v3-audit/blender-source-body.png
+?? docs/evidence/female-v3-audit/studio-shirt-off.png
+?? docs/evidence/female-v3-audit/studio-shirt-on.png
+?? docs/evidence/four-core-completion/browser-results.json
+?? docs/evidence/four-core-completion/budget-workspace.png
+?? docs/evidence/four-core-completion/build-dark.png
+?? docs/evidence/four-core-completion/build-workspace.png
+?? docs/evidence/four-core-completion/core-attire-1366.png
+?? docs/evidence/four-core-completion/core-attire-320.png
+?? docs/evidence/four-core-completion/core-attire-390.png
+?? docs/evidence/four-core-completion/core-attire-802.png
+?? docs/evidence/four-core-completion/core-budget-1366.png
+?? docs/evidence/four-core-completion/core-budget-320.png
+?? docs/evidence/four-core-completion/core-budget-390.png
+?? docs/evidence/four-core-completion/core-budget-802.png
+?? docs/evidence/four-core-completion/core-build-1366.png
+?? docs/evidence/four-core-completion/core-build-320.png
+?? docs/evidence/four-core-completion/core-build-390.png
+?? docs/evidence/four-core-completion/core-build-802.png
+?? docs/evidence/four-core-completion/core-character-1366.png
+?? docs/evidence/four-core-completion/core-character-320.png
+?? docs/evidence/four-core-completion/core-character-390.png
+?? docs/evidence/four-core-completion/core-character-802.png
+?? docs/evidence/four-core-completion/last-screen.png
+?? docs/evidence/four-core-completion/last-screen.txt
+?? docs/evidence/four-core-completion/projects-1366.png
+?? docs/evidence/four-core-completion/projects-320.png
+?? docs/evidence/four-core-completion/projects-390.png
+?? docs/evidence/four-core-completion/projects-802.png
+?? docs/evidence/functional-acceptance/actual-build-advice-after-fix.json
+?? docs/evidence/functional-acceptance/actual-build-advice-attempt2.json
+?? docs/evidence/functional-acceptance/actual-build-advice-complete-coverage.json
+?? docs/evidence/functional-acceptance/actual-build-advice-diagnostic.json
+?? docs/evidence/functional-acceptance/actual-build-advice-key-contract.json
+?? docs/evidence/functional-acceptance/actual-build-advice-schema-diagnostic.json
+?? docs/evidence/functional-acceptance/actual-build-advice.json
+?? docs/evidence/functional-acceptance/actual-image-result.json
+?? docs/evidence/functional-acceptance/budget-four-options.json
+?? docs/evidence/functional-acceptance/budget-overrun.json
+?? docs/evidence/functional-acceptance/budget-selective.json
+?? docs/evidence/functional-acceptance/build-after-replan.png
+?? docs/evidence/functional-acceptance/character-ranking.png
+?? docs/evidence/functional-acceptance/clean-schedule-advice-keyed.json
+?? docs/evidence/functional-acceptance/clean-schedule-advice.json
+?? docs/evidence/functional-acceptance/clean-schedule.png
+?? docs/evidence/functional-acceptance/consent-before.json
+?? docs/evidence/functional-acceptance/dated-schedule-browser.png
+?? docs/evidence/functional-acceptance/dated-schedule.json
+?? docs/evidence/functional-acceptance/deadline-selective.json
+?? docs/evidence/functional-acceptance/final-consent-checked.png
+?? docs/evidence/functional-acceptance/final-consent-mobile-width.png
+?? docs/evidence/functional-acceptance/final-consent-unchecked.png
+?? docs/evidence/functional-acceptance/final-live-vision.json
+?? docs/evidence/functional-acceptance/final-ranking-before.json
+?? docs/evidence/functional-acceptance/final-ranking-funded.json
+?? docs/evidence/functional-acceptance/final-ranking-original-inputs.json
+?? docs/evidence/functional-acceptance/final-ranking-sourced.json
+?? docs/evidence/functional-acceptance/final-ranking-tools-complete.json
+?? docs/evidence/functional-acceptance/final-ranking-tools.json
+?? docs/evidence/functional-acceptance/final-review-provenance.json
+?? docs/evidence/functional-acceptance/financial-allocation-selective.json
+?? docs/evidence/functional-acceptance/gap-current.png
+?? docs/evidence/functional-acceptance/gap-final-persistence-summary.json
+?? docs/evidence/functional-acceptance/gap-final-server.json
+?? docs/evidence/functional-acceptance/gap-live-image-single-attempt.json
+?? docs/evidence/functional-acceptance/gap-selective-baseline.json
+?? docs/evidence/functional-acceptance/http-traces.json
+?? docs/evidence/functional-acceptance/inventory-selective-replan.json
+?? docs/evidence/functional-acceptance/inventory-test-item.json
+?? docs/evidence/functional-acceptance/inventory-version-fixed-selective.json
+?? docs/evidence/functional-acceptance/project.json
+?? docs/evidence/functional-acceptance/ranking-before-skill.json
+?? docs/evidence/functional-acceptance/ranking-inventory-exact.json
+?? docs/evidence/functional-acceptance/ranking-inventory-substitute.png
+?? docs/evidence/functional-acceptance/ranking-skill-evidence.json
+?? docs/evidence/functional-acceptance/recovery-result.json
+?? docs/evidence/functional-acceptance/resumed-authenticated-server-context.json
+?? docs/evidence/functional-acceptance/schedule-conflict.txt
+?? docs/evidence/functional-acceptance/server-context.json
+?? docs/evidence/functional-acceptance/seven-task-scenarios.json
+?? docs/evidence/functional-acceptance/simple-make-live-advice.json
+?? docs/evidence/functional-acceptance/tasks-after-material.json
+?? docs/evidence/functional-acceptance/tasks-after-provider.json
+?? docs/evidence/functional-acceptance/tasks-after-replan.json
+?? docs/evidence/functional-acceptance/tasks-before-replan.json
+?? docs/evidence/menu-session-image-flow/last-screen.png
+?? docs/evidence/menu-session-image-flow/proposal.png
+?? docs/evidence/menu-session-image-flow/results.json
+?? docs/evidence/nov13-deletion/confirmation.png
+?? docs/evidence/nov13-deletion/last-screen.png
+?? docs/evidence/nov13-deletion/results.json
+?? docs/evidence/nov13-four-core/browser-results.json
+?? docs/evidence/nov13-four-core/budget-workspace.png
+?? docs/evidence/nov13-four-core/build-dark.png
+?? docs/evidence/nov13-four-core/build-workspace.png
+?? docs/evidence/nov13-four-core/core-attire-1366.png
+?? docs/evidence/nov13-four-core/core-attire-320.png
+?? docs/evidence/nov13-four-core/core-attire-390.png
+?? docs/evidence/nov13-four-core/core-attire-802.png
+?? docs/evidence/nov13-four-core/core-budget-1366.png
+?? docs/evidence/nov13-four-core/core-budget-320.png
+?? docs/evidence/nov13-four-core/core-budget-390.png
+?? docs/evidence/nov13-four-core/core-budget-802.png
+?? docs/evidence/nov13-four-core/core-build-1366.png
+?? docs/evidence/nov13-four-core/core-build-320.png
+?? docs/evidence/nov13-four-core/core-build-390.png
+?? docs/evidence/nov13-four-core/core-build-802.png
+?? docs/evidence/nov13-four-core/core-character-1366.png
+?? docs/evidence/nov13-four-core/core-character-320.png
+?? docs/evidence/nov13-four-core/core-character-390.png
+?? docs/evidence/nov13-four-core/core-character-802.png
+?? docs/evidence/nov13-four-core/last-screen.png
+?? docs/evidence/nov13-four-core/last-screen.txt
+?? docs/evidence/nov13-four-core/projects-1366.png
+?? docs/evidence/nov13-four-core/projects-320.png
+?? docs/evidence/nov13-four-core/projects-390.png
+?? docs/evidence/nov13-four-core/projects-802.png
+?? docs/evidence/project-menu-session-dashboard/confirmation.png
+?? docs/evidence/project-menu-session-dashboard/last-screen.png
+?? docs/evidence/project-menu-session-dashboard/menu-1366-dark.png
+?? docs/evidence/project-menu-session-dashboard/menu-1366-light.png
+?? docs/evidence/project-menu-session-dashboard/menu-320-dark.png
+?? docs/evidence/project-menu-session-dashboard/menu-320-light.png
+?? docs/evidence/project-menu-session-dashboard/menu-390-dark.png
+?? docs/evidence/project-menu-session-dashboard/menu-390-light.png
+?? docs/evidence/project-menu-session-dashboard/menu-802-dark.png
+?? docs/evidence/project-menu-session-dashboard/menu-802-light.png
+?? docs/evidence/project-menu-session-dashboard/results.json
+?? docs/evidence/project-menu-session-list/confirmation.png
+?? docs/evidence/project-menu-session-list/last-screen.png
+?? docs/evidence/project-menu-session-list/menu-1366-dark.png
+?? docs/evidence/project-menu-session-list/menu-1366-light.png
+?? docs/evidence/project-menu-session-list/menu-320-dark.png
+?? docs/evidence/project-menu-session-list/menu-320-light.png
+?? docs/evidence/project-menu-session-list/menu-390-dark.png
+?? docs/evidence/project-menu-session-list/menu-390-light.png
+?? docs/evidence/project-menu-session-list/menu-802-dark.png
+?? docs/evidence/project-menu-session-list/menu-802-light.png
+?? docs/evidence/project-menu-session-list/results.json
+?? docs/licenses/lucide.txt
+?? docs/reports/3D-CRASH-1-2026-11-19.md
+?? docs/reports/3D-CRASH-2-2026-11-19.md
+?? docs/reports/ANALYZE-ATTIRE-FIX-2026-11-18.md
+?? docs/reports/BUILD-TASK-READABILITY-2026-11-17.md
+?? docs/reports/COMPONENTS-EDITABLE-2026-11-17.md
+?? docs/reports/CORE2-AUDIT-AND-DIAGNOSIS-2026-11-17.md
+?? docs/reports/DATASET-TRAINING-READINESS-2026-11-18.md
+?? docs/reports/IMAGE-TO-PIECES-2026-11-17.md
+?? docs/reports/INVENTORY-PHOTO-LIVE-2026-11-20.md
+?? docs/reports/MALE-V2-INTEGRATION.md
+?? docs/reports/MKT-TRANSFER-1-AUDIT-2026-11-19.md
+?? docs/reports/PART11-INVENTORY-PHOTO-STATUS.md
+?? docs/reports/SESSION-2026-11-15-2228.md
+?? docs/reports/UI-REDESIGN-1-DIAG-2026-11-18.md
+?? docs/reports/audit-test-cores-exit.txt
+?? docs/reports/audit-test-cores-output.txt
+?? docs/reports/audit-test-planning-briefs-exit.txt
+?? docs/reports/audit-test-planning-briefs-output.txt
+?? docs/reports/audit-test-pure-exit.txt
+?? docs/reports/audit-test-pure-output.txt
+?? docs/reports/audit-tsc-exit.txt
+?? docs/reports/audit-tsc-output.txt
+?? docs/reports/build-readability-320-advanced.png
+?? docs/reports/build-readability-320-filters.png
+?? docs/reports/build-readability-320-grey.png
+?? docs/reports/build-readability-320-history.png
+?? docs/reports/build-readability-320-piece.png
+?? docs/reports/build-readability-320-task.png
+?? docs/reports/build-readability-360-advanced.png
+?? docs/reports/build-readability-360-filters.png
+?? docs/reports/build-readability-360-grey.png
+?? docs/reports/build-readability-360-history.png
+?? docs/reports/build-readability-360-piece.png
+?? docs/reports/build-readability-360-task.png
+?? docs/reports/build-readability-390-advanced.png
+?? docs/reports/build-readability-390-filters.png
+?? docs/reports/build-readability-390-grey.png
+?? docs/reports/build-readability-390-history.png
+?? docs/reports/build-readability-390-piece.png
+?? docs/reports/build-readability-390-task.png
+?? docs/reports/build-readability-backup/Collapsible.tsx.before
+?? docs/reports/build-readability-backup/DynamicPlanPanel.tsx.before
+?? docs/reports/build-readability-backup/ProposalHistoryPanel.tsx.before
+?? docs/reports/build-readability-browser.json
+?? docs/reports/build-readability-code-search.txt
+?? docs/reports/build-readability-final-status.txt
+?? docs/reports/build-readability-typescript.json
+?? docs/reports/components-320.png
+?? docs/reports/components-360.png
+?? docs/reports/components-390.png
+?? docs/reports/components-browser-failure.png
+?? docs/reports/components-browser-failure.txt
+?? docs/reports/components-browser.json
+?? docs/reports/components-build-320.png
+?? docs/reports/components-build-360.png
+?? docs/reports/components-build-390.png
+?? docs/reports/components-button-sites.json
+?? docs/reports/components-code-search.txt
+?? docs/reports/components-core-button-lines.txt
+?? docs/reports/components-editable-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx
+?? docs/reports/components-editable-backup-2026-11-17/src/components/DynamicPlanPanel.tsx
+?? docs/reports/components-editable-backup-2026-11-17/src/components/ProposalHistoryPanel.tsx
+?? docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectDashboardScreen.tsx
+?? docs/reports/components-editable-backup-2026-11-17/src/screens/cosplayer/ProjectPlanningScreen.tsx
+?? docs/reports/components-editable-backup-2026-11-17/src/types/referenceExtraction.ts
+?? docs/reports/components-editable-backup-2026-11-17/src/utils/buildLabels.ts
+?? docs/reports/components-editable-backup-2026-11-17/src/utils/referenceReviews.ts
+?? docs/reports/components-extra-tests-after.txt
+?? docs/reports/components-final-tests.txt
+?? docs/reports/components-source-comparison.json
+?? docs/reports/components-src-tsc-after.txt
+?? docs/reports/components-src-tsc-before.txt
+?? docs/reports/components-src-tsc-final.txt
+?? docs/reports/components-src-tsc-progress.txt
+?? docs/reports/components-static-checks.json
+?? docs/reports/components-suggestions-browser.json
+?? docs/reports/components-tests-after.txt
+?? docs/reports/components-tests-baseline.txt
+?? docs/reports/components-tests-before.txt
+?? docs/reports/components-tsc-before.txt
+?? docs/reports/components-tsconfig.json
+?? docs/reports/components-typecheck-summary.json
+?? docs/reports/image-pieces-320-build.png
+?? docs/reports/image-pieces-320-plan.png
+?? docs/reports/image-pieces-320-suggested.png
+?? docs/reports/image-pieces-360-build.png
+?? docs/reports/image-pieces-360-plan.png
+?? docs/reports/image-pieces-360-suggested.png
+?? docs/reports/image-pieces-390-build.png
+?? docs/reports/image-pieces-390-plan.png
+?? docs/reports/image-pieces-390-suggested.png
+?? docs/reports/image-pieces-browser-failure.png
+?? docs/reports/image-pieces-browser-failure.txt
+?? docs/reports/image-pieces-browser.json
+?? docs/reports/image-pieces-dispatch-tests.txt
+?? docs/reports/image-pieces-eligibility.json
+?? docs/reports/image-pieces-health.json
+?? docs/reports/image-pieces-source-check.json
+?? docs/reports/image-pieces-tests-after.txt
+?? docs/reports/image-pieces-tests-before.txt
+?? docs/reports/image-pieces-tsc-after.txt
+?? docs/reports/image-pieces-tsc-before.txt
+?? docs/reports/image-pieces-tsc-comparison.json
+?? docs/reports/image-pieces-tsc-progress.txt
+?? docs/reports/image-to-pieces-backup-2026-11-17/scripts/components-editable-browser.cjs
+?? docs/reports/image-to-pieces-backup-2026-11-17/scripts/components-suggestions-browser.cjs
+?? docs/reports/image-to-pieces-backup-2026-11-17/src/components/CostumeIntelligencePanel.tsx
+?? docs/reports/image-to-pieces-backup-2026-11-17/src/components/DynamicPlanPanel.tsx
+?? docs/reports/image-to-pieces-backup-2026-11-17/src/components/ProjectComponentsPanel.tsx
+?? docs/reports/image-to-pieces-backup-2026-11-17/src/screens/cosplayer/ReferenceReviewScreen.tsx
+?? docs/reports/overall-v2/ForgeMind_Overall_Report_v2.md
+?? docs/reports/overall-v2/ForgeMind_Overall_Report_v2.md.bak-2026-11-18b
+?? docs/reports/overall-v2/STAGE-A-REPAIR-SUMMARY.md
+?? docs/reports/overall-v2/STAGE-A-REPAIRS.md
+?? docs/reports/overall-v2/STAGE-A-STATUS.md
+?? docs/reports/overall-v2/test-pure-raw.txt
+?? docs/reports/overall-v2/typecheck-raw.txt
+?? docs/reports/overall-v3/EXTRACT-01.md
+?? docs/reports/overall-v3/ForgeMind_Overall_Report_v3.md
+?? docs/reports/overall-v3/ForgeMind_Overall_Report_v3.md.bak-2026-11-18c
+?? docs/reports/overall-v3/ForgeMind_Overall_Report_v3.md.bak-2026-11-18d
+?? docs/reports/readability-tests-after.txt
+?? docs/reports/readability-tests-before.txt
+?? docs/reports/readability-tsc-after.txt
+?? docs/reports/readability-tsc-before.txt
+?? docs/reports/readability-tsc-final.txt
+?? scripts/acceptance-action.js
+?? scripts/acceptance-step.cjs
+?? scripts/assistant-browser.cjs
+?? scripts/assistant-conversation-browser.cjs
+?? scripts/assistant-typecheck.cjs
+?? scripts/attire-contract-browser.cjs
+?? scripts/audit-male-v7.cjs
+?? scripts/build-readability-browser.cjs
+?? scripts/c1a-authenticated-server.cjs
+?? scripts/c1a-browser.cjs
+?? scripts/components-editable-browser.cjs
+?? scripts/components-suggestions-browser.cjs
+?? scripts/core-flow-browser.cjs
+?? scripts/core-test-network-guard.cjs
+?? scripts/deletion-auth-window.cjs
+?? scripts/deletion-authenticated-browser.cjs
+?? scripts/final-ranking-browser-helpers.js
+?? scripts/four-core-browser.cjs
+?? scripts/gap-isolated-helpers.js
+?? scripts/gap-project-helpers.js
+?? scripts/image-to-pieces-browser.cjs
+?? scripts/menu-session-image-browser.cjs
+?? scripts/nov13-deletion-browser.cjs
+?? scripts/nov13-four-core-browser.cjs
+?? scripts/project-menu-browser.cjs
+?? scripts/reference-runtime-browser.cjs
+?? scripts/serve-completion-web.cjs
+?? scripts/test-acceptance-gaps.mjs
+?? scripts/test-assistant-conversation.ts
+?? scripts/test-assistant.ts
+?? scripts/test-build-labels.mjs
+?? scripts/test-c1a-reference.mjs
+?? scripts/test-c3a-reliability.cjs
+?? scripts/test-completion-regressions.mjs
+?? scripts/test-component-editing.mjs
+?? scripts/test-core-network-guard.cjs
+?? scripts/test-cores.cjs
+?? scripts/test-costume-coverage.mjs
+?? scripts/test-deletion-request.mjs
+?? scripts/test-final-ranking-evidence.mjs
+?? scripts/test-inventory-pagination.ts
+?? scripts/test-male-v2-integration.ts
+?? scripts/test-nov13-vision.mjs
+?? scripts/test-piece-search.mjs
+?? scripts/test-project-deletion.mjs
+?? scripts/test-project-workflow.mjs
+?? src/components/ArtworkDeclaration.tsx
+?? src/components/ArtworkDeclaration.web.tsx
+?? src/components/AssistantFeedbackSettings.tsx
+?? src/components/CharacterImageDraft.tsx
+?? src/components/DeleteProjectAction.tsx
+?? src/components/DynamicPlanPanel.tsx.bak-2026-11-17
+?? src/components/FloatingAssistant.tsx
+?? src/components/MaterialCatalogReviewPanel.tsx
+?? src/components/PieceSearchSummary.tsx
+?? src/components/ProjectActionIcon.tsx
+?? src/components/ProjectComponentsPanel.tsx
+?? src/components/ProjectWorkflowPanel.tsx
+?? src/services/AssistantService.ts
+?? src/services/ConnectedContextService.ts
+?? src/services/ProjectDeletionService.ts
+?? src/services/ProjectRecoveryService.ts
+?? src/utils/assistantConversation.ts
+?? src/utils/assistantDrafts.ts
+?? src/utils/componentEditing.ts
+?? src/utils/connectedContext.ts
+?? src/utils/costumeCoverage.ts
+?? src/utils/inventoryAssetMatch.ts
+?? src/utils/inventoryPagination.ts
+?? src/utils/pieceSearch.ts
+?? src/utils/projectDeletion.ts
+?? src/utils/projectRecommendations.ts
+?? src/utils/projectRecovery.ts
+?? src/utils/projectWorkflow.ts
+?? src/utils/referenceAssetSuggestions.ts
+?? src/utils/referenceRecovery.ts
+?? src/utils/reviewedSchedule.ts
+?? src/utils/taskRevision.ts
+?? test-cores.txt
+?? test-pure.txt
+?? tsc-output.txt

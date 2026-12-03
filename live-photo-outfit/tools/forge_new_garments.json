@@ -1,0 +1,84 @@
+{
+  "clearanceMM": [
+    6,
+    10
+  ],
+  "segments": 48,
+  "pieces": {
+    "Accessory_Cape": {
+      "slot": "top",
+      "mode": "cape",
+      "range": [
+        0.42,
+        0.76
+      ],
+      "widthFraction": 0.8,
+      "backGapMM": 30,
+      "maxGapMM": 400
+    },
+    "Accessory_HighCollar": {
+      "slot": "top",
+      "mode": "collar",
+      "range": [
+        0.79,
+        0.84
+      ],
+      "maxGapMM": 80,
+      "visualBlocked": [
+        "male"
+      ]
+    },
+    "Bottom_Tights": {
+      "slot": "bottom",
+      "mode": "shell",
+      "range": [
+        0.035,
+        0.53
+      ],
+      "maxGapMM": 60
+    },
+    "Footwear_LegWarmers": {
+      "slot": "shoes",
+      "mode": "shell",
+      "range": [
+        0.065,
+        0.27
+      ],
+      "maxGapMM": 80
+    },
+    "Bottom_BaggyPants": {
+      "slot": "bottom",
+      "mode": "baggy",
+      "range": [
+        0.045,
+        0.53
+      ],
+      "volumeMM": 35,
+      "maxGapMM": 120
+    },
+    "Top_FlaredCoat": {
+      "slot": "top",
+      "mode": "coat",
+      "range": [
+        0.3,
+        0.85
+      ],
+      "flareMM": 70,
+      "maxGapMM": 160
+    }
+  },
+  "primaryMaterial": "Garment_Primary",
+  "trimMaterial": "Garment_Trim",
+  "primaryColor": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "trimColor": [
+    0.8,
+    0.65,
+    0.12,
+    1
+  ]
+}

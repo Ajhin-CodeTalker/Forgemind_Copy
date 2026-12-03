@@ -1,0 +1,43 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import female from '../assets/models/female-export/manifest.json';
+import male from '../assets/models/male-export/manifest.json';
+import { referenceTemplateMatch } from '../src/utils/referenceTemplateMatch';
+import { projectLook } from '../src/utils/projectLook';
+import { repairOutfitSelections } from '../src/utils/repairOutfitSelections';
+import { disableOrphanSelections } from '../src/utils/disableOrphanSelections';
+import { createEmptyOutfit, loadOutfit, saveOutfit } from '../src/utils/outfitStore';
+import type { ReferenceReview } from '../src/types/referenceExtraction';
+import type { OwnedAttire } from '../src/types/owned-attire';
+const c = (id:string,type:string,name:string,notes:string,colors:string[]=[]) => ({id,value:{type,name,notes,style:'',colors}});
+const review = {confirmed:true,components:[c('tie','accessory','Slim Formal Necktie','Reported colors: Black',['#000000']),c('wig','wig','Salmon Pink Shoulder-Length Hair Style','straight bangs and side ponytail on the left\nReported colors: Salmon Pink, Pink'),c('shirt','top','Cream Formal Button-Down Shirt','collar\nReported colors: Cream'),c('belt','bottom','Belt / Waist Closure','Reported colors: Black',['#000000']),c('pants','bottom','Charcoal High-Waisted Trousers','Reported colors: Black',['#000000']),c('shoes','shoes','Brown Formal Dress Shoes','Reported colors: Medium Brown')]} as unknown as ReferenceReview;
+const item = (id:string,type:string,name:string) => ({attire_id:id,auto_categorized_type:type,auto_categorized_color:'black',auto_categorized_style:'',original_input_text:name}) as OwnedAttire;
+const wig = {itemId:'wig',piece:{type:'wig',style:'Wig Long'},source:'user' as const,template:'hair/long_wavy',color:'#808080',on:true};
+for (const body of ['female','male'] as const) test(`${body}: reference pieces and overlay`,()=>{
+ const catalog=(body==='female'?female.assets:male.assets) as any;
+ const matches=review.components.map(c=>referenceTemplateMatch(c,body,catalog));
+ assert.deepEqual(matches.map(m=>m.key),[undefined,'hair/tail_side_ponytail','tops/school_long_sleeve_shirt','bands/belt','bottoms/high_waist_pants','feet/loafers']);
+ assert.deepEqual(matches.map(m=>m.color),['#000000','#FA8072','#FFFDD0','#000000','#000000','#795033']);
+ const outfit={...createEmptyOutfit(),showReferenceLook:true,templateSelections:{hair:wig}};
+ const look=projectLook(body,outfit,review,[item('wig','wig','Wig Long')],catalog);
+ assert.equal(look.entries.filter(e=>e.group==='hair').length,1); assert.ok(look.entries.some(e=>e.slot==='reference:belt')); assert.ok(look.entries.some(e=>e.slot==='reference:pants')); assert.deepEqual(look.missing,['Slim Formal Necktie']);
+ assert.equal(projectLook(body,{...outfit,showReferenceLook:false},review,[item('wig','wig','Wig Long')],catalog).entries[0]?.entry.id,'long_wavy');
+});
+test('repair auto vest and conflicting hair while preserving user choices',()=>{
+ const old={itemId:'old',piece:{type:'wig'},source:'user' as const,template:'hair/tt_hutao',on:false};
+ const outfit={...createEmptyOutfit(),templateSelections:{hair:old,skirt:{itemId:'vest',piece:{type:'top',style:'Men suit vest waistcoat'},source:'auto' as const,template:'skirts/dress_sci_fi_suit',on:true}},itemSelections:{'old:hair':old,'wig:hair':wig}};
+ const result=repairOutfitSelections(outfit,'female'); assert.equal(result.templateSelections?.hair.template,'hair/long_wavy'); assert.equal(result.templateSelections?.outer.template,'outer/vest'); assert.equal(result.templateSelections?.skirt,undefined);
+});
+test('consistent manually worn wig remains unchanged',()=>{const selection={...wig,itemId:'sample',template:'hair/tt_hutao',color:'#D3D3D3'}; const outfit={...createEmptyOutfit(),templateSelections:{hair:selection},itemSelections:{'sample:hair':selection}}; assert.deepEqual(repairOutfitSelections(outfit,'female').templateSelections?.hair,selection);});
+test('reference toggle survives storage reload',async()=>{let value:string|null=null;const storage={getItem:async()=>value,setItem:async (_key:string,next:string)=>{value=next},removeItem:async()=>{value=null}}; const scope={type:'project' as const,accountId:'fixture',projectId:'project'}; await saveOutfit(storage,scope,{...createEmptyOutfit(),showReferenceLook:true}); assert.equal((await loadOutfit(storage,scope)).showReferenceLook,true);});
+test('orphaned vest dress does not cover the reference shirt',()=>{
+ const vest=item('997217c8-12fc-4d77-8431-eed8662bbc6b','top','Men’s Clothing Formal Slim Fit Business Dress Suit Vest Waistcoat, Black, Small');
+ const selection={itemId:vest.attire_id,piece:{type:'top',color:'White',style:vest.original_input_text,cutout:{widthRatio:0.7125,heightRatio:1,pixelCount:3395,topColor:'#161616',bottomColor:'#161616',colors:['#161616','#BCBCBD','#676767']}},source:'auto' as const,template:'skirts/dress_sci_fi_suit',color:'#161616',on:true};
+ const loaded=repairOutfitSelections(disableOrphanSelections({...createEmptyOutfit(),showReferenceLook:false,templateSelections:{skirt:selection}}),'female');
+ const catalog=female.assets as any;
+ assert.deepEqual(loaded.templateSelections?.skirt,{...selection,on:false});
+ assert.equal(projectLook('female',loaded,review,[vest],catalog).entries.length,0);
+ const on=projectLook('female',{...loaded,showReferenceLook:true},review,[vest],catalog);
+ assert.equal(on.entries.find(e=>e.slot==='reference:shirt')?.entry.id,'school_long_sleeve_shirt');
+ assert.ok(!on.entries.some(e=>e.entry.id==='dress_sci_fi_suit'));
+});

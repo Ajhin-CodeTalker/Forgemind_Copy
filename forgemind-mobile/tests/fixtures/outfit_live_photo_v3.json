@@ -1,0 +1,84 @@
+{
+  "version": 3,
+  "pieces": {
+    "top": {
+      "on": false,
+      "color": "#3B82F6",
+      "style": {
+        "sleeve": "long",
+        "neckline": "crew"
+      },
+      "source": "user"
+    },
+    "bottom": {
+      "on": false,
+      "color": "#1E293B",
+      "style": {
+        "length": "ankle",
+        "shape": "fitted"
+      },
+      "source": "user"
+    },
+    "shoes": {
+      "on": false,
+      "color": "#0F172A",
+      "style": {},
+      "source": "user"
+    },
+    "gloves": {
+      "on": false,
+      "color": "#1E293B",
+      "style": {},
+      "source": "user"
+    },
+    "wig": {
+      "on": false,
+      "color": "#4B5563",
+      "style": {
+        "gradient": "none"
+      },
+      "source": "user"
+    }
+  },
+  "history": [
+    {
+      "top": {
+        "on": false,
+        "color": "#3B82F6",
+        "style": {
+          "sleeve": "long",
+          "neckline": "crew"
+        },
+        "source": "user"
+      },
+      "bottom": {
+        "on": false,
+        "color": "#1E293B",
+        "style": {
+          "length": "ankle",
+          "shape": "fitted"
+        },
+        "source": "user"
+      },
+      "shoes": {
+        "on": false,
+        "color": "#0F172A",
+        "style": {},
+        "source": "user"
+      },
+      "gloves": {
+        "on": false,
+        "color": "#1E293B",
+        "style": {},
+        "source": "user"
+      },
+      "wig": {
+        "on": true,
+        "color": "#000000",
+        "source": "item",
+        "itemId": "f753939f-6a03-4342-a027-cc2497962cee"
+      }
+    }
+  ],
+  "body": "male"
+}

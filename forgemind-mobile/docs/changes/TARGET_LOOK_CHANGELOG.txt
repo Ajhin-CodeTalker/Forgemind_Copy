@@ -1,0 +1,24 @@
+
+Target look - Phase 1
+Sunday, 2026-11-01 07:13:53 PHT (Asia/Manila).
+RAN: added transient confirmed-review ghosts to the shared V2 renderer and wardrobe panel.
+Owned worn slots suppress ghosts. Target cards edit sourcing through the existing review repository.
+Unsupported shapes retain existing builder defaults with explicit notes. No inventory or worn records are created for targets.
+RAN: TypeScript before 23 / after 23 diagnostics (includes existing untracked diagnostic source).
+RAN: 27 brief/review/wearing tests, 11 extracted-outfit validation checks, 9 backend extractor checks, 9 service tests passed.
+Browser acceptance pending Phase 2. Physical phone NOT RUN. Real photo not supplied.
+
+Target look - Phase 2 verification
+Sunday, 2026-11-01 07:32:10 PHT (Asia/Manila).
+RAN PASS: 15 Chrome fixture checks plus two focused checks at http://127.0.0.1:8092.
+OBSERVED: translucent target pieces, owned wig on head, dashboard/planning previews; all-owned/worn state has no ghosts.
+Projects link a confirmed brief by ID in the existing project record; no target data is copied.
+RAN PASS: existing host regressions and two target invariants. TypeScript before 23 / delivery 23; no new diagnostics. Expo web export passed.
+Initial harness selectors and direct-node TypeScript import invocation FAILED; corrected invocations passed.
+Phone and real-photo checks NOT RUN. See TARGET_LOOK_REPORT.txt.
+
+Target look - Phase 3 disposition and final delivery
+Sunday, 2026-11-01 07:32:49 PHT (Asia/Manila).
+NOT RUN: real-photo analysis because no photo path/results were supplied; physical phone and labeled accuracy remain NOT RUN.
+RAN: final report records all phases, T1-T12, exact web test origin, phone steps, unfinished checks and real git transcripts.
+Captured PowerShell transcripts normalized to UTF-8/LF with trailing whitespace removed; command output wording retained.

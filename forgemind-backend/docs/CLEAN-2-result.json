@@ -1,0 +1,917 @@
+{
+  "status": "EXECUTED-AND-VERIFIED: no rows eligible for safe deletion",
+  "guard": {
+    "host": "127.0.0.1",
+    "NODE_ENV": "development",
+    "database": "forgemind_dev"
+  },
+  "backup": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-backups\\clean2-backup-2026-11-07.json",
+  "copiedEarlierBackup": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-backups\\flow1-backup-1794033871743.json",
+  "deletedByTable": {
+    "app_settings": 0,
+    "attire_usage_history": 0,
+    "audit_events": 0,
+    "budget_line_items": 0,
+    "calendar_entries": 0,
+    "characters": 0,
+    "chat_messages": 0,
+    "chat_threads": 0,
+    "commitment_change_log": 0,
+    "components": 0,
+    "contest_criteria": 0,
+    "contest_opt_ins": 0,
+    "diary_entries": 0,
+    "email_otp_requests": 0,
+    "event_participant_applications": 0,
+    "events": 0,
+    "group_meetups": 0,
+    "guest_logistics": 0,
+    "holder_verification_records": 0,
+    "inventory_item_history": 0,
+    "invite_meetup_participants": 0,
+    "invite_meetups": 0,
+    "item_ownership_history": 0,
+    "listing_photos": 0,
+    "listings": 0,
+    "live_location_sessions": 0,
+    "marketplace_strikes": 0,
+    "marketplace_user_status": 0,
+    "meetup_members": 0,
+    "offer_items": 0,
+    "outfit_corrections": 0,
+    "owned_attire": 0,
+    "permitted_categories": 0,
+    "pgmigrations": 0,
+    "portfolio_photos": 0,
+    "project_milestones": 0,
+    "projects": 0,
+    "public_event_listings": 0,
+    "sessions": 0,
+    "structured_offers": 0,
+    "tasks": 0,
+    "trade_events": 0,
+    "trade_items": 0,
+    "trades": 0,
+    "transaction_milestones": 0,
+    "user_marketplace_participant_types": 0,
+    "user_notification_state": 0,
+    "users": 0,
+    "value_references": 0,
+    "variant_components": 0,
+    "variants": 0
+  },
+  "allTableBeforeAfter": {
+    "app_settings": {
+      "before": 11,
+      "after": 11
+    },
+    "attire_usage_history": {
+      "before": 0,
+      "after": 0
+    },
+    "audit_events": {
+      "before": 304,
+      "after": 304
+    },
+    "budget_line_items": {
+      "before": 7,
+      "after": 7
+    },
+    "calendar_entries": {
+      "before": 0,
+      "after": 0
+    },
+    "characters": {
+      "before": 4,
+      "after": 4
+    },
+    "chat_messages": {
+      "before": 12,
+      "after": 12
+    },
+    "chat_threads": {
+      "before": 4,
+      "after": 4
+    },
+    "commitment_change_log": {
+      "before": 0,
+      "after": 0
+    },
+    "components": {
+      "before": 0,
+      "after": 0
+    },
+    "contest_criteria": {
+      "before": 0,
+      "after": 0
+    },
+    "contest_opt_ins": {
+      "before": 0,
+      "after": 0
+    },
+    "diary_entries": {
+      "before": 0,
+      "after": 0
+    },
+    "email_otp_requests": {
+      "before": 0,
+      "after": 0
+    },
+    "event_participant_applications": {
+      "before": 0,
+      "after": 0
+    },
+    "events": {
+      "before": 3,
+      "after": 3
+    },
+    "group_meetups": {
+      "before": 0,
+      "after": 0
+    },
+    "guest_logistics": {
+      "before": 0,
+      "after": 0
+    },
+    "holder_verification_records": {
+      "before": 0,
+      "after": 0
+    },
+    "inventory_item_history": {
+      "before": 3,
+      "after": 3
+    },
+    "invite_meetup_participants": {
+      "before": 0,
+      "after": 0
+    },
+    "invite_meetups": {
+      "before": 0,
+      "after": 0
+    },
+    "item_ownership_history": {
+      "before": 0,
+      "after": 0
+    },
+    "listing_photos": {
+      "before": 5,
+      "after": 5
+    },
+    "listings": {
+      "before": 20,
+      "after": 20
+    },
+    "live_location_sessions": {
+      "before": 0,
+      "after": 0
+    },
+    "marketplace_strikes": {
+      "before": 0,
+      "after": 0
+    },
+    "marketplace_user_status": {
+      "before": 36,
+      "after": 36
+    },
+    "meetup_members": {
+      "before": 0,
+      "after": 0
+    },
+    "offer_items": {
+      "before": 0,
+      "after": 0
+    },
+    "outfit_corrections": {
+      "before": 0,
+      "after": 0
+    },
+    "owned_attire": {
+      "before": 25,
+      "after": 25
+    },
+    "permitted_categories": {
+      "before": 8,
+      "after": 8
+    },
+    "pgmigrations": {
+      "before": 29,
+      "after": 29
+    },
+    "portfolio_photos": {
+      "before": 0,
+      "after": 0
+    },
+    "project_milestones": {
+      "before": 0,
+      "after": 0
+    },
+    "projects": {
+      "before": 2,
+      "after": 2
+    },
+    "public_event_listings": {
+      "before": 2,
+      "after": 2
+    },
+    "sessions": {
+      "before": 330,
+      "after": 330
+    },
+    "structured_offers": {
+      "before": 19,
+      "after": 19
+    },
+    "tasks": {
+      "before": 8,
+      "after": 8
+    },
+    "trade_events": {
+      "before": 0,
+      "after": 0
+    },
+    "trade_items": {
+      "before": 0,
+      "after": 0
+    },
+    "trades": {
+      "before": 0,
+      "after": 0
+    },
+    "transaction_milestones": {
+      "before": 0,
+      "after": 0
+    },
+    "user_marketplace_participant_types": {
+      "before": 0,
+      "after": 0
+    },
+    "user_notification_state": {
+      "before": 0,
+      "after": 0
+    },
+    "users": {
+      "before": 93,
+      "after": 93
+    },
+    "value_references": {
+      "before": 0,
+      "after": 0
+    },
+    "variant_components": {
+      "before": 0,
+      "after": 0
+    },
+    "variants": {
+      "before": 12,
+      "after": 12
+    }
+  },
+  "allPublicRowsUnchanged": true,
+  "nonTestOwnerCounts": {
+    "listings": {
+      "27906419-2410-5711-b4c7-0700c19c646d": 3,
+      "38255f1d-df55-5b03-85b7-3699325bc140": 2,
+      "291fa5a1-d801-576e-8b26-d76e01016836": 1,
+      "7d57647f-5a45-4d3c-b5b0-5143b3b9103a": 3,
+      "ed8248a2-23d8-45b7-99b3-0d8aee33d572": 1
+    },
+    "owned_attire": {
+      "896f7feb-bde6-4f33-8a2a-4eb7e40647a6": 3,
+      "ed8248a2-23d8-45b7-99b3-0d8aee33d572": 1,
+      "291fa5a1-d801-576e-8b26-d76e01016836": 1,
+      "27906419-2410-5711-b4c7-0700c19c646d": 2,
+      "7d57647f-5a45-4d3c-b5b0-5143b3b9103a": 3,
+      "38255f1d-df55-5b03-85b7-3699325bc140": 2,
+      "899040d8-a10d-5c2f-b1f3-961806865dc1": 3
+    }
+  },
+  "dependentGroups": {
+    "app_settings": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "attire_usage_history": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "audit_events": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "budget_line_items": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "calendar_entries": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "characters": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "chat_messages": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "chat_threads": {
+      "count": 1,
+      "non_test_user": true,
+      "non_target_listing": true
+    },
+    "commitment_change_log": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "components": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "contest_criteria": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "contest_opt_ins": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "diary_entries": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "email_otp_requests": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "event_participant_applications": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "events": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "group_meetups": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "guest_logistics": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "holder_verification_records": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "inventory_item_history": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "invite_meetup_participants": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "invite_meetups": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "item_ownership_history": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "listing_photos": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "listings": {
+      "count": 9,
+      "non_test_user": false,
+      "non_target_listing": true
+    },
+    "live_location_sessions": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "marketplace_strikes": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "marketplace_user_status": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "meetup_members": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "offer_items": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "outfit_corrections": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "owned_attire": {
+      "count": 9,
+      "non_test_user": false,
+      "non_target_listing": true
+    },
+    "permitted_categories": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "pgmigrations": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "portfolio_photos": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "project_milestones": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "projects": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "public_event_listings": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "sessions": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "structured_offers": {
+      "count": 8,
+      "non_test_user": true,
+      "non_target_listing": true
+    },
+    "tasks": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "trade_events": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "trade_items": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "trades": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "transaction_milestones": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "user_marketplace_participant_types": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "user_notification_state": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "users": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "value_references": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "variant_components": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    },
+    "variants": {
+      "count": 0,
+      "non_test_user": false,
+      "non_target_listing": false
+    }
+  },
+  "marketplace": {
+    "source": "src/marketplace/listingsRouter.ts:123-142,371-422; default unfiltered feed, all pages",
+    "count": 14,
+    "targetListingsRemaining": [
+      "51b3874c-774d-4393-8aae-3fc24ed42431",
+      "a9ab5be0-5fa1-47c4-98bd-d7aa0e58d18c",
+      "82d19e65-1d5e-4e98-8c88-0274985208dc",
+      "7d5091eb-e384-46fc-9d50-6f2b20a9414d",
+      "090a9830-1484-44f3-bcc4-a98bf92547fb",
+      "12ce0e1f-648c-40f7-a889-9036f2e25cf6"
+    ],
+    "testLike": [
+      {
+        "id": "51b3874c-774d-4393-8aae-3fc24ed42431",
+        "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+      },
+      {
+        "id": "a9ab5be0-5fa1-47c4-98bd-d7aa0e58d18c",
+        "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+      },
+      {
+        "id": "82d19e65-1d5e-4e98-8c88-0274985208dc",
+        "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+      },
+      {
+        "id": "7d5091eb-e384-46fc-9d50-6f2b20a9414d",
+        "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+      },
+      {
+        "id": "090a9830-1484-44f3-bcc4-a98bf92547fb",
+        "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+      },
+      {
+        "id": "12ce0e1f-648c-40f7-a889-9036f2e25cf6",
+        "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+      }
+    ]
+  },
+  "myItems": {
+    "source": "src/inventory/inventoryService.ts:161-168; same per-owner query for every account",
+    "count": 25,
+    "remainingAuthorizedCandidates": [
+      "5e86214c-fa1f-4ebd-a6d8-62d1c2b0eefe",
+      "70744d2c-cfd3-40e9-b876-aa33735630f4",
+      "567c2f02-d513-46b1-85a1-bb0bc672c903",
+      "5d58213f-acbb-4bd0-b1b3-4092ba3ffc95",
+      "23685eeb-4498-49f7-b68b-5308ba0d8c1b",
+      "6bd60830-17a8-4850-973f-a9949e650170",
+      "0f088a55-8eac-4205-b3db-eaedd3d81bea",
+      "99671a51-8314-47be-b84e-48cb442c0f62",
+      "e00dc72c-7ada-45ee-a90a-515b61afea39",
+      "3f88d88b-791b-461a-9d91-a1bd00403161",
+      "e4caff54-1e30-4f9a-9e16-bfe8635cece8",
+      "92a62237-03de-47bb-9027-0cf8daee45c4",
+      "bd365631-0b34-58de-b2b7-c95e2424525e",
+      "b2aea865-a43c-497b-a05e-d9fa41274702",
+      "f753939f-6a03-4342-a027-cc2497962cee",
+      "2571b270-1d9b-4553-9fd8-2da1817a8a35",
+      "10b78ada-daa0-41d4-bee9-ec9e627bda13",
+      "470de5a9-121c-449e-aeea-92c65d731fe1",
+      "06d9da16-3f05-40e5-aba1-3fe8e0b0d7d2",
+      "fd5acc8f-da20-4d2b-b335-cbe271e0cffc",
+      "3f62fcaf-5128-4e0a-ac18-a3b156a5a9f8",
+      "9407edb6-1d65-4995-be9c-03b3a0bb6a17",
+      "9d686e68-858f-4559-8a93-f08c7fd7e636"
+    ]
+  },
+  "remainingTestLikeListings": [
+    {
+      "id": "a9ab5be0-5fa1-47c4-98bd-d7aa0e58d18c",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "12ce0e1f-648c-40f7-a889-9036f2e25cf6",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "82d19e65-1d5e-4e98-8c88-0274985208dc",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "51b3874c-774d-4393-8aae-3fc24ed42431",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "7d5091eb-e384-46fc-9d50-6f2b20a9414d",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "090a9830-1484-44f3-bcc4-a98bf92547fb",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    }
+  ],
+  "remainingTestAccountItems": [
+    {
+      "id": "3f62fcaf-5128-4e0a-ac18-a3b156a5a9f8",
+      "owner": "af60be46-fcc1-484f-a08b-a07a504a7a29"
+    },
+    {
+      "id": "9d686e68-858f-4559-8a93-f08c7fd7e636",
+      "owner": "af60be46-fcc1-484f-a08b-a07a504a7a29"
+    },
+    {
+      "id": "5e86214c-fa1f-4ebd-a6d8-62d1c2b0eefe",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "9407edb6-1d65-4995-be9c-03b3a0bb6a17",
+      "owner": "af60be46-fcc1-484f-a08b-a07a504a7a29"
+    },
+    {
+      "id": "70744d2c-cfd3-40e9-b876-aa33735630f4",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "23685eeb-4498-49f7-b68b-5308ba0d8c1b",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "5d58213f-acbb-4bd0-b1b3-4092ba3ffc95",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "6bd60830-17a8-4850-973f-a9949e650170",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "567c2f02-d513-46b1-85a1-bb0bc672c903",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    },
+    {
+      "id": "0f088a55-8eac-4205-b3db-eaedd3d81bea",
+      "owner": "05fef81e-f006-4936-9570-125f1acc5f6f"
+    }
+  ],
+  "retained": [
+    {
+      "table": "listings",
+      "id": "7b9f1c5e-b7d2-4ddb-b32e-fe43989340f9",
+      "non_test_users": [],
+      "other_listings": [
+        "7b9f1c5e-b7d2-4ddb-b32e-fe43989340f9"
+      ],
+      "other_items": []
+    },
+    {
+      "table": "listings",
+      "id": "5c44a274-585d-49d4-82df-ce383f3f4268",
+      "non_test_users": [],
+      "other_listings": [
+        "5c44a274-585d-49d4-82df-ce383f3f4268"
+      ],
+      "other_items": []
+    },
+    {
+      "table": "listings",
+      "id": "99a2cd12-de19-4cb5-bb6a-1a602c6d6c5d",
+      "non_test_users": [],
+      "other_listings": [
+        "99a2cd12-de19-4cb5-bb6a-1a602c6d6c5d"
+      ],
+      "other_items": []
+    },
+    {
+      "table": "listings",
+      "id": "a9ab5be0-5fa1-47c4-98bd-d7aa0e58d18c",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming structured_offers.listing_id"
+    },
+    {
+      "table": "listings",
+      "id": "12ce0e1f-648c-40f7-a889-9036f2e25cf6",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming structured_offers.listing_id"
+    },
+    {
+      "table": "listings",
+      "id": "82d19e65-1d5e-4e98-8c88-0274985208dc",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming structured_offers.listing_id"
+    },
+    {
+      "table": "listings",
+      "id": "51b3874c-774d-4393-8aae-3fc24ed42431",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming structured_offers.listing_id"
+    },
+    {
+      "table": "listings",
+      "id": "7d5091eb-e384-46fc-9d50-6f2b20a9414d",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming structured_offers.listing_id"
+    },
+    {
+      "table": "listings",
+      "id": "090a9830-1484-44f3-bcc4-a98bf92547fb",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming structured_offers.listing_id"
+    },
+    {
+      "table": "owned_attire",
+      "id": "3f62fcaf-5128-4e0a-ac18-a3b156a5a9f8",
+      "non_test_users": [],
+      "other_listings": [
+        "99a2cd12-de19-4cb5-bb6a-1a602c6d6c5d"
+      ],
+      "other_items": []
+    },
+    {
+      "table": "owned_attire",
+      "id": "9d686e68-858f-4559-8a93-f08c7fd7e636",
+      "non_test_users": [],
+      "other_listings": [
+        "5c44a274-585d-49d4-82df-ce383f3f4268"
+      ],
+      "other_items": []
+    },
+    {
+      "table": "owned_attire",
+      "id": "9407edb6-1d65-4995-be9c-03b3a0bb6a17",
+      "non_test_users": [],
+      "other_listings": [
+        "7b9f1c5e-b7d2-4ddb-b32e-fe43989340f9"
+      ],
+      "other_items": []
+    },
+    {
+      "table": "owned_attire",
+      "id": "70744d2c-cfd3-40e9-b876-aa33735630f4",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming listings.item_id"
+    },
+    {
+      "table": "owned_attire",
+      "id": "23685eeb-4498-49f7-b68b-5308ba0d8c1b",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming listings.item_id"
+    },
+    {
+      "table": "owned_attire",
+      "id": "5d58213f-acbb-4bd0-b1b3-4092ba3ffc95",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming listings.item_id"
+    },
+    {
+      "table": "owned_attire",
+      "id": "6bd60830-17a8-4850-973f-a9949e650170",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming listings.item_id"
+    },
+    {
+      "table": "owned_attire",
+      "id": "567c2f02-d513-46b1-85a1-bb0bc672c903",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming listings.item_id"
+    },
+    {
+      "table": "owned_attire",
+      "id": "0f088a55-8eac-4205-b3db-eaedd3d81bea",
+      "non_test_users": [],
+      "other_listings": [],
+      "other_items": [],
+      "blocked": "Retained incoming listings.item_id"
+    },
+    {
+      "table": "structured_offers",
+      "id": "04c492b3-2d9b-44cf-9e58-3bd524ea9e95",
+      "non_test_users": [
+        "26acf9d5-99d8-4c5c-a90f-d8802facbee7"
+      ],
+      "other_listings": [],
+      "other_items": []
+    },
+    {
+      "table": "structured_offers",
+      "id": "0b48daba-4a15-4eb4-8932-8d7b404aa44b",
+      "non_test_users": [
+        "26acf9d5-99d8-4c5c-a90f-d8802facbee7"
+      ],
+      "other_listings": [],
+      "other_items": []
+    },
+    {
+      "table": "structured_offers",
+      "id": "0e5b4f92-eecb-4d7b-b9a4-8d95607cd58e",
+      "non_test_users": [
+        "26acf9d5-99d8-4c5c-a90f-d8802facbee7"
+      ],
+      "other_listings": [],
+      "other_items": []
+    },
+    {
+      "table": "structured_offers",
+      "id": "2efb764b-618d-4606-9180-2ef213543efd",
+      "non_test_users": [
+        "26acf9d5-99d8-4c5c-a90f-d8802facbee7"
+      ],
+      "other_listings": [],
+      "other_items": []
+    },
+    {
+      "table": "structured_offers",
+      "id": "813671a0-4c76-4ee3-8be1-7681c450b2be",
+      "non_test_users": [
+        "7d57647f-5a45-4d3c-b5b0-5143b3b9103a"
+      ],
+      "other_listings": [],
+      "other_items": []
+    },
+    {
+      "table": "structured_offers",
+      "id": "c6154ad7-535f-42dc-8339-234bf76502dd",
+      "non_test_users": [
+        "26acf9d5-99d8-4c5c-a90f-d8802facbee7"
+      ],
+      "other_listings": [],
+      "other_items": []
+    },
+    {
+      "table": "structured_offers",
+      "id": "ca116b4f-ce40-40b6-8ab7-120de32528ea",
+      "non_test_users": [
+        "26acf9d5-99d8-4c5c-a90f-d8802facbee7"
+      ],
+      "other_listings": [
+        "99a2cd12-de19-4cb5-bb6a-1a602c6d6c5d"
+      ],
+      "other_items": []
+    },
+    {
+      "table": "structured_offers",
+      "id": "ff5ec2f8-92b2-49b3-aa20-7dcc8d8a8709",
+      "non_test_users": [
+        "26acf9d5-99d8-4c5c-a90f-d8802facbee7"
+      ],
+      "other_listings": [],
+      "other_items": []
+    },
+    {
+      "table": "chat_threads",
+      "id": "1603513d-e1bd-4d37-b3a6-f06c4dbcb87e",
+      "non_test_users": [
+        "7d57647f-5a45-4d3c-b5b0-5143b3b9103a"
+      ],
+      "other_listings": [
+        "7b9f1c5e-b7d2-4ddb-b32e-fe43989340f9"
+      ],
+      "other_items": []
+    }
+  ]
+}

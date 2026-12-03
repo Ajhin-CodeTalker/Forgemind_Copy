@@ -1,0 +1,34 @@
+[
+  {
+    "gender": "female",
+    "attempt": 2,
+    "gapMM": 8,
+    "moved": 3184,
+    "onlyOriginallyInsideMoved": false,
+    "file": "..\\forgemind-ai\\models\\garments\\_fixed\\female-tops-2\\Dress_Long_Female.glb"
+  },
+  {
+    "gender": "female",
+    "attempt": 2,
+    "gapMM": 8,
+    "moved": 4054,
+    "onlyOriginallyInsideMoved": false,
+    "file": "..\\forgemind-ai\\models\\garments\\_fixed\\female-tops-2\\Top_LongSleeve_Female.glb"
+  },
+  {
+    "gender": "female",
+    "attempt": 2,
+    "gapMM": 8,
+    "moved": 3083,
+    "onlyOriginallyInsideMoved": false,
+    "file": "..\\forgemind-ai\\models\\garments\\_fixed\\female-tops-2\\Top_TShirt_Female.glb"
+  },
+  {
+    "gender": "female",
+    "attempt": 2,
+    "gapMM": 8,
+    "moved": 2681,
+    "onlyOriginallyInsideMoved": false,
+    "file": "..\\forgemind-ai\\models\\garments\\_fixed\\female-tops-2\\Top_Tank_Female.glb"
+  }
+]

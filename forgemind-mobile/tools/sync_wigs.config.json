@@ -1,0 +1,8 @@
+{
+  "manifest": "tools/wigs/wig_manifest.json",
+  "paths": "tools/forge_paths.json",
+  "assets": "assets/models/wigs",
+  "data": "src/data/wigsManifest.json",
+  "requires": "src/data/wigAssets.ts",
+  "evidence": "docs/evidence/wig-app/sync.json"
+}

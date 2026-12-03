@@ -1,0 +1,54 @@
+{
+  "files": [
+    {
+      "name": "package.json",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "name": "package-lock.json",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "name": "app.json",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "name": "metro.config.js",
+      "exists": true,
+      "unchanged": true
+    },
+    {
+      "name": "eas.json",
+      "exists": false,
+      "unchanged": true
+    },
+    {
+      "name": "app.config.js",
+      "exists": false,
+      "unchanged": true
+    },
+    {
+      "name": "app.config.ts",
+      "exists": false,
+      "unchanged": true
+    },
+    {
+      "name": "app.config.json",
+      "exists": false,
+      "unchanged": true
+    },
+    {
+      "name": "../forgemind-backend/migrations/sql/031_connected_projects.up.sql",
+      "unchanged": true
+    },
+    {
+      "name": "../forgemind-backend/migrations/sql/031_connected_projects.down.sql",
+      "unchanged": true
+    }
+  ],
+  "databaseCommandsExecuted": false,
+  "externalImageUploads": 0
+}

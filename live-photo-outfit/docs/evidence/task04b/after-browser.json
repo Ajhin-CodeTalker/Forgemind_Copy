@@ -1,0 +1,325 @@
+{
+  "fixture": true,
+  "results": [
+    {
+      "screen": "dashboard",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    },
+    {
+      "screen": "brief",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "brief",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "brief",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "brief",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "brief",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "brief",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    },
+    {
+      "screen": "components",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "components",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "components",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "components",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "components",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "components",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    },
+    {
+      "screen": "component-editor",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "component-editor",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "component-editor",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "component-editor",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "component-editor",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "component-editor",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    },
+    {
+      "screen": "remove-confirmation",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "remove-confirmation",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "remove-confirmation",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "remove-confirmation",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "remove-confirmation",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "remove-confirmation",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    },
+    {
+      "interaction": "manual components unlock, edit, add, remove, confirm with stable original ID and deletion history",
+      "pass": true
+    },
+    {
+      "screen": "planning",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    },
+    {
+      "screen": "creation",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "creation",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "creation",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "creation",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "creation",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "creation",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    },
+    {
+      "interaction": "named image-free project creation and saved overview",
+      "pass": true
+    },
+    {
+      "interaction": "five existing navigation tabs remain accessible",
+      "pass": true
+    },
+    {
+      "interaction": "browser Back returns from Planning to overview",
+      "pass": false,
+      "overviewUrl": "http://localhost:8081/",
+      "planningUrl": "http://localhost:8081/",
+      "returnedUrl": "about:blank"
+    }
+  ],
+  "errors": [],
+  "interceptedRequests": [
+    {
+      "path": "/health",
+      "method": "GET"
+    }
+  ]
+}

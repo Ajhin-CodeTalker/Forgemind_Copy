@@ -1,0 +1,89 @@
+Planning
+
+PROJECT WORKSPACE
+Component editing fixture
+Your planning workspace · beginner · Target 2026-12-20
+Suggestions use this project's confirmed information. Review changes before saving.
+
+Project guide
+
+Budget
+
+Character match
+
+Attire & materials
+
+Build & tasks
+
+3D preview
+
+Project information
+Build your plan
+Choose affected pieces. The AI service proposes component-specific tasks; completed, manually created, edited and unrelated tasks are preserved. Budget changes require separate approval.
+Planning guidance
+This project has 4 confirmed pieces and 7 saved tasks. Your target is 2026-12-20. Review the approach for each piece, then review the task proposal before saving.
+This summary uses saved project information. It is not a new AI response.
+Long silver wig: Alter
+⌄
+Top: Own
+⌄
+Suggested belt: Buy
+⌄
+Edited prop: Buy
+⌄
+Schedule not set yet: enter actual weekly availability. Add effort hours to your tasks and weekly availability to calculate dates.  
+Generate approach recommendations and task proposal
+Required start: Needs a deadline, task effort and weekly availability · Work due: 2026-12-20 · Buffer: 0 days. Dates use your effort estimates and weekly availability.
+Review dated schedule
+Schedule is incomplete. Add weekly hours, task hours and a project target date.
+Review automatically prepared initial plan
+Prepare local task proposal
+Local planning uses rules for your confirmed approaches and pieces. It sends nothing to external AI. Review the proposed tasks before accepting; add effort and verified prices yourself.
+Task workspace (7)
+⌃
+Add manual task
+Enter a task name above to add a task.
+All
+To do
+In progress
+Done
+Task 1
+Not started
+⌃
+Long silver wig
+Find and buy · Time needed: not set yet · Due date: not set yet · Normal priority
+Materials: none added yet · Tools: none added yet
+Can start any time
+Advanced task details
+⌄
+Task 2
+In progress
+⌄
+Task 3
+Done
+⌄
+Task 4
+Not started
+⌄
+Task 5
+Not started
+⌄
+Show more (2)
+Planning Decision History
+No planning decisions yet.
+
+
+
+Home
+
+
+Projects
+
+
+Plan
+
+
+Market
+
+
+You

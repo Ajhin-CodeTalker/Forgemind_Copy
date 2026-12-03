@@ -1,0 +1,38 @@
+{
+  "status": 200,
+  "fixture": "Existing geometric synthetic reference; not costume accuracy evidence",
+  "method": "fallback",
+  "components": [
+    {
+      "type": "wig",
+      "band": "low",
+      "color_count": 3
+    },
+    {
+      "type": "top",
+      "band": "low",
+      "color_count": 1
+    },
+    {
+      "type": "gloves",
+      "band": "low",
+      "color_count": 3
+    },
+    {
+      "type": "bottom",
+      "band": "low",
+      "color_count": 2
+    },
+    {
+      "type": "shoes",
+      "band": "low",
+      "color_count": 2
+    },
+    {
+      "type": "accessory",
+      "band": "low",
+      "color_count": 3
+    }
+  ],
+  "warnings": 1
+}

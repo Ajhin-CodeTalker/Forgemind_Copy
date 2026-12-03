@@ -1,0 +1,7 @@
+{
+  "template": {"status": "ready", "attempt": 2, "reason": "Layered neutral procedural first draft; hand polish required"},
+  "bob": {"status": "ready", "attempt": 2, "reason": "Short bob silhouette; repeated locks/root seams remain"},
+  "long_straight": {"status": "ready", "attempt": 2, "reason": "Front/top preserved while back extends to shoulders; rough first draft"},
+  "spiky_short": {"status": "blocked", "attempt": 2, "breakingAttribute": "silhouette=spiky", "reason": "Two data corrections still produce outward umbrella-like locks and exposed cap; unsuitable spiky short silhouette"},
+  "ponytail": {"status": "blocked", "attempt": 2, "breakingAttribute": "structure=ponytail", "reason": "Two data corrections still converge to a projecting beak; lacks gathered hanging ponytail"}
+}

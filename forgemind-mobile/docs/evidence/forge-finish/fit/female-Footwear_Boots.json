@@ -1,0 +1,50 @@
+{
+  "gender": "female",
+  "file": "Footwear_Boots_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\Female_Models\\Footwear_Boots_Female.glb",
+  "sha256": "5146cd47cb8953dd9e844e966b6a3c853b85f84f1d0f238777e768701e2644e7",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 5386,
+  "inside": 0,
+  "minGapMM": 9.838750868186128,
+  "maxGapMM": 37.9466451601614,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 0.5703676197549201,
+  "supportVertices": 5386,
+  "supportRegionMinimumY": -0.028066951781511307,
+  "floatPass": true,
+  "landmarkHeights": [
+    0,
+    0.08538,
+    0.08538
+  ],
+  "targetMin": 0,
+  "targetMax": 0.08538,
+  "bbox": {
+    "min": [
+      -0.2570868134498596,
+      -0.028066951781511307,
+      -0.19104062020778656
+    ],
+    "max": [
+      0.25792351365089417,
+      0.31934937834739685,
+      0.1621968150138855
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "floor",
+      "foot.L",
+      "shin.L:tail"
+    ],
+    "maxGapMM": 60,
+    "upperExtensionMM": 250
+  },
+  "pass": true,
+  "status": "passed"
+}

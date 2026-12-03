@@ -1,0 +1,109 @@
+{
+  "real_session": true,
+  "results": [
+    {
+      "name": "Real session authenticates context creation",
+      "pass": true
+    },
+    {
+      "name": "Missing bearer cannot delete",
+      "pass": true
+    },
+    {
+      "name": "Owner mismatch rejected",
+      "pass": true
+    },
+    {
+      "name": "Cancel retains disposable-delete-1794546686641-list",
+      "pass": true
+    },
+    {
+      "name": "Failed request retains server and UI project disposable-delete-1794546686641-list",
+      "pass": true
+    },
+    {
+      "name": "Real confirmed deletion disappears disposable-delete-1794546686641-list",
+      "pass": true
+    },
+    {
+      "name": "Archived context hidden disposable-delete-1794546686641-list",
+      "pass": true
+    },
+    {
+      "name": "Duplicate is idempotent disposable-delete-1794546686641-list",
+      "pass": true
+    },
+    {
+      "name": "Stale sync cannot resurrect disposable-delete-1794546686641-list",
+      "pass": true
+    },
+    {
+      "name": "Reload does not resurrect disposable-delete-1794546686641-list",
+      "pass": true
+    },
+    {
+      "name": "Cancel retains disposable-delete-1794546686641-dashboard",
+      "pass": true
+    },
+    {
+      "name": "Failed request retains server and UI project disposable-delete-1794546686641-dashboard",
+      "pass": true
+    },
+    {
+      "name": "Real confirmed deletion disappears disposable-delete-1794546686641-dashboard",
+      "pass": true
+    },
+    {
+      "name": "Archived context hidden disposable-delete-1794546686641-dashboard",
+      "pass": true
+    },
+    {
+      "name": "Duplicate is idempotent disposable-delete-1794546686641-dashboard",
+      "pass": true
+    },
+    {
+      "name": "Stale sync cannot resurrect disposable-delete-1794546686641-dashboard",
+      "pass": true
+    },
+    {
+      "name": "Reload does not resurrect disposable-delete-1794546686641-dashboard",
+      "pass": true
+    }
+  ],
+  "requests": [
+    {
+      "method": "DELETE",
+      "status": 503,
+      "body": {
+        "error": "synthetic_network_failure"
+      }
+    },
+    {
+      "method": "DELETE",
+      "status": 204,
+      "body": null
+    },
+    {
+      "method": "DELETE",
+      "status": 204,
+      "body": null
+    },
+    {
+      "method": "DELETE",
+      "status": 503,
+      "body": {
+        "error": "synthetic_network_failure"
+      }
+    },
+    {
+      "method": "DELETE",
+      "status": 204,
+      "body": null
+    },
+    {
+      "method": "DELETE",
+      "status": 204,
+      "body": null
+    }
+  ]
+}

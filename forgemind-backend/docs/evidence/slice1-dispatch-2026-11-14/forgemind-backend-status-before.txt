@@ -1,0 +1,115 @@
+ M .env.example
+ M CHANGELOG.md
+ M dist/ai/geminiAdapter.js
+ M dist/ai/geminiAdapter.js.map
+ M dist/ai/materials.js
+ M dist/ai/materials.js.map
+ M dist/ai/photoRouter.js
+ M dist/ai/photoRouter.js.map
+ M dist/health.js
+ M dist/health.js.map
+ M dist/index.js
+ M dist/index.js.map
+ M dist/inventory/inventoryRouter.js
+ M dist/inventory/inventoryRouter.js.map
+ M dist/inventory/inventoryService.js
+ M dist/inventory/inventoryService.js.map
+ M package.json
+ M src/ai/geminiAdapter.ts
+ M src/ai/materials.ts
+ M src/ai/photoRouter.ts
+ M src/health.ts
+ M src/index.ts
+ M src/planning/engine/index.ts
+ M src/planning/repository.ts
+ M src/planning/router.ts
+ M tests/planning-ledger.test.ts
+ M tests/test_health.mts
+?? dist/ai/applicationProvider.js
+?? dist/ai/applicationProvider.js.map
+?? dist/ai/costumeAnalysis.js
+?? dist/ai/costumeAnalysis.js.map
+?? dist/ai/costumeRouter.js
+?? dist/ai/costumeRouter.js.map
+?? dist/ai/planningReasoning.js
+?? dist/ai/planningReasoning.js.map
+?? dist/ai/providerConfig.js
+?? dist/ai/providerConfig.js.map
+?? dist/ai/providerFactory.js
+?? dist/ai/providerFactory.js.map
+?? dist/ai/providers/
+?? dist/inventory/validation.js
+?? dist/inventory/validation.js.map
+?? dist/learning/materialCatalog.js
+?? dist/learning/materialCatalog.js.map
+?? dist/planning/
+?? dist/types/costumeAnalysis.js
+?? dist/types/costumeAnalysis.js.map
+?? docs/GROQ-PROVIDER-PREFLIGHT-2026-11-11.md
+?? docs/HANDOFF.md
+?? docs/TASK-08-GROQ-INTEGRATION-READINESS.md
+?? docs/TASK-08B-SHARED-PROVIDER-IMPLEMENTATION.md
+?? docs/evidence/nov13-vision/
+?? docs/evidence/slice1-dispatch-2026-11-14/
+?? docs/reports/
+?? migrations/031_connected_projects.js
+?? migrations/032_materials_review.js
+?? migrations/033_connected_context_metadata.js
+?? migrations/034_project_context_history.js
+?? migrations/035_project_deletion.js
+?? migrations/036_inventory_garment_categories.js
+?? migrations/sql/
+?? scripts/catalog-owner-preflight.cjs
+?? scripts/deletion-database-proof.cjs
+?? scripts/deletion-runtime-probe.cjs
+?? scripts/four-core-live-vision.ts
+?? scripts/four-core-migrate.cjs
+?? scripts/four-core-preflight.cjs
+?? scripts/functional-acceptance-proof.cjs
+?? scripts/grant-catalog-reviewer.cjs
+?? scripts/nov13-vision-diagnostic.ts
+?? scripts/nov13-vision-evaluation.ts
+?? scripts/task03-db-evidence.cjs
+?? scripts/task03-planning-server.ts
+?? scripts/task04-schema-audit.cjs
+?? scripts/task04a-backup.cjs
+?? scripts/task04a-final-audit.cjs
+?? scripts/task04a-inspect-copy.cjs
+?? scripts/task04a-preflight.cjs
+?? scripts/task04a-prove-backup.cjs
+?? scripts/task04a-test-migration.cjs
+?? scripts/task06-acceptance-server.ts
+?? scripts/task06-readiness.cjs
+?? scripts/task06-restart-source.ps1
+?? src/ai/applicationProvider.ts
+?? src/ai/costumeAnalysis.ts
+?? src/ai/costumeRouter.ts
+?? src/ai/planningReasoning.ts
+?? src/ai/providerConfig.ts
+?? src/ai/providerFactory.ts
+?? src/ai/providers/
+?? src/learning/materialCatalog.ts
+?? src/planning/buildAdvice.ts
+?? src/planning/cheaperQuote.ts
+?? src/planning/connectedContext.ts
+?? src/planning/expenses.ts
+?? src/planning/feasibility.ts
+?? src/planning/projectDeletion.ts
+?? src/types/costumeAnalysis.ts
+?? tests/build-piece-contract.test.ts
+?? tests/cheaper-quote.test.ts
+?? tests/connected-context.test.ts
+?? tests/expenses.test.ts
+?? tests/final-vision-remediation.test.ts
+?? tests/four-core-provider-regression.test.ts
+?? tests/material-catalog.test.ts
+?? tests/nov13-vision-regression.test.ts
+?? tests/project-context-error.test.ts
+?? tests/project-deletion.test.ts
+?? tests/project-recovery-list.test.ts
+?? tests/task-c1-consent-guard.test.ts
+?? tests/task-g1-groq-vision.test.ts
+?? tests/task06-build-provider.test.ts
+?? tests/task06-core1.test.ts
+?? tests/task07-costume.test.ts
+?? tests/task08b-providers.test.ts

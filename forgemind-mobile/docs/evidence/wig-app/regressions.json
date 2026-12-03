@@ -1,0 +1,18 @@
+[
+  {
+    "name": "runtime",
+    "exitCode": 0
+  },
+  {
+    "name": "planning",
+    "exitCode": 0
+  },
+  {
+    "name": "pure-compile",
+    "exitCode": 0
+  },
+  {
+    "name": "pure",
+    "exitCode": 1
+  }
+]

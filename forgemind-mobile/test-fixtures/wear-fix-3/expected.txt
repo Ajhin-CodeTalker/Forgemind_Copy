@@ -1,0 +1,5 @@
+bottom.jpg = bottom
+hair.jpg = hair
+top.jpg = top
+prop.jpg = prop
+footwear = shoes

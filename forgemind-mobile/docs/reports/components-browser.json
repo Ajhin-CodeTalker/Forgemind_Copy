@@ -1,0 +1,67 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "readableCards": true,
+      "addInputsAndCancel": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "width": 360,
+      "readableCards": true,
+      "addInputsAndCancel": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "width": 390,
+      "readableCards": true,
+      "addInputsAndCancel": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "fieldEditsPersist": true,
+      "zeroPricePreserved": true,
+      "onlyExplicitPriceWrite": true,
+      "approachConfirmation": true,
+      "addDeleteAndHistory": true,
+      "confirmAndReload": true,
+      "oldIdsAndOtherDataPreserved": true
+    },
+    {
+      "suggestionsSeparate": true,
+      "approveEditRejectPersist": true
+    },
+    {
+      "width": 320,
+      "buildLabels": true,
+      "buildNoOverflow": true
+    },
+    {
+      "width": 360,
+      "buildLabels": true,
+      "buildNoOverflow": true
+    },
+    {
+      "width": 390,
+      "buildLabels": true,
+      "buildNoOverflow": true
+    },
+    {
+      "buildFiltersPaginationAndManualTask": true,
+      "buildApproachCancel": true
+    },
+    {
+      "buildUnavailableHasMessage": true,
+      "buildSaveAndPriority": true,
+      "buildLockUnlock": true,
+      "buildCompleteReopenRejectRestore": true,
+      "buildDeleteCancel": true,
+      "buildMoveEarlier": true,
+      "localProposalRejectKeepsTasks": true
+    }
+  ],
+  "errors": [],
+  "priceWrites": 1,
+  "allBackendRequestsIntercepted": true,
+  "liveAiCalls": 0
+}

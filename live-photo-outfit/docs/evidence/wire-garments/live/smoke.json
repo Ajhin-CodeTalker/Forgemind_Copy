@@ -1,0 +1,98 @@
+{
+  "console": [],
+  "errors": [],
+  "results": [],
+  "url": "http://127.0.0.1:8097",
+  "fixture": "Declared cached account/inventory and confirmed review fixtures; no analysis service; external HTTP blocked.",
+  "canvasCount": 1,
+  "garments": [
+    {
+      "gender": "male",
+      "id": "accessory-gloves",
+      "status": "blocked",
+      "actualAssetLoaded": false,
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "blocked",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Accessory_Gloves.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "bottom-longskirt",
+      "status": "ready",
+      "actualAssetLoaded": true,
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Bottom_LongSkirt.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "bottom-pants",
+      "status": "ready",
+      "actualAssetLoaded": true,
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Bottom_Pants.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "bottom-shorts",
+      "status": "ready",
+      "actualAssetLoaded": true,
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Bottom_Shorts.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "bottom-skirt",
+      "status": "ready",
+      "actualAssetLoaded": true,
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Bottom_Skirt.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "dress-long",
+      "status": "ready",
+      "actualAssetLoaded": true,
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Dress_Long.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "footwear-boots",
+      "status": "ready",
+      "actualAssetLoaded": true,
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Footwear_Boots.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "top-longsleeve",
+      "status": "ready",
+      "actualAssetLoaded": true,
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Top_LongSleeve.json",
+      "errors": 0
+    }
+  ]
+}

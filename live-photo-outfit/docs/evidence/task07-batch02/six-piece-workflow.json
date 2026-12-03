@@ -1,0 +1,713 @@
+{
+  "kind": "SYNTHETIC OFFLINE; NO LIVE AI OR MARKET PRICES",
+  "before": {
+    "version": 1,
+    "briefId": "brief",
+    "referenceImage": "",
+    "result": null,
+    "confirmed": true,
+    "components": [
+      {
+        "id": "piece0",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "top",
+          "name": "Jacket",
+          "colors": [],
+          "style": "",
+          "material": "EVA foam",
+          "notes": "",
+          "plan": "make"
+        }
+      },
+      {
+        "id": "piece1",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "top",
+          "name": "Inner shirt",
+          "colors": [],
+          "style": "",
+          "material": "Cotton",
+          "notes": "",
+          "plan": "make"
+        }
+      },
+      {
+        "id": "piece2",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "bottom",
+          "name": "Pants",
+          "colors": [],
+          "style": "",
+          "material": "Cotton",
+          "notes": "",
+          "plan": "make"
+        }
+      },
+      {
+        "id": "piece3",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "gloves",
+          "name": "Gloves",
+          "colors": [],
+          "style": "",
+          "material": "Cotton",
+          "notes": "",
+          "plan": "make"
+        }
+      },
+      {
+        "id": "piece4",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "shoes",
+          "name": "Shoes",
+          "colors": [],
+          "style": "",
+          "material": "Cotton",
+          "notes": "",
+          "plan": "make"
+        }
+      },
+      {
+        "id": "piece5",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "wig",
+          "name": "Wig",
+          "colors": [],
+          "style": "",
+          "material": "Cotton",
+          "notes": "",
+          "plan": "make"
+        }
+      }
+    ],
+    "deletedComponents": []
+  },
+  "after": {
+    "version": 1,
+    "briefId": "brief",
+    "referenceImage": "",
+    "result": null,
+    "confirmed": true,
+    "components": [
+      {
+        "id": "piece0",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [
+          {
+            "at": "2026-11-12T03:52:15.064Z",
+            "previous": {
+              "type": "top",
+              "name": "Jacket",
+              "colors": [],
+              "style": "",
+              "material": "EVA foam",
+              "notes": "",
+              "plan": "make"
+            },
+            "value": {
+              "type": "top",
+              "name": "Jacket",
+              "colors": [],
+              "style": "",
+              "material": "Canvas",
+              "notes": "",
+              "plan": "make"
+            }
+          }
+        ],
+        "value": {
+          "type": "top",
+          "name": "Jacket",
+          "colors": [],
+          "style": "",
+          "material": "Canvas",
+          "notes": "",
+          "plan": "make"
+        }
+      },
+      {
+        "id": "piece1",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "top",
+          "name": "Inner shirt",
+          "colors": [],
+          "style": "",
+          "material": "Cotton",
+          "notes": "",
+          "plan": "make"
+        }
+      },
+      {
+        "id": "piece2",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "bottom",
+          "name": "Pants",
+          "colors": [],
+          "style": "",
+          "material": "Cotton",
+          "notes": "",
+          "plan": "make"
+        }
+      },
+      {
+        "id": "piece3",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "gloves",
+          "name": "Gloves",
+          "colors": [],
+          "style": "",
+          "material": "Cotton",
+          "notes": "",
+          "plan": "make"
+        }
+      },
+      {
+        "id": "piece4",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "shoes",
+          "name": "Shoes",
+          "colors": [],
+          "style": "",
+          "material": "Cotton",
+          "notes": "",
+          "plan": "make"
+        }
+      },
+      {
+        "id": "piece5",
+        "originalAI": null,
+        "source": "user",
+        "userCorrections": [],
+        "value": {
+          "type": "wig",
+          "name": "Wig",
+          "colors": [],
+          "style": "",
+          "material": "Cotton",
+          "notes": "",
+          "plan": "make"
+        }
+      }
+    ],
+    "deletedComponents": []
+  },
+  "prices": [
+    {
+      "id": "piece0",
+      "name": "Jacket",
+      "category": "top",
+      "unit": "piece",
+      "average": 10000,
+      "currency": "PHP",
+      "source": "SYNTHETIC TEST PRICE; NOT MARKET DATA",
+      "updated": "2026-11-11"
+    },
+    {
+      "id": "piece1",
+      "name": "Inner shirt",
+      "category": "top",
+      "unit": "piece",
+      "average": 10000,
+      "currency": "PHP",
+      "source": "SYNTHETIC TEST PRICE; NOT MARKET DATA",
+      "updated": "2026-11-11"
+    },
+    {
+      "id": "piece2",
+      "name": "Pants",
+      "category": "bottom",
+      "unit": "piece",
+      "average": 10000,
+      "currency": "PHP",
+      "source": "SYNTHETIC TEST PRICE; NOT MARKET DATA",
+      "updated": "2026-11-11"
+    },
+    {
+      "id": "piece3",
+      "name": "Gloves",
+      "category": "gloves",
+      "unit": "piece",
+      "average": 10000,
+      "currency": "PHP",
+      "source": "SYNTHETIC TEST PRICE; NOT MARKET DATA",
+      "updated": "2026-11-11"
+    },
+    {
+      "id": "piece4",
+      "name": "Shoes",
+      "category": "footwear",
+      "unit": "piece",
+      "average": 10000,
+      "currency": "PHP",
+      "source": "SYNTHETIC TEST PRICE; NOT MARKET DATA",
+      "updated": "2026-11-11"
+    },
+    {
+      "id": "piece5",
+      "name": "Wig",
+      "category": "wig",
+      "unit": "piece",
+      "average": 10000,
+      "currency": "PHP",
+      "source": "SYNTHETIC TEST PRICE; NOT MARKET DATA",
+      "updated": "2026-11-11"
+    }
+  ],
+  "priced": {
+    "schema_version": 1,
+    "method": "deterministic",
+    "currency": "PHP",
+    "ledger_version": 0,
+    "assessment": "within",
+    "estimated_total": {
+      "min": 60000,
+      "max": 60000,
+      "incomplete_components": []
+    },
+    "contingency": 50000,
+    "shortfall": 0,
+    "remaining_after_estimate": 390000,
+    "actual_expenses": 0,
+    "components": [
+      {
+        "slot_id": "component:piece0",
+        "label": "Jacket",
+        "min": 10000,
+        "max": 10000,
+        "lower_bound": 10000,
+        "basis": "estimated",
+        "sources": [
+          "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+        ],
+        "unknown": [],
+        "actual": 0,
+        "ceiling": 103846,
+        "over_ceiling": false
+      },
+      {
+        "slot_id": "component:piece1",
+        "label": "Inner shirt",
+        "min": 10000,
+        "max": 10000,
+        "lower_bound": 10000,
+        "basis": "estimated",
+        "sources": [
+          "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+        ],
+        "unknown": [],
+        "actual": 0,
+        "ceiling": 103846,
+        "over_ceiling": false
+      },
+      {
+        "slot_id": "component:piece2",
+        "label": "Pants",
+        "min": 10000,
+        "max": 10000,
+        "lower_bound": 10000,
+        "basis": "estimated",
+        "sources": [
+          "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+        ],
+        "unknown": [],
+        "actual": 0,
+        "ceiling": 69231,
+        "over_ceiling": false
+      },
+      {
+        "slot_id": "component:piece3",
+        "label": "Gloves",
+        "min": 10000,
+        "max": 10000,
+        "lower_bound": 10000,
+        "basis": "estimated",
+        "sources": [
+          "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+        ],
+        "unknown": [],
+        "actual": 0,
+        "ceiling": 17308,
+        "over_ceiling": false
+      },
+      {
+        "slot_id": "component:piece4",
+        "label": "Shoes",
+        "min": 10000,
+        "max": 10000,
+        "lower_bound": 10000,
+        "basis": "estimated",
+        "sources": [
+          "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+        ],
+        "unknown": [],
+        "actual": 0,
+        "ceiling": 69231,
+        "over_ceiling": false
+      },
+      {
+        "slot_id": "component:piece5",
+        "label": "Wig",
+        "min": 10000,
+        "max": 10000,
+        "lower_bound": 10000,
+        "basis": "estimated",
+        "sources": [
+          "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+        ],
+        "unknown": [],
+        "actual": 0,
+        "ceiling": 86538,
+        "over_ceiling": false
+      }
+    ],
+    "expensive_components": [
+      "component:piece0",
+      "component:piece1",
+      "component:piece2"
+    ],
+    "risks": [
+      "Estimated prices are not supplier quotes.",
+      "Complexity, tool gaps and procurement timing require review; no labor or delivery duration is inferred."
+    ],
+    "options": [
+      {
+        "kind": "rebalance",
+        "possible": true,
+        "consequence": "Redistributes eligible ceilings; actual expenses and confirmed prices stay unchanged."
+      },
+      {
+        "kind": "raise_total",
+        "possible": true,
+        "consequence": "Requires additional funding; the briefing budget remains unchanged."
+      },
+      {
+        "kind": "cheaper_material",
+        "possible": true,
+        "consequence": "Review alternatives and obtain prices before changing materials; no saving is guaranteed."
+      },
+      {
+        "kind": "accept_overspend",
+        "possible": true,
+        "consequence": "Records your decision; spending and the budget shortfall remain."
+      }
+    ],
+    "proposal_only": true
+  },
+  "guarded": {
+    "version": 1,
+    "analysis": {
+      "schema_version": 1,
+      "method": "deterministic",
+      "currency": "PHP",
+      "ledger_version": 0,
+      "assessment": "unknown",
+      "estimated_total": {
+        "min": 5000,
+        "max": null,
+        "incomplete_components": [
+          "component:piece0"
+        ]
+      },
+      "contingency": 50000,
+      "shortfall": 0,
+      "remaining_after_estimate": 390000,
+      "actual_expenses": 0,
+      "components": [
+        {
+          "slot_id": "component:piece0",
+          "label": "Jacket",
+          "min": 10000,
+          "max": 10000,
+          "lower_bound": 10000,
+          "basis": "estimated",
+          "sources": [
+            "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+          ],
+          "unknown": [],
+          "actual": 0,
+          "ceiling": 103846,
+          "over_ceiling": false
+        },
+        {
+          "slot_id": "component:piece1",
+          "label": "Inner shirt",
+          "min": 10000,
+          "max": 10000,
+          "lower_bound": 10000,
+          "basis": "estimated",
+          "sources": [
+            "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+          ],
+          "unknown": [],
+          "actual": 0,
+          "ceiling": 103846,
+          "over_ceiling": false
+        },
+        {
+          "slot_id": "component:piece2",
+          "label": "Pants",
+          "min": 10000,
+          "max": 10000,
+          "lower_bound": 10000,
+          "basis": "estimated",
+          "sources": [
+            "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+          ],
+          "unknown": [],
+          "actual": 0,
+          "ceiling": 69231,
+          "over_ceiling": false
+        },
+        {
+          "slot_id": "component:piece3",
+          "label": "Gloves",
+          "min": 10000,
+          "max": 10000,
+          "lower_bound": 10000,
+          "basis": "estimated",
+          "sources": [
+            "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+          ],
+          "unknown": [],
+          "actual": 0,
+          "ceiling": 17308,
+          "over_ceiling": false
+        },
+        {
+          "slot_id": "component:piece4",
+          "label": "Shoes",
+          "min": 10000,
+          "max": 10000,
+          "lower_bound": 10000,
+          "basis": "estimated",
+          "sources": [
+            "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+          ],
+          "unknown": [],
+          "actual": 0,
+          "ceiling": 69231,
+          "over_ceiling": false
+        },
+        {
+          "slot_id": "component:piece5",
+          "label": "Wig",
+          "min": 10000,
+          "max": 10000,
+          "lower_bound": 10000,
+          "basis": "estimated",
+          "sources": [
+            "SYNTHETIC TEST PRICE; NOT MARKET DATA (2026-11-11)"
+          ],
+          "unknown": [],
+          "actual": 0,
+          "ceiling": 86538,
+          "over_ceiling": false
+        }
+      ],
+      "expensive_components": [
+        "component:piece0",
+        "component:piece1",
+        "component:piece2"
+      ],
+      "risks": [
+        "Estimated prices are not supplier quotes.",
+        "Complexity, tool gaps and procurement timing require review; no labor or delivery duration is inferred.",
+        "Materials or quantities changed. Historical prices are not verified for these requirements; review current prices."
+      ],
+      "options": [
+        {
+          "kind": "rebalance",
+          "possible": true,
+          "consequence": "Redistributes eligible ceilings; actual expenses and confirmed prices stay unchanged."
+        },
+        {
+          "kind": "raise_total",
+          "possible": true,
+          "consequence": "Requires additional funding; the briefing budget remains unchanged."
+        },
+        {
+          "kind": "cheaper_material",
+          "possible": true,
+          "consequence": "Review alternatives and obtain prices before changing materials; no saving is guaranteed."
+        },
+        {
+          "kind": "accept_overspend",
+          "possible": true,
+          "consequence": "Records your decision; spending and the budget shortfall remain."
+        }
+      ],
+      "proposal_only": true
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "ai:batch02:piece0:task0",
+      "project_id": "batch02",
+      "component_id": "piece0",
+      "generated": true,
+      "planning_source": "provider",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Jacket\",\"colors\":[],\"style\":\"\",\"material\":\"EVA foam\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[],[],500000,{\"component_id\":\"piece0\",\"label\":\"Jacket\",\"type\":\"top\",\"cap\":103846,\"spent\":5000,\"planned\":null,\"estimate\":null,\"status\":\"ok\",\"locked\":false,\"bought\":false},null,{\"component_id\":\"piece0\",\"selected_material\":\"EVA foam\",\"method\":\"evidence_and_candidates\",\"ownership\":\"partially_matched_candidates\",\"candidates\":[{\"item_id\":\"foam\",\"matched_words\":[\"eva\",\"foam\"],\"coverage\":1,\"status\":\"needs_user_confirmation\",\"quantity_sufficient\":null,\"thickness_matches\":null,\"material_matches\":false,\"evidence_status\":\"unknown\",\"reason\":\"Name/category match only; material identity, dimensions, quantity and fit require confirmation.\"}],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "phase": "construction",
+      "task_description": "TEST ONLY construct Jacket",
+      "task_order": 1,
+      "status": "pending",
+      "estimated_time_hours": 1,
+      "required_materials": [
+        "EVA foam"
+      ],
+      "required_tools": [],
+      "dependencies": [],
+      "due_date": "2026-11-12",
+      "priority": "normal",
+      "created_at": "2026-11-11T00:00:00Z",
+      "updated_at": "2026-11-11T00:00:00Z",
+      "history": []
+    },
+    {
+      "task_id": "ai:batch02:piece1:task1",
+      "project_id": "batch02",
+      "component_id": "piece1",
+      "generated": true,
+      "planning_source": "provider",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Inner shirt\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[],[],500000,{\"component_id\":\"piece1\",\"label\":\"Inner shirt\",\"type\":\"top\",\"cap\":103846,\"spent\":0,\"planned\":null,\"estimate\":null,\"status\":\"unknown\",\"locked\":false,\"bought\":false},null,{\"component_id\":\"piece1\",\"selected_material\":\"Cotton\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "phase": "construction",
+      "task_description": "TEST ONLY construct Inner shirt",
+      "task_order": 2,
+      "status": "pending",
+      "estimated_time_hours": 1,
+      "required_materials": [
+        "Cotton"
+      ],
+      "required_tools": [],
+      "dependencies": [],
+      "due_date": "2026-11-13",
+      "priority": "normal",
+      "created_at": "2026-11-11T00:00:00Z",
+      "updated_at": "2026-11-11T00:00:00Z",
+      "history": []
+    },
+    {
+      "task_id": "ai:batch02:piece2:task2",
+      "project_id": "batch02",
+      "component_id": "piece2",
+      "generated": true,
+      "planning_source": "provider",
+      "planning_signature": "[{\"type\":\"bottom\",\"name\":\"Pants\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[],[],500000,{\"component_id\":\"piece2\",\"label\":\"Pants\",\"type\":\"bottom\",\"cap\":69231,\"spent\":0,\"planned\":null,\"estimate\":null,\"status\":\"unknown\",\"locked\":false,\"bought\":false},null,{\"component_id\":\"piece2\",\"selected_material\":\"Cotton\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "phase": "construction",
+      "task_description": "TEST ONLY construct Pants",
+      "task_order": 3,
+      "status": "pending",
+      "estimated_time_hours": 1,
+      "required_materials": [
+        "Cotton"
+      ],
+      "required_tools": [],
+      "dependencies": [],
+      "due_date": "2026-11-14",
+      "priority": "normal",
+      "created_at": "2026-11-11T00:00:00Z",
+      "updated_at": "2026-11-11T00:00:00Z",
+      "history": []
+    },
+    {
+      "task_id": "ai:batch02:piece3:task3",
+      "project_id": "batch02",
+      "component_id": "piece3",
+      "generated": true,
+      "planning_source": "provider",
+      "planning_signature": "[{\"type\":\"gloves\",\"name\":\"Gloves\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[],[],500000,{\"component_id\":\"piece3\",\"label\":\"Gloves\",\"type\":\"gloves\",\"cap\":17308,\"spent\":0,\"planned\":null,\"estimate\":null,\"status\":\"unknown\",\"locked\":false,\"bought\":false},null,{\"component_id\":\"piece3\",\"selected_material\":\"Cotton\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "phase": "construction",
+      "task_description": "TEST ONLY construct Gloves",
+      "task_order": 4,
+      "status": "pending",
+      "estimated_time_hours": 1,
+      "required_materials": [
+        "Cotton"
+      ],
+      "required_tools": [],
+      "dependencies": [],
+      "due_date": "2026-11-14",
+      "priority": "normal",
+      "created_at": "2026-11-11T00:00:00Z",
+      "updated_at": "2026-11-11T00:00:00Z",
+      "history": []
+    },
+    {
+      "task_id": "ai:batch02:piece4:task4",
+      "project_id": "batch02",
+      "component_id": "piece4",
+      "generated": true,
+      "planning_source": "provider",
+      "planning_signature": "[{\"type\":\"shoes\",\"name\":\"Shoes\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[],[],500000,{\"component_id\":\"piece4\",\"label\":\"Shoes\",\"type\":\"footwear\",\"cap\":69231,\"spent\":0,\"planned\":null,\"estimate\":null,\"status\":\"unknown\",\"locked\":false,\"bought\":false},null,{\"component_id\":\"piece4\",\"selected_material\":\"Cotton\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "phase": "construction",
+      "task_description": "TEST ONLY construct Shoes",
+      "task_order": 5,
+      "status": "pending",
+      "estimated_time_hours": 1,
+      "required_materials": [
+        "Cotton"
+      ],
+      "required_tools": [],
+      "dependencies": [],
+      "due_date": "2026-11-15",
+      "priority": "normal",
+      "created_at": "2026-11-11T00:00:00Z",
+      "updated_at": "2026-11-11T00:00:00Z",
+      "history": []
+    },
+    {
+      "task_id": "ai:batch02:piece5:task5",
+      "project_id": "batch02",
+      "component_id": "piece5",
+      "generated": true,
+      "planning_source": "provider",
+      "planning_signature": "[{\"type\":\"wig\",\"name\":\"Wig\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[],[],500000,{\"component_id\":\"piece5\",\"label\":\"Wig\",\"type\":\"wig\",\"cap\":86538,\"spent\":0,\"planned\":null,\"estimate\":null,\"status\":\"unknown\",\"locked\":false,\"bought\":false},null,{\"component_id\":\"piece5\",\"selected_material\":\"Cotton\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "phase": "construction",
+      "task_description": "TEST ONLY construct Wig",
+      "task_order": 6,
+      "status": "pending",
+      "estimated_time_hours": 1,
+      "required_materials": [
+        "Cotton"
+      ],
+      "required_tools": [],
+      "dependencies": [],
+      "due_date": "2026-11-16",
+      "priority": "normal",
+      "created_at": "2026-11-11T00:00:00Z",
+      "updated_at": "2026-11-11T00:00:00Z",
+      "history": []
+    }
+  ]
+}

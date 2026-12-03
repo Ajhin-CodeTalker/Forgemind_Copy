@@ -1,0 +1,49 @@
+{
+  "gender": "female",
+  "file": "Footwear_LegWarmers_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Female\\Footwear_LegWarmers_Female.glb",
+  "sha256": "021451c90b228ce520ebac8b5b76529b72c02a04907295f0b56fcc10797d3db2",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 5139,
+  "inside": 0,
+  "minGapMM": 9.847125916766839,
+  "maxGapMM": 10.00007597876719,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 1,
+  "supportVertices": 5139,
+  "supportRegionMinimumY": 0.12317699939012527,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.1235,
+    0.513
+  ],
+  "targetMin": 0.1235,
+  "targetMax": 0.513,
+  "bbox": {
+    "min": [
+      -0.22855569422245026,
+      0.12317699939012527,
+      -0.17150259017944336
+    ],
+    "max": [
+      0.2289368212223053,
+      0.5157636404037476,
+      0.022891037166118622
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "shoes",
+    "mode": "shell",
+    "range": [
+      0.065,
+      0.27
+    ],
+    "maxGapMM": 80
+  },
+  "pass": true,
+  "status": "passed"
+}

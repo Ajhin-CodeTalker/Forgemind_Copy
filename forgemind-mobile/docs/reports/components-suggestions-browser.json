@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "declineNoRequest": true,
+  "generatedDoesNotSave": true,
+  "rejectRemovesSuggestion": true,
+  "approveCancelNoSave": true,
+  "editRequiresFinalConfirmation": true,
+  "rawProvenancePreserved": true,
+  "oldPiecePreserved": true,
+  "listStillNeedsConfirmation": true,
+  "syntheticResponses": 1,
+  "liveAiCalls": 0,
+  "errors": []
+}

@@ -1,0 +1,55 @@
+{
+  "base": "http://localhost:3000",
+  "rows": [
+    {
+      "origin": "http://localhost:8081",
+      "health": {
+        "status": 200,
+        "allowOrigin": "http://localhost:8081"
+      },
+      "loginPreflight": {
+        "status": 204,
+        "allowOrigin": "http://localhost:8081",
+        "credentials": "true",
+        "methods": "GET,HEAD,PUT,PATCH,POST,DELETE",
+        "headers": "content-type"
+      }
+    },
+    {
+      "origin": "http://localhost:8097",
+      "health": {
+        "status": 200,
+        "allowOrigin": null
+      },
+      "loginPreflight": {
+        "status": 200,
+        "allowOrigin": null,
+        "credentials": null,
+        "methods": null,
+        "headers": null
+      }
+    },
+    {
+      "origin": "http://127.0.0.1:8097",
+      "health": {
+        "status": 200,
+        "allowOrigin": null
+      },
+      "loginPreflight": {
+        "status": 200,
+        "allowOrigin": null,
+        "credentials": null,
+        "methods": null,
+        "headers": null
+      }
+    },
+    {
+      "origin": "https://untrusted.example",
+      "blocked": true
+    },
+    {
+      "origin": "http://localhost:9999",
+      "blocked": true
+    }
+  ]
+}

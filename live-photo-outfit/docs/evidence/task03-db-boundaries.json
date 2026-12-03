@@ -1,0 +1,37 @@
+{
+  "backend_project_count": 0,
+  "categories": [
+    {
+      "category_name": "Commissions & Crafting Services",
+      "is_active": true
+    },
+    {
+      "category_name": "Costumes & Cosplay",
+      "is_active": true
+    },
+    {
+      "category_name": "Makeup & Contacts",
+      "is_active": true
+    },
+    {
+      "category_name": "Materials & Fabric",
+      "is_active": true
+    },
+    {
+      "category_name": "Other",
+      "is_active": false
+    },
+    {
+      "category_name": "Photography Services",
+      "is_active": true
+    },
+    {
+      "category_name": "Props & Accessories",
+      "is_active": true
+    },
+    {
+      "category_name": "Wigs",
+      "is_active": true
+    }
+  ]
+}

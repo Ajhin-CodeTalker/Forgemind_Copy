@@ -1,0 +1,182 @@
+[
+  {
+    "name": "White",
+    "hex": "#FFFFFF"
+  },
+  {
+    "name": "Off-white",
+    "hex": "#F5F3EA"
+  },
+  {
+    "name": "Cream",
+    "hex": "#FFF1CB"
+  },
+  {
+    "name": "Beige",
+    "hex": "#D8C8AD"
+  },
+  {
+    "name": "Light Gray",
+    "hex": "#D3D3D3"
+  },
+  {
+    "name": "Silver",
+    "hex": "#B8BDC5"
+  },
+  {
+    "name": "Gray",
+    "hex": "#888888"
+  },
+  {
+    "name": "Dark Gray",
+    "hex": "#555555"
+  },
+  {
+    "name": "Charcoal",
+    "hex": "#38383D"
+  },
+  {
+    "name": "Black",
+    "hex": "#151419"
+  },
+  {
+    "name": "Red",
+    "hex": "#E32929"
+  },
+  {
+    "name": "Dark Red",
+    "hex": "#A92222"
+  },
+  {
+    "name": "Maroon",
+    "hex": "#681E2B"
+  },
+  {
+    "name": "Burgundy",
+    "hex": "#842D46"
+  },
+  {
+    "name": "Orange",
+    "hex": "#ED7D24"
+  },
+  {
+    "name": "Peach",
+    "hex": "#F5B995"
+  },
+  {
+    "name": "Yellow",
+    "hex": "#F9E342"
+  },
+  {
+    "name": "Gold",
+    "hex": "#D7AB32"
+  },
+  {
+    "name": "Mustard",
+    "hex": "#AE8B25"
+  },
+  {
+    "name": "Light Green",
+    "hex": "#A3CC7A"
+  },
+  {
+    "name": "Green",
+    "hex": "#46934C"
+  },
+  {
+    "name": "Dark Green",
+    "hex": "#235A38"
+  },
+  {
+    "name": "Olive",
+    "hex": "#747B39"
+  },
+  {
+    "name": "Mint",
+    "hex": "#ACDFC6"
+  },
+  {
+    "name": "Teal",
+    "hex": "#328D88"
+  },
+  {
+    "name": "Cyan",
+    "hex": "#45CFD6"
+  },
+  {
+    "name": "Sky Blue",
+    "hex": "#83C5EC"
+  },
+  {
+    "name": "Blue",
+    "hex": "#356ACB"
+  },
+  {
+    "name": "Navy",
+    "hex": "#202D50"
+  },
+  {
+    "name": "Dark Blue",
+    "hex": "#284888"
+  },
+  {
+    "name": "Blue-gray",
+    "hex": "#7D8D9F"
+  },
+  {
+    "name": "Lavender",
+    "hex": "#C0B8CF"
+  },
+  {
+    "name": "Light Purple",
+    "hex": "#AF8FC9"
+  },
+  {
+    "name": "Purple",
+    "hex": "#6E5B90"
+  },
+  {
+    "name": "Dark Purple",
+    "hex": "#473052"
+  },
+  {
+    "name": "Violet",
+    "hex": "#8450B9"
+  },
+  {
+    "name": "Pink",
+    "hex": "#DF8EA8"
+  },
+  {
+    "name": "Light Pink",
+    "hex": "#F4C7D6"
+  },
+  {
+    "name": "Hot Pink",
+    "hex": "#E34891"
+  },
+  {
+    "name": "Magenta",
+    "hex": "#B831A1"
+  },
+  {
+    "name": "Brown",
+    "hex": "#795548"
+  },
+  {
+    "name": "Light Brown",
+    "hex": "#AF8566"
+  },
+  {
+    "name": "Tan",
+    "hex": "#C5A67C"
+  },
+  {
+    "name": "Light Blue",
+    "hex": "#96BECE"
+  },
+  {
+    "name": "Slate Blue",
+    "hex": "#5F7890"
+  }
+]

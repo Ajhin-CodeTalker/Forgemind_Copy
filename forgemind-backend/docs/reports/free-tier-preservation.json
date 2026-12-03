@@ -1,0 +1,12 @@
+{
+  "baselineFilesCompared": 400,
+  "existingFilesChanged": [
+    "src/ai/costumeAvailability.ts",
+    "src/ai/dispatchPolicy.ts",
+    "tests/dispatch-policy.test.ts",
+    "tests/task-g1-groq-vision.test.ts"
+  ],
+  "credentialFileMetadataUnchanged": true,
+  "distUnchanged": true,
+  "migrationsUnchanged": true
+}

@@ -1,0 +1,78 @@
+{
+  "seed": 42,
+  "train_count": 278,
+  "test_count": 70,
+  "metrics": {
+    "label:Blazer": {
+      "correct": 0,
+      "total": 5
+    },
+    "slot:top": {
+      "correct": 31,
+      "total": 50
+    },
+    "label:Blouse": {
+      "correct": 0,
+      "total": 5
+    },
+    "label:Dress": {
+      "correct": 0,
+      "total": 5
+    },
+    "label:Hoodie": {
+      "correct": 0,
+      "total": 5
+    },
+    "label:Longsleeve": {
+      "correct": 0,
+      "total": 5
+    },
+    "label:Outwear": {
+      "correct": 0,
+      "total": 5
+    },
+    "label:Pants": {
+      "correct": 0,
+      "total": 5
+    },
+    "slot:bottom": {
+      "correct": 2,
+      "total": 15
+    },
+    "label:Polo": {
+      "correct": 0,
+      "total": 5
+    },
+    "label:Shirt": {
+      "correct": 0,
+      "total": 5
+    },
+    "label:Shoes": {
+      "correct": 1,
+      "total": 5
+    },
+    "slot:shoes": {
+      "correct": 1,
+      "total": 5
+    },
+    "label:Shorts": {
+      "correct": 0,
+      "total": 5
+    },
+    "label:Skirt": {
+      "correct": 0,
+      "total": 5
+    },
+    "label:T-Shirt": {
+      "correct": 0,
+      "total": 5
+    },
+    "label:Top": {
+      "correct": 0,
+      "total": 5
+    }
+  },
+  "style_accuracy": "not measurable: style labels unavailable",
+  "wig_accuracy": "not measurable: wig attribute labels unavailable",
+  "limitations": "Evaluation is a small image-level split; it does not isolate photographers and does not measure 3D fit."
+}

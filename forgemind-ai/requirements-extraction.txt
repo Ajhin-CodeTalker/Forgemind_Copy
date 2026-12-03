@@ -1,0 +1,5 @@
+-r requirements.txt
+Pillow==13.0.0
+mediapipe==1.2.0
+transformers==5.22.1
+torch==2.15.0

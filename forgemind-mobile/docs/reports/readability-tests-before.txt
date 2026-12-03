@@ -1,0 +1,27 @@
+✔ character matching uses actual inventory, filters unavailable/foreign rows and never invents prices (9.1883ms)
+✔ confirmed shoes map to the viewer shoes slot without claiming an owned item (52.3598ms)
+✔ catalog ranking returns no match, deduplicates variants and responds to skill/deadline (1.212ms)
+✔ native byte signature rejects mislabeled HEIC, oversized, invalid and preserves actual PNG MIME (0.9587ms)
+✔ existing material catalog reuses confirmed supplied cues and no invented supplier prices (13.9405ms)
+✔ build request whitelists minimal context and supports five approaches without source IDs/photos (1.9066ms)
+✔ OWN approach generates verification tasks only, not purchasing or construction tasks (0.374ms)
+✔ planning context includes only available owned-account inventory and real ledger amounts (0.7134ms)
+✔ provider response rejects duplicates, invalid references and circular dependencies (1.0434ms)
+✔ selective MAKE to BUY supersedes only affected unfinished generated tasks and preserves completed/manual/edited/other tasks (7.1764ms)
+✔ reject proposal leaves all tasks intact; stale and protected-task tampering rejected (1.0179ms)
+✔ schedule requires actual availability, validates cycles and marks deadline risk without invented shipping (0.4591ms)
+✔ manual reorder actually swaps visible order even when legacy order numbers tie and preserves IDs/progress (1.1258ms)
+✔ six-step workflow: approach choice → review info → generate → review changes → approve/reject → apply preserves decision history and user intent (0.7226ms)
+✔ six-step workflow: reject proposal preserves all tasks and stores decision history for audit (0.5364ms)
+✔ Proposal history saves and retrieves decisions (2.7324ms)
+✔ Proposal history preserves account isolation (0.6416ms)
+✔ Proposal history limits to 10 entries (1.1387ms)
+✔ Proposal history handles empty state (0.2845ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1189.1142

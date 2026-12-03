@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "name": "foreign feasibility",
+      "status": "PASS",
+      "http_status": 404
+    },
+    {
+      "name": "foreign mutation",
+      "status": "PASS",
+      "http_status": 404
+    }
+  ],
+  "credentials_logged": false,
+  "synthetic_account_retained": true
+}

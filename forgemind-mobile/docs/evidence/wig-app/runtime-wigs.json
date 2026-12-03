@@ -1,0 +1,84 @@
+{
+  "pass": true,
+  "results": [
+    {
+      "id": "bob-female",
+      "parent": "head",
+      "matrixError": 1.5799318728304534e-9,
+      "tint": "12ab34",
+      "sharedGeometry": true,
+      "vertices": 3820,
+      "roots": 820,
+      "tips": 300,
+      "swayBounded30Seconds": true,
+      "returnedToRest": true,
+      "geometryDisposals": 0
+    },
+    {
+      "id": "bob-male",
+      "parent": "head",
+      "matrixError": 8.416933788835124e-9,
+      "tint": "12ab34",
+      "sharedGeometry": true,
+      "vertices": 3820,
+      "roots": 820,
+      "tips": 300,
+      "swayBounded30Seconds": true,
+      "returnedToRest": true,
+      "geometryDisposals": 0
+    },
+    {
+      "id": "long_straight-female",
+      "parent": "head",
+      "matrixError": 1.5799318728304534e-9,
+      "tint": "12ab34",
+      "sharedGeometry": true,
+      "vertices": 3820,
+      "roots": 820,
+      "tips": 300,
+      "swayBounded30Seconds": true,
+      "returnedToRest": true,
+      "geometryDisposals": 0
+    },
+    {
+      "id": "long_straight-male",
+      "parent": "head",
+      "matrixError": 8.416933788835124e-9,
+      "tint": "12ab34",
+      "sharedGeometry": true,
+      "vertices": 3820,
+      "roots": 820,
+      "tips": 300,
+      "swayBounded30Seconds": true,
+      "returnedToRest": true,
+      "geometryDisposals": 0
+    },
+    {
+      "id": "template-female",
+      "parent": "head",
+      "matrixError": 1.5799318728304534e-9,
+      "tint": "12ab34",
+      "sharedGeometry": true,
+      "vertices": 3820,
+      "roots": 820,
+      "tips": 300,
+      "swayBounded30Seconds": true,
+      "returnedToRest": true,
+      "geometryDisposals": 0
+    },
+    {
+      "id": "template-male",
+      "parent": "head",
+      "matrixError": 8.416933788835124e-9,
+      "tint": "12ab34",
+      "sharedGeometry": true,
+      "vertices": 3820,
+      "roots": 820,
+      "tips": 300,
+      "swayBounded30Seconds": true,
+      "returnedToRest": true,
+      "geometryDisposals": 0
+    }
+  ],
+  "scope": "Real GLBs, transforms/tint/weights/lifecycle, 30s simulation; browser evidence separate."
+}

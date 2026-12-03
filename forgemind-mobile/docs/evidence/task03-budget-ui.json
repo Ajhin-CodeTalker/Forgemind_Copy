@@ -1,0 +1,32 @@
+[
+  {
+    "action": "Set actual spending total",
+    "amount": "500",
+    "status": "PASS",
+    "expected": "Actual spending: PHP 500.00"
+  },
+  {
+    "action": "Add expense",
+    "amount": "300",
+    "status": "PASS",
+    "expected": "Actual spending: PHP 800.00"
+  },
+  {
+    "action": "Set actual spending total",
+    "amount": "1000",
+    "status": "PASS",
+    "expected": "Actual spending: PHP 1000.00"
+  },
+  {
+    "action": "Set confirmed price",
+    "amount": "1200",
+    "status": "PASS",
+    "expected": "Confirmed price: PHP 1200.00"
+  },
+  {
+    "action": "Set spending ceiling",
+    "amount": "4000",
+    "status": "PASS",
+    "expected": "spending ceiling PHP 4000.00"
+  }
+]

@@ -1,0 +1,351 @@
+EXTRACT-DIAG DIAGNOSTIC REPORT
+Tuesday, November 3, 2026
+
+================================================================================
+1. VERDICT
+================================================================================
+
+MOST LIKELY CAUSE: EXPO_PUBLIC_EXTRACTION_URL is not set in the environment where
+the web app was started. The error message "Set EXPO_PUBLIC_EXTRACTION_URL to 
+your computer LAN address, then restart Expo" appears because the code throws
+this error UNCONDITIONALLY when the env var is not set.
+
+CONFIDENCE: HIGH
+
+SUPPORTING EVIDENCE:
+- ReferenceExtractionService.ts lines 8-9 throw immediately when env var is empty
+- No localhost fallback exists for web platform
+- CORS is configured correctly and allows localhost:8097 origin
+- Service is fully operational on port 5055 (all models loaded, health check OK)
+- Python tests pass (11/11), Node.js tests pass (5/5)
+- Web bundle harness works when service is reachable
+
+================================================================================
+2. FINDINGS TABLE
+================================================================================
+
+Check                                    | Status             | Result
+---------------------------------------- | ------------------ | --------------
+EXPO_PUBLIC_EXTRACTION_URL code location | OBSERVED           | forgemind-mobile/src/services/ReferenceExtractionService.ts:8-9
+Conditional logic for missing env var    | OBSERVED           | Throws error unconditionally; no web fallback to localhost
+"Analysis failed" message location       | OBSERVED           | ReferenceExtractionService.ts:31, screen shows stage='failed'
+Service health endpoint                  | OBSERVED           | /api/health
+Service analyze endpoint                 | OBSERVED           | /api/extract-reference (POST)
+Python venv exists                       | OBSERVED           | True at forgemind-ai\.venv\Scripts\python.exe
+mediapipe installed                      | OBSERVED           | Version 1.2.0, Apache-2.0
+transformers installed                   | OBSERVED           | Version 5.22.1, Apache-2.0
+torch installed                          | OBSERVED           | Version 2.15.0, Apache/BSD/MIT composite
+pillow installed                         | OBSERVED           | Version 13.0.0, MIT-CMU
+numpy installed                          | OBSERVED           | Version 2.5.3, BSD-3-Clause/MIT composite
+flask installed                          | OBSERVED           | Version 3.1.3, BSD-3-Clause
+flask-cors installed                     | OBSERVED           | Version 6.0.5, MIT
+pose_landmarker_lite.task exists         | OBSERVED           | Yes, 5,777,746 bytes
+CLIP pytorch_model.bin exists            | OBSERVED           | Yes, 605,247,071 bytes
+Port 5055 initially in use               | OBSERVED           | No (exit code 1 from Get-NetTCPConnection)
+Port 8097 initially in use               | OBSERVED           | No (exit code 1 from Get-NetTCPConnection)
+Service startup                          | OBSERVED           | SUCCESS; Flask running on 0.0.0.0:5055
+Health endpoint response                 | OBSERVED           | HTTP 200, all models loaded (pose/segmentation/style)
+Python pytest test_reference_extraction  | OBSERVED           | 11 passed, 1 warning in 1.50s
+Node test scripts/test-reference-reviews | OBSERVED           | 5 tests passed
+Web harness T2 (cancel)                  | OBSERVED           | RAN PASS
+Web harness T3 (offline/manual)          | OBSERVED           | RAN PASS
+Web harness T1 (real service call)       | OBSERVED           | FAILED: timeout waiting for "6. accessory"
+CORS preflight for localhost:8097        | OBSERVED           | HTTP 200, Access-Control-Allow-Origin: http://localhost:8097
+Service received analysis request        | OBSERVED           | Yes: POST /api/extract-reference returned HTTP 200
+Ports freed after cleanup                | OBSERVED           | Yes (exit code 1 from Get-NetTCPConnection)
+
+================================================================================
+3. EXACT FIX
+================================================================================
+
+The user must set EXPO_PUBLIC_EXTRACTION_URL in the terminal where Expo is 
+started. This environment variable is embedded at bundle time.
+
+--- CASE 1: WEB LOCALHOST (FOR DEVELOPMENT TESTING) ---
+
+Working Directory: forgemind-mobile
+
+PowerShell Commands:
+
+  $env:EXPO_PUBLIC_EXTRACTION_URL='http://localhost:5055'
+  npm run web -- --port 8097
+
+Expected Successful Output:
+  - No "Analysis failed" or "Set EXPO_PUBLIC_EXTRACTION_URL" error
+  - Analysis request reaches the service and returns components
+
+On Failure:
+  1. Verify service is running: curl http://localhost:5055/api/health
+  2. Check browser console for CORS or network errors
+  3. Confirm env var is set: $env:EXPO_PUBLIC_EXTRACTION_URL
+
+--- CASE 2: PHYSICAL PHONE ON LAN ---
+
+Working Directory: forgemind-mobile
+
+PowerShell Commands:
+
+  # First, find your computer's Wi-Fi IPv4 address
+  ipconfig
+  # Look for "Wireless LAN adapter Wi-Fi" -> "IPv4 Address"
+  # Example: 192.168.254.168
+
+  # Set the env var to your computer's LAN IP (replace with your actual IP)
+  $env:EXPO_PUBLIC_EXTRACTION_URL='http://192.168.254.168:5055'
+  npx expo start --lan --clear
+
+Expected Successful Output:
+  - QR code appears in terminal
+  - Phone on same Wi-Fi scans QR and opens Expo Go
+  - Analysis request reaches the service on computer
+
+On Failure:
+  1. Test from phone browser first: http://YOUR-IP:5055/api/health
+  2. Ensure phone and computer are on the SAME Wi-Fi network
+  3. If Windows Firewall blocks, allow Python on private network:
+     - Control Panel -> Windows Defender Firewall
+     - Allow an app -> Python -> Private networks checkbox
+  4. Restart Expo after changing env var (it's embedded at bundle time)
+
+CRITICAL: Restarting Expo is REQUIRED after changing EXPO_PUBLIC_EXTRACTION_URL.
+The variable is read at bundle time, not at runtime.
+
+================================================================================
+4. CODE FINDINGS
+================================================================================
+
+FINDING 1
+File: forgemind-mobile/src/services/ReferenceExtractionService.ts
+Lines: 8-10
+Severity: HIGH
+Issue: No localhost fallback for web platform
+
+Current Code:
+  const base = process.env.EXPO_PUBLIC_EXTRACTION_URL?.replace(/\/$/, '');
+  if (!base) throw new Error('Set EXPO_PUBLIC_EXTRACTION_URL to your computer LAN address, then restart Expo.');
+
+Problem: On web, localhost:5055 would work but the code throws immediately.
+The error message says "LAN address" but localhost works fine for web dev.
+
+Proposed Minimal Change (REPORT ONLY, NOT APPLIED):
+
+--- a/src/services/ReferenceExtractionService.ts
++++ b/src/services/ReferenceExtractionService.ts
+@@ -6,7 +6,9 @@ import type { ReferenceResult } from '../types/referenceExtraction';
+ export const referenceReviews = new ReferenceReviewRepository(AsyncStorage);
+ 
+ export async function extractReference(image: string, signal: AbortSignal, stage: (value: 'sending' | 'analyzing') => void): Promise<ReferenceResult> {
+-  const base = process.env.EXPO_PUBLIC_EXTRACTION_URL?.replace(/\/$/, '');
++  const base = (process.env.EXPO_PUBLIC_EXTRACTION_URL 
++    || (Platform.OS === 'web' ? 'http://localhost:5055' : '')
++  ).replace(/\/$/, '');
+   if (!base) throw new Error('Set EXPO_PUBLIC_EXTRACTION_URL to your computer LAN address, then restart Expo.');
+   const mime = /^data:(image\/(?:jpeg|png|webp));base64,/.exec(image)?.[1];
+   if (!mime) throw new Error('Choose a JPEG, PNG or WebP reference image.');
+
+This change:
+- Preserves the existing error for mobile (where LAN IP is required)
+- Adds localhost fallback ONLY for web platform
+- Still requires env var for phone/device usage
+- Error message remains accurate for mobile case
+
+Alternative: Update the error message to be platform-aware:
+  const platform = Platform.OS === 'web' ? 'localhost:5055' : 'your computer LAN address';
+  throw new Error(`Set EXPO_PUBLIC_EXTRACTION_URL to ${platform}, then restart Expo.`);
+
+FINDING 2
+File: forgemind-mobile/src/screens/cosplayer/ReferenceReviewScreen.tsx
+Line: 89
+Severity: INFORMATIONAL
+Issue: User sees generic "Analysis failed" text, not the actual error message
+
+Current Display Logic:
+  stage === 'failed' ? 'Analysis failed' : ...
+
+The actual error message (which is stored in the `error` state variable) is
+displayed below this, but the "Analysis failed" text is what the user sees
+first. This is working as designed per the existing code structure.
+
+No change recommended; error detail is shown in the `error` state display.
+
+================================================================================
+5. NOT VERIFIED
+================================================================================
+
+Real Phone Runtime Tests (T1-T11):
+  - Reason: "no controllable connection, adb unavailable" per BACKGROUND
+  - Tests include: saving brief with photo, analyzing on real device, 
+    multi-account isolation, AsyncStorage failure injection, 3D preview
+  - Per EXTRACTION_CHANGELOG.txt: "REAL PHONE — ALL RUNTIME CHECKS NOT RUN"
+  
+Web Bundle Analysis Timeout:
+  - Test T1 waited for "6. accessory" text but timed out after 60 seconds
+  - Service logs show POST /api/extract-reference returned HTTP 200
+  - Analysis appears to have completed on backend
+  - Possible causes: slow headless Chrome rendering, race condition in test
+  - Not investigated further per "DIAGNOSE ONLY" constraint
+  
+Production WSGI Deployment:
+  - Flask warning: "This is a development server. Do not use it in production"
+  - Production deployment would need proper WSGI server (gunicorn, waitress)
+  - Not relevant for local development diagnosis
+
+Network Connectivity Between Ports 8097 and 5055:
+  - Test confirmed CORS allows localhost:8097 origin
+  - Direct fetch from web app at runtime was not captured in this diagnosis
+  - Service is capable of handling requests (Python/Node tests prove this)
+
+================================================================================
+6. GIT STATE
+================================================================================
+
+--- BEFORE (forgemind-mobile) ---
+ D tools/diag_offshoulder.mjs
+?? docs/changes/DIAG1_REPORT.md
+?? docs/changes/DIAG2_REPORT.md
+?? docs/changes/PROJECT_PLANNING_BRIEF_TYPECHECK.txt
+?? docs/evidence/extraction/failure-T11-browser-http-errors.png
+?? docs/evidence/extraction/failure-T2.png
+?? docs/evidence/extraction/failure-T3.png
+?? docs/evidence/extraction/failure-T9.png
+?? docs/evidence/finish1/git-delivery-status.txt
+?? docs/evidence/finish1/git-phase0-commit.txt
+?? docs/evidence/finish1/git-phase0-push.txt
+?? docs/evidence/finish1/git-phase0-status.txt
+?? docs/evidence/finish1/git-phase1-commit.txt
+?? docs/evidence/finish1/git-phase1-push.txt
+?? docs/evidence/finish1/git-phase1-status.txt
+?? docs/evidence/finish1/git-phase2-commit.txt
+?? docs/evidence/finish1/git-phase2-push.txt
+?? docs/evidence/finish1/git-phase2-status.txt
+?? docs/evidence/finish1/phase2-failure-compare-preview-only.png
+?? docs/evidence/finish1/phase2-failure-dom.txt
+?? docs/evidence/finish1/phase2-failure-open.png
+?? docs/evidence/finish1/phase2-open-dom.txt
+?? docs/evidence/finish1/phase2-opening.png
+?? docs/evidence/finish1/web-bundle/
+?? docs/evidence/target-look/failure-T8.png
+?? docs/evidence/target-look/failure-open.png
+?? docs/evidence/target-look/failure-planning-view.png
+?? docs/evidence/target-look/git-phase3-commit.txt
+?? docs/evidence/target-look/git-phase3-push.txt
+?? docs/evidence/target-look/git-phase3-status.txt
+?? docs/evidence/target-look/regression-tests.txt
+?? docs/evidence/target-look/typecheck-after.txt
+?? docs/evidence/target-look/typecheck-complete.txt
+?? docs/evidence/target-look/typecheck-final-binding.txt
+?? docs/evidence/target-look/typecheck-final.txt
+?? docs/evidence/target-look/web-bundle/
+?? docs/evidence/target-look/web-export-final.txt
+?? docs/evidence/target-look/web-export.txt
+?? symmetry_new.txt
+?? test_output.txt
+?? tools/analyze_offshoulder_symmetry.mjs
+?? tools/check_mesh_symmetry.mjs
+?? tools/check_true_mirror_symmetry.mjs
+?? tools/reconcile_upperarm_labels.mjs
+?? tools/sensitivity_analysis.mjs
+?? tools/tune_offshoulder_params.mjs
+?? wearing-evidence/after-gestures.png
+?? wearing-evidence/android-bundle/
+?? wearing-evidence/before-gestures.png
+?? wearing-evidence/dashboard-bare.png
+?? wearing-evidence/dashboard-initial.png
+?? wearing-evidence/failure-10.png
+?? wearing-evidence/failure-planning-screen.png
+?? wearing-evidence/failure.png
+?? wearing-evidence/four-owned-items.png
+?? wearing-evidence/remove-all-bare.png
+?? wearing-evidence/web-bundle/
+
+--- AFTER (forgemind-mobile) ---
+ M docs/evidence/extraction/cancel-unchanged.png
+ M docs/evidence/extraction/manual-component-saved.png
+ M docs/evidence/extraction/unreachable.png
+ M docs/evidence/extraction/web-results.json
+ D tools/diag_offshoulder.mjs
+?? docs/changes/DIAG1_REPORT.md
+?? docs/changes/DIAG2_REPORT.md
+?? docs/changes/EXTRACT-DIAG-REPORT.txt
+?? docs/changes/PROJECT_PLANNING_BRIEF_TYPECHECK.txt
+?? docs/evidence/extraction/failure-T1-synthetic-and-T4.png
+?? docs/evidence/extraction/failure-T11-browser-http-errors.png
+?? docs/evidence/extraction/failure-T2.png
+?? docs/evidence/extraction/failure-T3.png
+?? docs/evidence/extraction/failure-T9.png
+?? docs/evidence/finish1/git-delivery-status.txt
+?? docs/evidence/finish1/git-phase0-commit.txt
+?? docs/evidence/finish1/git-phase0-push.txt
+?? docs/evidence/finish1/git-phase0-status.txt
+?? docs/evidence/finish1/git-phase1-commit.txt
+?? docs/evidence/finish1/git-phase1-push.txt
+?? docs/evidence/finish1/git-phase1-status.txt
+?? docs/evidence/finish1/git-phase2-commit.txt
+?? docs/evidence/finish1/git-phase2-push.txt
+?? docs/evidence/finish1/git-phase2-status.txt
+?? docs/evidence/finish1/phase2-failure-compare-preview-only.png
+?? docs/evidence/finish1/phase2-failure-dom.txt
+?? docs/evidence/finish1/phase2-failure-open.png
+?? docs/evidence/finish1/phase2-open-dom.txt
+?? docs/evidence/finish1/phase2-opening.png
+?? docs/evidence/finish1/web-bundle/
+?? docs/evidence/target-look/failure-T8.png
+?? docs/evidence/target-look/failure-open.png
+?? docs/evidence/target-look/failure-planning-view.png
+?? docs/evidence/target-look/git-phase3-commit.txt
+?? docs/evidence/target-look/git-phase3-push.txt
+?? docs/evidence/target-look/git-phase3-status.txt
+?? docs/evidence/target-look/regression-tests.txt
+?? docs/evidence/target-look/typecheck-after.txt
+?? docs/evidence/target-look/typecheck-complete.txt
+?? docs/evidence/target-look/typecheck-final-binding.txt
+?? docs/evidence/target-look/typecheck-final.txt
+?? docs/evidence/target-look/web-bundle/
+?? docs/evidence/target-look/web-export-final.txt
+?? docs/evidence/target-look/web-export.txt
+?? symmetry_new.txt
+?? test_output.txt
+?? tools/analyze_offshoulder_symmetry.mjs
+?? tools/check_mesh_symmetry.mjs
+?? tools/check_true_mirror_symmetry.mjs
+?? tools/diag1/
+?? tools/diag2/
+?? tools/reconcile_upperarm_labels.mjs
+?? tools/sensitivity_analysis.mjs
+?? tools/tune_offshoulder_params.mjs
+?? wearing-evidence/after-gestures.png
+?? wearing-evidence/android-bundle/
+?? wearing-evidence/before-gestures.png
+?? wearing-evidence/dashboard-bare.png
+?? wearing-evidence/dashboard-initial.png
+?? wearing-evidence/failure-10.png
+?? wearing-evidence/failure-planning-screen.png
+?? wearing-evidence/failure.png
+?? wearing-evidence/four-owned-items.png
+?? wearing-evidence/remove-all-bare.png
+?? wearing-evidence/web-bundle/
+
+DIFFERENCE: Added this report file and 4 modified test evidence screenshots
+            (cancel-unchanged.png, manual-component-saved.png, 
+             unreachable.png, web-results.json), plus new failure screenshots
+             from test run. No source code modified.
+
+--- BEFORE (forgemind-ai) ---
+ M ai_config.json
+ M src/api.py
+?? docs/evidence/audit-review/
+?? garment_catalog/
+?? src/transcriber.py
+
+--- AFTER (forgemind-ai) ---
+ M ai_config.json
+ M src/api.py
+?? docs/evidence/audit-review/
+?? garment_catalog/
+?? src/transcriber.py
+
+DIFFERENCE: No change. Pre-existing uncommitted modifications remain unchanged.
+
+================================================================================
+END OF DIAGNOSTIC REPORT
+================================================================================

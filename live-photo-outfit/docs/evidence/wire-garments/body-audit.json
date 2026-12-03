@@ -1,0 +1,588 @@
+[
+  {
+    "gender": "Male",
+    "source": "../forgemind-ai/chracters_datasets/Male_3D_Model/3D_Model_Male_V2_rigged.glb",
+    "app": "assets/models/3D_Model_Male_V2_rigged.glb",
+    "contractPath": "../forgemind-ai/chracters_datasets/Male_3D_Model/3D_Model_Male_V2_contract.json",
+    "contractModified": "2026-10-28T05:57:14.847Z",
+    "contractSameAsApp": true,
+    "sourceModified": "2026-10-28T05:57:14.836Z",
+    "appModified": "2026-10-28T11:23:17.933Z",
+    "sourceHash": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+    "appHash": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+    "sameAsApp": true,
+    "bones": [
+      {
+        "name": "root",
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "bindDeltaMax": 0,
+        "inContract": true,
+        "contractHeadGapMM": 0.0037832895246166665
+      },
+      {
+        "name": "pelvis",
+        "rotation": [
+          0.07854823023080826,
+          0,
+          0,
+          0.9969103336334229
+        ],
+        "bindDeltaMax": 3.756815591948737e-8,
+        "inContract": true,
+        "contractHeadGapMM": 0.0037968870805600457
+      },
+      {
+        "name": "spine_01",
+        "rotation": [
+          -0.16402995586395264,
+          0,
+          0,
+          0.9864553809165955
+        ],
+        "bindDeltaMax": 7.937369472799105e-8,
+        "inContract": true,
+        "contractHeadGapMM": 0.0029663911180092327
+      },
+      {
+        "name": "spine_02",
+        "rotation": [
+          0.08770333975553513,
+          0,
+          0,
+          0.9961466193199158
+        ],
+        "bindDeltaMax": 2.511297292340231e-7,
+        "inContract": true,
+        "contractHeadGapMM": 0.002894580339499675
+      },
+      {
+        "name": "spine_03",
+        "rotation": [
+          -0.10192535072565079,
+          0,
+          0,
+          0.9947920441627502
+        ],
+        "bindDeltaMax": 3.521787725890846e-7,
+        "inContract": true,
+        "contractHeadGapMM": 0.004068719624637841
+      },
+      {
+        "name": "clavicleL",
+        "rotation": [
+          -0.6176996827125549,
+          -0.21400128304958344,
+          -0.6739461421966553,
+          0.34416159987449646
+        ],
+        "bindDeltaMax": 5.179137616551088e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "upperarmL",
+        "rotation": [
+          -0.21461015939712524,
+          -0.6959494948387146,
+          0.18694832921028137,
+          0.6592776775360107
+        ],
+        "bindDeltaMax": 4.772649266904239e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "forearmL",
+        "rotation": [
+          0.0017454623011872172,
+          0.001373049570247531,
+          -0.05594046041369438,
+          0.9984316229820251
+        ],
+        "bindDeltaMax": 5.583585789281642e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "handL",
+        "rotation": [
+          0.0039141541346907616,
+          -0.0004576693754643202,
+          0.10460729151964188,
+          0.9945058226585388
+        ],
+        "bindDeltaMax": 5.361481791865685e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "clavicleR",
+        "rotation": [
+          -0.6176996827125549,
+          0.21400128304958344,
+          0.6739461421966553,
+          0.34416159987449646
+        ],
+        "bindDeltaMax": 5.179137616551088e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "upperarmR",
+        "rotation": [
+          -0.21461015939712524,
+          0.6959494948387146,
+          -0.18694832921028137,
+          0.6592776775360107
+        ],
+        "bindDeltaMax": 4.772649266904239e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "forearmR",
+        "rotation": [
+          0.0017454623011872172,
+          -0.001373049570247531,
+          0.05594046041369438,
+          0.9984316229820251
+        ],
+        "bindDeltaMax": 5.583585789281642e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "handR",
+        "rotation": [
+          0.0039141541346907616,
+          0.0004576693754643202,
+          -0.10460729151964188,
+          0.9945058226585388
+        ],
+        "bindDeltaMax": 5.361481791865685e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "neck",
+        "rotation": [
+          0.24384920299053192,
+          0,
+          0,
+          0.9698131680488586
+        ],
+        "bindDeltaMax": 2.9897520592570004e-7,
+        "inContract": true,
+        "contractHeadGapMM": 0.0046409061081821995
+      },
+      {
+        "name": "head",
+        "rotation": [
+          -0.10136526077985764,
+          0,
+          0,
+          0.9948492646217346
+        ],
+        "bindDeltaMax": 3.548865603608675e-7,
+        "inContract": true,
+        "contractHeadGapMM": 0.004746769998594
+      },
+      {
+        "name": "thighL",
+        "rotation": [
+          0.9933249950408936,
+          0.057349905371665955,
+          0.04897210747003555,
+          0.08728235960006714
+        ],
+        "bindDeltaMax": 9.953418981800688e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "shinL",
+        "rotation": [
+          0.039926134049892426,
+          -3.78436624259848e-8,
+          0.004232387058436871,
+          0.9991937279701233
+        ],
+        "bindDeltaMax": 9.899027464121968e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "footL",
+        "rotation": [
+          -0.5996261835098267,
+          -0.07133395969867706,
+          0.012357550673186779,
+          0.796998918056488
+        ],
+        "bindDeltaMax": 9.826115339474465e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "toeL",
+        "rotation": [
+          -0.10693298280239105,
+          7.275438917986321e-8,
+          1.1571426483669711e-8,
+          0.9942662119865417
+        ],
+        "bindDeltaMax": 9.826116523698796e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "thighR",
+        "rotation": [
+          0.9933249950408936,
+          -0.057349905371665955,
+          -0.04897210747003555,
+          0.08728235960006714
+        ],
+        "bindDeltaMax": 9.953418981800688e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "shinR",
+        "rotation": [
+          0.039926134049892426,
+          3.78436624259848e-8,
+          -0.004232387058436871,
+          0.9991937279701233
+        ],
+        "bindDeltaMax": 9.899027464121968e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "footR",
+        "rotation": [
+          -0.5996261835098267,
+          0.07133395969867706,
+          -0.012357550673186779,
+          0.796998918056488
+        ],
+        "bindDeltaMax": 9.826115339474465e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "toeR",
+        "rotation": [
+          -0.10693298280239105,
+          -7.275438917986321e-8,
+          -1.1571426483669711e-8,
+          0.9942662119865417
+        ],
+        "bindDeltaMax": 9.826116523698796e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      }
+    ],
+    "restBindConsistent": true,
+    "decision": "BLOCKED_NO_NEW_EXPORT: source identical to existing app asset; re-export reset_pose, verify, export"
+  },
+  {
+    "gender": "Female",
+    "source": "../forgemind-ai/chracters_datasets/Female_3D_Model/3D_Model_Female_V2_rigged.glb",
+    "app": "assets/models/3D_Model_Female_V2_rigged.glb",
+    "contractPath": "../forgemind-ai/chracters_datasets/Female_3D_Model/3D_Model_Female_V2_contract.json",
+    "contractModified": "2026-10-28T05:45:12.221Z",
+    "contractSameAsApp": true,
+    "sourceModified": "2026-10-28T05:45:12.208Z",
+    "appModified": "2026-10-28T11:23:17.928Z",
+    "sourceHash": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+    "appHash": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+    "sameAsApp": true,
+    "bones": [
+      {
+        "name": "root",
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "bindDeltaMax": 0,
+        "inContract": true,
+        "contractHeadGapMM": 0.005491714044715116
+      },
+      {
+        "name": "pelvis",
+        "rotation": [
+          0.1954704076051712,
+          0,
+          0,
+          0.9807095527648926
+        ],
+        "bindDeltaMax": 3.628459754878577e-8,
+        "inContract": true,
+        "contractHeadGapMM": 0.005532952914584922
+      },
+      {
+        "name": "spine_01",
+        "rotation": [
+          -0.2391907423734665,
+          0,
+          0,
+          0.9709725975990295
+        ],
+        "bindDeltaMax": 3.772629320053511e-8,
+        "inContract": true,
+        "contractHeadGapMM": 0.004870374735448595
+      },
+      {
+        "name": "spine_02",
+        "rotation": [
+          0.044135432690382004,
+          0,
+          0,
+          0.9990255832672119
+        ],
+        "bindDeltaMax": 5.1103135279007006e-8,
+        "inContract": true,
+        "contractHeadGapMM": 0.005888733108205251
+      },
+      {
+        "name": "spine_03",
+        "rotation": [
+          -0.08370257914066315,
+          0,
+          0,
+          0.9964908361434937
+        ],
+        "bindDeltaMax": 5.92532970467019e-8,
+        "inContract": true,
+        "contractHeadGapMM": 0.004867844382554418
+      },
+      {
+        "name": "clavicleL",
+        "rotation": [
+          -0.5813241004943848,
+          -0.2991265058517456,
+          -0.6407209634780884,
+          0.4025695323944092
+        ],
+        "bindDeltaMax": 1.9834592945855434e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "upperarmL",
+        "rotation": [
+          -0.2660733461380005,
+          -0.6520012021064758,
+          0.25626805424690247,
+          0.6621375679969788
+        ],
+        "bindDeltaMax": 3.1427717075288575e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "forearmL",
+        "rotation": [
+          0.0015037530101835728,
+          0.00013686748570762575,
+          -0.05202130600810051,
+          0.9986448884010315
+        ],
+        "bindDeltaMax": 3.1837506946769123e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "handL",
+        "rotation": [
+          -0.0026774341240525246,
+          -0.0006411834619939327,
+          0.07824777066707611,
+          0.9969301223754883
+        ],
+        "bindDeltaMax": 3.1716522556901605e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "clavicleR",
+        "rotation": [
+          -0.5813241004943848,
+          0.2991265058517456,
+          0.6407209634780884,
+          0.4025695323944092
+        ],
+        "bindDeltaMax": 1.9834592945855434e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "upperarmR",
+        "rotation": [
+          -0.2660733461380005,
+          0.6520012021064758,
+          -0.25626805424690247,
+          0.6621375679969788
+        ],
+        "bindDeltaMax": 3.1427717075288575e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "forearmR",
+        "rotation": [
+          0.0015037530101835728,
+          -0.00013686748570762575,
+          0.05202130600810051,
+          0.9986448884010315
+        ],
+        "bindDeltaMax": 3.1837506946769123e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "handR",
+        "rotation": [
+          -0.0026774341240525246,
+          0.0006411834619939327,
+          -0.07824777066707611,
+          0.9969301223754883
+        ],
+        "bindDeltaMax": 3.1716522556901605e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "neck",
+        "rotation": [
+          0.15095162391662598,
+          0,
+          0,
+          0.9885411858558655
+        ],
+        "bindDeltaMax": 7.093228504562177e-8,
+        "inContract": true,
+        "contractHeadGapMM": 0.005278599219194788
+      },
+      {
+        "name": "head",
+        "rotation": [
+          -0.0501348152756691,
+          0,
+          0,
+          0.9987425208091736
+        ],
+        "bindDeltaMax": 2.869169613006761e-7,
+        "inContract": true,
+        "contractHeadGapMM": 0.0065886460290153
+      },
+      {
+        "name": "thighL",
+        "rotation": [
+          0.9811273813247681,
+          0.04833811894059181,
+          0.03227129951119423,
+          0.18442091345787048
+        ],
+        "bindDeltaMax": 1.7551023438755475e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "shinL",
+        "rotation": [
+          0.021135635673999786,
+          0.002776642795652151,
+          -0.001078467583283782,
+          0.9997721910476685
+        ],
+        "bindDeltaMax": 2.4960562228226735e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "footL",
+        "rotation": [
+          -0.5832335948944092,
+          -0.059680573642253876,
+          0.011695243418216705,
+          0.8100247383117676
+        ],
+        "bindDeltaMax": 2.9499106041219747e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "toeL",
+        "rotation": [
+          -0.11986486613750458,
+          1.1790336884587305e-7,
+          1.7987416001119527e-8,
+          0.9927902221679688
+        ],
+        "bindDeltaMax": 3.1078676729356935e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "thighR",
+        "rotation": [
+          0.9811273813247681,
+          -0.04833811894059181,
+          -0.03227129951119423,
+          0.18442091345787048
+        ],
+        "bindDeltaMax": 1.7551023438755475e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "shinR",
+        "rotation": [
+          0.021135635673999786,
+          -0.002776642795652151,
+          0.001078467583283782,
+          0.9997721910476685
+        ],
+        "bindDeltaMax": 2.4960562228226735e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "footR",
+        "rotation": [
+          -0.5832335948944092,
+          0.059680573642253876,
+          -0.011695243418216705,
+          0.8100247383117676
+        ],
+        "bindDeltaMax": 2.9499106041219747e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      },
+      {
+        "name": "toeR",
+        "rotation": [
+          -0.11986486613750458,
+          -1.1790336884587305e-7,
+          -1.7987416001119527e-8,
+          0.9927902221679688
+        ],
+        "bindDeltaMax": 3.1078676729356935e-7,
+        "inContract": false,
+        "contractHeadGapMM": null
+      }
+    ],
+    "restBindConsistent": true,
+    "decision": "BLOCKED_NO_NEW_EXPORT: source identical to existing app asset; re-export reset_pose, verify, export"
+  }
+]

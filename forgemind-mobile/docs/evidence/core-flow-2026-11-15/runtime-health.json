@@ -1,0 +1,8 @@
+{
+    "at_utc":  "2026-11-15T14:29:53.3159695Z",
+    "backend_status":  "ok",
+    "database":  "ok",
+    "configured_provider":  "groq",
+    "web_status":  200,
+    "live_ai_requests":  0
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "width": 320,
+    "name": "Budget",
+    "fits": true
+  },
+  {
+    "width": 320,
+    "name": "Character match",
+    "fits": true
+  },
+  {
+    "width": 320,
+    "name": "Attire & materials",
+    "fits": true
+  },
+  {
+    "width": 320,
+    "name": "Build & tasks",
+    "fits": true
+  },
+  {
+    "width": 360,
+    "name": "Budget",
+    "fits": true
+  },
+  {
+    "width": 360,
+    "name": "Character match",
+    "fits": true
+  },
+  {
+    "width": 360,
+    "name": "Attire & materials",
+    "fits": true
+  },
+  {
+    "width": 360,
+    "name": "Build & tasks",
+    "fits": true
+  },
+  {
+    "width": 375,
+    "name": "Budget",
+    "fits": true
+  },
+  {
+    "width": 375,
+    "name": "Character match",
+    "fits": true
+  },
+  {
+    "width": 375,
+    "name": "Attire & materials",
+    "fits": true
+  },
+  {
+    "width": 375,
+    "name": "Build & tasks",
+    "fits": true
+  },
+  {
+    "width": 390,
+    "name": "Budget",
+    "fits": true
+  },
+  {
+    "width": 390,
+    "name": "Character match",
+    "fits": true
+  },
+  {
+    "width": 390,
+    "name": "Attire & materials",
+    "fits": true
+  },
+  {
+    "width": 390,
+    "name": "Build & tasks",
+    "fits": true
+  },
+  {
+    "width": 768,
+    "name": "Budget",
+    "fits": true
+  },
+  {
+    "width": 768,
+    "name": "Character match",
+    "fits": true
+  },
+  {
+    "width": 768,
+    "name": "Attire & materials",
+    "fits": true
+  },
+  {
+    "width": 768,
+    "name": "Build & tasks",
+    "fits": true
+  },
+  {
+    "width": 1366,
+    "name": "Budget",
+    "fits": true
+  },
+  {
+    "width": 1366,
+    "name": "Character match",
+    "fits": true
+  },
+  {
+    "width": 1366,
+    "name": "Attire & materials",
+    "fits": true
+  },
+  {
+    "width": 1366,
+    "name": "Build & tasks",
+    "fits": true
+  }
+]

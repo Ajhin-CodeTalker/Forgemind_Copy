@@ -1,0 +1,129 @@
+# SegFormer Class Pixel Counts
+# Before and After Post-Processing
+
+
+luck-voltia_reference_1.jpg
+==================================================
+BEFORE post-processing:
+   1 Hat            :    510 px ( 0.69%)
+   2 Hair           :   6664 px ( 9.05%)
+   4 Upper-clothes  :  37655 px (51.11%)
+   5 Skirt          :    783 px ( 1.06%)
+   6 Pants          :  14400 px (19.55%)
+   9 Left-shoe      :   2483 px ( 3.37%)
+  10 Right-shoe     :   2902 px ( 3.94%)
+  11 Face           :   2194 px ( 2.98%)
+  12 Left-leg       :    720 px ( 0.98%)
+  13 Right-leg      :   1054 px ( 1.43%)
+  14 Left-arm       :   2116 px ( 2.87%)
+  16 Bag            :   2188 px ( 2.97%)
+
+AFTER post-processing:
+   1 Hat            :   2641 px ( 3.96%)
+   2 Hair           :   6613 px ( 9.91%)
+   4 Upper-clothes  :  37196 px (55.75%)
+   5 Skirt          :  14945 px (22.40%)
+   9 Left-shoe      :   5319 px ( 7.97%)
+
+luck-voltia_reference_2.jpg
+==================================================
+BEFORE post-processing:
+   1 Hat            :   4024 px ( 1.90%)
+   2 Hair           :  10752 px ( 5.08%)
+   4 Upper-clothes  :  89933 px (42.50%)
+   6 Pants          :  70390 px (33.27%)
+   7 Dress          :   4020 px ( 1.90%)
+   9 Left-shoe      :   8693 px ( 4.11%)
+  10 Right-shoe     :   8649 px ( 4.09%)
+  11 Face           :   6137 px ( 2.90%)
+  12 Left-leg       :   1377 px ( 0.65%)
+  13 Right-leg      :   3247 px ( 1.53%)
+  15 Right-arm      :   4379 px ( 2.07%)
+
+AFTER post-processing:
+   1 Hat            :   3964 px ( 2.03%)
+   2 Hair           :  10555 px ( 5.41%)
+   4 Upper-clothes  :  92895 px (47.64%)
+   5 Skirt          :  70438 px (36.12%)
+   9 Left-shoe      :  17152 px ( 8.80%)
+
+luck-voltia_reference_3.jpg
+==================================================
+BEFORE post-processing:
+   2 Hair           :  32658 px (17.58%)
+   3 Sunglasses     :     78 px ( 0.04%)
+   4 Upper-clothes  :  17190 px ( 9.25%)
+   6 Pants          :  37172 px (20.01%)
+   7 Dress          :  22107 px (11.90%)
+  10 Right-shoe     :     96 px ( 0.05%)
+  11 Face           :  22869 px (12.31%)
+  12 Left-leg       :   8708 px ( 4.69%)
+  13 Right-leg      :   4901 px ( 2.64%)
+  14 Left-arm       :  15081 px ( 8.12%)
+  15 Right-arm      :  24897 px (13.40%)
+
+AFTER post-processing:
+   2 Hair           :  32311 px (29.78%)
+   3 Sunglasses     :     78 px ( 0.07%)
+   4 Upper-clothes  :  32091 px (29.58%)
+   5 Skirt          :  43913 px (40.48%)
+   9 Left-shoe      :     92 px ( 0.08%)
+
+luck-voltia_reference_4.jpg
+==================================================
+BEFORE post-processing:
+   2 Hair           :  41068 px (10.07%)
+   4 Upper-clothes  :  99680 px (24.44%)
+   5 Skirt          : 118478 px (29.05%)
+   6 Pants          :  56177 px (13.77%)
+   7 Dress          :   5473 px ( 1.34%)
+   8 Belt           :     15 px ( 0.00%)
+   9 Left-shoe      :  25270 px ( 6.20%)
+  10 Right-shoe     :  30490 px ( 7.48%)
+  11 Face           :  16168 px ( 3.96%)
+  14 Left-arm       :   9367 px ( 2.30%)
+  15 Right-arm      :   5691 px ( 1.40%)
+
+AFTER post-processing:
+   2 Hair           :  40880 px (10.91%)
+   4 Upper-clothes  : 100441 px (26.82%)
+   5 Skirt          : 178172 px (47.57%)
+   9 Left-shoe      :  55058 px (14.70%)
+
+luck-voltia_reference_5.jpg
+==================================================
+BEFORE post-processing:
+   1 Hat            :   1275 px ( 0.67%)
+   2 Hair           :  13519 px ( 7.11%)
+   4 Upper-clothes  : 108972 px (57.28%)
+   6 Pants          :  24289 px (12.77%)
+   7 Dress          :   9332 px ( 4.91%)
+   9 Left-shoe      :   7872 px ( 4.14%)
+  10 Right-shoe     :   7260 px ( 3.82%)
+  11 Face           :   8366 px ( 4.40%)
+  12 Left-leg       :   2558 px ( 1.34%)
+  13 Right-leg      :   2372 px ( 1.25%)
+  14 Left-arm       :    435 px ( 0.23%)
+  15 Right-arm      :   3995 px ( 2.10%)
+
+AFTER post-processing:
+   1 Hat            :   1032 px ( 0.60%)
+   2 Hair           :  13454 px ( 7.83%)
+   4 Upper-clothes  : 115906 px (67.45%)
+   5 Skirt          :  26402 px (15.36%)
+   9 Left-shoe      :  15054 px ( 8.76%)
+
+luck-voltia_reference_6.jpg
+==================================================
+BEFORE post-processing:
+   1 Hat            :  36189 px (10.03%)
+   2 Hair           :    248 px ( 0.07%)
+   7 Dress          : 317533 px (88.03%)
+  11 Face           :   3935 px ( 1.09%)
+  15 Right-arm      :   2825 px ( 0.78%)
+
+AFTER post-processing:
+   1 Hat            :  35820 px (10.13%)
+   2 Hair           :    234 px ( 0.07%)
+   4 Upper-clothes  : 124538 px (35.22%)
+   5 Skirt          : 192977 px (54.58%)

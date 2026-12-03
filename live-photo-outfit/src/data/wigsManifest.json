@@ -1,0 +1,356 @@
+[
+  {
+    "id": "bob-female",
+    "gender": "female",
+    "tris": 7398,
+    "insideVerts": 0,
+    "minGap": 0.005999747663736343,
+    "sway": true,
+    "material": true,
+    "exported": true,
+    "bones": 0,
+    "bboxError": 2.5331974029541016e-7,
+    "layers": [
+      {
+        "name": "Wig_Back",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Cap",
+        "vertices": 520,
+        "swayMin": 0,
+        "swayMax": 0
+      },
+      {
+        "name": "Wig_Fringe",
+        "vertices": 528,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Mid",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Top",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      }
+    ],
+    "file": "bob-female-64ed7db974cf.glb",
+    "fitEvidence": "docs\\evidence\\wig-template\\bob-female-attempt-2-export-check.json",
+    "status": "ready",
+    "source": "preset",
+    "labelStatus": "draft",
+    "labels": "UNVERIFIED",
+    "appWired": true,
+    "presetId": "bob",
+    "label": "bob",
+    "presetRef": "bob_attempt2.json",
+    "reason": "Short bob silhouette; repeated locks/root seams remain",
+    "breakingAttribute": null,
+    "previewPrefix": "bob-attempt2",
+    "sourceFile": "../Female_3D_Model/Wig_Templates/Wigs_V2/export/bob-female-attempt-2.glb",
+    "sha256": "64ed7db974cfcd20e5cd771f419f2fb3e6fc5e5123253015181d45daa4da9df0"
+  },
+  {
+    "id": "bob-male",
+    "gender": "male",
+    "tris": 7398,
+    "insideVerts": 0,
+    "minGap": 0.005999948363751173,
+    "sway": true,
+    "material": true,
+    "exported": true,
+    "bones": 0,
+    "bboxError": 1.1920928955078125e-7,
+    "layers": [
+      {
+        "name": "Wig_Back",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Cap",
+        "vertices": 520,
+        "swayMin": 0,
+        "swayMax": 0
+      },
+      {
+        "name": "Wig_Fringe",
+        "vertices": 528,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Mid",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Top",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      }
+    ],
+    "file": "bob-male-6a2ef39acee5.glb",
+    "fitEvidence": "docs\\evidence\\wig-template\\bob-male-attempt-2-export-check.json",
+    "status": "ready",
+    "source": "preset",
+    "labelStatus": "draft",
+    "labels": "UNVERIFIED",
+    "appWired": true,
+    "presetId": "bob",
+    "label": "bob",
+    "presetRef": "bob_attempt2.json",
+    "reason": "Short bob silhouette; repeated locks/root seams remain",
+    "breakingAttribute": null,
+    "previewPrefix": "bob-attempt2",
+    "sourceFile": "../Male_3D_Model/Wig_Templates/Wigs_V2/export/bob-male-attempt-2.glb",
+    "sha256": "6a2ef39acee56bdd71c24838a4fe6247dddeefc4d9d927b691f0bdf55eb4ec4d"
+  },
+  {
+    "id": "long_straight-female",
+    "gender": "female",
+    "tris": 7398,
+    "insideVerts": 0,
+    "minGap": 0.00599976722151041,
+    "sway": true,
+    "material": true,
+    "exported": true,
+    "bones": 0,
+    "bboxError": 2.5331974029541016e-7,
+    "layers": [
+      {
+        "name": "Wig_Back",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Cap",
+        "vertices": 520,
+        "swayMin": 0,
+        "swayMax": 0
+      },
+      {
+        "name": "Wig_Fringe",
+        "vertices": 528,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Mid",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Top",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      }
+    ],
+    "file": "long_straight-female-bf0b996ddcaf.glb",
+    "fitEvidence": "docs\\evidence\\wig-template\\long_straight-female-attempt-2-export-check.json",
+    "status": "ready",
+    "source": "preset",
+    "labelStatus": "draft",
+    "labels": "UNVERIFIED",
+    "appWired": true,
+    "presetId": "long_straight",
+    "label": "long straight",
+    "presetRef": "long_straight_attempt2.json",
+    "reason": "Front/top preserved while back extends to shoulders; rough first draft",
+    "breakingAttribute": null,
+    "previewPrefix": "long_straight-attempt2",
+    "sourceFile": "../Female_3D_Model/Wig_Templates/Wigs_V2/export/long_straight-female-attempt-2.glb",
+    "sha256": "bf0b996ddcaf2a59730310a7a87ad137e79a878b76ae448c862a2f0b87d770c9"
+  },
+  {
+    "id": "long_straight-male",
+    "gender": "male",
+    "tris": 7398,
+    "insideVerts": 0,
+    "minGap": 0.005999948363751173,
+    "sway": true,
+    "material": true,
+    "exported": true,
+    "bones": 0,
+    "bboxError": 1.1920928955078125e-7,
+    "layers": [
+      {
+        "name": "Wig_Back",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Cap",
+        "vertices": 520,
+        "swayMin": 0,
+        "swayMax": 0
+      },
+      {
+        "name": "Wig_Fringe",
+        "vertices": 528,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Mid",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Top",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      }
+    ],
+    "file": "long_straight-male-10b6f61b32b6.glb",
+    "fitEvidence": "docs\\evidence\\wig-template\\long_straight-male-attempt-2-export-check.json",
+    "status": "ready",
+    "source": "preset",
+    "labelStatus": "draft",
+    "labels": "UNVERIFIED",
+    "appWired": true,
+    "presetId": "long_straight",
+    "label": "long straight",
+    "presetRef": "long_straight_attempt2.json",
+    "reason": "Front/top preserved while back extends to shoulders; rough first draft",
+    "breakingAttribute": null,
+    "previewPrefix": "long_straight-attempt2",
+    "sourceFile": "../Male_3D_Model/Wig_Templates/Wigs_V2/export/long_straight-male-attempt-2.glb",
+    "sha256": "10b6f61b32b6b18f7d75842976a9de06fecc4e80cd30119a66ea3293bf679946"
+  },
+  {
+    "id": "template-female",
+    "gender": "female",
+    "tris": 7398,
+    "insideVerts": 0,
+    "minGap": 0.00599976722151041,
+    "sway": true,
+    "material": true,
+    "exported": true,
+    "bones": 0,
+    "bboxError": 2.5331974029541016e-7,
+    "layers": [
+      {
+        "name": "Wig_Back",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Cap",
+        "vertices": 520,
+        "swayMin": 0,
+        "swayMax": 0
+      },
+      {
+        "name": "Wig_Fringe",
+        "vertices": 528,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Mid",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Top",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      }
+    ],
+    "file": "template-female-198771924318.glb",
+    "fitEvidence": "docs\\evidence\\wig-template\\template-female-attempt-2-export-check.json",
+    "status": "ready",
+    "source": "template",
+    "labelStatus": "draft",
+    "labels": "UNVERIFIED",
+    "appWired": true,
+    "presetId": "template",
+    "label": "template",
+    "presetRef": "preset_template_attempt2.json",
+    "reason": "Layered neutral procedural first draft; hand polish required",
+    "breakingAttribute": null,
+    "previewPrefix": "template-attempt2",
+    "sourceFile": "../Female_3D_Model/Wig_Templates/Wigs_V2/export/template-female-attempt-2.glb",
+    "sha256": "1987719243180f68031a02d573d89e26be387269afbfdfc12e6261f55ab35929"
+  },
+  {
+    "id": "template-male",
+    "gender": "male",
+    "tris": 7398,
+    "insideVerts": 0,
+    "minGap": 0.005999945104122162,
+    "sway": true,
+    "material": true,
+    "exported": true,
+    "bones": 0,
+    "bboxError": 1.1920928955078125e-7,
+    "layers": [
+      {
+        "name": "Wig_Back",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Cap",
+        "vertices": 520,
+        "swayMin": 0,
+        "swayMax": 0
+      },
+      {
+        "name": "Wig_Fringe",
+        "vertices": 528,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Mid",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      },
+      {
+        "name": "Wig_Top",
+        "vertices": 924,
+        "swayMin": 0,
+        "swayMax": 1
+      }
+    ],
+    "file": "template-male-dad0c490bdb6.glb",
+    "fitEvidence": "docs\\evidence\\wig-template\\template-male-attempt-2-export-check.json",
+    "status": "ready",
+    "source": "template",
+    "labelStatus": "draft",
+    "labels": "UNVERIFIED",
+    "appWired": true,
+    "presetId": "template",
+    "label": "template",
+    "presetRef": "preset_template_attempt2.json",
+    "reason": "Layered neutral procedural first draft; hand polish required",
+    "breakingAttribute": null,
+    "previewPrefix": "template-attempt2",
+    "sourceFile": "../Male_3D_Model/Wig_Templates/Wigs_V2/export/template-male-attempt-2.glb",
+    "sha256": "dad0c490bdb63d4728d5f9f65177c7f8239c42107f5be573a75064c4ef2770ee"
+  }
+]

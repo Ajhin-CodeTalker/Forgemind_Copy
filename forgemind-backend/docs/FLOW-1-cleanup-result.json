@@ -1,0 +1,432 @@
+{
+  "mode": "EXECUTED-AND-VERIFIED cleanup",
+  "guard": {
+    "host": "127.0.0.1",
+    "NODE_ENV": "development",
+    "database": "forgemind_dev"
+  },
+  "backup": "C:\\Users\\Alord\\AppData\\Local\\Temp\\flow1-backup-1794033871743.json",
+  "before": {
+    "listings": 20,
+    "owned_attire": 33
+  },
+  "after": {
+    "listings": 20,
+    "owned_attire": 25
+  },
+  "candidates": {
+    "listings": [
+      {
+        "id": "090a9830-1484-44f3-bcc4-a98bf92547fb",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T08:38:32.084Z"
+      },
+      {
+        "id": "12ce0e1f-648c-40f7-a889-9036f2e25cf6",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T08:35:45.594Z"
+      },
+      {
+        "id": "51b3874c-774d-4393-8aae-3fc24ed42431",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T08:39:43.797Z"
+      },
+      {
+        "id": "7d5091eb-e384-46fc-9d50-6f2b20a9414d",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T08:38:49.381Z"
+      },
+      {
+        "id": "82d19e65-1d5e-4e98-8c88-0274985208dc",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T08:39:05.373Z"
+      },
+      {
+        "id": "a9ab5be0-5fa1-47c4-98bd-d7aa0e58d18c",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T08:39:22.649Z"
+      }
+    ],
+    "owned_attire": [
+      {
+        "id": "06d9da16-3f05-40e5-aba1-3fe8e0b0d7d2",
+        "owner_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "0f088a55-8eac-4205-b3db-eaedd3d81bea",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "10b78ada-daa0-41d4-bee9-ec9e627bda13",
+        "owner_id": "896f7feb-bde6-4f33-8a2a-4eb7e40647a6",
+        "created_at": "2026-10-26T00:00:31.273Z"
+      },
+      {
+        "id": "1d466706-e1b0-4953-9735-0ebe90f1bdeb",
+        "owner_id": "bfd9e29a-595c-4cf2-bc29-ddb2b1f84fb1",
+        "created_at": "2026-10-24T02:25:04.549Z"
+      },
+      {
+        "id": "23685eeb-4498-49f7-b68b-5308ba0d8c1b",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "2571b270-1d9b-4553-9fd8-2da1817a8a35",
+        "owner_id": "896f7feb-bde6-4f33-8a2a-4eb7e40647a6",
+        "created_at": "2026-10-26T04:25:55.696Z"
+      },
+      {
+        "id": "3daade5c-888f-44f2-9d46-4d64f53890ed",
+        "owner_id": "bfd9e29a-595c-4cf2-bc29-ddb2b1f84fb1",
+        "created_at": "2026-10-24T02:34:26.397Z"
+      },
+      {
+        "id": "3f62fcaf-5128-4e0a-ac18-a3b156a5a9f8",
+        "owner_id": "af60be46-fcc1-484f-a08b-a07a504a7a29",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "3f88d88b-791b-461a-9d91-a1bd00403161",
+        "owner_id": "291fa5a1-d801-576e-8b26-d76e01016836",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "470de5a9-121c-449e-aeea-92c65d731fe1",
+        "owner_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "567c2f02-d513-46b1-85a1-bb0bc672c903",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "5d58213f-acbb-4bd0-b1b3-4092ba3ffc95",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "5e86214c-fa1f-4ebd-a6d8-62d1c2b0eefe",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "6bd60830-17a8-4850-973f-a9949e650170",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "70744d2c-cfd3-40e9-b876-aa33735630f4",
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "856edbfd-dc44-4a6d-a9f6-773730bfffcb",
+        "owner_id": "bfd9e29a-595c-4cf2-bc29-ddb2b1f84fb1",
+        "created_at": "2026-10-24T02:33:22.864Z"
+      },
+      {
+        "id": "92a62237-03de-47bb-9027-0cf8daee45c4",
+        "owner_id": "38255f1d-df55-5b03-85b7-3699325bc140",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "9407edb6-1d65-4995-be9c-03b3a0bb6a17",
+        "owner_id": "af60be46-fcc1-484f-a08b-a07a504a7a29",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "99671a51-8314-47be-b84e-48cb442c0f62",
+        "owner_id": "27906419-2410-5711-b4c7-0700c19c646d",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "9d686e68-858f-4559-8a93-f08c7fd7e636",
+        "owner_id": "af60be46-fcc1-484f-a08b-a07a504a7a29",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "9fa2a911-0fae-461e-bf2d-d7488a84761d",
+        "owner_id": "bfd9e29a-595c-4cf2-bc29-ddb2b1f84fb1",
+        "created_at": "2026-10-24T03:07:11.123Z"
+      },
+      {
+        "id": "b2aea865-a43c-497b-a05e-d9fa41274702",
+        "owner_id": "ed8248a2-23d8-45b7-99b3-0d8aee33d572",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "bd365631-0b34-58de-b2b7-c95e2424525e",
+        "owner_id": "899040d8-a10d-5c2f-b1f3-961806865dc1",
+        "created_at": "2026-07-15T10:00:00.000Z"
+      },
+      {
+        "id": "c977e637-7e28-49dc-8b6e-0d0bacc29d0d",
+        "owner_id": "bfd9e29a-595c-4cf2-bc29-ddb2b1f84fb1",
+        "created_at": "2026-10-24T02:32:18.459Z"
+      },
+      {
+        "id": "d60f86ac-6085-4292-9dbd-018f465e1f7e",
+        "owner_id": "bfd9e29a-595c-4cf2-bc29-ddb2b1f84fb1",
+        "created_at": "2026-10-24T02:48:17.023Z"
+      },
+      {
+        "id": "e00dc72c-7ada-45ee-a90a-515b61afea39",
+        "owner_id": "27906419-2410-5711-b4c7-0700c19c646d",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "e4caff54-1e30-4f9a-9e16-bfe8635cece8",
+        "owner_id": "38255f1d-df55-5b03-85b7-3699325bc140",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      },
+      {
+        "id": "ea991a12-6090-45a3-a5b9-0a217b5e0578",
+        "owner_id": "bfd9e29a-595c-4cf2-bc29-ddb2b1f84fb1",
+        "created_at": "2026-10-24T03:16:40.566Z"
+      },
+      {
+        "id": "ebc324f3-5258-4c22-903f-4e416d67a20e",
+        "owner_id": "bfd9e29a-595c-4cf2-bc29-ddb2b1f84fb1",
+        "created_at": "2026-10-24T03:06:11.213Z"
+      },
+      {
+        "id": "f753939f-6a03-4342-a027-cc2497962cee",
+        "owner_id": "896f7feb-bde6-4f33-8a2a-4eb7e40647a6",
+        "created_at": "2026-10-26T04:30:45.917Z"
+      },
+      {
+        "id": "fd5acc8f-da20-4d2b-b335-cbe271e0cffc",
+        "owner_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+        "created_at": "2026-10-24T09:01:22.222Z"
+      }
+    ]
+  },
+  "deleted": {
+    "listings": 0,
+    "owned_attire": 8,
+    "inventory_item_history": 8
+  },
+  "eligible": {
+    "listings": [],
+    "owned_attire": [
+      "1d466706-e1b0-4953-9735-0ebe90f1bdeb",
+      "3daade5c-888f-44f2-9d46-4d64f53890ed",
+      "856edbfd-dc44-4a6d-a9f6-773730bfffcb",
+      "9fa2a911-0fae-461e-bf2d-d7488a84761d",
+      "c977e637-7e28-49dc-8b6e-0d0bacc29d0d",
+      "d60f86ac-6085-4292-9dbd-018f465e1f7e",
+      "ea991a12-6090-45a3-a5b9-0a217b5e0578",
+      "ebc324f3-5258-4c22-903f-4e416d67a20e"
+    ]
+  },
+  "skipped": [
+    {
+      "table": "listings",
+      "id": "090a9830-1484-44f3-bcc4-a98bf92547fb",
+      "reason": "structured_offers.listing_id: 2"
+    },
+    {
+      "table": "listings",
+      "id": "12ce0e1f-648c-40f7-a889-9036f2e25cf6",
+      "reason": "structured_offers.listing_id: 1"
+    },
+    {
+      "table": "listings",
+      "id": "51b3874c-774d-4393-8aae-3fc24ed42431",
+      "reason": "structured_offers.listing_id: 1"
+    },
+    {
+      "table": "listings",
+      "id": "7d5091eb-e384-46fc-9d50-6f2b20a9414d",
+      "reason": "structured_offers.listing_id: 1"
+    },
+    {
+      "table": "listings",
+      "id": "82d19e65-1d5e-4e98-8c88-0274985208dc",
+      "reason": "structured_offers.listing_id: 1"
+    },
+    {
+      "table": "listings",
+      "id": "a9ab5be0-5fa1-47c4-98bd-d7aa0e58d18c",
+      "reason": "structured_offers.listing_id: 1"
+    },
+    {
+      "table": "owned_attire",
+      "id": "0f088a55-8eac-4205-b3db-eaedd3d81bea",
+      "reason": "listings.item_id: 1"
+    },
+    {
+      "table": "owned_attire",
+      "id": "23685eeb-4498-49f7-b68b-5308ba0d8c1b",
+      "reason": "listings.item_id: 1"
+    },
+    {
+      "table": "owned_attire",
+      "id": "567c2f02-d513-46b1-85a1-bb0bc672c903",
+      "reason": "listings.item_id: 1"
+    },
+    {
+      "table": "owned_attire",
+      "id": "5d58213f-acbb-4bd0-b1b3-4092ba3ffc95",
+      "reason": "listings.item_id: 1"
+    },
+    {
+      "table": "owned_attire",
+      "id": "6bd60830-17a8-4850-973f-a9949e650170",
+      "reason": "listings.item_id: 1"
+    },
+    {
+      "table": "owned_attire",
+      "id": "70744d2c-cfd3-40e9-b876-aa33735630f4",
+      "reason": "listings.item_id: 1"
+    }
+  ],
+  "ambiguous": [
+    {
+      "table": "owned_attire",
+      "id": "06d9da16-3f05-40e5-aba1-3fe8e0b0d7d2"
+    },
+    {
+      "table": "owned_attire",
+      "id": "10b78ada-daa0-41d4-bee9-ec9e627bda13"
+    },
+    {
+      "table": "owned_attire",
+      "id": "2571b270-1d9b-4553-9fd8-2da1817a8a35"
+    },
+    {
+      "table": "owned_attire",
+      "id": "3f62fcaf-5128-4e0a-ac18-a3b156a5a9f8"
+    },
+    {
+      "table": "owned_attire",
+      "id": "3f88d88b-791b-461a-9d91-a1bd00403161"
+    },
+    {
+      "table": "owned_attire",
+      "id": "470de5a9-121c-449e-aeea-92c65d731fe1"
+    },
+    {
+      "table": "owned_attire",
+      "id": "5e86214c-fa1f-4ebd-a6d8-62d1c2b0eefe"
+    },
+    {
+      "table": "owned_attire",
+      "id": "92a62237-03de-47bb-9027-0cf8daee45c4"
+    },
+    {
+      "table": "owned_attire",
+      "id": "9407edb6-1d65-4995-be9c-03b3a0bb6a17"
+    },
+    {
+      "table": "owned_attire",
+      "id": "99671a51-8314-47be-b84e-48cb442c0f62"
+    },
+    {
+      "table": "owned_attire",
+      "id": "9d686e68-858f-4559-8a93-f08c7fd7e636"
+    },
+    {
+      "table": "owned_attire",
+      "id": "b2aea865-a43c-497b-a05e-d9fa41274702"
+    },
+    {
+      "table": "owned_attire",
+      "id": "bd365631-0b34-58de-b2b7-c95e2424525e"
+    },
+    {
+      "table": "owned_attire",
+      "id": "e00dc72c-7ada-45ee-a90a-515b61afea39"
+    },
+    {
+      "table": "owned_attire",
+      "id": "e4caff54-1e30-4f9a-9e16-bfe8635cece8"
+    },
+    {
+      "table": "owned_attire",
+      "id": "f753939f-6a03-4342-a027-cc2497962cee"
+    },
+    {
+      "table": "owned_attire",
+      "id": "fd5acc8f-da20-4d2b-b335-cbe271e0cffc"
+    }
+  ],
+  "nonTestRetainedOwnerCounts": {
+    "listings": [
+      {
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "count": 7
+      },
+      {
+        "owner_id": "27906419-2410-5711-b4c7-0700c19c646d",
+        "count": 3
+      },
+      {
+        "owner_id": "291fa5a1-d801-576e-8b26-d76e01016836",
+        "count": 1
+      },
+      {
+        "owner_id": "38255f1d-df55-5b03-85b7-3699325bc140",
+        "count": 2
+      },
+      {
+        "owner_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+        "count": 3
+      },
+      {
+        "owner_id": "af60be46-fcc1-484f-a08b-a07a504a7a29",
+        "count": 3
+      },
+      {
+        "owner_id": "ed8248a2-23d8-45b7-99b3-0d8aee33d572",
+        "count": 1
+      }
+    ],
+    "owned_attire": [
+      {
+        "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+        "count": 7
+      },
+      {
+        "owner_id": "27906419-2410-5711-b4c7-0700c19c646d",
+        "count": 2
+      },
+      {
+        "owner_id": "291fa5a1-d801-576e-8b26-d76e01016836",
+        "count": 1
+      },
+      {
+        "owner_id": "38255f1d-df55-5b03-85b7-3699325bc140",
+        "count": 2
+      },
+      {
+        "owner_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+        "count": 3
+      },
+      {
+        "owner_id": "896f7feb-bde6-4f33-8a2a-4eb7e40647a6",
+        "count": 3
+      },
+      {
+        "owner_id": "899040d8-a10d-5c2f-b1f3-961806865dc1",
+        "count": 3
+      },
+      {
+        "owner_id": "af60be46-fcc1-484f-a08b-a07a504a7a29",
+        "count": 3
+      },
+      {
+        "owner_id": "ed8248a2-23d8-45b7-99b3-0d8aee33d572",
+        "count": 1
+      }
+    ]
+  },
+  "unchangedHashes": {
+    "listings": "e40b1c714617bf69dc8b7f088a13cc1884143c34b62a55ba3c9b9af9bf0ba61c",
+    "owned_attire": "f8c02d0478d06a8aa61ec6611456b8bb3906f6a83e971c2d44fbc79324192dd6"
+  }
+}

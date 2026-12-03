@@ -1,0 +1,51 @@
+{
+  "gender": "female",
+  "file": "Accessory_Gloves_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_fixed\\attempt-2\\Accessory_Gloves_Female.glb",
+  "sha256": "a2b40bdb61e7a238599e4d993e8837226b089c3222a0a3bb88853a6f81a31957",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 5506,
+  "inside": 0,
+  "minGapMM": 0.04765173223617731,
+  "maxGapMM": 13.000174502172845,
+  "triangleCrossingPairs": 315,
+  "supportFraction": 1,
+  "supportVertices": 5506,
+  "supportRegionMinimumY": 0.7509978413581848,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.82684,
+    0.82684,
+    1.23357,
+    1.23357
+  ],
+  "targetMin": 0.82684,
+  "targetMax": 1.23357,
+  "bbox": {
+    "min": [
+      -0.4461047053337097,
+      0.7509978413581848,
+      -0.0371820367872715
+    ],
+    "max": [
+      0.4456099569797516,
+      0.9868590235710144,
+      0.09124251455068588
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "hand.L:tail",
+      "hand.R:tail",
+      "forearm.L:head",
+      "forearm.R:head"
+    ],
+    "maxGapMM": 30
+  },
+  "pass": false,
+  "status": "failed"
+}

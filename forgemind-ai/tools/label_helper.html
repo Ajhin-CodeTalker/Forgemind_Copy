@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>ForgeMind human labels</title>
+<style>body{font:16px system-ui;max-width:1050px;margin:30px auto;padding:16px;background:#f5f5fa;color:#222}label{display:block;margin:12px 0}input,select,button{font:inherit;padding:6px}img{max-width:100%;max-height:500px}td,th{padding:8px;text-align:left}table{width:100%;border-collapse:collapse}tr{border-bottom:1px solid #ddd}button{margin:12px 8px 0 0}#message{color:#653599}</style>
+<h1>Human attire labels</h1><p>Local file only. Photos stay in this browser; no upload or network. Labels must come from your inspection. Leave uncertain fields blank. Choose the exact relative path from the frozen split; the four Luck regression fixtures are excluded.</p>
+<label>Annotator <input id="annotator" required></label>
+<label>Dataset <select id="dataset"><option>characters</option><option>matches</option></select></label>
+<label>Path relative to dataset export root <input id="path" size="75" placeholder="character_images/Character/photo.jpg" required></label>
+<label>Photo <input id="photo" type="file" accept="image/*"></label><img id="preview" alt="Selected photo">
+<p>Style words are the extraction vocabulary. Top sleeve and bottom length/shape words map to builder options; other words use an approximate default shape with a visible note. This label does not assert that the 3D shape resembles the photo.</p>
+<table><thead><tr><th>Slot</th><th>Present</th><th>Dominant color</th><th>Style word</th></tr></thead><tbody id="slots"></tbody></table>
+<button id="add">Add / replace this photo's labels</button><button id="csv">Export labels.csv</button><button id="json">Export labels.json</button><p id="message" role="status"></p>
+<script>
+const vocabulary={wig:['short','long','medium','spiky','straight','curly','wavy','ponytail','pigtails','braid','bun','bangs','side-part','center-part','messy','styled','bob','pixie','crew-cut','mohawk'],top:['shirt','t-shirt','blouse','jacket','vest','tunic','sweater','hoodie','tank-top','crop-top','sleeveless','long-sleeve','short-sleeve','coat','blazer','cardigan','armor','bodysuit','robe'],gloves:['gloves','fingerless','mittens','gauntlets','armored-gloves','leather','fabric','wrist-length','elbow-length'],bottom:['pants','jeans','trousers','shorts','skirt','dress','leggings','tights','cargo','sweatpants','joggers','capri','culottes','kilt','armor-legs'],shoes:['boots','sneakers','sandals','heels','flats','shoes','slippers','loafers','combat-boots','knee-high','ankle-boots','platform','armored-boots'],accessory:[]};
+const rows=[];let photoURL;const $=id=>document.getElementById(id);
+for(const [slot,words] of Object.entries(vocabulary)){
+ const row=document.createElement('tr');row.dataset.slot=slot;
+ const name=document.createElement('td');name.textContent=slot;row.append(name);
+ const present=document.createElement('select');for(const value of ['','Y','N']){const o=document.createElement('option');o.value=value;o.textContent=value||'Unlabeled';present.append(o)}present.className='present';const pc=document.createElement('td');pc.append(present);row.append(pc);
+ const cell=document.createElement('td');const picker=document.createElement('input');picker.type='color';picker.value='#808080';const hex=document.createElement('input');hex.className='color';hex.placeholder='#RRGGBB';hex.size=9;picker.oninput=()=>hex.value=picker.value.toUpperCase();cell.append(picker,hex);row.append(cell);
+ const style=document.createElement('select');style.className='style';for(const word of ['',...words]){const option=document.createElement('option');option.value=word;option.textContent=word||'Unlabeled';style.append(option)}const sc=document.createElement('td');sc.append(style);row.append(sc);$('slots').append(row);
+}
+$('photo').onchange=()=>{if(photoURL)URL.revokeObjectURL(photoURL);const file=$('photo').files[0];if(file){photoURL=URL.createObjectURL(file);$('preview').src=photoURL}};
+$('add').onclick=()=>{const annotator=$('annotator').value.trim(),dataset=$('dataset').value,path=$('path').value.trim().replaceAll('\\','/');if(!annotator||!path||path.startsWith('/')||path.split('/').includes('..')){$('message').textContent='Enter annotator and a safe relative export path.';return}
+ const pending=[];for(const tr of $('slots').children){const present=tr.querySelector('.present').value,color=tr.querySelector('.color').value.trim(),style=tr.querySelector('.style').value;if(color&&!/^#[0-9a-f]{6}$/i.test(color)){$('message').textContent='Colors must be #RRGGBB.';return}if(present)pending.push({dataset,path,slot:tr.dataset.slot,present,color:present==='Y'?color.toUpperCase():'',style:present==='Y'?style:'',annotator})}
+ for(let i=rows.length-1;i>=0;i--)if(rows[i].dataset===dataset&&rows[i].path===path)rows.splice(i,1);rows.push(...pending);$('message').textContent=`Stored ${rows.length} human slot labels in memory. Export before closing.`;
+};
+function download(name,type,text){const url=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$('csv').onclick=()=>{const fields=['dataset','path','slot','present','color','style','annotator'],quote=v=>'"'+String(v??'').replaceAll('"','""')+'"';download('labels.csv','text/csv',fields.join(',')+'\r\n'+rows.map(row=>fields.map(f=>quote(row[f])).join(',')).join('\r\n'))};
+$('json').onclick=()=>download('labels.json','application/json',JSON.stringify(rows,null,2));
+</script></html>

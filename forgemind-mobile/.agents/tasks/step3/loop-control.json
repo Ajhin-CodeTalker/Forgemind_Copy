@@ -1,0 +1,5 @@
+{
+  "allPhasesComplete": true,
+  "stoppedEarly": true,
+  "reason": "Phase 4 blocked: fixture files missing (forgemind-mobile/tmp/outfit-fixtures/F1.jpg through F4.jpg). Owner must add them before Phase 4-7 can proceed."
+}

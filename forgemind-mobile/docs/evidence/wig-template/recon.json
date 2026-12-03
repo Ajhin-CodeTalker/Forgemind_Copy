@@ -1,0 +1,408 @@
+{
+  "sources": [
+    {
+      "gender": "Male",
+      "file": "forgemind-ai/chracters_datasets/Male_3D_Model/3D_Model_Male_V2.blend",
+      "sha256Before": "b0a6bc0d472fc6369d5fb511ad5a8fd1c43c2d7a2ed607654b7b75fe4c72fb3a",
+      "headBoneHead": [
+        0.0,
+        0.00019048649119213223,
+        1.6528948545455933
+      ],
+      "headBoneTail": [
+        0.0,
+        -0.021783120930194855,
+        1.899910569190979
+      ],
+      "neckBoneHead": [
+        0.0,
+        0.04014306142926216,
+        1.5198864936828613
+      ],
+      "headWeightedBounds": [
+        [
+          -0.09466471523046494,
+          -0.12913131713867188,
+          1.6449650526046753
+        ],
+        [
+          0.09369563311338425,
+          0.09317348897457123,
+          1.899910569190979
+        ]
+      ],
+      "headWeightedVertices": 836,
+      "bodyBounds": [
+        [
+          -0.444111168384552,
+          -0.17811046540737152,
+          -0.0002099819976137951
+        ],
+        [
+          0.4439287781715393,
+          0.1783778965473175,
+          1.899910807609558
+        ]
+      ],
+      "bones": [
+        "root",
+        "pelvis",
+        "spine_01",
+        "spine_02",
+        "spine_03",
+        "neck",
+        "head",
+        "clavicle.L",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "clavicle.R",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "toe.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "toe.R"
+      ],
+      "oldWigs": [],
+      "rigText": "Script",
+      "rigUsesHead": true,
+      "sha256After": "b0a6bc0d472fc6369d5fb511ad5a8fd1c43c2d7a2ed607654b7b75fe4c72fb3a"
+    },
+    {
+      "gender": "Female",
+      "file": "forgemind-ai/chracters_datasets/Female_3D_Model/3D_Model_Female_V2_Verify_Tested_Working.blend",
+      "sha256Before": "ae8b7cfed33b98f4674705097940181a67691bee6e2580e131ea3b3d0a8f3695",
+      "headBoneHead": [
+        0.0,
+        0.0005455338396131992,
+        1.652884840965271
+      ],
+      "headBoneTail": [
+        0.0,
+        -0.007820558734238148,
+        1.899884819984436
+      ],
+      "neckBoneHead": [
+        0.0,
+        0.01849794201552868,
+        1.5198848247528076
+      ],
+      "headWeightedBounds": [
+        [
+          -0.10101251304149628,
+          -0.12440954148769379,
+          1.6467310190200806
+        ],
+        [
+          0.10169511288404465,
+          0.11668365448713303,
+          1.899884819984436
+        ]
+      ],
+      "headWeightedVertices": 1068,
+      "bodyBounds": [
+        [
+          -0.43314772844314575,
+          -0.16341806948184967,
+          -0.00011525690206326544
+        ],
+        [
+          0.4328673183917999,
+          0.1631835699081421,
+          1.8998849391937256
+        ]
+      ],
+      "bones": [
+        "root",
+        "pelvis",
+        "spine_01",
+        "spine_02",
+        "spine_03",
+        "neck",
+        "head",
+        "clavicle.L",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "clavicle.R",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "toe.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "toe.R"
+      ],
+      "oldWigs": [],
+      "rigText": "Gender & Stage",
+      "rigUsesHead": true,
+      "sha256After": "ae8b7cfed33b98f4674705097940181a67691bee6e2580e131ea3b3d0a8f3695"
+    }
+  ],
+  "oldGlbs": [
+    {
+      "file": "assets\\models\\garments\\procedural\\Wig_Long_Straight.glb",
+      "sha256": "ae00c0d76ee4e3934eeb11d4d6601e14bbe19fc6e09dfdd0116f442c0db87ce3",
+      "objects": [
+        {
+          "name": "Mesh_0",
+          "type": "MESH",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parent": null,
+          "parentType": "OBJECT",
+          "parentBone": "",
+          "tris": 32,
+          "materials": [
+            "GarmentMaterial"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "assets\\models\\garments\\procedural\\Wig_Medium_Bob.glb",
+      "sha256": "c3377a63038ebf5de6464543941b4e2d79822b7a43d335a04a6fc50916a5bd38",
+      "objects": [
+        {
+          "name": "Mesh_0",
+          "type": "MESH",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parent": null,
+          "parentType": "OBJECT",
+          "parentBone": "",
+          "tris": 32,
+          "materials": [
+            "GarmentMaterial"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "assets\\models\\garments\\procedural\\Wig_Ponytail.glb",
+      "sha256": "667b7780d2ae1beb9b7cc2b0e2856e4145c0d1c848d7dc22670abe5f6f78e85c",
+      "objects": [
+        {
+          "name": "Mesh_0",
+          "type": "MESH",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parent": null,
+          "parentType": "OBJECT",
+          "parentBone": "",
+          "tris": 32,
+          "materials": [
+            "GarmentMaterial"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "assets\\models\\garments\\procedural\\Wig_Short_Cap.glb",
+      "sha256": "e40490e19c096638eab6c4a37fb0e677ea1f4582e954378d28e9ce06e48055f5",
+      "objects": [
+        {
+          "name": "Mesh_0",
+          "type": "MESH",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parent": null,
+          "parentType": "OBJECT",
+          "parentBone": "",
+          "tris": 32,
+          "materials": [
+            "GarmentMaterial"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "assets\\models\\garments\\procedural\\Wig_Spiky_Short.glb",
+      "sha256": "1e75b33d80fb89e23e47e7fa2421e57528d370ce2eae9558552b58e31b85fc5f",
+      "objects": [
+        {
+          "name": "Mesh_0",
+          "type": "MESH",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parent": null,
+          "parentType": "OBJECT",
+          "parentBone": "",
+          "tris": 512,
+          "materials": [
+            "GarmentMaterial"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "assets\\models\\garments\\Wig_White_Cap_Female.glb",
+      "sha256": "d72a94cfbb639b7e1523b24bf3642d4de48d7286c05abf82031ca5a20ce39411",
+      "objects": [
+        {
+          "name": "Wig_White_Cap_Female",
+          "type": "MESH",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parent": null,
+          "parentType": "OBJECT",
+          "parentBone": "",
+          "tris": 1024,
+          "materials": [
+            "WigWhite"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "assets\\models\\garments\\Wig_White_Cap_Male.glb",
+      "sha256": "7e71f9dc2600702e3d1c58ebc3605b2e6bdbc3e9cf3e6c5193c5d7c4e5e1a9fa",
+      "objects": [
+        {
+          "name": "Wig_White_Cap_Male",
+          "type": "MESH",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "parent": null,
+          "parentType": "OBJECT",
+          "parentBone": "",
+          "tris": 1024,
+          "materials": [
+            "WigWhite"
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "file": "forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Male_Wig_Default.png",
+      "sha256": "ea712f41291c9eb28f56a2b3362ba871407de8e38b6ac5c347622a0fcdacbccd",
+      "viewed": true
+    },
+    {
+      "file": "forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Male_Wig_Template.png",
+      "sha256": "7f3f32cac2e5e6164cb8129f476db7ea5907c4ae9d335449bc4d7599d39b4bac",
+      "viewed": true
+    },
+    {
+      "file": "forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Female_Wig_Default.png",
+      "sha256": "ad6599af1b59b392dde00756ea7b0b3a77646f9eaf49433007d25610e9771791",
+      "viewed": true
+    },
+    {
+      "file": "forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Female_Wig_Template.png",
+      "sha256": "d15356ec1a052f0c23ab0573f829f57eba4d1d851b0e95714a7bfae0b123a1bf",
+      "viewed": true
+    }
+  ],
+  "blender": "5.2.2 LTS",
+  "app": {
+    "viewer": "src/components/V2CostumeDemo.tsx",
+    "builder": "src/utils/costumeBuilder.ts",
+    "selectionAndColor": "src/data/costumePieces.json; costume state passed into V2CostumeDemo",
+    "attachmentUtility": "src/utils/attachToBone.ts",
+    "note": "Current V2 viewer builds a rigid body-region wig via buildCostumePiece; old GLB catalog assets are separate. Head contract supports head bone attachment."
+  }
+}

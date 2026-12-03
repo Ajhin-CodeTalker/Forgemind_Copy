@@ -1,0 +1,50 @@
+{
+  "gender": "female",
+  "file": "Dress_Long_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\Female_Models\\Dress_Long_Female.glb",
+  "sha256": "b471e83408b1cc5bca2637a8747644ec8be46ff0389865d118e7f8fa3e127888",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 9706,
+  "inside": 0,
+  "minGapMM": 0.9970548376570418,
+  "maxGapMM": 279.64327020045414,
+  "triangleCrossingPairs": 46,
+  "supportFraction": 1,
+  "supportVertices": 1802,
+  "supportRegionMinimumY": 1.4656842723488808,
+  "floatPass": true,
+  "landmarkHeights": [
+    1.65288,
+    0.08538,
+    0.08538
+  ],
+  "targetMin": 0.08538,
+  "targetMax": 1.65288,
+  "bbox": {
+    "min": [
+      -0.41797178983688354,
+      0.13288475573062897,
+      -0.2839132845401764
+    ],
+    "max": [
+      0.4176913797855377,
+      1.6137731075286865,
+      0.22730886936187744
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "neck:tail",
+      "foot.L",
+      "foot.R"
+    ],
+    "maxGapMM": 340,
+    "intentionalFlare": true
+  },
+  "pass": false,
+  "status": "failed"
+}

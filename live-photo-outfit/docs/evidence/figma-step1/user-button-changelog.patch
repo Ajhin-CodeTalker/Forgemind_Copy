@@ -1,0 +1,68 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 891b345..12f3ded 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,3 +1,42 @@
++## 2026-11-11 ? Task 07 offline costume-intelligence batch
++
++- Added validated Gemini costume overview/component/material/construction proposals through existing consent, upload and review boundaries. Draft acceptance preserves IDs/history; final confirmation remains explicit. Confirmed details feed shared resource candidates and existing selective task planning.
++- EXECUTED-AND-VERIFIED: 130 mobile checks; 5 new backend boundary tests; 55 existing photo-route assertions; 50 engine, 17 Core 1, 5 build-provider and 11 Python checks; 18 offline browser checks/six widths. Backend types pass; mobile exactly retains 50 baseline diagnostics.
++- NOT ACCEPTED: no external image uploads or human review approved; no real recognition metrics or device tests. Figma access returned 403, visual conformity unverified. No packages, schema/migrations, provider/model/environment/build configuration changes. Report: docs/TASK-07-COSTUME-ANALYSIS-AND-MATERIAL-INTELLIGENCE.md.
++
++## 2026-11-10 — Integrated Task 06 workspaces and core extensions (partial)
++
++- Extended budget summary/allocations/history and impacts; added local catalog matching, approved character/material selections, structured build proposals, graph validation, selective re-planning and task editing. Kept stores, ledger, IDs, confirmations and bottom navigation. Native image processing no longer uses DOM code or guessed JPEG MIME.
++- EXECUTED-VERIFIED: 115 mobile, 50 engine, 17 Core 1, 5 build-boundary and 11 Python tests; 40 browser workflow and 2 real-owner checks. Backend types pass; mobile retains baseline failures (50 in completed comparisons). Responsive screenshots accompany the report.
++- NOT COMPLETE: configured-server restart denied; Gemini timed out/flag off; Torch policy block; pricing/schema/data and native acceptance pending. No packages, migrations, model/environment/native config changes or policy bypass. Synthetic dev histories retained. Report: docs/TASK-06-FOUR-CORE-COMPLETION.md.
++
++## 2026-11-10 — Task 06 Stage 1 (partial; review required)
++
++- Added read-only budget feasibility and per-send Gemini reasoning consent to existing Budget guidance. Unknown prices stay unknown; estimates never overwrite confirmed prices or expenses.
++- EXECUTED-VERIFIED: 17 new backend tests, 50 existing engine tests and 55 mobile/route/regression tests passed. Backend typecheck passes; mobile retains the exact 50-error baseline.
++- Migration 031 not applied; read-only preflight/hash checks passed. Persistent pricing, richer reasoning, live model and paired device acceptance remain. See docs/TASK-06-STAGE-1-IMPLEMENTATION.md; pause for review before Stage 2.
++
++## 2026-11-10 — Browser navigation repair (TASK-04C)
++
++- Enabled web linking on the existing React Navigation container. Dashboard/Planning/briefing now have real URLs; Back/Forward, project deep links and refresh restore the correct project. Brief Save returns to the existing dashboard instead of adding a duplicate.
++- Verified: 104 regressions (84 existing + 20 URL/configuration), 139 browser navigation checks across six widths and all 42 responsive layouts. Final typecheck: the same 50 diagnostics, including exact locations/messages; still exit 2.
++- Android device acceptance is NOT RUN; a detailed checklist and URL/screenshot evidence are in `docs/TASK-04C-NAVIGATION-AND-DEVICE-ACCEPTANCE.md`. No migration 031, database operation, ID/calculation/AI changes or service restart. Stop for review/device results.
++
++## 2026-11-10 — Project UI/UX improvements (TASK-04B)
++
++- Project overview now separates the long title, status and actions, with budget/deadline/readiness summaries, four honestly labelled planning-tool cards, permanent component review and task summaries. Existing routes and controls remain.
++- Grouped creation/brief fields, exposed the existing project-name field, improved image-free component editing and added explicit unlock/remove/confirm dialogs. Shared buttons, date input and tab labels wrap; the web shell now uses actual viewport width.
++- Focused regressions: 84/84. Browser fixture matrix covers seven states at six widths; screenshots and final diagnostic comparison are in `docs/TASK-04B-UI-UX-IMPROVEMENTS.md`. Browser Back still leaves the app because existing navigation does not update the URL; visible Back works. Physical phone and authenticated acceptance remain unverified.
++- UI only: no SQL/database migration, backend/auth/store/calculation/generation/AI/3D changes, dependency installation or service restart. Migration 031 remains pending approval.
++
++## 2026-11-09 — Foundation repair (TASK-02)
++
++- [REVIEWED] Existing project/brief stores now save linked records before navigation, reuse IDs on retry/edit, preserve project details and support explicit image-free manual briefs. Brief routing passes project IDs correctly; outer review Save checks confirmed components and persistence.
++- [REVIEWED] Derived shared project context reads the existing sources, with account/link checks and explicit unknowns. Component-specific task proposals require review; completed/manual/unrelated work survives and unfinished superseded work stays in history.
++- [REVIEWED] Existing budget ledger supports add-expense versus set-total, component IDs (including repeated types), confirmed-price and ceiling edits, named tool/shipping rows and uncertain-response recovery. Dashboard guidance and legacy expenses are distinguished. No schema/package/AI/3D changes or service actions.
++- [EXECUTED-VERIFIED] Focused logic and screen-callback tests: 84/84; backend engine: 50/50; freshly compiled FLOW-2b 33/33, event-link 7/7, migration 19/19. Pure suite: 183 pass, 1 known category-count failure. Backend no-emit typecheck passes; mobile retains its existing diagnostics. Full comparison/evidence and file inventory: docs/TASK-02-FOUNDATION.md.
++- [UNVERIFIED] Actual authenticated PostgreSQL persistence/locking, web/phone navigation, 320px layout and interrupted-save recovery. Legacy plans with recorded decisions require owner-reviewed component mapping. Local projects have no invented server UUID. No commit/push. Full four-function AI integration remains deferred.
++
+ ## 2026-11-09 — Budget guidance (PART1-WIRE-1)
+ 
+ - [REVIEWED] Enable authenticated backend budget plans in project Planning with local account/project links, safe pesos/centavos adapter and confirmed Own slot mapping. Every create/spend/decision requires ConfirmationModal. Two cards then See all; typical guidance labels and unknown cheaper cost retained. Home dashboard header now opens Planning.
+diff --git a/src/components/buttons/Button.tsx b/src/components/buttons/Button.tsx
+index c207710..1bb1528 100644
+--- a/src/components/buttons/Button.tsx
++++ b/src/components/buttons/Button.tsx
+@@ -119,6 +119,8 @@ const getDynamicStyles = (colors: ThemeColors) => ({
+ 
+ const styles = StyleSheet.create({
+   base: {
++    minWidth: 0,
++    flexShrink: 1,
+     borderRadius: borderRadius.md,
+     paddingVertical: spacing.md,
+     paddingHorizontal: spacing.xl,
+@@ -134,5 +136,7 @@ const styles = StyleSheet.create({
+   },
+   text: {
+     ...typography.buttonText,
++    flexShrink: 1,
++    textAlign: 'center',
+   },
+ });

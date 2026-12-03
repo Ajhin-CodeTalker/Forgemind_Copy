@@ -1,0 +1,51 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "pass": true,
+      "sections": [
+        "history",
+        "task",
+        "advanced",
+        "filters",
+        "grey",
+        "piece"
+      ],
+      "dependencyTicks": true,
+      "deleteConfirmation": true
+    },
+    {
+      "width": 360,
+      "pass": true,
+      "sections": [
+        "history",
+        "task",
+        "advanced",
+        "filters",
+        "grey",
+        "piece"
+      ],
+      "dependencyTicks": true,
+      "deleteConfirmation": true
+    },
+    {
+      "width": 390,
+      "pass": true,
+      "sections": [
+        "history",
+        "task",
+        "advanced",
+        "filters",
+        "grey",
+        "piece"
+      ],
+      "dependencyTicks": true,
+      "deleteConfirmation": true
+    },
+    {
+      "savedProjectReopens": true,
+      "savedProjectUnchanged": true
+    }
+  ],
+  "errors": []
+}

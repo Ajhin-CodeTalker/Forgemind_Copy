@@ -1,0 +1,36 @@
+[reset_pose] done
+[verify]
+  [PASS] triangles <= target (20000)
+  [PASS] height (1.900)
+  [PASS] mesh/armature transforms applied 
+  [PASS] no shape keys 
+  [PASS] bone names match contract (missing [], extra [])
+  [PASS] all bones deform 
+  [PASS] armature modifier targets rig 
+  [PASS] vertex groups == bones 
+  [PASS] every vertex weighted (0 unweighted)
+  [PASS] <= 4 influences per vertex (0 over)
+  [PASS] every bone influences some vertices (empty: [])
+  [PASS] left/right bones symmetric (max error 0.0000 m)
+[verify] ALL PASS
+[verify]
+  [PASS] triangles <= target (20000)
+  [PASS] height (1.900)
+  [PASS] mesh/armature transforms applied 
+  [PASS] no shape keys 
+  [PASS] bone names match contract (missing [], extra [])
+  [PASS] all bones deform 
+  [PASS] armature modifier targets rig 
+  [PASS] vertex groups == bones 
+  [PASS] every vertex weighted (0 unweighted)
+  [PASS] <= 4 influences per vertex (0 over)
+  [PASS] every bone influences some vertices (empty: [])
+  [PASS] left/right bones symmetric (max error 0.0000 m)
+[verify] ALL PASS
+15:59:27 | INFO: Starting glTF 2.0 export
+15:59:27 | INFO: Extracting primitive: Body
+15:59:27 | INFO: Primitives created: 1
+15:59:27 | INFO: Finished glTF 2.0 export in 0.2957160472869873 s
+
+[export] wrote C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-ai\chracters_datasets\Female_3D_Model\3D_Model_Female_V2_rigged.glb
+[export] NEXT: run glb_inspect.js on it; compare joints (expect 23), triangles, size, 0 morph targets. Do NOT copy into the app until it passes.

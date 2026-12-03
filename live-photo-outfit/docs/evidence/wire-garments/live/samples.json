@@ -1,0 +1,40 @@
+{
+  "console": [],
+  "errors": [],
+  "results": [],
+  "url": "http://127.0.0.1:8097",
+  "fixture": "Declared cached account/inventory and confirmed review fixtures; no analysis service; external HTTP blocked.",
+  "samples": [
+    {
+      "id": "luck",
+      "label": "rough silhouette, single flat color",
+      "fit": "BLOCKED_NO_NEW_BODY",
+      "missing": "Cape, tunic cut, collar, trim, props, patterns"
+    },
+    {
+      "id": "dmon",
+      "label": "rough silhouette, single flat color",
+      "fit": "BLOCKED_NO_NEW_BODY",
+      "missing": "Continuous bodysuit, tights, trim, props, patterns; female real assets pending"
+    },
+    {
+      "id": "anya",
+      "label": "rough silhouette, single flat color",
+      "fit": "BLOCKED_NO_NEW_BODY",
+      "missing": "Real female dress pending; gold trim, tights, props, child proportions. Adult body mismatch; new-body dress length blocked"
+    },
+    {
+      "id": "white-ponytail-jacket",
+      "label": "rough silhouette, single flat color",
+      "fit": "BLOCKED_NO_NEW_BODY",
+      "missing": "Jacket opening, high collar, flared coat, leg warmers, trim, props, patterns; wig outside scope"
+    },
+    {
+      "id": "inosuke",
+      "label": "rough silhouette, single flat color",
+      "fit": "BLOCKED_NO_NEW_BODY",
+      "missing": "Baggy pants, fur belt, boar mask, swords, patterns"
+    }
+  ],
+  "status": "SAMPLES_CAPTURED"
+}

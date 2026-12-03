@@ -1,0 +1,529 @@
+{
+  "console": [],
+  "errors": [],
+  "results": [],
+  "url": "http://127.0.0.1:8097",
+  "fixture": "Declared cached account/inventory and confirmed review fixtures; no analysis service; external HTTP blocked.",
+  "wigs": [
+    {
+      "id": "bob-male",
+      "gender": "male",
+      "loads": true,
+      "attached": "head",
+      "recolor": [
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34"
+      ],
+      "sway": [
+        0.000320704524690021,
+        0.000320704524690021,
+        -0.0013466326685099175,
+        -0.0013466326685099175,
+        -0.000051702820403069665,
+        0.0002892702947701299,
+        0.0004910640428104671,
+        0.0004910640428104671
+      ],
+      "toggleOff": 0,
+      "reducedMotion": 0,
+      "hideShow": true,
+      "proceduralFallback": true,
+      "screenshot": "bob-male.png",
+      "state": {
+        "wigs": [
+          {
+            "id": "bob-male",
+            "parent": "head",
+            "colors": [
+              "c0c0c0",
+              "c0c0c0",
+              "c0c0c0",
+              "c0c0c0",
+              "c0c0c0"
+            ],
+            "meshes": [
+              {
+                "name": "Wig_Back",
+                "weights": true
+              },
+              {
+                "name": "Wig_Cap",
+                "weights": true
+              },
+              {
+                "name": "Wig_Fringe",
+                "weights": true
+              },
+              {
+                "name": "Wig_Mid",
+                "weights": true
+              },
+              {
+                "name": "Wig_Top",
+                "weights": true
+              }
+            ],
+            "displacement": 0.0014293978721886223,
+            "world": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              1.0521164800492144e-8,
+              0,
+              0,
+              1.052116722910501e-8,
+              1.0000000000000004,
+              0,
+              0,
+              0,
+              -2.0816681711721685e-17,
+              1
+            ]
+          }
+        ],
+        "fallbacks": [],
+        "canvas": true
+      }
+    },
+    {
+      "id": "long_straight-male",
+      "gender": "male",
+      "loads": true,
+      "attached": "head",
+      "recolor": [
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34"
+      ],
+      "sway": [
+        -0.0007934566792014596,
+        -0.0011849915055795403,
+        -0.0014621903024858742,
+        -0.0012009688847353,
+        -0.0008402426024194915,
+        0.0003250675005535222,
+        0.000955025921551871,
+        0.0012779932854705366
+      ],
+      "toggleOff": 0,
+      "reducedMotion": 0,
+      "hideShow": true,
+      "proceduralFallback": true,
+      "screenshot": "long_straight-male.png",
+      "state": {
+        "wigs": [
+          {
+            "id": "long_straight-male",
+            "parent": "head",
+            "colors": [
+              "12ab34",
+              "12ab34",
+              "12ab34",
+              "12ab34",
+              "12ab34"
+            ],
+            "meshes": [
+              {
+                "name": "Wig_Back",
+                "weights": true
+              },
+              {
+                "name": "Wig_Cap",
+                "weights": true
+              },
+              {
+                "name": "Wig_Fringe",
+                "weights": true
+              },
+              {
+                "name": "Wig_Mid",
+                "weights": true
+              },
+              {
+                "name": "Wig_Top",
+                "weights": true
+              }
+            ],
+            "displacement": 0.0008632209860166815,
+            "world": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              1.0521164800492144e-8,
+              0,
+              0,
+              1.052116722910501e-8,
+              1.0000000000000004,
+              0,
+              0,
+              0,
+              -2.0816681711721685e-17,
+              1
+            ]
+          }
+        ],
+        "fallbacks": [],
+        "canvas": true
+      }
+    },
+    {
+      "id": "template-male",
+      "gender": "male",
+      "loads": true,
+      "attached": "head",
+      "recolor": [
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34"
+      ],
+      "sway": [
+        -0.0006660463876922693,
+        -0.00013513371048681758,
+        0.0004323691227652751,
+        0.0009559016161358912,
+        0.0013352262435698987,
+        0.0014154121807307086,
+        0.0010649043047955785,
+        0.0005729653163485376
+      ],
+      "toggleOff": 0,
+      "reducedMotion": 0,
+      "hideShow": true,
+      "proceduralFallback": true,
+      "screenshot": "template-male.png",
+      "state": {
+        "wigs": [
+          {
+            "id": "template-male",
+            "parent": "head",
+            "colors": [
+              "12ab34",
+              "12ab34",
+              "12ab34",
+              "12ab34",
+              "12ab34"
+            ],
+            "meshes": [
+              {
+                "name": "Wig_Back",
+                "weights": true
+              },
+              {
+                "name": "Wig_Cap",
+                "weights": true
+              },
+              {
+                "name": "Wig_Fringe",
+                "weights": true
+              },
+              {
+                "name": "Wig_Mid",
+                "weights": true
+              },
+              {
+                "name": "Wig_Top",
+                "weights": true
+              }
+            ],
+            "displacement": 0,
+            "world": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1.0000000000000002,
+              1.0521164800492144e-8,
+              0,
+              0,
+              1.052116722910501e-8,
+              1.0000000000000004,
+              0,
+              0,
+              0,
+              -2.0816681711721685e-17,
+              1
+            ]
+          }
+        ],
+        "fallbacks": [],
+        "canvas": true
+      }
+    },
+    {
+      "id": "bob-female",
+      "gender": "female",
+      "loads": true,
+      "attached": "head",
+      "recolor": [
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34"
+      ],
+      "sway": [
+        0.0004398465397173597,
+        -0.0001268371094831754,
+        -0.0006583922798867954,
+        -0.0011180021924632221,
+        -0.001382728446882074,
+        -0.0014670981450742317,
+        -0.001322668941875881,
+        -0.0010116871827609965
+      ],
+      "toggleOff": 0,
+      "reducedMotion": 0,
+      "hideShow": true,
+      "proceduralFallback": true,
+      "screenshot": "bob-female.png",
+      "state": {
+        "wigs": [
+          {
+            "id": "bob-female",
+            "parent": "head",
+            "colors": [
+              "12ab34",
+              "12ab34",
+              "12ab34",
+              "12ab34",
+              "12ab34"
+            ],
+            "meshes": [
+              {
+                "name": "Wig_Back",
+                "weights": true
+              },
+              {
+                "name": "Wig_Cap",
+                "weights": true
+              },
+              {
+                "name": "Wig_Fringe",
+                "weights": true
+              },
+              {
+                "name": "Wig_Mid",
+                "weights": true
+              },
+              {
+                "name": "Wig_Top",
+                "weights": true
+              }
+            ],
+            "displacement": 0.0010170381308209802,
+            "world": [
+              0.9999999999999999,
+              0,
+              0,
+              0,
+              0,
+              0.9999999999999997,
+              1.9749152729842123e-9,
+              0,
+              0,
+              1.9749148288950025e-9,
+              0.9999999999999999,
+              0,
+              0,
+              2.220446049250313e-16,
+              -3.469446951953614e-18,
+              1
+            ]
+          }
+        ],
+        "fallbacks": [],
+        "canvas": true
+      }
+    },
+    {
+      "id": "long_straight-female",
+      "gender": "female",
+      "loads": true,
+      "attached": "head",
+      "recolor": [
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34"
+      ],
+      "sway": [
+        0.0003858744092806562,
+        -0.00017336818380548757,
+        -0.000790149996453369,
+        -0.001246739132078525,
+        -0.0014566137416555302,
+        -0.001427163274051918,
+        -0.0008070502144979186,
+        -0.00011912686731605383
+      ],
+      "toggleOff": 0,
+      "reducedMotion": 0,
+      "hideShow": true,
+      "proceduralFallback": true,
+      "screenshot": "long_straight-female.png",
+      "state": {
+        "wigs": [
+          {
+            "id": "long_straight-female",
+            "parent": "head",
+            "colors": [
+              "12ab34",
+              "12ab34",
+              "12ab34",
+              "12ab34",
+              "12ab34"
+            ],
+            "meshes": [
+              {
+                "name": "Wig_Back",
+                "weights": true
+              },
+              {
+                "name": "Wig_Cap",
+                "weights": true
+              },
+              {
+                "name": "Wig_Fringe",
+                "weights": true
+              },
+              {
+                "name": "Wig_Mid",
+                "weights": true
+              },
+              {
+                "name": "Wig_Top",
+                "weights": true
+              }
+            ],
+            "displacement": 0.0012040918861663816,
+            "world": [
+              0.9999999999999999,
+              0,
+              0,
+              0,
+              0,
+              0.9999999999999997,
+              1.9749152729842123e-9,
+              0,
+              0,
+              1.9749148288950025e-9,
+              0.9999999999999999,
+              0,
+              0,
+              2.220446049250313e-16,
+              -3.469446951953614e-18,
+              1
+            ]
+          }
+        ],
+        "fallbacks": [],
+        "canvas": true
+      }
+    },
+    {
+      "id": "template-female",
+      "gender": "female",
+      "loads": true,
+      "attached": "head",
+      "recolor": [
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34",
+        "12ab34"
+      ],
+      "sway": [
+        -0.0014248369696635474,
+        -0.0014583061902552238,
+        -0.0012760354066445288,
+        -0.0009253319068337455,
+        -0.00044880689547620827,
+        0.0000872591358673994,
+        0.0006421338580772669,
+        0.0010766745915340144
+      ],
+      "toggleOff": 0,
+      "reducedMotion": 0,
+      "hideShow": true,
+      "proceduralFallback": true,
+      "screenshot": "template-female.png",
+      "state": {
+        "wigs": [
+          {
+            "id": "template-female",
+            "parent": "head",
+            "colors": [
+              "12ab34",
+              "12ab34",
+              "12ab34",
+              "12ab34",
+              "12ab34"
+            ],
+            "meshes": [
+              {
+                "name": "Wig_Back",
+                "weights": true
+              },
+              {
+                "name": "Wig_Cap",
+                "weights": true
+              },
+              {
+                "name": "Wig_Fringe",
+                "weights": true
+              },
+              {
+                "name": "Wig_Mid",
+                "weights": true
+              },
+              {
+                "name": "Wig_Top",
+                "weights": true
+              }
+            ],
+            "displacement": 0.00014449477125402386,
+            "world": [
+              0.9999999999999999,
+              0,
+              0,
+              0,
+              0,
+              0.9999999999999997,
+              1.9749152729842123e-9,
+              0,
+              0,
+              1.9749148288950025e-9,
+              0.9999999999999999,
+              0,
+              0,
+              2.220446049250313e-16,
+              -3.469446951953614e-18,
+              1
+            ]
+          }
+        ],
+        "fallbacks": [],
+        "canvas": true
+      }
+    }
+  ],
+  "blockedNotSelectable": true,
+  "status": "PASS",
+  "browserNetworkErrors": [],
+  "appConsoleErrors": []
+}

@@ -1,0 +1,36 @@
+{
+    "slotWeights": {
+        "wig": 5,
+        "top": 6,
+        "bottom": 4,
+        "footwear": 4,
+        "gloves": 1,
+        "accessories": 3,
+        "props": 3,
+        "other": 1
+    },
+    "contingencyPercent": 10,
+    "overspendWarningPercent": 90,
+    "rebalanceMode": "priority",
+    "currencies": [
+        "PHP"
+    ],
+    "resourceSkills": [
+        "unknown",
+        "beginner",
+        "intermediate",
+        "advanced"
+    ],
+    "aiFields": [
+        "currency",
+        "budget_total",
+        "contingency",
+        "reserved_overrun",
+        "slots",
+        "resources",
+        "ledger_version",
+        "slots.accepted_overspend"
+    ],
+    "maxDonorReductionPercent": 75,
+    "unknownCostDonation": "limited"
+}

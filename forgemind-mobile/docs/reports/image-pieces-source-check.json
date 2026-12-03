@@ -1,0 +1,13 @@
+{
+  "files": [
+    "src/utils/pieceSearch.ts",
+    "src/components/PieceSearchSummary.tsx",
+    "src/components/ProjectComponentsPanel.tsx",
+    "src/components/DynamicPlanPanel.tsx",
+    "src/components/CostumeIntelligencePanel.tsx",
+    "src/screens/cosplayer/ReferenceReviewScreen.tsx"
+  ],
+  "search": "Alert.alert OR { expression && <Text",
+  "hits": [],
+  "review": "Map callbacks render child components; child component hooks execute inside component bodies."
+}

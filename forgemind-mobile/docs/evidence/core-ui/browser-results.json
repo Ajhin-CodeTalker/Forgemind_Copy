@@ -1,0 +1,508 @@
+{
+  "isolated_fixture": true,
+  "results": [
+    {
+      "name": "Projects deep link resolves to Projects tab",
+      "pass": true
+    },
+    {
+      "name": "Search filters project records",
+      "pass": true
+    },
+    {
+      "name": "Status filter and reset work",
+      "pass": true
+    },
+    {
+      "name": "Five equal bottom tabs at 320",
+      "pass": true
+    },
+    {
+      "name": "No document overflow at 320",
+      "pass": true
+    },
+    {
+      "name": "Five equal bottom tabs at 390",
+      "pass": true
+    },
+    {
+      "name": "No document overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "Five equal bottom tabs at 802",
+      "pass": true
+    },
+    {
+      "name": "No document overflow at 802",
+      "pass": true
+    },
+    {
+      "name": "Five equal bottom tabs at 1366",
+      "pass": true
+    },
+    {
+      "name": "No document overflow at 1366",
+      "pass": true
+    },
+    {
+      "name": "New project action opens brief form",
+      "pass": true
+    },
+    {
+      "name": "Project opens correct dashboard",
+      "pass": true
+    },
+    {
+      "name": "Character function renders catalog recommendations",
+      "pass": true
+    },
+    {
+      "name": "Character no-match path offers manual entry",
+      "pass": true
+    },
+    {
+      "name": "Attire function exposes manual review and catalog actions",
+      "pass": true
+    },
+    {
+      "name": "Unavailable material service shows recoverable error",
+      "pass": true
+    },
+    {
+      "name": "Manual task creation and completion update workspace",
+      "pass": true
+    },
+    {
+      "name": "Tasks can be reopened, rejected and restored",
+      "pass": true
+    },
+    {
+      "name": "Declined build consent sends no proposal",
+      "pass": true
+    },
+    {
+      "name": "Local proposal generates and saves actual component tasks",
+      "pass": true
+    },
+    {
+      "name": "Local proposal sends no external request",
+      "pass": true
+    },
+    {
+      "name": "Synthetic provider proposal can be reviewed, approved and applied through real project context",
+      "pass": true
+    },
+    {
+      "name": "Manual task preserved while generated proposal applied",
+      "pass": true
+    },
+    {
+      "name": "Decision history records actual approach",
+      "pass": true
+    },
+    {
+      "name": "Selected core tool and manual task persist on reload",
+      "pass": true
+    },
+    {
+      "name": "Budget function remains available after route restoration",
+      "pass": true
+    },
+    {
+      "name": "Budget no document overflow at 320",
+      "pass": true
+    },
+    {
+      "name": "Character match no document overflow at 320",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials no document overflow at 320",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks no document overflow at 320",
+      "pass": true
+    },
+    {
+      "name": "Budget no document overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "Character match no document overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials no document overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks no document overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "Budget no document overflow at 802",
+      "pass": true
+    },
+    {
+      "name": "Character match no document overflow at 802",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials no document overflow at 802",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks no document overflow at 802",
+      "pass": true
+    },
+    {
+      "name": "Budget no document overflow at 1366",
+      "pass": true
+    },
+    {
+      "name": "Character match no document overflow at 1366",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials no document overflow at 1366",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks no document overflow at 1366",
+      "pass": true
+    },
+    {
+      "name": "Core workspace reloads in dark theme",
+      "pass": true
+    },
+    {
+      "name": "Return to projects works",
+      "pass": true
+    },
+    {
+      "name": "Profile tab opens",
+      "pass": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "interceptedRequests": [
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/api/outfit/materials",
+      "method": "POST"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    },
+    {
+      "path": "/planning/linked/proj-task04b-ui",
+      "method": "GET"
+    }
+  ]
+}

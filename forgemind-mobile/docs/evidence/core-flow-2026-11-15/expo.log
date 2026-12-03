@@ -1,0 +1,1185 @@
+env: load .env.local .env
+env: export EXPO_PUBLIC_EXTRACTION_URL
+Starting project at C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile
+Starting Metro Bundler
+
+Waiting on http://localhost:8081
+
+Logs for your project will appear below.
+| (node:17280) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:17280) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:17280) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:17280) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:17280) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:17280) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:17280) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:17280) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+Web Bundled 951ms index.ts (1683 modules)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 273 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [MarketplaceContext] Migrated legacy listings cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  LOG  [OwnedAttire] Fetched 0 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/0
+Web  LOG  [OwnedAttire] Saving 0 items to cache
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  LOG  [OwnedAttire] Fetched 0 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/0
+Web  LOG  [OwnedAttire] Saving 0 items to cache
+Web Bundled 75ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 70 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  LOG  [OwnedAttire] Fetched 0 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/0
+Web  LOG  [OwnedAttire] Saving 0 items to cache
+Web Bundled 139ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 365 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  [OwnedAttire] Fetched 4 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/4
+Web  LOG  [OwnedAttire] Using server data: 4 items
+Web  LOG  [OwnedAttire] Saving 4 items to cache
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web Bundled 307ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 776 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [MarketplaceContext] Migrated legacy listings cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  WARN  [OwnedAttire] Server unreachable, using cache: [Error: Failed to fetch inventory: 503]
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web Bundled 283ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 540 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [MarketplaceContext] Migrated legacy listings cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  WARN  [OwnedAttire] Server unreachable, using cache: [Error: Failed to fetch inventory: 503]
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web Bundled 146ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 92 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  WARN  [OwnedAttire] Server unreachable, using cache: [Error: Failed to fetch inventory: 503]
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web Bundled 189ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 265 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  [OwnedAttire] Fetched 4 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/4
+Web  LOG  [OwnedAttire] Using server data: 4 items
+Web  LOG  [OwnedAttire] Saving 4 items to cache
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web Bundled 155ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 508 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [MarketplaceContext] Migrated legacy listings cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  LOG  [OwnedAttire] Fetched 0 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/0
+Web  LOG  [OwnedAttire] Saving 0 items to cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web Bundled 86ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 276 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [MarketplaceContext] Migrated legacy listings cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  LOG  [OwnedAttire] Fetched 0 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/0
+Web  LOG  [OwnedAttire] Saving 0 items to cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web Bundled 86ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 287 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [MarketplaceContext] Migrated legacy listings cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  LOG  [OwnedAttire] Fetched 0 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/0
+Web  LOG  [OwnedAttire] Saving 0 items to cache
+Web Bundled 86ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 284 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [MarketplaceContext] Migrated legacy listings cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  LOG  [OwnedAttire] Fetched 0 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/0
+Web  LOG  [OwnedAttire] Saving 0 items to cache
+Web Bundled 83ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 273 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [MarketplaceContext] Migrated legacy listings cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  LOG  [OwnedAttire] Fetched 0 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/0
+Web  LOG  [OwnedAttire] Saving 0 items to cache
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web Bundled 84ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 261 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings?limit=50&offset=0: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [MarketplaceContext] Migrated legacy listings cache
+Web  WARN  [MarketplaceApi] server replied 503 for http://localhost:3000/marketplace/listings/mine: The marketplace is temporarily unavailable. Please try again later.
+Web  LOG  [UserContext] Backend refresh failed on mount, using cached session
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  visible.map$argument_0 (src\screens\cosplayer\AllProjectsScreen.tsx:82:76)
+  AllProjectsScreen (src\screens\cosplayer\AllProjectsScreen.tsx:67:23)
+  Stack.Screen.props.children (src\navigation\ProjectListStackNavigator.tsx:37:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectListStackNavigator (src\navigation\ProjectListStackNavigator.tsx:23:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  LOG  [OwnedAttire] Fetched 0 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/0
+Web  LOG  [OwnedAttire] Saving 0 items to cache
+Web Bundled 112ms index.ts (1 module)
+Web  LOG  [api] backend base URL: http://localhost:3000 (source: window location; platform: web)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  LOG  [api] health ping http://localhost:3000/health -> reachable in 199 ms
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  DEBUG LOGGER AVAILABLE
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  Available commands in browser console:
+Web  LOG  - await DebugLogger.logAllAccounts()
+Web  LOG  - await DebugLogger.logActiveSession()
+Web  LOG  - await DebugLogger.logAccountByEmail("email")
+Web  LOG  - await DebugLogger.logAllAccessRequests()
+Web  LOG  - await DebugLogger.logAccessRequestByUser("email")
+Web  LOG  - await DebugLogger.clearAllStorage()
+Web  LOG  ═══════════════════════════════════════
+Web  LOG  [OwnedAttire] Fetched 4 items from server
+Web  LOG  [OwnedAttire] Items with usable photos: 0/4
+Web  LOG  [OwnedAttire] Using server data: 4 items
+Web  LOG  [OwnedAttire] Saving 4 items to cache
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)
+Web  ERROR  
+
+Code: WebShape.js
+[0m [90m 72 |[39m     }
+ [90m 73 |[39m     [36mthis[39m[33m.[39mlastMergedProps [33m=[39m {}[33m;[39m
+[31m[1m>[22m[39m[90m 74 |[39m     [36mreturn[39m createElement([36mthis[39m[33m.[39mtag[33m,[39m prepare([36mthis[39m[33m,[39m [36mthis[39m[33m.[39mprepareProps([36mthis[39m[33m.[39mprops)))[33m;[39m
+ [90m    |[39m                         [31m[1m^[22m[39m
+ [90m 75 |[39m   }
+ [90m 76 |[39m }
+ [90m 77 |[39m [90m//# sourceMappingURL=WebShape.js.map[39m[0m
+Call Stack
+  render (node_modules\react-native-svg\lib\module\web\WebShape.js:74:25)
+  ProjectActionIcon (src\components\ProjectActionIcon.tsx:6:9)
+  DeleteProjectAction (src\components\DeleteProjectAction.tsx:23:477)
+  currentUserProjects.slice.map$argument_0 (src\screens\cosplayer\ProjectsScreen.tsx:334:80)
+  ProjectsScreen (src\screens\cosplayer\ProjectsScreen.tsx:256:60)
+  Stack.Screen.props.children (src\navigation\ProjectStackNavigator.tsx:69:11)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:120:55)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  NativeStackNavigator (node_modules\@react-navigation\native-stack\lib\module\navigators\createNativeStackNavigator.js:25:27)
+  ProjectStackNavigator (src\navigation\ProjectStackNavigator.tsx:58:5)
+  SceneView (node_modules\@react-navigation\core\lib\module\SceneView.js:117:70)
+  render (node_modules\@react-navigation\core\lib\module\useDescriptors.js:111:36)
+  routes.reduce$argument_0 (node_modules\@react-navigation\core\lib\module\useDescriptors.js:143:21)
+  useDescriptors (node_modules\@react-navigation\core\lib\module\useDescriptors.js:140:30)
+  useNavigationBuilder (node_modules\@react-navigation\core\lib\module\useNavigationBuilder.js:596:21)
+  BottomTabNavigator (node_modules\@react-navigation\bottom-tabs\lib\module\navigators\createBottomTabNavigator.js:24:27)
+  CosplayerTabNavigator (src\navigation\CosplayerTabNavigator-v2.tsx:63:5)
+  RootNavigator (src\navigation\RootNavigator.tsx:95:13)
+  App (App.tsx:98:45)

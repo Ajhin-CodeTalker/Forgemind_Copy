@@ -1,0 +1,49 @@
+{
+  "gender": "male",
+  "file": "Footwear_LegWarmers_Male.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Male\\Footwear_LegWarmers_Male.glb",
+  "sha256": "9e845f32845cfd1ecc4f250d092464f43915f7b7523be8d71b4ae1c2d27d87bf",
+  "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+  "vertices": 5004,
+  "inside": 0,
+  "minGapMM": 9.82316835018068,
+  "maxGapMM": 10.000067866159444,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 1,
+  "supportVertices": 5004,
+  "supportRegionMinimumY": 0.12398098409175873,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.1235,
+    0.513
+  ],
+  "targetMin": 0.1235,
+  "targetMax": 0.513,
+  "bbox": {
+    "min": [
+      -0.2544761300086975,
+      0.12398098409175873,
+      -0.17927412688732147
+    ],
+    "max": [
+      0.25404995679855347,
+      0.5156833529472351,
+      0.04935309290885925
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "shoes",
+    "mode": "shell",
+    "range": [
+      0.065,
+      0.27
+    ],
+    "maxGapMM": 80
+  },
+  "pass": true,
+  "status": "passed"
+}

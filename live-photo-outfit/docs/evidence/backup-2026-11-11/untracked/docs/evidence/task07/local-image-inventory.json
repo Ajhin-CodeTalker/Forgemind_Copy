@@ -1,0 +1,65 @@
+[
+  {
+    "path": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\Progression_Files\\live_demo_images\\ahri_01.jpg",
+    "filename": "ahri_01.jpg",
+    "format": "JPEG",
+    "width": 739,
+    "height": 415,
+    "bytes": 40224,
+    "sha256": "24e3e20580b941721a09aea72557d845930d7efb33c161e8a5c668aa65e0a1b5",
+    "hosted_size_gate": true,
+    "offline_method": "fallback",
+    "bands": [
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low"
+    ],
+    "components": 6,
+    "accuracy_evaluated": false
+  },
+  {
+    "path": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\Progression_Files\\live_demo_images\\aki_01.jpg",
+    "filename": "aki_01.jpg",
+    "format": "JPEG",
+    "width": 174,
+    "height": 290,
+    "bytes": 11771,
+    "sha256": "54ae770f3f633d304b7eb996c26fc8fe130272816fa11567f70e0353ede0401d",
+    "hosted_size_gate": false,
+    "offline_method": "fallback",
+    "bands": [
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low"
+    ],
+    "components": 6,
+    "accuracy_evaluated": false
+  },
+  {
+    "path": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\Progression_Files\\live_demo_images\\amber_01.jpg",
+    "filename": "amber_01.jpg",
+    "format": "JPEG",
+    "width": 348,
+    "height": 574,
+    "bytes": 30289,
+    "sha256": "37ddae133a53a3e38c0031a9959adc8ce6fcee3b26e667f9aee1359fac477e49",
+    "hosted_size_gate": true,
+    "offline_method": "fallback",
+    "bands": [
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low"
+    ],
+    "components": 6,
+    "accuracy_evaluated": false
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "gender": "female",
+  "file": "Accessory_Cape_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Female\\Accessory_Cape_Female.glb",
+  "sha256": "2a911a9e29c36822b211d21c326bd34b48c59e3e5b28cfdb86825fc3118489b0",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 6,
+  "inside": 0,
+  "minGapMM": 151.10265787631624,
+  "maxGapMM": 184.3357446451488,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 0,
+  "supportVertices": 6,
+  "supportRegionMinimumY": 0.798000156879425,
+  "floatPass": false,
+  "landmarkHeights": [
+    0.7979999999999999,
+    1.444
+  ],
+  "targetMin": 0.7979999999999999,
+  "targetMax": 1.444,
+  "bbox": {
+    "min": [
+      -0.4503277540206909,
+      0.798000156879425,
+      -0.19918353855609894
+    ],
+    "max": [
+      0.4503277540206909,
+      1.444000244140625,
+      -0.1931835412979126
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "top",
+    "mode": "cape",
+    "range": [
+      0.42,
+      0.76
+    ],
+    "widthFraction": 0.8,
+    "backGapMM": 30,
+    "maxGapMM": 400
+  },
+  "pass": false,
+  "status": "failed"
+}

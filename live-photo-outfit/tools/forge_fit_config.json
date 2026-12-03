@@ -1,0 +1,115 @@
+{
+  "repairGapMM": [1.5, 2.0],
+  "supportBandFraction": 0.1,
+  "femaleRepairGapMM": [4, 8],
+  "femaleRepairFamilies": ["Dress_Long", "Top_LongSleeve", "Top_TShirt", "Top_Tank"],
+  "rayDirections": [
+    [
+      0.963,
+      0.241,
+      0.12
+    ],
+    [
+      -0.172,
+      0.936,
+      0.307
+    ],
+    [
+      0.193,
+      -0.283,
+      0.94
+    ]
+  ],
+  "rayDeduplicateMetres": 1e-7,
+  "minimumGapMM": 1,
+  "supportGapMM": 25,
+  "minimumSupportFraction": 0.05,
+  "landmarkToleranceMM": 100,
+  "rules": {
+    "Accessory_Gloves": {
+      "landmarks": [
+        "hand.L:tail",
+        "hand.R:tail",
+        "forearm.L:head",
+        "forearm.R:head"
+      ],
+      "maxGapMM": 30
+    },
+    "Top_LongSleeve": {
+      "landmarks": [
+        "pelvis",
+        "neck:tail",
+        "hand.L",
+        "hand.R"
+      ],
+      "maxGapMM": 80
+    },
+    "Top_TShirt": {
+      "landmarks": [
+        "pelvis",
+        "neck:tail"
+      ],
+      "maxGapMM": 80
+    },
+    "Top_Tank": {
+      "landmarks": [
+        "pelvis",
+        "neck:tail"
+      ],
+      "maxGapMM": 80
+    },
+    "Bottom_Pants": {
+      "landmarks": [
+        "pelvis",
+        "foot.L",
+        "foot.R"
+      ],
+      "maxGapMM": 80
+    },
+    "Bottom_Shorts": {
+      "landmarks": [
+        "pelvis",
+        "shin.L",
+        "shin.R"
+      ],
+      "maxGapMM": 80
+    },
+    "Bottom_Skirt": {
+      "landmarks": [
+        "pelvis",
+        "shin.L",
+        "shin.R"
+      ],
+      "maxGapMM": 320,
+      "intentionalFlare": true
+    },
+    "Bottom_LongSkirt": {
+      "landmarks": [
+        "pelvis",
+        "foot.L",
+        "foot.R"
+      ],
+      "maxGapMM": 340,
+      "intentionalFlare": true
+    },
+    "Dress_Long": {
+      "landmarks": [
+        "neck:tail",
+        "foot.L",
+        "foot.R"
+      ],
+      "maxGapMM": 340,
+      "intentionalFlare": true
+    },
+    "Footwear_Boots": {
+      "landmarks": [
+        "floor",
+        "foot.L",
+        "shin.L:tail"
+      ],
+      "maxGapMM": 60,
+      "upperExtensionMM": 250
+    }
+  },
+  "thresholdRationale": "Conservative first calibration: >=1 mm clearance, >=5% vertices within 25 mm support, max gap 30-80 mm fitted pieces; skirts/dress allow 320-340 mm intentional flare. Landmark vertical bounds allow 100 mm. These geometric thresholds do not certify aesthetic quality; all metrics retained even on failure. Support for flared skirts measured only in upper 10% of mesh height (waistband), not across free hem. Top upper bound uses neck tail; gloves span forearm head to hand tail; boots permit configured 250 mm upper extension from ankle for shaft."
+}

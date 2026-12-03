@@ -1,0 +1,431 @@
+{
+  "audited_on": "2026-11-10",
+  "method": "local file and installed package metadata inspection only; no native build/runtime validation",
+  "files": [
+    {
+      "name": "package.json",
+      "exists": true,
+      "sha256": "3d01432720221ceda648ffa23d51d1da1c938c4185eed3e390d4aefd3d438d68"
+    },
+    {
+      "name": "package-lock.json",
+      "exists": true,
+      "sha256": "fa35f3624a1d876e648598feefcfdc0e49499e957dbcaf20f8aeada81de7f622"
+    },
+    {
+      "name": "app.json",
+      "exists": true,
+      "sha256": "e91508dffbb77cd109729e478379f93daebc7fa04f34b1a96e5ac1b7489a4e59"
+    },
+    {
+      "name": "metro.config.js",
+      "exists": true,
+      "sha256": "5e1221f425b17dfddad38e4db2befd8d8f1e4f80f0ab56fc40a517eaf0421e1f"
+    },
+    {
+      "name": "eas.json",
+      "exists": false
+    },
+    {
+      "name": "app.config.js",
+      "exists": false
+    },
+    {
+      "name": "app.config.ts",
+      "exists": false
+    },
+    {
+      "name": "app.config.json",
+      "exists": false
+    }
+  ],
+  "native_projects": {
+    "ios": false,
+    "android": false
+  },
+  "expo_dev_client_installed": false,
+  "dependencies": [
+    {
+      "name": "@expo/metro-runtime",
+      "declared": "~58.0.15",
+      "installed": "58.0.15",
+      "sdk_expected": "~58.0.15",
+      "matches_sdk": true,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "@expo/vector-icons",
+      "declared": "^15.1.1",
+      "installed": "15.1.1",
+      "sdk_expected": "^15.0.2",
+      "matches_sdk": true,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "@react-native-async-storage/async-storage",
+      "declared": "2.2.0",
+      "installed": "2.2.0",
+      "sdk_expected": "2.2.0",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [
+        "RNCAsyncStorage.podspec"
+      ],
+      "expo_platforms": null
+    },
+    {
+      "name": "@react-native-community/datetimepicker",
+      "declared": "9.2.1",
+      "installed": "9.2.1",
+      "sdk_expected": "9.2.1",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [
+        "RNDateTimePicker.podspec"
+      ],
+      "expo_platforms": null
+    },
+    {
+      "name": "@react-native-community/slider",
+      "declared": "^5.2.1",
+      "installed": "5.2.1",
+      "sdk_expected": "5.2.1",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [
+        "react-native-slider.podspec"
+      ],
+      "expo_platforms": null
+    },
+    {
+      "name": "@react-navigation/bottom-tabs",
+      "declared": "^7.19.0",
+      "installed": "7.19.0",
+      "sdk_expected": null,
+      "matches_sdk": null,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "@react-navigation/native",
+      "declared": "^7.4.0",
+      "installed": "7.4.0",
+      "sdk_expected": null,
+      "matches_sdk": null,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "@react-navigation/native-stack",
+      "declared": "^7.19.0",
+      "installed": "7.19.0",
+      "sdk_expected": null,
+      "matches_sdk": null,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "@react-three/drei",
+      "declared": "^10.7.8",
+      "installed": "10.7.8",
+      "sdk_expected": null,
+      "matches_sdk": null,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "@react-three/fiber",
+      "declared": "^9.8.1",
+      "installed": "9.8.1",
+      "sdk_expected": null,
+      "matches_sdk": null,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "expo",
+      "declared": "^58.0.17",
+      "installed": "58.0.17",
+      "sdk_expected": null,
+      "matches_sdk": null,
+      "ios_directory": true,
+      "root_podspecs": [
+        "Expo.podspec"
+      ],
+      "expo_platforms": [
+        "apple",
+        "android"
+      ]
+    },
+    {
+      "name": "expo-asset",
+      "declared": "~58.0.18",
+      "installed": "58.0.18",
+      "sdk_expected": "~58.0.18",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [],
+      "expo_platforms": [
+        "apple",
+        "android",
+        "web"
+      ]
+    },
+    {
+      "name": "expo-audio",
+      "declared": "~57.0.5",
+      "installed": "57.0.5",
+      "sdk_expected": "~58.0.10",
+      "matches_sdk": false,
+      "ios_directory": true,
+      "root_podspecs": [],
+      "expo_platforms": [
+        "apple",
+        "android"
+      ]
+    },
+    {
+      "name": "expo-camera",
+      "declared": "~58.0.12",
+      "installed": "58.0.12",
+      "sdk_expected": "~58.0.12",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [],
+      "expo_platforms": [
+        "apple",
+        "android",
+        "web"
+      ]
+    },
+    {
+      "name": "expo-constants",
+      "declared": "~58.0.13",
+      "installed": "58.0.13",
+      "sdk_expected": "~58.0.13",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [],
+      "expo_platforms": [
+        "apple",
+        "android",
+        "web"
+      ]
+    },
+    {
+      "name": "expo-file-system",
+      "declared": "~58.0.10",
+      "installed": "58.0.10",
+      "sdk_expected": "~58.0.10",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [],
+      "expo_platforms": [
+        "apple",
+        "android"
+      ]
+    },
+    {
+      "name": "expo-gl",
+      "declared": "~58.0.3",
+      "installed": "58.0.3",
+      "sdk_expected": "~58.0.3",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [
+        "ExpoGL.podspec"
+      ],
+      "expo_platforms": [
+        "apple",
+        "android"
+      ]
+    },
+    {
+      "name": "expo-image-picker",
+      "declared": "~58.0.10",
+      "installed": "58.0.10",
+      "sdk_expected": "~58.0.10",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [],
+      "expo_platforms": [
+        "apple",
+        "android"
+      ]
+    },
+    {
+      "name": "expo-sharing",
+      "declared": "~58.0.20",
+      "installed": "58.0.20",
+      "sdk_expected": "~58.0.20",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [],
+      "expo_platforms": [
+        "apple",
+        "android"
+      ]
+    },
+    {
+      "name": "expo-status-bar",
+      "declared": "~58.0.4",
+      "installed": "58.0.4",
+      "sdk_expected": "~58.0.4",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [],
+      "expo_platforms": [
+        "apple",
+        "android"
+      ]
+    },
+    {
+      "name": "react",
+      "declared": "19.3.0",
+      "installed": "19.3.0",
+      "sdk_expected": "19.3.0",
+      "matches_sdk": true,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "react-dom",
+      "declared": "19.3.0",
+      "installed": "19.3.0",
+      "sdk_expected": "19.3.0",
+      "matches_sdk": true,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "react-native",
+      "declared": "0.88.0",
+      "installed": "0.88.0",
+      "sdk_expected": "0.88.0",
+      "matches_sdk": true,
+      "ios_directory": false,
+      "root_podspecs": [
+        "React-Core-prebuilt.podspec",
+        "React-Core.podspec",
+        "React.podspec"
+      ],
+      "expo_platforms": null
+    },
+    {
+      "name": "react-native-qrcode-svg",
+      "declared": "^6.3.26",
+      "installed": "6.3.26",
+      "sdk_expected": null,
+      "matches_sdk": null,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "react-native-safe-area-context",
+      "declared": "~5.10.1",
+      "installed": "5.10.1",
+      "sdk_expected": "~5.10.1",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [
+        "react-native-safe-area-context.podspec"
+      ],
+      "expo_platforms": null
+    },
+    {
+      "name": "react-native-screens",
+      "declared": "~4.30.0",
+      "installed": "4.30.0",
+      "sdk_expected": "~4.30.0",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [
+        "RNScreens.podspec"
+      ],
+      "expo_platforms": null
+    },
+    {
+      "name": "react-native-svg",
+      "declared": "15.16.0",
+      "installed": "15.16.0",
+      "sdk_expected": "15.16.0",
+      "matches_sdk": true,
+      "ios_directory": false,
+      "root_podspecs": [
+        "RNSVG.podspec"
+      ],
+      "expo_platforms": null
+    },
+    {
+      "name": "react-native-view-shot",
+      "declared": "6.1.1",
+      "installed": "6.1.1",
+      "sdk_expected": "6.1.1",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [
+        "react-native-view-shot.podspec"
+      ],
+      "expo_platforms": null
+    },
+    {
+      "name": "react-native-web",
+      "declared": "^0.21.4",
+      "installed": "0.21.4",
+      "sdk_expected": "~0.21.4",
+      "matches_sdk": true,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    },
+    {
+      "name": "react-native-webview",
+      "declared": "14.0.1",
+      "installed": "14.0.1",
+      "sdk_expected": "14.0.1",
+      "matches_sdk": true,
+      "ios_directory": true,
+      "root_podspecs": [
+        "react-native-webview.podspec"
+      ],
+      "expo_platforms": null
+    },
+    {
+      "name": "three",
+      "declared": "^0.170.0",
+      "installed": "0.170.0",
+      "sdk_expected": null,
+      "matches_sdk": null,
+      "ios_directory": false,
+      "root_podspecs": [],
+      "expo_platforms": null
+    }
+  ],
+  "mismatches": [
+    {
+      "name": "expo-audio",
+      "declared": "~57.0.5",
+      "installed": "57.0.5",
+      "sdk_expected": "~58.0.10",
+      "matches_sdk": false,
+      "ios_directory": true,
+      "root_podspecs": [],
+      "expo_platforms": [
+        "apple",
+        "android"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+    "statusCode":  200,
+    "aiProvider":  "groq",
+    "aiCostumeAnalysis":  {
+                              "provider":  "groq",
+                              "credentialConfigured":  true,
+                              "billing":  "unknown",
+                              "mode":  "online",
+                              "canAnalyze":  false,
+                              "state":  "billing_blocked",
+                              "modelCompatibility":  "documented",
+                              "eligibilityEvidence":  null
+                          }
+}

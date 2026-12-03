@@ -1,0 +1,125 @@
+{
+  "projects": [
+    {
+      "alias": "proj-1794547142494-tszmetug20a",
+      "project_id": "c445de23-7601-40a9-9107-9d886e4a63af",
+      "active": true,
+      "components": 5,
+      "tasks": 78,
+      "revisions": 19
+    },
+    {
+      "alias": "proj-1794548237127-a0jbc4zcn6n",
+      "project_id": "ea72fb55-2119-4627-a709-205e3b9ecea8",
+      "active": true,
+      "components": 1,
+      "tasks": 15,
+      "revisions": 12
+    },
+    {
+      "alias": "proj-1794548239968-s5irxl4nyeo",
+      "project_id": "9a21c46d-3557-45f4-86b0-8f79516d3253",
+      "active": true,
+      "components": 2,
+      "tasks": 18,
+      "revisions": 2
+    },
+    {
+      "alias": "proj-1794548243853-ndv9d9v4lna",
+      "project_id": "4b1ba13d-d811-4439-a1f8-70bb72a7d9b8",
+      "active": true,
+      "components": 1,
+      "tasks": 9,
+      "revisions": 11
+    },
+    {
+      "alias": "proj-1794548247555-l4986k77w3r",
+      "project_id": "743b90a8-f77e-4384-8ad8-fe4715968e0a",
+      "active": true,
+      "components": 2,
+      "tasks": 14,
+      "revisions": 2
+    },
+    {
+      "alias": "proj-1794548252293-8l1a023511d",
+      "project_id": "588c0299-53bd-4835-b79f-6c954e246402",
+      "active": true,
+      "components": 2,
+      "tasks": 8,
+      "revisions": 3
+    },
+    {
+      "alias": "proj-1794548257646-ml32ila9ypg",
+      "project_id": "2ebb83b2-7db8-4644-97d5-a3cde22c5c5f",
+      "active": true,
+      "components": 1,
+      "tasks": 9,
+      "revisions": 2
+    },
+    {
+      "alias": "proj-1794548262594-rqj9ks7qdnd",
+      "project_id": "8c5b6e08-a228-4caa-8756-2dfe8a18c1d7",
+      "active": true,
+      "components": 1,
+      "tasks": 14,
+      "revisions": 3
+    }
+  ],
+  "financial": {
+    "versions": 12,
+    "kinds": [
+      "create",
+      "spend",
+      "plan_edit",
+      "plan_edit",
+      "spend",
+      "rebalance_accept",
+      "plan_edit",
+      "plan_edit",
+      "accept_overspend",
+      "plan_edit",
+      "raise_total",
+      "plan_edit"
+    ],
+    "budget_total": 745833,
+    "actual_centavos": 200000,
+    "remaining_centavos": 545833,
+    "expenses": [
+      {
+        "id": "expense-v2",
+        "label": "Blue tunic",
+        "amount": 17500,
+        "deleted": true,
+        "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+      },
+      {
+        "id": "expense-v5",
+        "label": "Blue tunic",
+        "amount": 200000,
+        "deleted": false,
+        "slot_id": "component:accessory-1794547209735-fsrm3fac0or"
+      }
+    ]
+  },
+  "original_records_match_previous_digest": false,
+  "original": {
+    "projects": {
+      "count": 4,
+      "digest": "f7983511b0dcc50fb301e321265e4c7909be34e8dede6f27afc77a2d1ee892a2"
+    },
+    "tasks": {
+      "count": 8,
+      "digest": "a3b6d079d1b75a4e01ccb5d67ed62cdddd227be1681652049ba17fa1034d0763"
+    },
+    "ledger": {
+      "count": 31,
+      "digest": "4b5dc5e74d889992a07bcd6de42937d5ad392496c8cc41b989f477982c78b654"
+    }
+  },
+  "catalog": {
+    "drafts": 11,
+    "approved": 0,
+    "reviewers": 0
+  },
+  "preservation_note": "Original tasks and financial ledger hashes match the earlier baseline. Original project hash differs: two existing aliases were tombstoned at 2026-11-13T07:16:48Z and 07:16:51Z, before this remediation prompt attachment was created at 07:25:11Z. This task did not issue deletion requests or alter those tombstones."
+}

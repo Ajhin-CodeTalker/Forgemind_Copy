@@ -1,0 +1,10 @@
+{
+  "attempt": 0,
+  "genders": ["Male", "Female"],
+  "geometricGate": "ready",
+  "visualTarget": "rejected",
+  "status": "blocked",
+  "evidence": ["preview/template-male-front.png", "preview/template-male-side.png", "preview/template-female-front.png"],
+  "findings": ["Exposed broad cap panel at forehead", "Top and fringe too short relative to middle/back", "Transparent reference reveals rear layers through face; render needs opaque reference for judgment"],
+  "next": "Fix attempt 1 using preset JSON only: lengthen fringe/top, broaden top coverage, shorten back. Preserve original builds and previews."
+}

@@ -1,0 +1,116 @@
+{
+  "scope": "Actual shared component modules with fixture theme context and FontFace adapter; not whole-app or native acceptance",
+  "results": [
+    {
+      "width": 320,
+      "mode": "light",
+      "pass": true,
+      "inputValue": "Test Title",
+      "scroll": 320,
+      "inputHeight": 52,
+      "buttonHeight": 48,
+      "font": "ForgeMindInter",
+      "background": "rgb(250, 249, 255)"
+    },
+    {
+      "width": 320,
+      "mode": "dark",
+      "pass": true,
+      "inputValue": "Test Title",
+      "scroll": 320,
+      "inputHeight": 52,
+      "buttonHeight": 48,
+      "font": "ForgeMindInter",
+      "background": "rgb(20, 18, 43)"
+    },
+    {
+      "width": 360,
+      "mode": "light",
+      "pass": true,
+      "inputValue": "Test Title",
+      "scroll": 360,
+      "inputHeight": 52,
+      "buttonHeight": 48,
+      "font": "ForgeMindInter",
+      "background": "rgb(250, 249, 255)"
+    },
+    {
+      "width": 360,
+      "mode": "dark",
+      "pass": true,
+      "inputValue": "Test Title",
+      "scroll": 360,
+      "inputHeight": 52,
+      "buttonHeight": 48,
+      "font": "ForgeMindInter",
+      "background": "rgb(20, 18, 43)"
+    },
+    {
+      "width": 390,
+      "mode": "light",
+      "pass": true,
+      "inputValue": "Test Title",
+      "scroll": 390,
+      "inputHeight": 52,
+      "buttonHeight": 48,
+      "font": "ForgeMindInter",
+      "background": "rgb(250, 249, 255)"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "pass": true,
+      "inputValue": "Test Title",
+      "scroll": 390,
+      "inputHeight": 52,
+      "buttonHeight": 48,
+      "font": "ForgeMindInter",
+      "background": "rgb(20, 18, 43)"
+    },
+    {
+      "width": 768,
+      "mode": "light",
+      "pass": true,
+      "inputValue": "Test Title",
+      "scroll": 768,
+      "inputHeight": 52,
+      "buttonHeight": 48,
+      "font": "ForgeMindInter",
+      "background": "rgb(250, 249, 255)"
+    },
+    {
+      "width": 768,
+      "mode": "dark",
+      "pass": true,
+      "inputValue": "Test Title",
+      "scroll": 768,
+      "inputHeight": 52,
+      "buttonHeight": 48,
+      "font": "ForgeMindInter",
+      "background": "rgb(20, 18, 43)"
+    },
+    {
+      "width": 1366,
+      "mode": "light",
+      "pass": true,
+      "inputValue": "Test Title",
+      "scroll": 1366,
+      "inputHeight": 52,
+      "buttonHeight": 48,
+      "font": "ForgeMindInter",
+      "background": "rgb(250, 249, 255)"
+    },
+    {
+      "width": 1366,
+      "mode": "dark",
+      "pass": true,
+      "inputValue": "Test Title",
+      "scroll": 1366,
+      "inputHeight": 52,
+      "buttonHeight": 48,
+      "font": "ForgeMindInter",
+      "background": "rgb(20, 18, 43)"
+    }
+  ],
+  "errors": []
+}

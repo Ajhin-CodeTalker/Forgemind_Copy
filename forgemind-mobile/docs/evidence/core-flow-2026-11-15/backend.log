@@ -1,0 +1,59 @@
+[chat-filter] Base terms: 25 (19 EN, 6 TL), curated loaded: 0
+[photosRouter] Router initialized - POST /photos route will be mounted
+forgemind-backend listening on 0.0.0.0:3000 (development)
+CORS origins: http://localhost:8081, http://localhost:19006, http://localhost:8082, http://localhost:8097 (plus private-LAN origins on Expo dev ports)
+  phone / LAN:  http://169.254.83.107:3000
+  phone / LAN:  http://192.168.254.168:3000
+  this PC:      http://localhost:3000
+  android emu:  http://10.0.2.2:3000
+  health:       GET /health
+database: OK
+[settings] ✓ All 8 required settings present
+10:36:36 PM [tsx] change in ./src\ai\costumeAvailability.ts Restarting...
+[chat-filter] Base terms: 25 (19 EN, 6 TL), curated loaded: 0
+[photosRouter] Router initialized - POST /photos route will be mounted
+forgemind-backend listening on 0.0.0.0:3000 (development)
+CORS origins: http://localhost:8081, http://localhost:19006, http://localhost:8082, http://localhost:8097 (plus private-LAN origins on Expo dev ports)
+  phone / LAN:  http://169.254.83.107:3000
+  phone / LAN:  http://192.168.254.168:3000
+  this PC:      http://localhost:3000
+  android emu:  http://10.0.2.2:3000
+  health:       GET /health
+database: OK
+[settings] ✓ All 8 required settings present
+10:38:09 PM [tsx] change in ./src\ai\dispatchPolicy.ts Restarting...
+[chat-filter] Base terms: 25 (19 EN, 6 TL), curated loaded: 0
+[photosRouter] Router initialized - POST /photos route will be mounted
+forgemind-backend listening on 0.0.0.0:3000 (development)
+CORS origins: http://localhost:8081, http://localhost:19006, http://localhost:8082, http://localhost:8097 (plus private-LAN origins on Expo dev ports)
+  phone / LAN:  http://169.254.83.107:3000
+  phone / LAN:  http://192.168.254.168:3000
+  this PC:      http://localhost:3000
+  android emu:  http://10.0.2.2:3000
+  health:       GET /health
+database: OK
+[settings] ✓ All 8 required settings present
+11:03:43 PM [tsx] change in ./src\ai\costumeAnalysis.ts Restarting...
+[chat-filter] Base terms: 25 (19 EN, 6 TL), curated loaded: 0
+[photosRouter] Router initialized - POST /photos route will be mounted
+forgemind-backend listening on 0.0.0.0:3000 (development)
+CORS origins: http://localhost:8081, http://localhost:19006, http://localhost:8082, http://localhost:8097 (plus private-LAN origins on Expo dev ports)
+  phone / LAN:  http://169.254.83.107:3000
+  phone / LAN:  http://192.168.254.168:3000
+  this PC:      http://localhost:3000
+  android emu:  http://10.0.2.2:3000
+  health:       GET /health
+database: OK
+[settings] ✓ All 8 required settings present
+11:05:32 PM [tsx] change in ./src\ai\costumeAnalysis.ts Restarting...
+[chat-filter] Base terms: 25 (19 EN, 6 TL), curated loaded: 0
+[photosRouter] Router initialized - POST /photos route will be mounted
+forgemind-backend listening on 0.0.0.0:3000 (development)
+CORS origins: http://localhost:8081, http://localhost:19006, http://localhost:8082, http://localhost:8097 (plus private-LAN origins on Expo dev ports)
+  phone / LAN:  http://169.254.83.107:3000
+  phone / LAN:  http://192.168.254.168:3000
+  this PC:      http://localhost:3000
+  android emu:  http://10.0.2.2:3000
+  health:       GET /health
+database: OK
+[settings] ✓ All 8 required settings present

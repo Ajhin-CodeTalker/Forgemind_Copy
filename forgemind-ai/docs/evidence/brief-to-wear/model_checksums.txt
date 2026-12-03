@@ -1,0 +1,5 @@
+SegFormer B2 Clothes Model Checksums
+config.json: 55053633EA2FECEEA278998B4F0B4FECAC3929F727CEF88782FC9379E5F8CC0C
+
+Model: mattmdjaga/segformer_b2_clothes
+Classes: 0-17 (ATR dataset)

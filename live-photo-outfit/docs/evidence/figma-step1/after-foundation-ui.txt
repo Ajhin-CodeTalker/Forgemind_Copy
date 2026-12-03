@@ -1,0 +1,17 @@
+(node:1856) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/src/utils/budgetGuidance.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ budget UI sets totals, adds expenses and requires modal confirmation; repeated confirm sends once (54.5057ms)
+✔ new-project form keeps draft ID on failed save and navigates only after linked persistence (26.3711ms)
+✔ review wrapper reports failed confirmation and does not navigate (8.4205ms)
+✔ standalone briefing never captures an unrelated project with an undefined brief ID (42.9988ms)
+✔ editing a linked briefing preserves identity and project details, and missing brief exposes retry (36.8922ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 624.0755

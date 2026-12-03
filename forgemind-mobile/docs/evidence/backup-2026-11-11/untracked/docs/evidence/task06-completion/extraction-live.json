@@ -1,0 +1,45 @@
+[
+  {
+    "check": "live extraction health",
+    "status": 200,
+    "data": {
+      "model_status": {
+        "pose": {
+          "loaded": true,
+          "reason": null
+        },
+        "segmentation": {
+          "loaded": false,
+          "reason": "segmentation unavailable: OSError: [WinError 4551] An Application Control policy has blocked this file. Error loading \"C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\.venv\\Lib\\site-packages\\torch\\lib\\torch_python.dll\" or one of its dependencies."
+        },
+        "style": {
+          "loaded": false,
+          "reason": "style unavailable: ImportError: `torch` can only be initialized once per process, so this module cannot be imported again: neither via `importlib.reload(torch)`, nor by re-importing after a failed `import torch`."
+        }
+      },
+      "models": {
+        "pose": "MediaPipe pose_landmarker_lite float16",
+        "segmentation": "mattmdjaga/segformer_b2_clothes",
+        "style": "openai/clip-vit-base-patch32"
+      },
+      "pose_loaded": true,
+      "schema_version": 1,
+      "segmentation_loaded": false,
+      "style_loaded": false,
+      "warnings": [
+        "segmentation unavailable: OSError: [WinError 4551] An Application Control policy has blocked this file. Error loading \"C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\.venv\\Lib\\site-packages\\torch\\lib\\torch_python.dll\" or one of its dependencies.",
+        "style unavailable: ImportError: `torch` can only be initialized once per process, so this module cannot be imported again: neither via `importlib.reload(torch)`, nor by re-importing after a failed `import torch`."
+      ]
+    }
+  },
+  {
+    "check": "invalid image rejected",
+    "status": 400,
+    "data": {
+      "error": {
+        "code": "unreadable_image",
+        "message": "The file is not a readable JPEG, PNG or WebP image."
+      }
+    }
+  }
+]

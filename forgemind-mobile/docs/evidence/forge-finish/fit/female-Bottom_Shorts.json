@@ -1,0 +1,49 @@
+{
+  "gender": "female",
+  "file": "Bottom_Shorts_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\Female_Models\\Bottom_Shorts_Female.glb",
+  "sha256": "0930a43d8f3ff94a2c58debe64c40f3ff237632450481a5730de7841e51cde40",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 3488,
+  "inside": 0,
+  "minGapMM": 3.7266509432929267,
+  "maxGapMM": 19.974453449711188,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 1,
+  "supportVertices": 3488,
+  "supportRegionMinimumY": 0.6980718970298767,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.94988,
+    0.54138,
+    0.54138
+  ],
+  "targetMin": 0.54138,
+  "targetMax": 0.94988,
+  "bbox": {
+    "min": [
+      -0.22835594415664673,
+      0.6980718970298767,
+      -0.1731591820716858
+    ],
+    "max": [
+      0.22826801240444183,
+      1.0107203722000122,
+      0.10660787671804428
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "pelvis",
+      "shin.L",
+      "shin.R"
+    ],
+    "maxGapMM": 80
+  },
+  "pass": true,
+  "status": "passed"
+}

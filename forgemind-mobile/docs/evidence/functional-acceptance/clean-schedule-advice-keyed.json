@@ -1,0 +1,110 @@
+{
+  "http": 200,
+  "status": "available",
+  "data": {
+    "approaches": [
+      {
+        "piece": "p0",
+        "approach": "COMMISSION",
+        "reason": "The prop is missing and its specifications are unknown, making DIY construction or purchase risky for a beginner. Commissioning ensures a professional creates a ready-to-use accessory that meets the required standards without requiring your own fabrication skills."
+      }
+    ],
+    "tasks": [
+      {
+        "key": "t1_find_artisan",
+        "piece": "p0",
+        "title": "Identify suitable artisans or prop makers",
+        "phase": "Planning",
+        "hours": 3,
+        "dependencies": [],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t2_request_quotes",
+        "piece": "p0",
+        "title": "Contact artisans and request detailed quotes",
+        "phase": "Planning",
+        "hours": 2,
+        "dependencies": [
+          "t1_find_artisan"
+        ],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t3_select_vendor",
+        "piece": "p0",
+        "title": "Compare quotes, review portfolios, and select vendor",
+        "phase": "Planning",
+        "hours": 2,
+        "dependencies": [
+          "t2_request_quotes"
+        ],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t4_define_specifications",
+        "piece": "p0",
+        "title": "Provide detailed specifications (size, material, thickness) to the chosen vendor",
+        "phase": "Design",
+        "hours": 2,
+        "dependencies": [
+          "t3_select_vendor"
+        ],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t5_approve_design",
+        "piece": "p0",
+        "title": "Review and approve the vendor's design mock‑up or prototype",
+        "phase": "Design",
+        "hours": 1,
+        "dependencies": [
+          "t4_define_specifications"
+        ],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t6_production",
+        "piece": "p0",
+        "title": "Vendor manufactures the prop",
+        "phase": "Production",
+        "hours": null,
+        "dependencies": [
+          "t5_approve_design"
+        ],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t7_receive_and_inspect",
+        "piece": "p0",
+        "title": "Receive the finished prop and inspect for completeness and quality",
+        "phase": "Delivery",
+        "hours": 1,
+        "dependencies": [
+          "t6_production"
+        ],
+        "materials": [],
+        "tools": []
+      },
+      {
+        "key": "t8_test_wear",
+        "piece": "p0",
+        "title": "Test‑wear the prop to verify fit and functionality",
+        "phase": "Verification",
+        "hours": 1,
+        "dependencies": [
+          "t7_receive_and_inspect"
+        ],
+        "materials": [],
+        "tools": []
+      }
+    ]
+  },
+  "attempts": 1
+}

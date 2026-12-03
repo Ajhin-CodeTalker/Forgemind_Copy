@@ -1,0 +1,126 @@
+{
+  "pass": true,
+  "rows": [
+    {
+      "id": "bob-female",
+      "gender": "female",
+      "loads": true,
+      "attached": "head",
+      "recolor": true,
+      "sway": true,
+      "toggleOff": true,
+      "reducedMotion": true,
+      "proceduralFallback": true,
+      "twoToneFallback": true,
+      "forcedFailureFallback": true,
+      "screenshot": "live-verified/bob-female.png"
+    },
+    {
+      "id": "bob-male",
+      "gender": "male",
+      "loads": true,
+      "attached": "head",
+      "recolor": true,
+      "sway": true,
+      "toggleOff": true,
+      "reducedMotion": true,
+      "proceduralFallback": true,
+      "twoToneFallback": true,
+      "forcedFailureFallback": true,
+      "screenshot": "live-verified/bob-male.png"
+    },
+    {
+      "id": "long_straight-female",
+      "gender": "female",
+      "loads": true,
+      "attached": "head",
+      "recolor": true,
+      "sway": true,
+      "toggleOff": true,
+      "reducedMotion": true,
+      "proceduralFallback": true,
+      "twoToneFallback": true,
+      "forcedFailureFallback": true,
+      "screenshot": "live-verified/long_straight-female.png"
+    },
+    {
+      "id": "long_straight-male",
+      "gender": "male",
+      "loads": true,
+      "attached": "head",
+      "recolor": true,
+      "sway": true,
+      "toggleOff": true,
+      "reducedMotion": true,
+      "proceduralFallback": true,
+      "twoToneFallback": true,
+      "forcedFailureFallback": true,
+      "screenshot": "live-verified/long_straight-male.png"
+    },
+    {
+      "id": "template-female",
+      "gender": "female",
+      "loads": true,
+      "attached": "head",
+      "recolor": true,
+      "sway": true,
+      "toggleOff": true,
+      "reducedMotion": true,
+      "proceduralFallback": true,
+      "twoToneFallback": true,
+      "forcedFailureFallback": true,
+      "screenshot": "live-verified/template-female.png"
+    },
+    {
+      "id": "template-male",
+      "gender": "male",
+      "loads": true,
+      "attached": "head",
+      "recolor": true,
+      "sway": true,
+      "toggleOff": true,
+      "reducedMotion": true,
+      "proceduralFallback": true,
+      "twoToneFallback": true,
+      "forcedFailureFallback": true,
+      "screenshot": "live-verified/template-male.png"
+    }
+  ],
+  "appErrors": 0,
+  "normalBrowserNetworkErrors": 0,
+  "forcedBrowserNetworkErrors": 6,
+  "blockedNotSelectable": true,
+  "originals": [
+    {
+      "file": "forgemind-ai/chracters_datasets/Male_3D_Model/3D_Model_Male_V2.blend",
+      "sha256": "b0a6bc0d472fc6369d5fb511ad5a8fd1c43c2d7a2ed607654b7b75fe4c72fb3a",
+      "unchanged": true
+    },
+    {
+      "file": "forgemind-ai/chracters_datasets/Female_3D_Model/3D_Model_Female_V2_Verify_Tested_Working.blend",
+      "sha256": "ae8b7cfed33b98f4674705097940181a67691bee6e2580e131ea3b3d0a8f3695",
+      "unchanged": true
+    },
+    {
+      "file": "forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Male_Wig_Default.png",
+      "sha256": "ea712f41291c9eb28f56a2b3362ba871407de8e38b6ac5c347622a0fcdacbccd",
+      "unchanged": true
+    },
+    {
+      "file": "forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Male_Wig_Template.png",
+      "sha256": "7f3f32cac2e5e6164cb8129f476db7ea5907c4ae9d335449bc4d7599d39b4bac",
+      "unchanged": true
+    },
+    {
+      "file": "forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Female_Wig_Default.png",
+      "sha256": "ad6599af1b59b392dde00756ea7b0b3a77646f9eaf49433007d25610e9771791",
+      "unchanged": true
+    },
+    {
+      "file": "forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Female_Wig_Template.png",
+      "sha256": "d15356ec1a052f0c23ab0573f829f57eba4d1d851b0e95714a7bfae0b123a1bf",
+      "unchanged": true
+    }
+  ],
+  "native": "UNTESTED"
+}

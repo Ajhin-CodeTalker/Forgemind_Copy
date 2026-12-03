@@ -1,0 +1,14 @@
+{
+  "schedule": {
+    "scheduled": 6,
+    "first_due": "2026-12-14",
+    "last_due": "2026-12-18"
+  },
+  "inventory": {
+    "attire_id": "555622ac-d2ef-4857-abbb-c15192148086",
+    "auto_categorized_type": "top",
+    "auto_categorized_color": "Yellow",
+    "version": 4
+  },
+  "category_constraint_checked": true
+}

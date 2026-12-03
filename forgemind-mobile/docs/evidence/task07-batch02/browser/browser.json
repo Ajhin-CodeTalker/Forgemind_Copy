@@ -1,0 +1,280 @@
+{
+  "synthetic": true,
+  "live_provider": false,
+  "results": [
+    {
+      "name": "No automatic analysis on opening reference",
+      "pass": true
+    },
+    {
+      "name": "Decline sends zero images",
+      "pass": true
+    },
+    {
+      "name": "No send without artwork attestation",
+      "pass": true
+    },
+    {
+      "name": "Explicit consent invokes intercepted fixture only",
+      "pass": true
+    },
+    {
+      "name": "Analysis does not overwrite confirmed components",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 360",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 375",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "Proposal no overflow 1366",
+      "pass": true
+    },
+    {
+      "name": "Add-only draft preserves stable existing component",
+      "pass": true
+    },
+    {
+      "name": "Rename/material substitution retain AI provenance and correction history",
+      "pass": true
+    },
+    {
+      "name": "Canceled confirmation stays draft",
+      "pass": true
+    },
+    {
+      "name": "Explicit final confirmation persists",
+      "pass": true
+    },
+    {
+      "name": "Reopen retains overview and user values",
+      "pass": true
+    },
+    {
+      "name": "Offline analysis failure preserves confirmed values",
+      "pass": true
+    },
+    {
+      "name": "Budget opens at 320px",
+      "pass": true
+    },
+    {
+      "name": "Budget fits at 320px",
+      "pass": true
+    },
+    {
+      "name": "Character match opens at 320px",
+      "pass": true
+    },
+    {
+      "name": "Character match fits at 320px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials opens at 320px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials fits at 320px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks opens at 320px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks fits at 320px",
+      "pass": true
+    },
+    {
+      "name": "Budget opens at 360px",
+      "pass": true
+    },
+    {
+      "name": "Budget fits at 360px",
+      "pass": true
+    },
+    {
+      "name": "Character match opens at 360px",
+      "pass": true
+    },
+    {
+      "name": "Character match fits at 360px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials opens at 360px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials fits at 360px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks opens at 360px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks fits at 360px",
+      "pass": true
+    },
+    {
+      "name": "Budget opens at 375px",
+      "pass": true
+    },
+    {
+      "name": "Budget fits at 375px",
+      "pass": true
+    },
+    {
+      "name": "Character match opens at 375px",
+      "pass": true
+    },
+    {
+      "name": "Character match fits at 375px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials opens at 375px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials fits at 375px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks opens at 375px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks fits at 375px",
+      "pass": true
+    },
+    {
+      "name": "Budget opens at 390px",
+      "pass": true
+    },
+    {
+      "name": "Budget fits at 390px",
+      "pass": true
+    },
+    {
+      "name": "Character match opens at 390px",
+      "pass": true
+    },
+    {
+      "name": "Character match fits at 390px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials opens at 390px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials fits at 390px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks opens at 390px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks fits at 390px",
+      "pass": true
+    },
+    {
+      "name": "Budget opens at 768px",
+      "pass": true
+    },
+    {
+      "name": "Budget fits at 768px",
+      "pass": true
+    },
+    {
+      "name": "Character match opens at 768px",
+      "pass": true
+    },
+    {
+      "name": "Character match fits at 768px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials opens at 768px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials fits at 768px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks opens at 768px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks fits at 768px",
+      "pass": true
+    },
+    {
+      "name": "Budget opens at 1366px",
+      "pass": true
+    },
+    {
+      "name": "Budget fits at 1366px",
+      "pass": true
+    },
+    {
+      "name": "Character match opens at 1366px",
+      "pass": true
+    },
+    {
+      "name": "Character match fits at 1366px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials opens at 1366px",
+      "pass": true
+    },
+    {
+      "name": "Attire & materials fits at 1366px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks opens at 1366px",
+      "pass": true
+    },
+    {
+      "name": "Build & tasks fits at 1366px",
+      "pass": true
+    },
+    {
+      "name": "Browser Back restores Planning on app origin",
+      "pass": true
+    },
+    {
+      "name": "Browser Forward restores dashboard on app origin",
+      "pass": true
+    },
+    {
+      "name": "No uncaught browser errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "interceptedAnalysisRequests": 2
+}

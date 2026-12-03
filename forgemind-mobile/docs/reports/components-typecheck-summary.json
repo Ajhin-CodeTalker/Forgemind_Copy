@@ -1,0 +1,8 @@
+{
+  "scope": "App.tsx, index.ts, src/**/*.ts, src/**/*.tsx; original tsconfig excludes retained",
+  "command": "node node_modules/typescript/bin/tsc --noEmit --pretty false -p docs/reports/components-tsconfig.json",
+  "beforeErrors": 13,
+  "afterErrors": 13,
+  "identical": true,
+  "changedFileErrors": []
+}

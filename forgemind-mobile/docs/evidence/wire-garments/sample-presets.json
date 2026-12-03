@@ -1,0 +1,7 @@
+[
+  {"id":"luck","gender":"male","slots":{"top":{"on":true,"garment":"Top LongSleeve","color":"#27893d"},"bottom":{"on":true,"garment":"Bottom Shorts","color":"#403022"},"shoes":{"on":true,"color":"#403022"},"gloves":{"on":false}},"missing":"Cape, tunic cut, collar, trim, props, patterns"},
+  {"id":"dmon","gender":"female","slots":{"top":{"on":true,"garment":"Top LongSleeve","color":"#7434a0"},"bottom":{"on":true,"garment":"Bottom Pants","color":"#16121e"},"shoes":{"on":true,"color":"#16121e"},"gloves":{"on":true,"color":"#7434a0"}},"missing":"Continuous bodysuit, tights, trim, props, patterns; female real assets pending"},
+  {"id":"anya","gender":"female","slots":{"top":{"on":true,"garment":"Dress Long","color":"#151515"},"bottom":{"on":false},"shoes":{"on":true,"color":"#151515"},"gloves":{"on":false}},"missing":"Real female dress pending; gold trim, tights, props, child proportions. Adult body mismatch; new-body dress length blocked"},
+  {"id":"white-ponytail-jacket","gender":"female","slots":{"top":{"on":true,"garment":"Top LongSleeve","color":"#eeeeee"},"bottom":{"on":true,"garment":"Bottom Pants","color":"#383838"},"shoes":{"on":true,"color":"#eeeeee"},"gloves":{"on":false}},"missing":"Jacket opening, high collar, flared coat, leg warmers, trim, props, patterns; wig outside scope"},
+  {"id":"inosuke","gender":"male","slots":{"top":{"on":false},"bottom":{"on":true,"garment":"Bottom Pants","color":"#483626"},"shoes":{"on":false},"gloves":{"on":false}},"missing":"Baggy pants, fur belt, boar mask, swords, patterns"}
+]

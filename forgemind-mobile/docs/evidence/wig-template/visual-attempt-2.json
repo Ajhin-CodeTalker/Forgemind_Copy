@@ -1,0 +1,10 @@
+{
+  "attempt": 2,
+  "genders": ["Male", "Female"],
+  "geometricGate": "ready",
+  "visualTarget": "procedural first draft accepted",
+  "status": "ready",
+  "findings": ["Broad cap exposure covered", "Layered flat tapered roof-tile locks and center part visible", "Approximate jaw-length silhouette fits real V2 heads", "Root seams, repeated lock shapes and overlap remain visible; hand polish needed"],
+  "evidence": ["preview/template-attempt2-male-front.png", "preview/template-attempt2-male-back.png", "preview/template-attempt2-female-side.png"],
+  "notCertified": ["Exact likeness to AI reference", "Triangle intersections between hair layers", "Posed deformation", "Native display"]
+}

@@ -1,0 +1,14 @@
+{
+  "evidence_kind": "Executed current-session synthetic provider smoke request; no personal project or image sent",
+  "configured_model": "gemini-3.5-flash",
+  "model_configuration_status": "unconfirmed",
+  "configured_key_present": true,
+  "vlm_enabled": true,
+  "planning_enabled_in_saved_configuration": false,
+  "smoke_request_overrode_flag_only_for_that_process": true,
+  "sandboxed_attempt": "unavailable; one attempt reported",
+  "approved_network_retry": "timeout",
+  "live_structured_response_verified": false,
+  "key_values_logged": false,
+  "http_status": null
+}

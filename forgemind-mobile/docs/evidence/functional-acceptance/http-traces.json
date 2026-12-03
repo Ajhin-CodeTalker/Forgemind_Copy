@@ -1,0 +1,3022 @@
+[
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/outfit/materials/catalog",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/costume-analysis",
+    "status": 503
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/add_expense",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/edit_expense",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/delete_expense",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/add_expense",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/rebalance",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/accept",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/outfit/materials/catalog",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/build-proposal",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/build-proposal",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/build-proposal",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/build-proposal",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/build-proposal",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/build-proposal",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/build-proposal",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/set_confirmed_price",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/rebalance",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/cheaper_quote",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/rebalance",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/accept",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/set_confirmed_price",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/rebalance",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/accept",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/build-proposal",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/build-proposal",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/build-proposal",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/outfit/materials/catalog",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794306810806-mrbkuozops",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794548257646-ml32ila9ypg",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794548252293-8l1a023511d",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794548247555-l4986k77w3r",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794548262594-rqj9ks7qdnd",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794548239968-s5irxl4nyeo",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794444180191-gw3xeklo9qe",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 413
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/outfit/materials/catalog",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/costume-analysis",
+    "status": 502
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context",
+    "status": 401
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9/set_ceiling",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/3cb781f1-24d3-4aae-a352-a14756ed64c9",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/proj-1794547142494-tszmetug20a",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/outfit/materials/catalog",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/outfit/materials/catalog",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/costume-analysis",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548243853-ndv9d9v4lna",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/planning/preview",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/api/outfit/materials",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "path": "/project-context",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/planning/linked/proj-1794548237127-a0jbc4zcn6n",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "path": "/api/outfit/materials/catalog",
+    "status": 200
+  }
+]

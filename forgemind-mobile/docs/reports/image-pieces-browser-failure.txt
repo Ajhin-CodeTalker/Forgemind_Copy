@@ -1,0 +1,61 @@
+Planning
+
+PROJECT WORKSPACE
+Suggestion review fixture
+Your planning workspace · beginner · Target 2026-12-20
+Suggestions use this project's confirmed information. Review changes before saving.
+
+Project guide
+
+Budget
+
+Character match
+
+Attire & materials
+
+Build & tasks
+
+3D preview
+
+Project information
+From reference to materials
+Attire analysis
+Find the pieces in your reference. Review suggestions before saving.
+Online analysis is available.
+Analyze attire
+Add pieces by hand
+More options
+⌄
+About this analysis
+⌄
+Recommend approved catalog materials
+User wig
+⌄
+
+
+
+Home
+
+
+Projects
+
+
+Plan
+
+
+Market
+
+
+You
+
+Send this image for analysis?
+To find the costume pieces in your picture, ForgeMind sends it through our server to Groq, an AI company that processes it in the United States. Groq says it does not keep requests by default, except short-term records (up to 30 days) it may keep to fix errors or check for abuse. You can say No. Then you enter the pieces yourself.
+
+Only send drawn character art. Never send a photo of a real person.
+
+You will be asked every time.
+
+This request sends the saved illustration plus your skill level and available tool names to Groq for costume description/material/construction proposals. Do not include personal or confidential information. No financial prices or construction times are requested. Decline keeps manual entry available.
+I confirm that this is drawn character artwork and not a photograph of a real person.
+Decline
+Send costume reference

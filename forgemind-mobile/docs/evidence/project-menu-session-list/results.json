@@ -1,0 +1,420 @@
+{
+  "isolated_fixture": true,
+  "results": [
+    {
+      "name": "My Projects opens reusable confirmation",
+      "pass": true
+    },
+    {
+      "name": "Confirmation names selected project",
+      "pass": true
+    },
+    {
+      "name": "Cancel preserves project and sends no deletion",
+      "pass": true
+    },
+    {
+      "name": "Menu fits viewport 320 light",
+      "pass": true
+    },
+    {
+      "name": "Menu click leaves project list active",
+      "pass": true
+    },
+    {
+      "name": "Menu fits viewport 390 light",
+      "pass": true
+    },
+    {
+      "name": "Menu click leaves project list active",
+      "pass": true
+    },
+    {
+      "name": "Menu fits viewport 802 light",
+      "pass": true
+    },
+    {
+      "name": "Menu click leaves project list active",
+      "pass": true
+    },
+    {
+      "name": "Menu fits viewport 1366 light",
+      "pass": true
+    },
+    {
+      "name": "Menu click leaves project list active",
+      "pass": true
+    },
+    {
+      "name": "Menu fits viewport 320 dark",
+      "pass": true
+    },
+    {
+      "name": "Menu click leaves project list active",
+      "pass": true
+    },
+    {
+      "name": "Menu fits viewport 390 dark",
+      "pass": true
+    },
+    {
+      "name": "Menu click leaves project list active",
+      "pass": true
+    },
+    {
+      "name": "Menu fits viewport 802 dark",
+      "pass": true
+    },
+    {
+      "name": "Menu click leaves project list active",
+      "pass": true
+    },
+    {
+      "name": "Menu fits viewport 1366 dark",
+      "pass": true
+    },
+    {
+      "name": "Menu click leaves project list active",
+      "pass": true
+    },
+    {
+      "name": "Menu remains within short scrolling viewport",
+      "pass": true
+    },
+    {
+      "name": "Escape dismisses contextual menu",
+      "pass": true
+    },
+    {
+      "name": "Server failure retains project and supports retry",
+      "pass": true
+    },
+    {
+      "name": "Deletion returns to My Projects",
+      "pass": true
+    },
+    {
+      "name": "Each confirmed attempt sends exactly one server request",
+      "pass": true
+    },
+    {
+      "name": "Deleted project disappears",
+      "pass": true
+    },
+    {
+      "name": "Success message identifies deleted project",
+      "pass": true
+    },
+    {
+      "name": "Reload does not resurrect project",
+      "pass": true
+    },
+    {
+      "name": "Reference review removed",
+      "pass": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    },
+    {
+      "method": "DELETE",
+      "path": "/project-context/proj-task04b-ui"
+    },
+    {
+      "method": "DELETE",
+      "path": "/project-context/proj-task04b-ui"
+    },
+    {
+      "path": "/marketplace/listings",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/listings/mine",
+      "method": "GET"
+    },
+    {
+      "path": "/auth/me",
+      "method": "GET"
+    },
+    {
+      "path": "/inventory",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/threads",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/chat/unread-count",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/sent",
+      "method": "GET"
+    },
+    {
+      "path": "/marketplace/offers/received",
+      "method": "GET"
+    },
+    {
+      "path": "/project-context/deleted/list",
+      "method": "GET"
+    }
+  ]
+}

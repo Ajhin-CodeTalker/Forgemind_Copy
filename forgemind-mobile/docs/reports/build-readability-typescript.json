@@ -1,0 +1,9 @@
+{
+  "command": "npx tsc --noEmit",
+  "beforeExit": 1,
+  "afterExit": 1,
+  "beforeErrors": 262,
+  "afterErrors": 262,
+  "identical": true,
+  "changedSourceErrors": []
+}

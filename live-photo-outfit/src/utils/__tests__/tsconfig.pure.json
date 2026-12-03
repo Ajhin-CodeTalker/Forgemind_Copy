@@ -1,0 +1,40 @@
+{
+  "_comment": "Compiles only the pure-logic rule modules so run-pure-logic-tests.mjs can execute them under plain node. No JSX, no react-native, no expo — if a module cannot compile here it is not pure logic.",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "moduleResolution": "bundler",
+    "outDir": "../../../.purity-build",
+    "rootDir": "../..",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "../listingCreate.ts",
+    "../logisticsRules.ts",
+    "../offerRules.ts",
+    "../listingScreener.ts",
+    "../formatCurrency.ts",
+    "../dateHelpers.ts",
+    "../colorNames.ts",
+    "../colorSpace.ts",
+    "../warningMessages.ts",
+    "../migrateBriefsToProjects.ts",
+    "../projectUpdates.ts",
+    "../../constants/marketplaceCategories.ts",
+    "../../types/logistics.ts",
+    "../../types/offers.ts",
+    "../../types/marketplace.ts",
+    "../../types/planningBrief.ts",
+    "../../types/projects.ts",
+    "../../data/outfitPalette.json",
+    "../../data/colorLabels.json",
+    "../projectNextSteps.ts",
+    "../itemIdentity.ts",
+    "../../config/planningCapabilities.ts"
+  ]
+}

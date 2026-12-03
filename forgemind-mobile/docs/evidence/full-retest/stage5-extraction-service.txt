@@ -1,0 +1,71 @@
+STAGE 5: EXTRACTION SERVICE
+===========================
+
+Models Located:
+- pose_landmarker_lite.task: forgemind-ai/models/reference/pose_landmarker_lite.task (5,777,746 bytes) ✓
+- pytorch_model.bin: forgemind-ai/models/reference/clip/pytorch_model.bin (605,247,071 bytes) ✓
+- segformer: forgemind-ai/models/reference/models--mattmdjaga--segformer_b2_clothes/ (uses .safetensors) ✓
+
+Service Startup:
+Command: .venv/Scripts/python.exe src/reference_api.py
+Port: 5055 (http://0.0.0.0:5055)
+Status: RUNNING (terminal 8)
+
+Model Load Output:
+Loading weights:   0%| | 0/380 [00:00<?, ?it/s
+Loading weights:  40%|▍| 153/380 [00:00<00:00,
+Loading weights: 100%|█| 380/380 [00:00<00:00,
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Loading weights: 100%|█| 398/398 [00:00<00:00,
+Running on http://127.0.0.1:5055
+Press CTRL+C to quit
+
+Health Check: http://localhost:5055/api/health
+
+Health Endpoint Response:
+Status: 200 OK
+Body:
+{
+  "schema_version": 1,
+  "segmentation_loaded": true,
+  "pose_loaded": true,
+  "style_loaded": true,
+  "model_status": {
+    "pose": {"loaded": true, "reason": null},
+    "segmentation": {"loaded": true, "reason": null},
+    "style": {"loaded": true, "reason": null}
+  },
+  "models": {
+    "pose": "MediaPipe pose_landmarker_lite float16",
+    "segmentation": "mattmdjaga/segformer_b2_clothes",
+    "style": "openai/clip-vit-base-patch32"
+  },
+  "warnings": []
+}
+
+RESULT: ✓ PASS - All 3 models loaded, service responding on port 5055
+
+Now testing CORS and negative test (Expo without EXPO_PUBLIC_EXTRACTION_URL)...
+
+CORS Verification:
+Command: Invoke-WebRequest -Uri http://localhost:5055/api/health -Method OPTIONS -Headers @{"Origin"="http://localhost:8081"}
+Status: 200 OK
+CORS Headers:
+  Access-Control-Allow-Origin: http://localhost:8081
+  Access-Control-Allow-Methods: DELETE, GET, HEAD, OPTIONS, PATCH, POST, PUT
+
+RESULT: ✓ PASS - CORS properly configured for Expo origins
+
+Expo Web Startup:
+Port: 8097
+Status: RUNNING (terminal 7)
+Backend Health: http://localhost:3000/health reachable in 288ms
+Bundle: 1630 modules in 1498ms
+
+Stage 5 Status: ✓ PASS
+- Models present and verified (pose 5.8MB, pytorch 605MB)
+- Service running on port 5055
+- Health endpoint returns 200 with all 3 models loaded
+- CORS configured correctly
+
+Now proceeding to Stage 6 live UI tests...

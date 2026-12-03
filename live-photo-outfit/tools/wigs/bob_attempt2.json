@@ -1,0 +1,79 @@
+{
+  "id": "bob",
+  "version": 1,
+  "attributes": {
+    "overallLength": 0.85,
+    "volume": 1,
+    "silhouette": "straight",
+    "parting": "center",
+    "fringeType": "center-parted",
+    "structure": "loose",
+    "tipShape": "soft-point"
+  },
+  "layers": [
+    {
+      "name": "Wig_Back",
+      "lockCount": 14,
+      "length": 1.1,
+      "width": 0.7,
+      "taper": 0.025,
+      "rootOffset": 0,
+      "tilt": 0,
+      "spread": 0,
+      "curl": 0,
+      "seed": 0,
+      "rootPolar": 0.65,
+      "azimuthStart": 0.9,
+      "azimuthEnd": 5.383185307,
+      "clearance": 0.015
+    },
+    {
+      "name": "Wig_Mid",
+      "lockCount": 14,
+      "length": 1.05,
+      "width": 0.74,
+      "taper": 0.025,
+      "rootOffset": 0,
+      "tilt": 0,
+      "spread": 0,
+      "curl": 0,
+      "seed": 0,
+      "rootPolar": 0.4,
+      "azimuthStart": 0.7,
+      "azimuthEnd": 5.583185307,
+      "clearance": 0.02
+    },
+    {
+      "name": "Wig_Top",
+      "lockCount": 14,
+      "length": 1.2352941176470589,
+      "width": 0.78,
+      "taper": 0.025,
+      "rootOffset": 0,
+      "tilt": 0,
+      "spread": 0,
+      "curl": 0,
+      "seed": 0,
+      "rootPolar": 0.08,
+      "azimuthStart": 0,
+      "azimuthEnd": 6.283185307,
+      "clearance": 0.025
+    },
+    {
+      "name": "Wig_Fringe",
+      "lockCount": 8,
+      "length": 1.1764705882352942,
+      "width": 1.15,
+      "taper": 0.025,
+      "rootOffset": 0,
+      "tilt": 0,
+      "spread": 0,
+      "curl": 0,
+      "seed": 0,
+      "rootPolar": 0.16,
+      "azimuthStart": -0.95,
+      "azimuthEnd": 0.95,
+      "clearance": 0.03
+    }
+  ]
+}

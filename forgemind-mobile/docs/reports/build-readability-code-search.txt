@@ -1,0 +1,6 @@
+rg -n "[A-Za-z]+-[0-9]+-[A-Za-z0-9]+|sourcing|in_progress|pending" src/screens/cosplayer/ProjectPlanningScreen.tsx src/components/DynamicPlanPanel.tsx src/components/ProposalHistoryPanel.tsx
+
+src/components/DynamicPlanPanel.tsx:106:      <View style={{height:52,overflow:'hidden'}}><ScrollView horizontal contentContainerStyle={{flexDirection:'row',gap:8}}>{(['all','pending','in_progress','completed'] as const).map(value=><Button key={value} sentenceCase title={value==='all'?'All':value==='pending'?'To do':buildLabel(value)} variant={filter===value?'primary':'tertiary'} onPress={()=>{setFilter(value);setAll(false);}} />)}</ScrollView></View>
+src/components/DynamicPlanPanel.tsx:136:          {task.status==='completed'||task.status==='skipped'?<Button sentenceCase title={task.status==='skipped'?'Restore task':'Reopen task'} variant="secondary" onPress={()=>projects.setTaskStatus(task.task_id,'pending')}/>:<Button sentenceCase title="Reject task" variant="tertiary" onPress={()=>setRejectTask(task.task_id)}/>}
+
+Result: no matching literal IDs. Two internal state matches; filters show friendly labels and reopen still saves pending. Browser-visible text is checked separately.

@@ -1,0 +1,783 @@
+{
+  "weekly_hours": 10,
+  "buffer_days": 2,
+  "before": [
+    {
+      "task_id": "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-research",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Review Simple tunic reference, construction method and required tools",
+      "task_order": 1,
+      "status": "skipped",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": null,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T05:39:53.171Z",
+          "reason": "Superseded by reviewed plan",
+          "status": "pending"
+        }
+      ],
+      "dependencies": [],
+      "phase": "research",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": false,
+      "superseded_at": "2026-11-13T05:39:53.171Z",
+      "planning_source": "rules",
+      "superseded_reason": "Approved dynamic re-plan",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:14:17.255Z"
+    },
+    {
+      "task_id": "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-materials",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Prepare Simple tunic materials; check catalog handling notes and quantities",
+      "task_order": 2,
+      "status": "skipped",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": null,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T05:39:53.171Z",
+          "reason": "Superseded by reviewed plan",
+          "status": "pending"
+        }
+      ],
+      "dependencies": [
+        "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-research"
+      ],
+      "phase": "materials",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": false,
+      "superseded_at": "2026-11-13T05:39:53.171Z",
+      "planning_source": "rules",
+      "superseded_reason": "Approved dynamic re-plan",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:14:17.255Z"
+    },
+    {
+      "task_id": "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-design",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Design patterns or construction layout for Simple tunic",
+      "task_order": 3,
+      "status": "skipped",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": null,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T05:39:53.171Z",
+          "reason": "Superseded by reviewed plan",
+          "status": "pending"
+        }
+      ],
+      "dependencies": [
+        "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-materials"
+      ],
+      "phase": "design",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": false,
+      "superseded_at": "2026-11-13T05:39:53.171Z",
+      "planning_source": "rules",
+      "superseded_reason": "Approved dynamic re-plan",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:14:17.255Z"
+    },
+    {
+      "task_id": "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-mockup",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Test Simple tunic fit and technique on a mock-up or sample",
+      "task_order": 4,
+      "status": "skipped",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": null,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T05:39:53.171Z",
+          "reason": "Superseded by reviewed plan",
+          "status": "pending"
+        }
+      ],
+      "dependencies": [
+        "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-design"
+      ],
+      "phase": "mock-up",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": false,
+      "superseded_at": "2026-11-13T05:39:53.171Z",
+      "planning_source": "rules",
+      "superseded_reason": "Approved dynamic re-plan",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:14:17.255Z"
+    },
+    {
+      "task_id": "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-build",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Construct Simple tunic",
+      "task_order": 5,
+      "status": "skipped",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": null,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T05:39:53.171Z",
+          "reason": "Superseded by reviewed plan",
+          "status": "pending"
+        }
+      ],
+      "dependencies": [
+        "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-mockup"
+      ],
+      "phase": "construction",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": false,
+      "superseded_at": "2026-11-13T05:39:53.171Z",
+      "planning_source": "rules",
+      "superseded_reason": "Approved dynamic re-plan",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:14:17.255Z"
+    },
+    {
+      "task_id": "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-finish",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Finish Simple tunic and inspect edges, closures and durability",
+      "task_order": 6,
+      "status": "skipped",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": null,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T05:39:53.171Z",
+          "reason": "Superseded by reviewed plan",
+          "status": "pending"
+        }
+      ],
+      "dependencies": [
+        "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-build"
+      ],
+      "phase": "finishing",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": false,
+      "superseded_at": "2026-11-13T05:39:53.171Z",
+      "planning_source": "rules",
+      "superseded_reason": "Approved dynamic re-plan",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:14:17.255Z"
+    },
+    {
+      "task_id": "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-test",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Test-wear Simple tunic: comfort, mobility and attachment security",
+      "task_order": 7,
+      "status": "skipped",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": null,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T05:39:53.171Z",
+          "reason": "Superseded by reviewed plan",
+          "status": "pending"
+        }
+      ],
+      "dependencies": [
+        "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-finish"
+      ],
+      "phase": "testing",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": false,
+      "superseded_at": "2026-11-13T05:39:53.171Z",
+      "planning_source": "rules",
+      "superseded_reason": "Approved dynamic re-plan",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:14:17.255Z"
+    },
+    {
+      "task_id": "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-buffer",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Reserve time for Simple tunic corrections before 2026-12-20",
+      "task_order": 8,
+      "status": "skipped",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": null,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T05:39:53.171Z",
+          "reason": "Superseded by reviewed plan",
+          "status": "pending"
+        }
+      ],
+      "dependencies": [
+        "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-test"
+      ],
+      "phase": "buffer",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": false,
+      "superseded_at": "2026-11-13T05:39:53.171Z",
+      "planning_source": "rules",
+      "superseded_reason": "Approved dynamic re-plan",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:14:17.255Z"
+    },
+    {
+      "task_id": "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-pack",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Pack Simple tunic and its required care or repair items",
+      "task_order": 9,
+      "status": "skipped",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": null,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T05:39:53.171Z",
+          "reason": "Superseded by reviewed plan",
+          "status": "pending"
+        }
+      ],
+      "dependencies": [
+        "rules:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:accessory-1794548237592-87uqye8f5o8-buffer"
+      ],
+      "phase": "packing",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": false,
+      "superseded_at": "2026-11-13T05:39:53.171Z",
+      "planning_source": "rules",
+      "superseded_reason": "Approved dynamic re-plan",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:14:17.255Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_design_pattern",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Design pattern and measurements",
+      "task_order": 10,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [
+        "ruler",
+        "paper",
+        "pencil"
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T06:17:33.917Z",
+          "status": "pending",
+          "reason": "User edited task"
+        }
+      ],
+      "dependencies": [],
+      "phase": "design",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:17:33.917Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_acquire_fabric",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Acquire suitable fabric",
+      "task_order": 11,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": null,
+      "required_materials": [
+        "fabric (cotton or linen, approx. 1.5 m)"
+      ],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T06:17:34.227Z",
+          "status": "pending",
+          "reason": "User edited task"
+        }
+      ],
+      "dependencies": [
+        "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_design_pattern"
+      ],
+      "phase": "procurement",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:17:34.227Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_cut_fabric",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Cut fabric pieces according to pattern",
+      "task_order": 12,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": null,
+      "required_materials": [
+        "fabric (cut pieces)"
+      ],
+      "required_tools": [
+        "fabric scissors",
+        "rotary cutter (optional)",
+        "cutting mat"
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T06:17:34.414Z",
+          "status": "pending",
+          "reason": "User edited task"
+        }
+      ],
+      "dependencies": [
+        "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_acquire_fabric"
+      ],
+      "phase": "construction",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:17:34.414Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_sew_tunic",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Sew tunic pieces together",
+      "task_order": 13,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": null,
+      "required_materials": [
+        "thread (matching fabric)",
+        "fabric pieces"
+      ],
+      "required_tools": [
+        "sewing machine",
+        "hand needle",
+        "pins"
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T06:17:34.623Z",
+          "status": "pending",
+          "reason": "User edited task"
+        }
+      ],
+      "dependencies": [
+        "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_cut_fabric"
+      ],
+      "phase": "construction",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:17:34.623Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_finish_edges",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Finish edges (hem, neckline)",
+      "task_order": 14,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": null,
+      "required_materials": [
+        "fabric",
+        "thread"
+      ],
+      "required_tools": [
+        "sewing machine",
+        "hand needle",
+        "iron"
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T06:18:24.807Z",
+          "status": "pending",
+          "reason": "User edited task"
+        }
+      ],
+      "dependencies": [
+        "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_sew_tunic"
+      ],
+      "phase": "finishing",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:18:24.807Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_fitting_test",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Fit test and adjustments",
+      "task_order": 15,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": null,
+      "required_materials": [],
+      "required_tools": [
+        "mirror",
+        "measuring tape"
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T06:18:25.148Z",
+          "status": "pending",
+          "reason": "User edited task"
+        }
+      ],
+      "dependencies": [
+        "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_finish_edges"
+      ],
+      "phase": "testing",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:18:25.148Z"
+    }
+  ],
+  "after": [
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_design_pattern",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Design pattern and measurements",
+      "task_order": 10,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": "2026-12-14",
+      "required_materials": [],
+      "required_tools": [
+        "ruler",
+        "paper",
+        "pencil"
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T06:17:33.917Z",
+          "status": "pending",
+          "reason": "User edited task"
+        },
+        {
+          "at": "2026-11-13T06:18:25.398Z",
+          "status": "pending",
+          "reason": "User approved schedule: 10 hours/week, 2 buffer days."
+        }
+      ],
+      "dependencies": [],
+      "phase": "design",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:18:25.398Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_acquire_fabric",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Acquire suitable fabric",
+      "task_order": 11,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": "2026-12-15",
+      "required_materials": [
+        "fabric (cotton or linen, approx. 1.5 m)"
+      ],
+      "required_tools": [],
+      "history": [
+        {
+          "at": "2026-11-13T06:17:34.227Z",
+          "status": "pending",
+          "reason": "User edited task"
+        },
+        {
+          "at": "2026-11-13T06:18:25.398Z",
+          "status": "pending",
+          "reason": "User approved schedule: 10 hours/week, 2 buffer days."
+        }
+      ],
+      "dependencies": [
+        "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_design_pattern"
+      ],
+      "phase": "procurement",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:18:25.398Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_cut_fabric",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Cut fabric pieces according to pattern",
+      "task_order": 12,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": "2026-12-16",
+      "required_materials": [
+        "fabric (cut pieces)"
+      ],
+      "required_tools": [
+        "fabric scissors",
+        "rotary cutter (optional)",
+        "cutting mat"
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T06:17:34.414Z",
+          "status": "pending",
+          "reason": "User edited task"
+        },
+        {
+          "at": "2026-11-13T06:18:25.398Z",
+          "status": "pending",
+          "reason": "User approved schedule: 10 hours/week, 2 buffer days."
+        }
+      ],
+      "dependencies": [
+        "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_acquire_fabric"
+      ],
+      "phase": "construction",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:18:25.398Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_sew_tunic",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Sew tunic pieces together",
+      "task_order": 13,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": "2026-12-16",
+      "required_materials": [
+        "thread (matching fabric)",
+        "fabric pieces"
+      ],
+      "required_tools": [
+        "sewing machine",
+        "hand needle",
+        "pins"
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T06:17:34.623Z",
+          "status": "pending",
+          "reason": "User edited task"
+        },
+        {
+          "at": "2026-11-13T06:18:25.398Z",
+          "status": "pending",
+          "reason": "User approved schedule: 10 hours/week, 2 buffer days."
+        }
+      ],
+      "dependencies": [
+        "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_cut_fabric"
+      ],
+      "phase": "construction",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:18:25.398Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_finish_edges",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Finish edges (hem, neckline)",
+      "task_order": 14,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": "2026-12-17",
+      "required_materials": [
+        "fabric",
+        "thread"
+      ],
+      "required_tools": [
+        "sewing machine",
+        "hand needle",
+        "iron"
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T06:18:24.807Z",
+          "status": "pending",
+          "reason": "User edited task"
+        },
+        {
+          "at": "2026-11-13T06:18:25.398Z",
+          "status": "pending",
+          "reason": "User approved schedule: 10 hours/week, 2 buffer days."
+        }
+      ],
+      "dependencies": [
+        "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_sew_tunic"
+      ],
+      "phase": "finishing",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:18:25.398Z"
+    },
+    {
+      "task_id": "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_fitting_test",
+      "project_id": "proj-1794548237127-a0jbc4zcn6n",
+      "task_description": "Fit test and adjustments",
+      "task_order": 15,
+      "status": "pending",
+      "component_id": "accessory-1794548237592-87uqye8f5o8",
+      "generated": true,
+      "estimated_time_hours": 1,
+      "due_date": "2026-12-18",
+      "required_materials": [],
+      "required_tools": [
+        "mirror",
+        "measuring tape"
+      ],
+      "history": [
+        {
+          "at": "2026-11-13T06:18:25.148Z",
+          "status": "pending",
+          "reason": "User edited task"
+        },
+        {
+          "at": "2026-11-13T06:18:25.398Z",
+          "status": "pending",
+          "reason": "User approved schedule: 10 hours/week, 2 buffer days."
+        }
+      ],
+      "dependencies": [
+        "ai:proj-1794548237127-a0jbc4zcn6n:accessory-1794548237592-87uqye8f5o8:p0_finish_edges"
+      ],
+      "phase": "testing",
+      "locked": false,
+      "priority": "normal",
+      "user_edited": true,
+      "superseded_at": null,
+      "planning_source": "provider",
+      "superseded_reason": null,
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"Simple tunic\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",3000,[],[],null,null,null,{\"component_id\":\"accessory-1794548237592-87uqye8f5o8\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "created_at": "2026-11-13T06:14:17.255Z",
+      "updated_at": "2026-11-13T06:18:25.398Z"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+git diff --exit-code -- src/constants/marketplaceCategories.ts src/utils/__tests__/run-pure-logic-tests.mjs returned 0 before task commits; both pure-suite failing assertion inputs unchanged from starting HEAD 56f88d1.

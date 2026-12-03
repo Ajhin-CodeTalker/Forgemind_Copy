@@ -1,0 +1,49 @@
+{
+  "gender": "female",
+  "file": "Bottom_Tights_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Female\\Bottom_Tights_Female.glb",
+  "sha256": "ccb27973d0e63c1f622fe2d4b3a64043a2fcbe85f1d00daf89925d044c71b124",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 24709,
+  "inside": 99,
+  "minGapMM": 0.1423818682384734,
+  "maxGapMM": 10.00018330223873,
+  "triangleCrossingPairs": 175,
+  "supportFraction": 1,
+  "supportVertices": 24709,
+  "supportRegionMinimumY": 0.06788577884435654,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.0665,
+    1.007
+  ],
+  "targetMin": 0.0665,
+  "targetMax": 1.007,
+  "bbox": {
+    "min": [
+      -0.4431152641773224,
+      0.06788577884435654,
+      -0.17315925657749176
+    ],
+    "max": [
+      0.44267258048057556,
+      1.0099382400512695,
+      0.10641014575958252
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "bottom",
+    "mode": "shell",
+    "range": [
+      0.035,
+      0.53
+    ],
+    "maxGapMM": 60
+  },
+  "pass": false,
+  "status": "failed"
+}

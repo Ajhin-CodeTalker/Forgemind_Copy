@@ -1,0 +1,19 @@
+✔ character matching uses actual inventory, filters unavailable/foreign rows and never invents prices (3.2513ms)
+✔ catalog ranking returns no match, deduplicates variants and responds to skill/deadline (0.5089ms)
+✔ native byte signature rejects mislabeled HEIC, oversized, invalid and preserves actual PNG MIME (0.3722ms)
+✔ existing material catalog reuses confirmed supplied cues and no invented supplier prices (8.7126ms)
+✔ build request whitelists minimal context and supports four approaches without source IDs/photos (1.4782ms)
+✔ planning context includes only available owned-account inventory and real ledger amounts (3.4322ms)
+✔ provider response rejects duplicates, invalid references and circular dependencies (0.4466ms)
+✔ selective MAKE to BUY supersedes only affected unfinished generated tasks and preserves completed/manual/edited/other tasks (2.9826ms)
+✔ reject proposal leaves all tasks intact; stale and protected-task tampering rejected (0.694ms)
+✔ schedule requires actual availability, validates cycles and marks deadline risk without invented shipping (0.4071ms)
+✔ manual reorder actually swaps visible order even when legacy order numbers tie and preserves IDs/progress (0.7431ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 482.5987

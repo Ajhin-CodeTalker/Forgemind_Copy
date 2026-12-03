@@ -1,0 +1,1193 @@
+[
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 223,
+    "control": "Button",
+    "label": "\"Edit project brief\"",
+    "does": "onPress: {onEditProject}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 224,
+    "control": "Button",
+    "label": "\"Open planning\"",
+    "does": "onPress: {() => onOpenPlanning?.()}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 226,
+    "control": "Button",
+    "label": "\"Choose character\"",
+    "does": "onPress: {() => onChooseCharacter(projectId, project.project_name)}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 252,
+    "control": "Button",
+    "label": "\"Review build and task proposals\"",
+    "does": "onPress: {()=>onOpenPlanning('build')}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 266,
+    "control": "Button",
+    "label": "{tool.action}",
+    "does": "onPress: {()=>onOpenPlanning(tool.key)}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 275,
+    "control": "Button",
+    "label": "\"Reload component information\"",
+    "does": "onPress: {shared.reload}",
+    "should": "Reload the existing saved information"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 276,
+    "control": "Button",
+    "label": "\"Open saved component review\"",
+    "does": "onPress: {() => onCheckPieces(projectId)}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 285,
+    "control": "Button",
+    "label": "\"Open full planner\"",
+    "does": "onPress: {() => onOpenPlanning?.()}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 301,
+    "control": "Button",
+    "label": "\"Unlink\"",
+    "does": "onPress: {() => handleLinkEvent(null)}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 309,
+    "control": "Button",
+    "label": "\"Meetups\"",
+    "does": "onPress: {() => onOpenMeetups(linkedEvent.id)}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 327,
+    "control": "TouchableOpacity",
+    "label": "(dynamic or child label)",
+    "does": "onPress: {() => handleLinkEvent(event.id)}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 339,
+    "control": "Button",
+    "label": "\"Cancel\"",
+    "does": "onPress: {() => setShowEventPicker(false)}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 347,
+    "control": "Button",
+    "label": "\"Link Event\"",
+    "does": "onPress: {() => setShowEventPicker(true)}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 369,
+    "control": "TouchableOpacity",
+    "label": "(dynamic or child label)",
+    "does": "onPress: {() => toggleMilestone(milestone.milestone_id)}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 396,
+    "control": "DateInput",
+    "label": "\"Target date\"",
+    "does": "onChange: {setNewMilestoneDate}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 403,
+    "control": "Button",
+    "label": "\"Add Milestone\"",
+    "does": "onPress: {handleAddMilestone}",
+    "should": "Add the user-entered item after required input"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 474,
+    "control": "TouchableOpacity",
+    "label": "(dynamic or child label)",
+    "does": "onPress: {() => setTaskStatus(task.task_id, NEXT_TASK_STATUS[task.status])}",
+    "should": "Apply or review the named task change, preserving its task identity"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 498,
+    "control": "Button",
+    "label": "\"Add Task\"",
+    "does": "onPress: {handleAddTask}",
+    "should": "Add the user-entered item after required input"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 507,
+    "control": "Button",
+    "label": "\"Open budget planning\"",
+    "does": "onPress: {() => onOpenPlanning?.('budget')}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 556,
+    "control": "TouchableOpacity",
+    "label": "(dynamic or child label)",
+    "does": "onPress: {() => setNewCategory(option.key)}",
+    "should": "Update the selected choice for the next action"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "line": 577,
+    "control": "Button",
+    "label": "\"Add Budget Item\"",
+    "does": "onPress: {handleAddBudgetItem}",
+    "should": "Add the user-entered item after required input"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 108,
+    "control": "Button",
+    "label": "{value ? 'Edit' : `+ Add ${key === 'notes' ? 'note' : key}`}",
+    "does": "onPress: {() => open(key, piece)}",
+    "should": "Open an input for review; typing alone must not save"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 113,
+    "control": "Button",
+    "label": "\"Save project brief\"",
+    "does": "onPress: {onBrief}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 118,
+    "control": "Button",
+    "label": "\"Edit name\"",
+    "does": "onPress: {() => open('name', piece)}",
+    "should": "Open an input for review; typing alone must not save"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 120,
+    "control": "Button",
+    "label": "\"Edit approach\"",
+    "does": "onPress: {() => open('approach', piece)}",
+    "should": "Open an input for review; typing alone must not save"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 125,
+    "control": "Button",
+    "label": "\"Delete piece\"",
+    "does": "onPress: {() => { setError(''); setAction({ kind: 'delete', piece }); }}",
+    "should": "Open an explicit confirmation before approving/removing/saving"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 133,
+    "control": "Button",
+    "label": "\"Approve\"",
+    "does": "onPress: {() => { setError(''); setAction({ kind: 'approve', piece }); }}",
+    "should": "Open an explicit confirmation before approving/removing/saving"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 134,
+    "control": "Button",
+    "label": "\"Edit suggestion\"",
+    "does": "onPress: {() => open('suggestion', piece)}",
+    "should": "Open an input for review; typing alone must not save"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 135,
+    "control": "Button",
+    "label": "\"Reject\"",
+    "does": "onPress: {() => { setError(''); setAction({ kind: 'reject', piece }); }}",
+    "should": "Open an explicit confirmation before approving/removing/saving"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 138,
+    "control": "Button",
+    "label": "\"Add piece\"",
+    "does": "onPress: {() => open('add')}",
+    "should": "Open an input for review; typing alone must not save"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 139,
+    "control": "Button",
+    "label": "\"Confirm pieces and save\"",
+    "does": "onPress: {() => { setError(''); setAction({ kind: 'confirm' }); }}",
+    "should": "Open an explicit confirmation before approving/removing/saving"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 141,
+    "control": "Button",
+    "label": "\"Full component review\"",
+    "does": "onPress: {onReview}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 144,
+    "control": "ConfirmationModal",
+    "label": "{editor ? `Edit ${labels[editor.field].toLowerCase()}` : 'Edit piece'}",
+    "does": "onCancel: {() => { if (!busy) { setEditor(null); setError(''); } }} | onConfirm: {saveEditor}",
+    "should": "Open an input for review; typing alone must not save"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 149,
+    "control": "Button",
+    "label": "{buildLabel(value, 'name')}",
+    "does": "onPress: {() => setType(value)}",
+    "should": "Update the selected choice for the next action"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 150,
+    "control": "Button",
+    "label": "{buildLabel(value, 'choice')}",
+    "does": "onPress: {() => setApproach(value)}",
+    "should": "Update the selected choice for the next action"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 152,
+    "control": "Button",
+    "label": "\"Open budget setup\"",
+    "does": "onPress: {() => { setEditor(null); onBudget(); }}",
+    "should": "Open an input for review; typing alone must not save"
+  },
+  {
+    "file": "src/components/ProjectComponentsPanel.tsx",
+    "line": 156,
+    "control": "ConfirmationModal",
+    "label": "{action?.kind === 'confirm' ? 'Confirm your pieces?' : action?.kind === 'approve' ? 'Approve this suggestion?' : action?.kind === 'reject' ? 'Reject this suggestion?' : 'Delete this piece?'}",
+    "does": "onCancel: {() => { if (!busy) { setAction(null); setError(''); } }} | onConfirm: {confirmAction}",
+    "should": "Confirm the selected approve/remove/list-save action"
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectPlanningScreen.tsx",
+    "line": 55,
+    "control": "TouchableOpacity",
+    "label": "{label}",
+    "does": "onPress: {()=>{setTool(id);navigation?.setParams({tool:id});}}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 79,
+    "control": "Button",
+    "label": "{selected.includes(component.id)?'Selected for re-planning':'Select for re-planning'}",
+    "does": "onPress: {()=>setSelected(prev=>prev.includes(component.id)?prev.filter(id=>id!==component.id):[...prev,component.id])}",
+    "should": "Update the selected choice for the next action"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 81,
+    "control": "Button",
+    "label": "{buildLabel(plan,'choice')}",
+    "does": "onPress: {()=>setApproachReview({id:component.id,plan})}",
+    "should": "Review an approach before saving it"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 86,
+    "control": "Button",
+    "label": "\"Generate approach recommendations and task proposal\"",
+    "does": "onPress: {()=>{if(provider==='unknown'){setError('AI is not available right now. You can add tasks yourself or use Prepare local task proposal.');return;}setConsent(true);}}",
+    "should": "Open per-request consent or show why generation is unavailable"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 90,
+    "control": "Button",
+    "label": "\"Review dated schedule\"",
+    "does": "onPress: {()=>setScheduleReview(taskRevision(context.project,context.review,context.planning.tasks))}",
+    "should": "Prepare or review a task/suggestion/schedule before accepting it"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 92,
+    "control": "ConfirmationModal",
+    "label": "\"Apply this dated schedule?\"",
+    "does": "onCancel: {()=>setScheduleReview(null)} | onConfirm: {()=>{try{projects.approveTaskSchedule(context.project.project_id,scheduleReview!,Number(hours),Number(buffer)||0);setScheduleReview(null);setMessage('Reviewed task dates saved.');reload();}catch(e){setError((e as Error).message);setScheduleReview(null);}}}",
+    "should": "Apply or dismiss the displayed confirmation as wired"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 93,
+    "control": "Button",
+    "label": "\"Review automatically prepared initial plan\"",
+    "does": "onPress: {()=>setProposal(initial)}",
+    "should": "Prepare or review a task/suggestion/schedule before accepting it"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 95,
+    "control": "Button",
+    "label": "\"Prepare local task proposal\"",
+    "does": "onPress: {()=>{try{const now=new Date().toISOString();const prepared=prepareProjectRecommendations(context,now,ids,hours.trim()?Number(hours):null);setProposal(prepared?.replan??{...proposeTaskChange(context.project,context.review,context.planning.tasks,ids,now),context_revision:context.revision});setError('');}catch(e){setError((e as Error).message);}}}",
+    "should": "Prepare or review a task/suggestion/schedule before accepting it"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 100,
+    "control": "Button",
+    "label": "\"Review proposed task changes\"",
+    "does": "onPress: {()=> { try { setProposal(proposeDynamicTasks(context,advice.value,advice.ids,new Date().toISOString(),hours.trim()?Number(hours):null)); } catch(e){setError((e as Error).message);} }}",
+    "should": "Prepare or review a task/suggestion/schedule before accepting it"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 105,
+    "control": "Button",
+    "label": "\"Add manual task\"",
+    "does": "onPress: {()=> { projects.addTask(context.project.project_id,newTask.trim());setNewTask(''); }}",
+    "should": "Add the user-entered item after required input"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 107,
+    "control": "Button",
+    "label": "{value==='all'?'All':value==='pending'?'To do':buildLabel(value)}",
+    "does": "onPress: {()=>{setFilter(value);setAll(false);}}",
+    "should": "Change only the visible filter or expanded list"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 122,
+    "control": "TouchableOpacity",
+    "label": "{other.task_description}",
+    "does": "onPress: {()=>setDependencyEdits(prev=>{const current=prev[task.task_id]?.split(',').filter(Boolean)??task.dependencies??[];return {...prev,[task.task_id]:(checked?current.filter(id=>id!==other.task_id):[...current,other.task_id]).join(',')};})}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 125,
+    "control": "Button",
+    "label": "{task.locked?'Unlock this task':'Lock this task'}",
+    "does": "onPress: {()=>{try{projects.editTask(task.task_id,{task_description:task.task_description,task_order:task.task_order,priority:task.priority,dependencies:task.dependencies,locked:!task.locked});}catch(e){setError((e as Error).message);}}}",
+    "should": "Apply or review the named task change, preserving its task identity"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 126,
+    "control": "Button",
+    "label": "\"Delete this task\"",
+    "does": "onPress: {()=>setDeleting(task.task_id)}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 129,
+    "control": "Button",
+    "label": "\"Save task edit\"",
+    "does": "onPress: {()=>{try{projects.editTask(task.task_id,{task_description:edits[task.task_id]??task.task_description,estimated_time_hours:effortEdits[task.task_id]===undefined?task.estimated_time_hours:effortEdits[task.task_id].trim()===''?null:Number(effortEdits[task.task_id]),task_order:task.task_order,priority:task.priority,dependencies:dependencyEdits[task.task_id]===undefined?task.dependencies:dependencyEdits[task.task_id].split(',').map(id=>id.trim()).filter(Boolean)});}catch(e){setError((e as Error).message);}}}",
+    "should": "Apply or review the named task change, preserving its task identity"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 130,
+    "control": "Button",
+    "label": "\"Move earlier\"",
+    "does": "onPress: {()=>{try{projects.moveTaskEarlier(task.task_id);}catch(e){setError((e as Error).message);}}}",
+    "should": "Apply or review the named task change, preserving its task identity"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 133,
+    "control": "Button",
+    "label": "\"High priority\"",
+    "does": "onPress: {()=>{try{projects.editTask(task.task_id,{task_description:task.task_description,task_order:task.task_order,priority:'high',dependencies:task.dependencies});}catch(e){setError((e as Error).message);}}}",
+    "should": "Apply or review the named task change, preserving its task identity"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 134,
+    "control": "Button",
+    "label": "{task.status==='completed'?'Completed':'Complete task'}",
+    "does": "onPress: {()=>{if(task.dependencies?.some(id=>context.planning.tasks.find(t=>t.task_id===id)?.status!=='completed')){setError('Complete prerequisite tasks first.');return;}projects.setTaskStatus(task.task_id,'completed');}}",
+    "should": "Apply or review the named task change, preserving its task identity"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 137,
+    "control": "Button",
+    "label": "{task.status==='skipped'?'Restore task':'Reopen task'}",
+    "does": "onPress: {()=>projects.setTaskStatus(task.task_id,'pending')}",
+    "should": "Apply or review the named task change, preserving its task identity"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 137,
+    "control": "Button",
+    "label": "\"Reject task\"",
+    "does": "onPress: {()=>setRejectTask(task.task_id)}",
+    "should": "Apply or review the named task change, preserving its task identity"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 141,
+    "control": "Button",
+    "label": "{all?'Show fewer':`Show more (${filteredTasks.length-5})`}",
+    "does": "onPress: {()=>setAll(v=>!v)}",
+    "should": "Change only the visible filter or expanded list"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 143,
+    "control": "ConfirmationModal",
+    "label": "\"Delete this task?\"",
+    "does": "onCancel: {()=>setDeleting(null)} | onConfirm: {()=>{try{if(deleting)projects.deleteTask(deleting);setDeleting(null);}catch(e){setError((e as Error).message);setDeleting(null);}}}",
+    "should": "Apply or dismiss the displayed confirmation as wired"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 144,
+    "control": "ConfirmationModal",
+    "label": "\"Save this approach?\"",
+    "does": "onCancel: {()=>{if(!busy)setApproachReview(null);}} | onConfirm: {()=>{if(approachReview)void changeApproach(approachReview.id,approachReview.plan).then(()=>setApproachReview(null));}}",
+    "should": "Review an approach before saving it"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 145,
+    "control": "ConfirmationModal",
+    "label": "\"Reject this task?\"",
+    "does": "onCancel: {()=>setRejectTask(null)} | onConfirm: {()=>{if(rejectTask)projects.setTaskStatus(rejectTask,'skipped');setRejectTask(null);}}",
+    "should": "Apply or dismiss the displayed confirmation as wired"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 166,
+    "control": "ConfirmationModal",
+    "label": "{planningConsent?.title ?? ''}",
+    "does": "onCancel: {()=>setConsent(false)} | onConfirm: {()=>{if(provider==='unknown')return;setConsent(false);void run(async()=>{const captured=context.revision,selectedIds=[...ids];const result=await planningRequest('/build-proposal','POST',{external_consent:true,context:buildAdviceInput(context,selectedIds)});if(result.status!=='available'||!result.data)throw Error(`Planning unavailable (${result.status}). Manual tasks and saved work remain available.`);setAdvice({value:result.data,revision:captured,ids:selectedIds});setMessage('Proposal generated. Review it before saving.');});}}",
+    "should": "Open per-request consent or show why generation is unavailable"
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "line": 167,
+    "control": "ConfirmationModal",
+    "label": "\"Review task changes\"",
+    "does": "onCancel: {()=>{if(proposal)void run(async()=>{await projects.decideProposal(proposal,false);setProposal(null);setHistoryRefresh(h=>h+1);reload();});}} | onConfirm: {()=>{if(proposal)void run(async()=>{if(proposal.context_revision!==context.revision)throw Error('Project context changed. Generate a fresh proposal.');await projects.decideProposal(proposal,true);setProposal(null);setAdvice(null);setHistoryRefresh(h=>h+1);reload();});}}",
+    "should": "Apply or dismiss the displayed confirmation as wired"
+  },
+  {
+    "file": "src/components/ProposalHistoryPanel.tsx",
+    "line": 104,
+    "control": "Button",
+    "label": "{all?'Show fewer':`See all (${history.length})`}",
+    "does": "onPress: {()=>setAll(value=>!value)}",
+    "should": "Change only the visible filter or expanded list"
+  },
+  {
+    "file": "src/components/ProjectWorkflowPanel.tsx",
+    "line": 21,
+    "control": "Button",
+    "label": "\"Reload project guide\"",
+    "does": "onPress: {onReload}",
+    "should": "Reload the existing saved information"
+  },
+  {
+    "file": "src/components/ProjectWorkflowPanel.tsx",
+    "line": 25,
+    "control": "Button",
+    "label": "{flow.next ? `Continue: ${next?.title ?? 'Reload project information'}` : 'Review your saved task plan'}",
+    "does": "onPress: {() => flow.next === 'context' ? onReload() : onOpen(flow.next ?? 'build')}",
+    "should": "Reload the existing saved information"
+  },
+  {
+    "file": "src/components/ProjectWorkflowPanel.tsx",
+    "line": 32,
+    "control": "Button",
+    "label": "{`Open: ${step.title}`}",
+    "does": "onPress: {() => onOpen(step.id)}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/components/DeleteProjectAction.tsx",
+    "line": 21,
+    "control": "TouchableOpacity",
+    "label": "{label}",
+    "does": "onPress: {event=>{event.stopPropagation();setMenu(false);run();}}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/DeleteProjectAction.tsx",
+    "line": 23,
+    "control": "TouchableOpacity",
+    "label": "{'Project actions for '+project.project_name}",
+    "does": "onPress: {event=>{event.stopPropagation();trigger.current?.measureInWindow((x,y,w,h)=>{setAnchor({x,y,width:w,height:h});setMenu(true);});}}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/DeleteProjectAction.tsx",
+    "line": 27,
+    "control": "Pressable",
+    "label": "\"Close project actions\"",
+    "does": "onPress: {close}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/DeleteProjectAction.tsx",
+    "line": 29,
+    "control": "button factory",
+    "label": "'Open Project'",
+    "does": "action('Open Project','open',onOpen)",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/components/DeleteProjectAction.tsx",
+    "line": 30,
+    "control": "button factory",
+    "label": "'Edit Project'",
+    "does": "action('Edit Project','edit',onEdit)",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/DeleteProjectAction.tsx",
+    "line": 31,
+    "control": "button factory",
+    "label": "'Delete Project'",
+    "does": "action('Delete Project','trash',()=>{setError('');setOpen(true);},true)",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/DeleteProjectAction.tsx",
+    "line": 35,
+    "control": "ConfirmationModal",
+    "label": "\"Delete Project?\"",
+    "does": "onCancel: {()=>{if(!inFlight.current)setOpen(false);}} | onConfirm: {()=>{if(inFlight.current)return;inFlight.current=true;setBusy(true);setError('');void deleteProject(project.project_id).then(()=>{setOpen(false);onDeleted?.();}).catch(e=>setError(e.message)).finally(()=>{inFlight.current=false;setBusy(false);});}}",
+    "should": "Apply or dismiss the displayed confirmation as wired"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 143,
+    "control": "SegmentedControl",
+    "label": "\"Body shape\"",
+    "does": "onChange: {next => setBody(next as BaseBodySelection)}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 145,
+    "control": "TouchableOpacity",
+    "label": "\"Show reference look\"",
+    "does": "onPress: {() => setTargetOn(value => !value)}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 155,
+    "control": "Button",
+    "label": "\"Retry loading outfit\"",
+    "does": "onPress: {wearing.reload}",
+    "should": "Reload the existing saved information"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 170,
+    "control": "TouchableOpacity",
+    "label": "{`${slot.label}: ${source}. Show your items`}",
+    "does": "onPress: {() => setFilter(filter === slot.id ? 'all' : slot.id)}",
+    "should": "Change only the visible filter or expanded list"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 177,
+    "control": "Button",
+    "label": "{assigned ? worn ? 'Remove' : 'Wear' : 'Choose'}",
+    "does": "onPress: {() => { if (assigned) void run(() => wearing.togglePiece(slot.id, !worn)); else setFilter(slot.id); }}",
+    "should": "Change only the visible filter or expanded list"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 188,
+    "control": "TouchableOpacity",
+    "label": "{`Wear ${label}`}",
+    "does": "onPress: {() => { void run(() => wearing.wearItem(item)); }}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 207,
+    "control": "Button",
+    "label": "\"Find in Marketplace\"",
+    "does": "onPress: {() => navigation.navigate('Marketplace', { screen: 'MarketplaceHome' })}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 208,
+    "control": "Button",
+    "label": "{referencePiece.plan === 'make' ? 'Make it selected' : 'Mark as make it'}",
+    "does": "onPress: {() => { void run(async () => { if (!accountId) throw new Error('Sign in to update sourcing.'); const latest = await referenceReviews.load(accountId, referenceId); if (!latest?.confirmed) throw new Error('Confirm the reference first.'); const next = { ...latest, components: latest.components.map(component => component.id === referencePiece.componentId ? correctComponent(component, { ...component.value, plan: 'make' }) : component) }; await referenceReviews.save(accountId, next); setSavedReview(next); onReviewChange?.(next); }, 'Sourcing set to Make it.'); }}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 223,
+    "control": "Button",
+    "label": "{piece.label ?? piece.id}",
+    "does": "onPress: {() => { setCompareSlot(piece.id); setCompareView('b'); }}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 227,
+    "control": "SegmentedControl",
+    "label": "\"Compare views\"",
+    "does": "onChange: {next => setCompareView(next as 'a' | 'b')}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 228,
+    "control": "Button",
+    "label": "\"Keep after view\"",
+    "does": "onPress: {() => { setCompareView('b'); setMessage('Preview kept. Your items, budget and readiness are unchanged.'); }}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 229,
+    "control": "Button",
+    "label": "\"Keep before view\"",
+    "does": "onPress: {() => { setCompareSlot(null); setTargetOn(false); }}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 233,
+    "control": "Button",
+    "label": "\"Back to analyze\"",
+    "does": "onPress: {() => { void run(async () => { if (!accountId) throw new Error('Sign in to analyze a saved brief.'); const exists = (await planningBriefs.list(accountId)).some(brief => brief.brief_id === referenceId); navigation.navigate('Projects', { screen: 'PlanningBrief', params: exists ? { briefId: referenceId } : undefined }); }); }}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 242,
+    "control": "Button",
+    "label": "\"Save current look\"",
+    "does": "onPress: {() => { void run(() => wearing.saveLook(lookName), 'Look saved.'); }}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 244,
+    "control": "Button",
+    "label": "{`Switch to ${look.name}`}",
+    "does": "onPress: {() => { void run(() => wearing.switchLook(look.id), `Switched to ${look.name}.`); }}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 247,
+    "control": "Button",
+    "label": "\"Undo\"",
+    "does": "onPress: {() => { void run(wearing.undo, 'Outfit change undone.'); }}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 248,
+    "control": "Button",
+    "label": "\"Wear full costume\"",
+    "does": "onPress: {() => { void run(wearing.wearFull, 'Your available inventory pieces are now shown.'); }}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 249,
+    "control": "Button",
+    "label": "\"Remove all\"",
+    "does": "onPress: {() => { void run(wearing.removeAll, 'All pieces removed.'); }}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OwnedOutfitPanel.tsx",
+    "line": 252,
+    "control": "Button",
+    "label": "{`Use reference: ${reference.name}`}",
+    "does": "onPress: {() => projectState.setReferenceBrief(projectId, reference.id)}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 86,
+    "control": "Button",
+    "label": "{busy?'Analysis in progress':'Analyze attire'}",
+    "does": "onPress: {()=>{void begin();}}",
+    "should": "Open per-request consent or show why generation is unavailable"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 88,
+    "control": "Button",
+    "label": "\"Manual entry and component review\"",
+    "does": "onPress: {()=>{cancel();onReview();}}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 90,
+    "control": "Button",
+    "label": "\"Refresh analysis availability\"",
+    "does": "onPress: {()=>{void refreshAvailability();}}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 91,
+    "control": "Button",
+    "label": "\"Choose or replace reference\"",
+    "does": "onPress: {onBrief}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 94,
+    "control": "Button",
+    "label": "\"Cancel costume analysis\"",
+    "does": "onPress: {()=>{cancel();setError('Analysis canceled. Your saved pieces are unchanged.');setRetryable(false);}}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 97,
+    "control": "Button",
+    "label": "\"Try again\"",
+    "does": "onPress: {()=>{void begin();}}",
+    "should": "Open per-request consent or show why generation is unavailable"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 98,
+    "control": "Button",
+    "label": "\"Add pieces myself\"",
+    "does": "onPress: {()=>{cancel();onReview();}}",
+    "should": "Open the named project screen or planning tool"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 107,
+    "control": "Button",
+    "label": "\"Approve\"",
+    "does": "onPress: {()=>{setSelected([i]);setApply(true);}}",
+    "should": "Update the selected choice for the next action"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 108,
+    "control": "Button",
+    "label": "\"Edit suggestion\"",
+    "does": "onPress: {()=>{setEditingSuggestion(i);setSuggestionName(suggestionEdits[i]?.name??p.component_name);setSuggestionNote(suggestionEdits[i]?.notes??p.visual_description);setSuggestionMaterial(suggestionEdits[i]?.material??'');}}",
+    "should": "Open an input for review; typing alone must not save"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 109,
+    "control": "Button",
+    "label": "\"Reject\"",
+    "does": "onPress: {()=>{setRejected(xs=>[...xs,i]);setSelected(xs=>xs.filter(x=>x!==i));}}",
+    "should": "Update the selected choice for the next action"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 112,
+    "control": "Button",
+    "label": "\"Review adding proposed pieces\"",
+    "does": "onPress: {()=>setApply(true)}",
+    "should": "Prepare or review a task/suggestion/schedule before accepting it"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 113,
+    "control": "Button",
+    "label": "\"Discard proposal\"",
+    "does": "onPress: {()=>setProposal(null)}",
+    "should": "Prepare or review a task/suggestion/schedule before accepting it"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 115,
+    "control": "ConfirmationModal",
+    "label": "{consentText.title}",
+    "does": "onCancel: {closeConsent} | onConfirm: {()=>{void run();}}",
+    "should": "Apply or dismiss the displayed confirmation as wired"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 116,
+    "control": "ArtworkDeclaration",
+    "label": "(dynamic or child label)",
+    "does": "onChange: {setArt}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 118,
+    "control": "ConfirmationModal",
+    "label": "\"Edit suggestion\"",
+    "does": "onCancel: {()=>setEditingSuggestion(null)} | onConfirm: {()=>{if(editingSuggestion===null)return;const i=editingSuggestion;setSuggestionEdits(xs=>({...xs,[i]:{name:suggestionName.trim(),notes:suggestionNote.trim(),material:suggestionMaterial.trim()}}));setSelected([i]);setEditingSuggestion(null);setApply(true);}}",
+    "should": "Open an input for review; typing alone must not save"
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "line": 123,
+    "control": "ConfirmationModal",
+    "label": "\"Add selected proposals for review?\"",
+    "does": "onCancel: {()=>setApply(false)} | onConfirm: {()=>{ if(lock.current||!proposal)return;const token={};operation.current=token;const base=context;lock.current=true;setBusy(true);setStage('saving');setError('');setRetryable(false); void(async()=>{try{ if(proposal.revision!==latest.current.revision)throw Error('Project changed. Request a fresh analysis.'); const b=context.briefing;if(!b)throw Error('Save a valid brief first.'); const currentBrief=(await planningBriefs.list(context.project.user_id)).find(x=>x.brief_id===b.brief_id); if(!alive.current||operation.current!==token||!currentContext(base))return; if(currentBrief?.reference_image!==proposal.image)throw Error('Reference changed. Reload first.'); const next=appendCostumeProposal(context.review,b.brief_id,proposal.image,proposal.analysis,selected,new Date().toISOString()); const oldCount=context.review?.components.length??0; next.components=next.components.map((piece,index)=>index<oldCount?(context.review?.confirmed?{...piece,userApproved:true}:piece):{...(suggestionEdits[selected[index-oldCount]]?correctComponent(piece,{...piece.value,...suggestionEdits[selected[index-oldCount]]}):piece),userApproved:true}); await referenceReviews.save(context.project.user_id,next,context.review);if(!alive.current||operation.current!==token||!currentContext(base))return;setApply(false);setProposal(null);reload();onReview(); }catch(e){if(alive.current&&operation.current===token&&currentContext(base))setError((e as Error).message);}finally{if(alive.current&&operation.current===token){operation.current=null;lock.current=false;setBusy(false);setStage(null);}}})(); }}",
+    "should": "Apply or dismiss the displayed confirmation as wired"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 21,
+    "control": "button factory",
+    "does": "action()",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 35,
+    "control": "TouchableOpacity",
+    "label": "{label}",
+    "does": "onPress: {onPress}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 38,
+    "control": "TouchableOpacity",
+    "label": "\"Talk to assistant\"",
+    "does": "onPress: {show}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 42,
+    "control": "button factory",
+    "label": "'Close'",
+    "does": "action('Close',close)",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 46,
+    "control": "button factory",
+    "label": "'Refresh'",
+    "does": "action('Refresh',()=>void run(load))",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 46,
+    "control": "button factory",
+    "label": "'AI: rank next steps'",
+    "does": "action('AI: rank next steps',askAI,busy||!provider||attempts>=3)",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 46,
+    "control": "button factory",
+    "label": "'Feedback settings'",
+    "does": "action('Feedback settings',()=>setSettings(v=>!v))",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 49,
+    "control": "TouchableOpacity",
+    "label": "{q.text}",
+    "does": "onPress: {()=>setSelected(q)}",
+    "should": "Update the selected choice for the next action"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 50,
+    "control": "TouchableOpacity",
+    "label": "{`${q.text} ${choice}`}",
+    "does": "onPress: {()=>{setSelected(q);send(choice,q);}}",
+    "should": "Update the selected choice for the next action"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 54,
+    "control": "button factory",
+    "label": "`Apply answer ${entry.id}`",
+    "does": "action(`Apply answer ${entry.id}`,()=>apply(entry))",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 54,
+    "control": "button factory",
+    "label": "`Undo answer ${entry.id}`",
+    "does": "action(`Undo answer ${entry.id}`,()=>apply(entry,true))",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 55,
+    "control": "button factory",
+    "label": "`Thumbs up answer ${entry.id}`",
+    "does": "action(`Thumbs up answer ${entry.id}`,()=>vote(entry,1))",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 55,
+    "control": "button factory",
+    "label": "`Thumbs down answer ${entry.id}`",
+    "does": "action(`Thumbs down answer ${entry.id}`,()=>vote(entry,-1))",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 56,
+    "control": "TouchableOpacity",
+    "label": "{`${reason} answer ${entry.id}`}",
+    "does": "onPress: {()=>setAnswers(old=>old.map(a=>a.id===entry.id?{...a,reason:a.reason===reason?undefined:reason}:a))}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 62,
+    "control": "button factory",
+    "label": "'Voice input'",
+    "does": "action('Voice input',()=>{input.current?.focus();setMessage(Platform.OS==='web'?'Use device dictation (Windows: Win + H). Review and edit the transcript here, then tap Send.':'Tap the microphone on your keyboard and speak English or Taglish. Review and edit the transcript here, then tap Send.');})",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 62,
+    "control": "button factory",
+    "label": "'Send'",
+    "does": "action('Send',()=>send(),busy||!text.trim())",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/FloatingAssistant.tsx",
+    "line": 66,
+    "control": "ConfirmationModal",
+    "label": "{copy?.title??'Allow this request?'}",
+    "does": "onConfirm: {explain} | onCancel: {()=>setConsent(false)}",
+    "should": "Open per-request consent or show why generation is unavailable"
+  },
+  {
+    "file": "src/components/AssistantFeedbackSettings.tsx",
+    "line": 12,
+    "control": "TouchableOpacity",
+    "label": "(dynamic or child label)",
+    "does": "onPress: {async () => { setBusy(true); try { await setFeedbackEnabled(account,!enabled); setEnabled(!enabled); setMessage('Feedback setting saved.'); } catch {setMessage('Setting could not be saved.');} finally {setBusy(false);} }}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/AssistantFeedbackSettings.tsx",
+    "line": 14,
+    "control": "TouchableOpacity",
+    "label": "\"Delete my feedback\"",
+    "does": "onPress: {()=>setConfirm(true)}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/AssistantFeedbackSettings.tsx",
+    "line": 16,
+    "control": "ConfirmationModal",
+    "label": "\"Delete my feedback?\"",
+    "does": "onCancel: {()=>setConfirm(false)} | onConfirm: {async()=>{setBusy(true);try{await assistantRequest('/feedback','DELETE');setMessage('Your feedback was deleted.');setConfirm(false);}catch(e){setMessage((e as Error).message);}finally{setBusy(false);}}}",
+    "should": "Apply or dismiss the displayed confirmation as wired"
+  },
+  {
+    "file": "src/components/reference/Collapsible.tsx",
+    "line": 13,
+    "control": "TouchableOpacity",
+    "label": "{badge ? `${title} ${String.fromCharCode(183)} ${badge}` : title}",
+    "does": "onPress: {() => setExpanded(previous => !previous)}",
+    "should": "Change only the visible filter or expanded list"
+  },
+  {
+    "file": "src/components/OutfitControls.tsx",
+    "line": 40,
+    "control": "Button",
+    "label": "\"Apply color\"",
+    "does": "onPress: {() => { const color = getColorFromName(value); if (!color) { setError('Enter a hex color such as #34A7B2.'); return; } setError(''); onChange(color); }}",
+    "should": "Perform the named control action through the shown handler; no inferred service call"
+  },
+  {
+    "file": "src/components/OutfitControls.tsx",
+    "line": 56,
+    "control": "Button",
+    "label": "\"Wear full costume\"",
+    "does": "onPress: {wearFull}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OutfitControls.tsx",
+    "line": 57,
+    "control": "Button",
+    "label": "\"Remove all\"",
+    "does": "onPress: {removeAll}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OutfitControls.tsx",
+    "line": 68,
+    "control": "TouchableOpacity",
+    "label": "{`Show ${definition.label}`}",
+    "does": "onPress: {() => togglePiece(slot, !on)}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OutfitControls.tsx",
+    "line": 74,
+    "control": "TouchableOpacity",
+    "label": "{`Wig ${option.label}`}",
+    "does": "onPress: {() => setStyle(slot, wigConfig.selectionKey, option.presetId)}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OutfitControls.tsx",
+    "line": 77,
+    "control": "TouchableOpacity",
+    "label": "\"Wig sway\"",
+    "does": "onPress: {() => setStyle(slot, 'sway', (pieceStyles.get(slot)?.sway ?? (wigConfig.sway.defaultOn ? 'on' : 'off')) === 'on' ? 'off' : 'on')}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OutfitControls.tsx",
+    "line": 83,
+    "control": "TouchableOpacity",
+    "label": "{`Garment ${option.label}`}",
+    "does": "onPress: {() => setStyle(slot, 'garment', option.id)}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OutfitControls.tsx",
+    "line": 90,
+    "control": "TouchableOpacity",
+    "label": "{`${definition.label} color ${hex}`}",
+    "does": "onPress: {() => setColor(slot, hex)}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OutfitControls.tsx",
+    "line": 93,
+    "control": "CustomColor",
+    "label": "(dynamic or child label)",
+    "does": "onChange: {color => setColor(slot, color)}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/OutfitControls.tsx",
+    "line": 99,
+    "control": "TouchableOpacity",
+    "label": "{`${definition.label}: ${option.label}`}",
+    "does": "onPress: {() => setStyle(slot, key, option.id)}",
+    "should": "Update or compare the selected preview/look using existing outfit actions"
+  },
+  {
+    "file": "src/components/reference/StepTabs.tsx",
+    "line": 18,
+    "control": "TouchableOpacity",
+    "label": "{`${option.label}${option.hint ? `, ${option.hint}` : ''}`}",
+    "does": "onPress: {() => onChange(option.id)}",
+    "should": "Select the labelled tab, body shape or comparison view"
+  },
+  {
+    "file": "src/components/reference/StepTabs.tsx",
+    "line": 30,
+    "control": "SegmentedControl",
+    "label": "\"Reference steps\"",
+    "does": "onChange: {id => onChange(id as ReferenceStep)}",
+    "should": "Select the labelled tab, body shape or comparison view"
+  },
+  {
+    "file": "src/components/CostumeViewer.tsx",
+    "line": 163,
+    "control": "SegmentedControl",
+    "label": "\"Model view\"",
+    "does": "onChange: {position => handleCameraPositionChange(position as 'front' | 'side' | 'back')}",
+    "should": "Change Front/Side/Back camera view"
+  },
+  {
+    "file": "src/components/ErrorBoundary.tsx",
+    "line": 82,
+    "control": "TouchableOpacity",
+    "label": "(dynamic or child label)",
+    "does": "onPress: {this.handleReset}",
+    "should": "Retry the failed preview"
+  },
+  {
+    "file": "src/components/inputs/DateInput.tsx",
+    "line": 81,
+    "control": "InputElement",
+    "label": "(dynamic or child label)",
+    "does": "onChange: {onWebDateChange}",
+    "should": "Open or clear the existing date picker"
+  },
+  {
+    "file": "src/components/inputs/DateInput.tsx",
+    "line": 116,
+    "control": "TouchableOpacity",
+    "label": "{label}",
+    "does": "onPress: {() => setShowPicker(true)}",
+    "should": "Open or clear the existing date picker"
+  },
+  {
+    "file": "src/components/inputs/DateInput.tsx",
+    "line": 127,
+    "control": "TouchableOpacity",
+    "label": "(dynamic or child label)",
+    "does": "onPress: {() => onChange('')}",
+    "should": "Open or clear the existing date picker"
+  },
+  {
+    "file": "src/components/inputs/DateInput.tsx",
+    "line": 132,
+    "control": "DateTimePicker",
+    "label": "(dynamic or child label)",
+    "does": "onValueChange: {onValueChange}",
+    "should": "Perform the named control action through the shown handler"
+  },
+  {
+    "file": "src/components/CostumeAnalysisDetails.tsx",
+    "line": 59,
+    "control": "Button",
+    "label": "{'Choose material: '+name}",
+    "does": "onPress: {()=>onSelectMaterial(name)}",
+    "should": "Choose the displayed material for an editable draft"
+  }
+]

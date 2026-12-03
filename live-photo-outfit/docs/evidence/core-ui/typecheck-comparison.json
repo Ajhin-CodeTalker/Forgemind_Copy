@@ -1,0 +1,72 @@
+{
+  "baseline_source_diagnostics": 26,
+  "final_source_diagnostics": 13,
+  "new_diagnostics": [],
+  "remaining": [
+    {
+      "file": "src/contexts/ChatContext.tsx",
+      "code": 2769,
+      "message": "No overload matches this call."
+    },
+    {
+      "file": "src/screens/cosplayer/ChatThreadScreen.tsx",
+      "code": 2339,
+      "message": "Property 'scrollToEnd' does not exist on type '((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ Context: Context<...>; }>'."
+    },
+    {
+      "file": "src/screens/cosplayer/ChatThreadScreen.tsx",
+      "code": 2322,
+      "message": "Type 'RefObject<(((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<...>) | null>' is not assignable to type 'Ref<ScrollViewInstance> | undefined'."
+    },
+    {
+      "file": "src/screens/cosplayer/CreateListingScreen.tsx",
+      "code": 2367,
+      "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+    },
+    {
+      "file": "src/screens/cosplayer/CreateListingScreen.tsx",
+      "code": 2345,
+      "message": "Argument of type '\"commission\"' is not assignable to parameter of type 'SetStateAction<\"\" | TransactionType>'."
+    },
+    {
+      "file": "src/screens/cosplayer/CreateListingScreen.tsx",
+      "code": 2367,
+      "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+    },
+    {
+      "file": "src/screens/cosplayer/CreateListingScreen.tsx",
+      "code": 2367,
+      "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+    },
+    {
+      "file": "src/screens/cosplayer/CreateListingScreen.tsx",
+      "code": 2367,
+      "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+    },
+    {
+      "file": "src/screens/cosplayer/OwnedItemDetail.tsx",
+      "code": 2345,
+      "message": "Argument of type 'string | null | undefined' is not assignable to parameter of type 'string | undefined'."
+    },
+    {
+      "file": "src/screens/shared/ShareableCardScreen.tsx",
+      "code": 2345,
+      "message": "Argument of type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to parameter of type 'CaptureTarget'."
+    },
+    {
+      "file": "src/screens/shared/ShareableCardScreen.tsx",
+      "code": 2345,
+      "message": "Argument of type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to parameter of type 'CaptureTarget'."
+    },
+    {
+      "file": "src/screens/shared/ShareableCardScreen.tsx",
+      "code": 2322,
+      "message": "Type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'Ref<ReactNativeElement> | undefined'."
+    },
+    {
+      "file": "src/utils/photoConsent.ts",
+      "code": 5097,
+      "message": "An import path can only end with a '.ts' extension when 'allowImportingTsExtensions' is enabled."
+    }
+  ]
+}

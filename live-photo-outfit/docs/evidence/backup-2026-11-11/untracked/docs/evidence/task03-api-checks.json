@@ -1,0 +1,63 @@
+{
+  "environment": "isolated current planning router + real sessions + committed development PostgreSQL",
+  "results": [
+    {
+      "name": "no session rejected",
+      "status": "PASS",
+      "actual": 401
+    },
+    {
+      "name": "stale version rejected",
+      "status": "PASS",
+      "actual": 409
+    },
+    {
+      "name": "invalid negative amount rejected",
+      "status": "PASS",
+      "actual": 400
+    },
+    {
+      "name": "second disposable account created",
+      "status": "PASS",
+      "actual": 201
+    },
+    {
+      "name": "other owner read rejected",
+      "status": "PASS",
+      "actual": 404
+    },
+    {
+      "name": "other owner write rejected",
+      "status": "PASS",
+      "actual": 404
+    },
+    {
+      "name": "other owner correlation absent",
+      "status": "PASS",
+      "actual": null
+    },
+    {
+      "name": "concurrent creates return one plan",
+      "status": "PASS",
+      "actual": 1
+    },
+    {
+      "name": "failed writes append no history",
+      "status": "PASS",
+      "actual": 6
+    },
+    {
+      "name": "actual remains 1000",
+      "status": "PASS",
+      "actual": 100000
+    },
+    {
+      "name": "history has one additive expense",
+      "status": "PASS",
+      "actual": 1
+    }
+  ],
+  "second_test_email": "task03-isolation-1794222188330@forgemind.test",
+  "race_plan_id": "27f7767b-2449-4745-95b5-e41a98cd8b3b",
+  "original_plan_id": "8782fc5f-6c4d-4ce0-84e0-5c322e5495af"
+}

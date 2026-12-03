@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "target": "forgemind_task04a_clone_20261109",
+  "rollback_only": true,
+  "tests": [
+    {
+      "name": "failed migration transaction restores schema and records",
+      "status": "PASS"
+    },
+    {
+      "name": "duplicate legacy canonical budget links stop migration without deleting them",
+      "status": "PASS"
+    },
+    {
+      "name": "mismatched legacy catalog pairs stop migration without mapping guesses",
+      "status": "PASS"
+    },
+    {
+      "name": "foreign legacy budget ownership stops migration without reassignment",
+      "status": "PASS"
+    },
+    {
+      "name": "ambiguous legacy local correlations remain unlinked with complete financial history",
+      "status": "PASS"
+    },
+    {
+      "name": "all existing records and financial snapshots survive exact migration",
+      "status": "PASS"
+    },
+    {
+      "name": "original projects allow null catalog references and distinct ownership",
+      "status": "PASS"
+    },
+    {
+      "name": "project alias duplicates are owner scoped",
+      "status": "PASS"
+    },
+    {
+      "name": "invalid catalog FK and variant pair rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "brief must have a distinct identity and matching project owner",
+      "status": "PASS"
+    },
+    {
+      "name": "description-only linked brief supports optional image and bounded resources",
+      "status": "PASS"
+    },
+    {
+      "name": "one brief per project and bounded JSON validated",
+      "status": "PASS"
+    },
+    {
+      "name": "name-only image-metadata-only and text-plus-image briefs are representable without image bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "multiple stable custom components support all four build approaches",
+      "status": "PASS"
+    },
+    {
+      "name": "component alias and correction validation prevent duplicates and malformed edits",
+      "status": "PASS"
+    },
+    {
+      "name": "task identities associate only with components in the same project",
+      "status": "PASS"
+    },
+    {
+      "name": "same-project dependencies support validation and reject cycles",
+      "status": "PASS"
+    },
+    {
+      "name": "supersession cannot silently skip reason or task status",
+      "status": "PASS"
+    },
+    {
+      "name": "task history and component corrections are validated and append only",
+      "status": "PASS"
+    },
+    {
+      "name": "unfinished and unrelated generated tasks can coexist with completed and manual work",
+      "status": "PASS"
+    },
+    {
+      "name": "accepted decision without matching writes fails deferred atomic check",
+      "status": "PASS"
+    },
+    {
+      "name": "rejection is recorded without project mutations",
+      "status": "PASS"
+    },
+    {
+      "name": "rejected decision plus mutation fails atomically",
+      "status": "PASS"
+    },
+    {
+      "name": "wrong actor stale revision and hidden affected IDs rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "proposals cannot replace completed or manually created task records",
+      "status": "PASS"
+    },
+    {
+      "name": "approved component edit and decision validate together without touching tasks",
+      "status": "PASS"
+    },
+    {
+      "name": "duplicate acceptance and decision rewriting rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "approved task supersession retains completed manual unrelated records and appends buying work",
+      "status": "PASS"
+    },
+    {
+      "name": "budget owner and unique canonical relationship protect financial links",
+      "status": "PASS"
+    },
+    {
+      "name": "explicit owner and client-alias match can link an existing plan without rewriting its ledger",
+      "status": "PASS"
+    },
+    {
+      "name": "populated down refuses to destroy original projects briefs tasks or decisions",
+      "status": "PASS"
+    },
+    {
+      "name": "empty candidate down restores original schema and all records",
+      "status": "PASS"
+    },
+    {
+      "name": "outer rollback leaves clone baseline intact",
+      "status": "PASS"
+    },
+    {
+      "name": "independent restore database remains unchanged",
+      "status": "PASS"
+    }
+  ],
+  "hashes": {
+    "up": "0ec8672898f002e68fd379cdd9b26382179865862d3f404dfd6667e24bafee37",
+    "down": "af58a9f527af42caa0da9a3cb91fe6cdbeef7bc60cacd723bd74781c131f8aed"
+  },
+  "baseline": {
+    "tables": 53,
+    "records": 943
+  },
+  "legacy_conflicts": {
+    "duplicate_canonical_budget_links": 0,
+    "foreign_budget_links": 0,
+    "mismatched_catalog_pairs": 0,
+    "ambiguous_local_correlations": 0
+  }
+}

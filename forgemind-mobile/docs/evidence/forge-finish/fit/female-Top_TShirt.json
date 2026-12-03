@@ -1,0 +1,47 @@
+{
+  "gender": "female",
+  "file": "Top_TShirt_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\Female_Models\\Top_TShirt_Female.glb",
+  "sha256": "21e623add8c9c5a32325ddce1a1bf17b37808784495face18db5de679f8354bf",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 8302,
+  "inside": 0,
+  "minGapMM": 0.6796602726524374,
+  "maxGapMM": 27.845086839725322,
+  "triangleCrossingPairs": 55,
+  "supportFraction": 0.9978318477475308,
+  "supportVertices": 8302,
+  "supportRegionMinimumY": 1.0068237781524658,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.94988,
+    1.65288
+  ],
+  "targetMin": 0.94988,
+  "targetMax": 1.65288,
+  "bbox": {
+    "min": [
+      -0.27807363867759705,
+      1.0068237781524658,
+      -0.17552337050437927
+    ],
+    "max": [
+      0.27807074785232544,
+      1.6137731075286865,
+      0.17318619787693024
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "pelvis",
+      "neck:tail"
+    ],
+    "maxGapMM": 80
+  },
+  "pass": false,
+  "status": "failed"
+}

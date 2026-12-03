@@ -1,0 +1,50 @@
+{
+  "gender": "male",
+  "file": "Bottom_BaggyPants_Male.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Male\\Bottom_BaggyPants_Male.glb",
+  "sha256": "a9638bb824648844885b9d85e61d6a3063045f294aa70bd0e0a0b15910957197",
+  "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+  "vertices": 25320,
+  "inside": 2722,
+  "minGapMM": 0.02112975251758909,
+  "maxGapMM": 40.999625266819955,
+  "triangleCrossingPairs": 1098,
+  "supportFraction": 0.3575434439178515,
+  "supportVertices": 25320,
+  "supportRegionMinimumY": 0.08613303303718567,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.08549999999999999,
+    1.007
+  ],
+  "targetMin": 0.08549999999999999,
+  "targetMax": 1.007,
+  "bbox": {
+    "min": [
+      -0.48426690697669983,
+      0.08613303303718567,
+      -0.21205204725265503
+    ],
+    "max": [
+      0.4840458631515503,
+      1.0086756944656372,
+      0.16767436265945435
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "bottom",
+    "mode": "baggy",
+    "range": [
+      0.045,
+      0.53
+    ],
+    "volumeMM": 35,
+    "maxGapMM": 120
+  },
+  "pass": false,
+  "status": "failed"
+}

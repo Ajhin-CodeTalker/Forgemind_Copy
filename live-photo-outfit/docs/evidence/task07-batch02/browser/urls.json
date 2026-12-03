@@ -1,0 +1,7 @@
+{
+  "planningURL": "http://localhost:8081/projects/proj-task07/planning?tool=attire",
+  "dashboardURL": "http://localhost:8081/projects/proj-task07",
+  "back": "http://localhost:8081/projects/proj-task07/planning?tool=attire",
+  "forward": "http://localhost:8081/projects/proj-task07",
+  "note": "Document history between direct project routes; existing in-app history suite is separate."
+}

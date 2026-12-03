@@ -1,0 +1,62 @@
+
+> forgemind-backend@0.1.0 test:resolver
+> tsx tests/test_outfit_resolver.mts
+
+PASS shirt library match
+PASS t-shirt match
+PASS long sleeve match
+PASS tank match
+PASS compatible keywords
+PASS pants match
+PASS female pants match
+PASS shorts match
+PASS skirt match
+PASS boots match
+PASS capri generator
+PASS female capri generator
+PASS blocked female top
+PASS blocked gloves
+PASS unsupported armor
+PASS unknown keyword
+PASS unknown mixed keyword
+PASS conflicting sleeve
+PASS conflicting bottoms
+PASS empty keywords
+PASS null keywords
+PASS nonstring keyword
+PASS unknown color
+PASS null color
+PASS low confidence
+PASS unknown confidence
+PASS medium confidence
+PASS absent beats saved outfit
+PASS missing slot drops saved top
+PASS invalid presence
+PASS unknown body
+PASS object body never coerced
+PASS object confidence never coerced
+PASS future version
+PASS unmapped cape
+PASS null input
+PASS array input
+PASS empty input
+PASS null slots
+PASS null slot
+PASS wig unsupported remains approximate
+PASS reject malformed contract 1
+PASS reject malformed contract 2
+PASS reject malformed contract 3
+PASS reject malformed contract 4
+PASS reject malformed contract 5
+PASS reject malformed contract 6
+PASS reject malformed contract 7
+PASS reject malformed contract 8
+PASS reject malformed contract 9
+PASS reject malformed contract 10
+PASS reject malformed contract 11
+PASS reject malformed contract 12
+PASS reject malformed contract 13
+PASS reject malformed contract 14
+Passed: 55
+Failed: 0
+ALL TESTS PASSED

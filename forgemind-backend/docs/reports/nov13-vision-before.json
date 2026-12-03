@@ -1,0 +1,47 @@
+{
+  "stage": "current",
+  "ok": true,
+  "meta": {
+    "provider": "groq",
+    "model": "qwen/qwen3.8-27b",
+    "attempts": 1,
+    "elapsedMs": 4633,
+    "total_tokens": 4603,
+    "estimated_cost": null,
+    "cost_status": "unknown"
+  },
+  "traces": [
+    {
+      "host": "api.groq.com",
+      "model": "qwen/qwen3.8-27b",
+      "http_status": 200,
+      "response_format": "json_schema",
+      "finish_reason": "stop",
+      "error_code": null,
+      "error_kind": null,
+      "reply_characters": 8106
+    }
+  ],
+  "components": [
+    {
+      "name": "Flat Top Wig",
+      "color": "#FFCC00",
+      "confidence": "high"
+    },
+    {
+      "name": "Box Top",
+      "color": "#0000FF",
+      "confidence": "high"
+    },
+    {
+      "name": "Pillbox Pants",
+      "color": "#111111",
+      "confidence": "high"
+    },
+    {
+      "name": "Block Boots",
+      "color": "#333333",
+      "confidence": "high"
+    }
+  ]
+}

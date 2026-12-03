@@ -1,0 +1,9 @@
+{
+  "attempt": 1,
+  "genders": ["Male", "Female"],
+  "geometricGate": "ready",
+  "visualTarget": "rejected",
+  "status": "blocked",
+  "findings": ["Layer lengths improved and back tile structure visible", "Triangular exposed cap remains at center forehead"],
+  "next": "Final fix attempt 2: wider fringe, full top azimuth coverage, reduce center-part spreading in config. If still visually unacceptable, BLOCK template and continue independent steps."
+}

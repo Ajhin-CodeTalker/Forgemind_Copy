@@ -1,0 +1,182 @@
+[
+  {
+    "file": "Accessory_Gloves_Male.glb",
+    "bytes": 232092,
+    "nodes": [
+      "Accessory_Gloves"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Garment_White",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "roughnessFactor": 0.800000011920929
+        }
+      }
+    ],
+    "skins": 0
+  },
+  {
+    "file": "Bottom_LongSkirt_Male.glb",
+    "bytes": 64044,
+    "nodes": [
+      "Bottom_LongSkirt"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Garment_White",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "roughnessFactor": 0.800000011920929
+        }
+      }
+    ],
+    "skins": 0
+  },
+  {
+    "file": "Bottom_Pants_Male.glb",
+    "bytes": 281692,
+    "nodes": [
+      "Bottom_Pants"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Garment_White",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "roughnessFactor": 0.800000011920929
+        }
+      }
+    ],
+    "skins": 0
+  },
+  {
+    "file": "Bottom_Shorts_Male.glb",
+    "bytes": 125068,
+    "nodes": [
+      "Bottom_Shorts"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Garment_White",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "roughnessFactor": 0.800000011920929
+        }
+      }
+    ],
+    "skins": 0
+  },
+  {
+    "file": "Bottom_Skirt_Male.glb",
+    "bytes": 64160,
+    "nodes": [
+      "Bottom_Skirt"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Garment_White",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "roughnessFactor": 0.800000011920929
+        }
+      }
+    ],
+    "skins": 0
+  },
+  {
+    "file": "Dress_Long_Male.glb",
+    "bytes": 365940,
+    "nodes": [
+      "Dress_Long"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Garment_White",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "roughnessFactor": 0.800000011920929
+        }
+      }
+    ],
+    "skins": 0
+  },
+  {
+    "file": "Footwear_Boots_Male.glb",
+    "bytes": 236804,
+    "nodes": [
+      "Footwear_Boots"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Garment_White",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "roughnessFactor": 0.800000011920929
+        }
+      }
+    ],
+    "skins": 0
+  },
+  {
+    "file": "Top_LongSleeve_Male.glb",
+    "bytes": 402612,
+    "nodes": [
+      "Top_LongSleeve"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Garment_White",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "roughnessFactor": 0.800000011920929
+        }
+      }
+    ],
+    "skins": 0
+  },
+  {
+    "file": "Top_TShirt_Male.glb",
+    "bytes": 306032,
+    "nodes": [
+      "Top_TShirt"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Garment_White",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "roughnessFactor": 0.800000011920929
+        }
+      }
+    ],
+    "skins": 0
+  },
+  {
+    "file": "Top_Tank_Male.glb",
+    "bytes": 204804,
+    "nodes": [
+      "Top_Tank"
+    ],
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Garment_White",
+        "pbrMetallicRoughness": {
+          "metallicFactor": 0,
+          "roughnessFactor": 0.800000011920929
+        }
+      }
+    ],
+    "skins": 0
+  }
+]

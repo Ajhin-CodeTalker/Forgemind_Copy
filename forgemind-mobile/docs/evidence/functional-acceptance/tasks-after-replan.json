@@ -1,0 +1,840 @@
+[
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-research",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547209735-fsrm3fac0or",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"top\",\"name\":\"Blue tunic\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton (user-supplied)\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":200000,\"type\":\"top\",\"label\":\"Blue tunic\",\"spent\":200000,\"bought\":false,\"locked\":false,\"status\":\"warning\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547209735-fsrm3fac0or\"},null,{\"component_id\":\"accessory-1794547209735-fsrm3fac0or\",\"selected_material\":\"Cotton (user-supplied)\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "research",
+    "task_description": "Review Blue tunic reference, construction method and required tools",
+    "task_order": 1,
+    "status": "completed",
+    "estimated_time_hours": null,
+    "required_materials": [
+      "Cotton (user-supplied)"
+    ],
+    "required_tools": [],
+    "dependencies": [],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:25:37.930Z",
+    "history": [
+      {
+        "at": "2026-11-13T05:25:37.930Z",
+        "status": "pending",
+        "reason": "User changed status to completed"
+      }
+    ],
+    "actual_completion_date": "2026-11-13"
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-materials",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547209735-fsrm3fac0or",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"top\",\"name\":\"Blue tunic\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton (user-supplied)\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":200000,\"type\":\"top\",\"label\":\"Blue tunic\",\"spent\":200000,\"bought\":false,\"locked\":false,\"status\":\"warning\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547209735-fsrm3fac0or\"},null,{\"component_id\":\"accessory-1794547209735-fsrm3fac0or\",\"selected_material\":\"Cotton (user-supplied)\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "materials",
+    "task_description": "Prepare Blue tunic materials: Cotton (user-supplied); check catalog handling notes and quantities",
+    "task_order": 2,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [
+      "Cotton (user-supplied)"
+    ],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-research"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:25:38.254Z",
+    "history": [
+      {
+        "at": "2026-11-13T05:25:38.254Z",
+        "status": "pending",
+        "reason": "User edited task"
+      }
+    ],
+    "locked": true,
+    "user_edited": true
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-design",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547209735-fsrm3fac0or",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"top\",\"name\":\"Blue tunic\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton (user-supplied)\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":200000,\"type\":\"top\",\"label\":\"Blue tunic\",\"spent\":200000,\"bought\":false,\"locked\":false,\"status\":\"warning\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547209735-fsrm3fac0or\"},null,{\"component_id\":\"accessory-1794547209735-fsrm3fac0or\",\"selected_material\":\"Cotton (user-supplied)\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "design",
+    "task_description": "Mark alterations and check existing seams for Blue tunic",
+    "task_order": 35,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [
+      "Cotton (user-supplied)"
+    ],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-materials"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:26:08.227Z",
+    "history": [
+      {
+        "at": "2026-11-13T05:26:08.227Z",
+        "status": "pending",
+        "reason": "Approved dynamic re-plan"
+      }
+    ]
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-mockup",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547209735-fsrm3fac0or",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"top\",\"name\":\"Blue tunic\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton (user-supplied)\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":200000,\"type\":\"top\",\"label\":\"Blue tunic\",\"spent\":200000,\"bought\":false,\"locked\":false,\"status\":\"warning\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547209735-fsrm3fac0or\"},null,{\"component_id\":\"accessory-1794547209735-fsrm3fac0or\",\"selected_material\":\"Cotton (user-supplied)\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "mock-up",
+    "task_description": "Test Blue tunic fit and technique on a mock-up or sample",
+    "task_order": 36,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [
+      "Cotton (user-supplied)"
+    ],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-design"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:26:08.227Z",
+    "history": [
+      {
+        "at": "2026-11-13T05:26:08.227Z",
+        "status": "pending",
+        "reason": "Approved dynamic re-plan"
+      }
+    ]
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-build",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547209735-fsrm3fac0or",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"top\",\"name\":\"Blue tunic\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton (user-supplied)\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":200000,\"type\":\"top\",\"label\":\"Blue tunic\",\"spent\":200000,\"bought\":false,\"locked\":false,\"status\":\"warning\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547209735-fsrm3fac0or\"},null,{\"component_id\":\"accessory-1794547209735-fsrm3fac0or\",\"selected_material\":\"Cotton (user-supplied)\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "construction",
+    "task_description": "Alter Blue tunic",
+    "task_order": 37,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [
+      "Cotton (user-supplied)"
+    ],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-mockup"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:26:08.227Z",
+    "history": [
+      {
+        "at": "2026-11-13T05:26:08.227Z",
+        "status": "pending",
+        "reason": "Approved dynamic re-plan"
+      }
+    ]
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-finish",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547209735-fsrm3fac0or",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"top\",\"name\":\"Blue tunic\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton (user-supplied)\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":200000,\"type\":\"top\",\"label\":\"Blue tunic\",\"spent\":200000,\"bought\":false,\"locked\":false,\"status\":\"warning\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547209735-fsrm3fac0or\"},null,{\"component_id\":\"accessory-1794547209735-fsrm3fac0or\",\"selected_material\":\"Cotton (user-supplied)\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "finishing",
+    "task_description": "Finish Blue tunic and inspect edges, closures and durability",
+    "task_order": 38,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [
+      "Cotton (user-supplied)"
+    ],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-build"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:26:08.227Z",
+    "history": [
+      {
+        "at": "2026-11-13T05:26:08.227Z",
+        "status": "pending",
+        "reason": "Approved dynamic re-plan"
+      }
+    ]
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-test",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547209735-fsrm3fac0or",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"top\",\"name\":\"Blue tunic\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton (user-supplied)\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":200000,\"type\":\"top\",\"label\":\"Blue tunic\",\"spent\":200000,\"bought\":false,\"locked\":false,\"status\":\"warning\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547209735-fsrm3fac0or\"},null,{\"component_id\":\"accessory-1794547209735-fsrm3fac0or\",\"selected_material\":\"Cotton (user-supplied)\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "testing",
+    "task_description": "Test-wear Blue tunic: comfort, mobility and attachment security",
+    "task_order": 39,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [
+      "Cotton (user-supplied)"
+    ],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-finish"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:26:08.227Z",
+    "history": [
+      {
+        "at": "2026-11-13T05:26:08.227Z",
+        "status": "pending",
+        "reason": "Approved dynamic re-plan"
+      }
+    ]
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-buffer",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547209735-fsrm3fac0or",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"top\",\"name\":\"Blue tunic\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton (user-supplied)\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":200000,\"type\":\"top\",\"label\":\"Blue tunic\",\"spent\":200000,\"bought\":false,\"locked\":false,\"status\":\"warning\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547209735-fsrm3fac0or\"},null,{\"component_id\":\"accessory-1794547209735-fsrm3fac0or\",\"selected_material\":\"Cotton (user-supplied)\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "buffer",
+    "task_description": "Reserve time for Blue tunic corrections before 2026-12-20",
+    "task_order": 40,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [
+      "Cotton (user-supplied)"
+    ],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-test"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:26:08.227Z",
+    "history": [
+      {
+        "at": "2026-11-13T05:26:08.227Z",
+        "status": "pending",
+        "reason": "Approved dynamic re-plan"
+      }
+    ]
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-pack",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547209735-fsrm3fac0or",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"top\",\"name\":\"Blue tunic\",\"colors\":[],\"style\":\"\",\"material\":\"Cotton (user-supplied)\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":200000,\"type\":\"top\",\"label\":\"Blue tunic\",\"spent\":200000,\"bought\":false,\"locked\":false,\"status\":\"warning\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547209735-fsrm3fac0or\"},null,{\"component_id\":\"accessory-1794547209735-fsrm3fac0or\",\"selected_material\":\"Cotton (user-supplied)\",\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "packing",
+    "task_description": "Pack Blue tunic and its required care or repair items",
+    "task_order": 41,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [
+      "Cotton (user-supplied)"
+    ],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547209735-fsrm3fac0or:accessory-1794547209735-fsrm3fac0or-buffer"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:26:08.227Z",
+    "history": [
+      {
+        "at": "2026-11-13T05:26:08.227Z",
+        "status": "pending",
+        "reason": "Approved dynamic re-plan"
+      }
+    ]
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547226991-2dnex2pjkzf:accessory-1794547226991-2dnex2pjkzf-inspect",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547226991-2dnex2pjkzf",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"shoes\",\"name\":\"Black boots\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"own\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":0,\"type\":\"footwear\",\"label\":\"Black boots\",\"spent\":0,\"bought\":true,\"locked\":false,\"status\":\"ok\",\"planned\":0,\"estimate\":null,\"component_id\":\"accessory-1794547226991-2dnex2pjkzf\"},null,{\"component_id\":\"accessory-1794547226991-2dnex2pjkzf\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"user_declared_owned\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "readiness",
+    "task_description": "Inspect Black boots: fit, condition, completeness and repair needs",
+    "task_order": 10,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547226991-2dnex2pjkzf:accessory-1794547226991-2dnex2pjkzf-test",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547226991-2dnex2pjkzf",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"shoes\",\"name\":\"Black boots\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"own\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":0,\"type\":\"footwear\",\"label\":\"Black boots\",\"spent\":0,\"bought\":true,\"locked\":false,\"status\":\"ok\",\"planned\":0,\"estimate\":null,\"component_id\":\"accessory-1794547226991-2dnex2pjkzf\"},null,{\"component_id\":\"accessory-1794547226991-2dnex2pjkzf\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"user_declared_owned\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "testing",
+    "task_description": "Test-wear Black boots: comfort, mobility and attachment security",
+    "task_order": 11,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547226991-2dnex2pjkzf:accessory-1794547226991-2dnex2pjkzf-inspect"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547226991-2dnex2pjkzf:accessory-1794547226991-2dnex2pjkzf-buffer",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547226991-2dnex2pjkzf",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"shoes\",\"name\":\"Black boots\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"own\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":0,\"type\":\"footwear\",\"label\":\"Black boots\",\"spent\":0,\"bought\":true,\"locked\":false,\"status\":\"ok\",\"planned\":0,\"estimate\":null,\"component_id\":\"accessory-1794547226991-2dnex2pjkzf\"},null,{\"component_id\":\"accessory-1794547226991-2dnex2pjkzf\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"user_declared_owned\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "buffer",
+    "task_description": "Reserve time for Black boots corrections before 2026-12-20",
+    "task_order": 12,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547226991-2dnex2pjkzf:accessory-1794547226991-2dnex2pjkzf-test"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547226991-2dnex2pjkzf:accessory-1794547226991-2dnex2pjkzf-pack",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547226991-2dnex2pjkzf",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"shoes\",\"name\":\"Black boots\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"own\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":0,\"type\":\"footwear\",\"label\":\"Black boots\",\"spent\":0,\"bought\":true,\"locked\":false,\"status\":\"ok\",\"planned\":0,\"estimate\":null,\"component_id\":\"accessory-1794547226991-2dnex2pjkzf\"},null,{\"component_id\":\"accessory-1794547226991-2dnex2pjkzf\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"user_declared_owned\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "packing",
+    "task_description": "Pack Black boots and its required care or repair items",
+    "task_order": 13,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547226991-2dnex2pjkzf:accessory-1794547226991-2dnex2pjkzf-buffer"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547227802-t5opaa3m99:accessory-1794547227802-t5opaa3m99-compare",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547227802-t5opaa3m99",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"wig\",\"name\":\"Yellow wig\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"buy\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":104167,\"type\":\"wig\",\"label\":\"Yellow wig\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547227802-t5opaa3m99\"},null,{\"component_id\":\"accessory-1794547227802-t5opaa3m99\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "sourcing",
+    "task_description": "Compare Yellow wig options, measurements, total price and delivery before the deadline",
+    "task_order": 14,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547227802-t5opaa3m99:accessory-1794547227802-t5opaa3m99-obtain",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547227802-t5opaa3m99",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"wig\",\"name\":\"Yellow wig\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"buy\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":104167,\"type\":\"wig\",\"label\":\"Yellow wig\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547227802-t5opaa3m99\"},null,{\"component_id\":\"accessory-1794547227802-t5opaa3m99\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "materials",
+    "task_description": "Obtain the user-selected Yellow wig and inspect it on arrival",
+    "task_order": 15,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547227802-t5opaa3m99:accessory-1794547227802-t5opaa3m99-compare"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547227802-t5opaa3m99:accessory-1794547227802-t5opaa3m99-test",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547227802-t5opaa3m99",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"wig\",\"name\":\"Yellow wig\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"buy\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":104167,\"type\":\"wig\",\"label\":\"Yellow wig\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547227802-t5opaa3m99\"},null,{\"component_id\":\"accessory-1794547227802-t5opaa3m99\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "testing",
+    "task_description": "Test-wear Yellow wig: comfort, mobility and attachment security",
+    "task_order": 16,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547227802-t5opaa3m99:accessory-1794547227802-t5opaa3m99-obtain"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547227802-t5opaa3m99:accessory-1794547227802-t5opaa3m99-buffer",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547227802-t5opaa3m99",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"wig\",\"name\":\"Yellow wig\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"buy\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":104167,\"type\":\"wig\",\"label\":\"Yellow wig\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547227802-t5opaa3m99\"},null,{\"component_id\":\"accessory-1794547227802-t5opaa3m99\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "buffer",
+    "task_description": "Reserve time for Yellow wig corrections before 2026-12-20",
+    "task_order": 17,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547227802-t5opaa3m99:accessory-1794547227802-t5opaa3m99-test"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547227802-t5opaa3m99:accessory-1794547227802-t5opaa3m99-pack",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547227802-t5opaa3m99",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"wig\",\"name\":\"Yellow wig\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"buy\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":104167,\"type\":\"wig\",\"label\":\"Yellow wig\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547227802-t5opaa3m99\"},null,{\"component_id\":\"accessory-1794547227802-t5opaa3m99\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "packing",
+    "task_description": "Pack Yellow wig and its required care or repair items",
+    "task_order": 18,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547227802-t5opaa3m99:accessory-1794547227802-t5opaa3m99-buffer"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-research",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547228444-pgiy8o7dhcd",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"bottom\",\"name\":\"Black trousers\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":83333,\"type\":\"bottom\",\"label\":\"Black trousers\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\"},null,{\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "research",
+    "task_description": "Review Black trousers reference, construction method and required tools",
+    "task_order": 19,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-materials",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547228444-pgiy8o7dhcd",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"bottom\",\"name\":\"Black trousers\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":83333,\"type\":\"bottom\",\"label\":\"Black trousers\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\"},null,{\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "materials",
+    "task_description": "Prepare Black trousers materials; check catalog handling notes and quantities",
+    "task_order": 20,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-research"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-design",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547228444-pgiy8o7dhcd",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"bottom\",\"name\":\"Black trousers\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":83333,\"type\":\"bottom\",\"label\":\"Black trousers\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\"},null,{\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "design",
+    "task_description": "Mark alterations and check existing seams for Black trousers",
+    "task_order": 21,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-materials"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-mockup",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547228444-pgiy8o7dhcd",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"bottom\",\"name\":\"Black trousers\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":83333,\"type\":\"bottom\",\"label\":\"Black trousers\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\"},null,{\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "mock-up",
+    "task_description": "Test Black trousers fit and technique on a mock-up or sample",
+    "task_order": 22,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-design"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-build",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547228444-pgiy8o7dhcd",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"bottom\",\"name\":\"Black trousers\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":83333,\"type\":\"bottom\",\"label\":\"Black trousers\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\"},null,{\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "construction",
+    "task_description": "Alter Black trousers",
+    "task_order": 23,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-mockup"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-finish",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547228444-pgiy8o7dhcd",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"bottom\",\"name\":\"Black trousers\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":83333,\"type\":\"bottom\",\"label\":\"Black trousers\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\"},null,{\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "finishing",
+    "task_description": "Finish Black trousers and inspect edges, closures and durability",
+    "task_order": 24,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-build"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-test",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547228444-pgiy8o7dhcd",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"bottom\",\"name\":\"Black trousers\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":83333,\"type\":\"bottom\",\"label\":\"Black trousers\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\"},null,{\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "testing",
+    "task_description": "Test-wear Black trousers: comfort, mobility and attachment security",
+    "task_order": 25,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-finish"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-buffer",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547228444-pgiy8o7dhcd",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"bottom\",\"name\":\"Black trousers\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":83333,\"type\":\"bottom\",\"label\":\"Black trousers\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\"},null,{\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "buffer",
+    "task_description": "Reserve time for Black trousers corrections before 2026-12-20",
+    "task_order": 26,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-test"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-pack",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547228444-pgiy8o7dhcd",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"bottom\",\"name\":\"Black trousers\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"alter\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":83333,\"type\":\"bottom\",\"label\":\"Black trousers\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\"},null,{\"component_id\":\"accessory-1794547228444-pgiy8o7dhcd\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "packing",
+    "task_description": "Pack Black trousers and its required care or repair items",
+    "task_order": 27,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547228444-pgiy8o7dhcd:accessory-1794547228444-pgiy8o7dhcd-buffer"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-brief",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547229242-qwq68z1o5e",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"accessory\",\"name\":\"Decorative staff\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"commission\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":62500,\"type\":\"accessories\",\"label\":\"Decorative staff\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547229242-qwq68z1o5e\"},null,{\"component_id\":\"accessory-1794547229242-qwq68z1o5e\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "research",
+    "task_description": "Prepare Decorative staff maker brief and confirm measurements, quote and delivery",
+    "task_order": 28,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-approve",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547229242-qwq68z1o5e",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"accessory\",\"name\":\"Decorative staff\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"commission\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":62500,\"type\":\"accessories\",\"label\":\"Decorative staff\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547229242-qwq68z1o5e\"},null,{\"component_id\":\"accessory-1794547229242-qwq68z1o5e\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "design",
+    "task_description": "Review Decorative staff maker proposal and approve the agreed work",
+    "task_order": 29,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-brief"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-receive",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547229242-qwq68z1o5e",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"accessory\",\"name\":\"Decorative staff\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"commission\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":62500,\"type\":\"accessories\",\"label\":\"Decorative staff\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547229242-qwq68z1o5e\"},null,{\"component_id\":\"accessory-1794547229242-qwq68z1o5e\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "materials",
+    "task_description": "Receive and inspect the commissioned Decorative staff",
+    "task_order": 30,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-approve"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-test",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547229242-qwq68z1o5e",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"accessory\",\"name\":\"Decorative staff\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"commission\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":62500,\"type\":\"accessories\",\"label\":\"Decorative staff\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547229242-qwq68z1o5e\"},null,{\"component_id\":\"accessory-1794547229242-qwq68z1o5e\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "testing",
+    "task_description": "Test-wear Decorative staff: comfort, mobility and attachment security",
+    "task_order": 31,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-receive"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-buffer",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547229242-qwq68z1o5e",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"accessory\",\"name\":\"Decorative staff\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"commission\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":62500,\"type\":\"accessories\",\"label\":\"Decorative staff\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547229242-qwq68z1o5e\"},null,{\"component_id\":\"accessory-1794547229242-qwq68z1o5e\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "buffer",
+    "task_description": "Reserve time for Decorative staff corrections before 2026-12-20",
+    "task_order": 32,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-test"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-pack",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "component_id": "accessory-1794547229242-qwq68z1o5e",
+    "generated": true,
+    "planning_source": "rules",
+    "planning_signature": "[{\"type\":\"accessory\",\"name\":\"Decorative staff\",\"colors\":[],\"style\":\"\",\"material\":\"\",\"notes\":\"Synthetic reference: visible outline; hidden fastening remains uncertain.\",\"plan\":\"commission\"},\"beginner\",\"2026-12-20\",5000,[\"Sewing kit\",\"Scissors\"],[\"Black boots\",\"Purple coat\"],500000,{\"cap\":62500,\"type\":\"accessories\",\"label\":\"Decorative staff\",\"spent\":0,\"bought\":false,\"locked\":false,\"status\":\"unknown\",\"planned\":null,\"estimate\":null,\"component_id\":\"accessory-1794547229242-qwq68z1o5e\"},null,{\"component_id\":\"accessory-1794547229242-qwq68z1o5e\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+    "phase": "packing",
+    "task_description": "Pack Decorative staff and its required care or repair items",
+    "task_order": 33,
+    "status": "pending",
+    "estimated_time_hours": null,
+    "required_materials": [],
+    "required_tools": [],
+    "dependencies": [
+      "rules:proj-1794547142494-tszmetug20a:accessory-1794547229242-qwq68z1o5e:accessory-1794547229242-qwq68z1o5e-buffer"
+    ],
+    "due_date": null,
+    "priority": "normal",
+    "created_at": "2026-11-13T05:24:33.921Z",
+    "updated_at": "2026-11-13T05:24:33.921Z",
+    "history": []
+  },
+  {
+    "task_id": "task-1794547537661-1ag9t3i61eq",
+    "project_id": "proj-1794547142494-tszmetug20a",
+    "task_description": "DISPOSABLE manual safety check",
+    "task_order": 34,
+    "difficulty_rating": null,
+    "technique_tags": null,
+    "estimated_time_hours": null,
+    "actual_completion_date": null,
+    "actual_time_spent_hours": null,
+    "status": "pending",
+    "created_at": "2026-11-13T05:25:37.661Z",
+    "updated_at": "2026-11-13T05:25:37.661Z"
+  }
+]

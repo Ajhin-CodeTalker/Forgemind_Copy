@@ -1,0 +1,133 @@
+
+ForgeMind
+MY WORKSPACE
+My projects
+From your next idea to convention ready.
+
+1
+Projects
+1
+In progress
+0
+Completed
+
+All
+Active
+Completed
+
+Planning
+Moonlit lavender adventurer costume with handmade embroidered accessories
+Character not chosen
+
+2026-12-20
+
+₱1,234,567.89
+Readiness
+0%
+0/2 tasks complete
+Open project
+
+Delete project
+
+Plan your budget, character, materials and build in one connected workspace. You decide what to keep.
+Planning
+
+PROJECT WORKSPACE
+Moonlit lavender adventurer costume with handmade embroidered accessories
+Your planning workspace · beginner · Target 2026-12-20
+Suggestions use this project's confirmed information. Review changes before saving.
+
+Budget
+
+Character match
+
+Attire & materials
+
+Build & tasks
+
+3D preview
+
+Project information
+Build your plan
+Choose affected pieces. Gemini proposes component-specific tasks; completed, manually created, edited and unrelated tasks are preserved. Budget changes require separate approval.
+Lavender embroidered long-sleeved coat · MAKE
+⌄
+Schedule unknown: enter actual weekly availability. Effort unknown.  
+Generate approach recommendations and task proposal
+Prepare local task proposal
+Local planning uses rules for your confirmed approaches and pieces. It sends nothing to external AI. Review the proposed tasks before accepting; effort and prices remain estimates or unknown.
+Task workspace (2)
+⌃
+Add manual task
+Inspect purple coat seam · pending
+⌄
+SYNTHETIC UI FIXTURE: test coat seams · pending
+⌄
+Planning Decision History
+Nov 13, 11:39 AM · piece-ui · ACCEPTED
+⌄
+Nov 13, 11:39 AM · piece-ui · ACCEPTED
+⌄
+Profile
+UR
+UI review fixture
+task04b-ui@example.test
+
+Cosplayer
+AI image consent
+Choose how Check pieces uses our own AI service. This choice is saved for this account on this device. Gemini still asks each time.
+Current choice: Ask
+ASK
+Ask before sending a new reference image.
+Allowed
+Send new reference images without asking again.
+Declined
+Do not send reference images. Enter pieces by hand.
+BODY REPRESENTATION
+
+Base body
+Female
+MARKETPLACE ACCESS
+
+Verification Status
+Not Submitted
+Verification required to sell or trade items.
+APP INFO
+
+Version
+FE-5.5-prep (Organizer Profile)
+
+Mode
+Demo (mock data)
+Diagnostics & Reset Data
+
+🚀 3D Preview Test (Sprint 0)
+
+SHAREABLE CARDS
+Generate and share your profile or event itinerary with QR codes
+Create Shareable Card
+
+APPEARANCE HUB
+Customize your app's color theme and visual preferences
+Customize Theme
+
+COSPLAY DIARY
+Personal photo journal for your completed cosplay projects
+View Your Diary
+
+Log Out
+
+
+Home
+
+
+Projects
+
+
+Plan
+
+
+Market
+
+
+You

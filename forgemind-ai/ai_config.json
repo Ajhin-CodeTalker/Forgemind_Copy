@@ -1,0 +1,21 @@
+{
+  "matcher_mode": "rule",
+  "matcher_thresholds": {
+    "exact": 0.9,
+    "close": 0.75,
+    "loose": 0.6
+  },
+  "screener_mode": "words_only",
+  "photo_categorization": {
+    "vision_vendor": "openai",
+    "vision_model": "gpt-4-vision-preview",
+    "fallback_to_baseline": true
+  },
+  "voice_transcription": {
+    "vendor": "openai",
+    "model": "whisper-1",
+    "language": "en",
+    "fallback_enabled": true
+  },
+  "version": "1.0.0"
+}

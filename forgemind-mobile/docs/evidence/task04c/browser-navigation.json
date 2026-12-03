@@ -1,0 +1,1250 @@
+{
+  "status": "PASS",
+  "fixture": true,
+  "navigation": [
+    {
+      "width": 320,
+      "action": "Home to dashboard",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Dashboard to Planning",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Planning browser Back",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Planning browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Return to dashboard",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Dashboard to briefing",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Briefing browser Back",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Briefing browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Briefing Back again",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Dashboard to Characters tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Characters browser Back",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Characters browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Characters Back again",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Dashboard to Marketplace tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Marketplace browser Back",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Marketplace browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Marketplace Back again",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Open briefing for save",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Brief save returns to existing dashboard",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Single visible Back after save returns Home",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Direct project URL",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Refresh project URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 320,
+      "action": "Direct planning URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Home to dashboard",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Dashboard to Planning",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Planning browser Back",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Planning browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Return to dashboard",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Dashboard to briefing",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Briefing browser Back",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Briefing browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Briefing Back again",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Dashboard to Characters tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Characters browser Back",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Characters browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Characters Back again",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Dashboard to Marketplace tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Marketplace browser Back",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Marketplace browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Marketplace Back again",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Open briefing for save",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Brief save returns to existing dashboard",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Single visible Back after save returns Home",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Direct project URL",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Refresh project URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "action": "Direct planning URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Home to dashboard",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Dashboard to Planning",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Planning browser Back",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Planning browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Return to dashboard",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Dashboard to briefing",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Briefing browser Back",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Briefing browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Briefing Back again",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Dashboard to Characters tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Characters browser Back",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Characters browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Characters Back again",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Dashboard to Marketplace tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Marketplace browser Back",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Marketplace browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Marketplace Back again",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Open briefing for save",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Brief save returns to existing dashboard",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Single visible Back after save returns Home",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Direct project URL",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Refresh project URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 375,
+      "action": "Direct planning URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Home to dashboard",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Dashboard to Planning",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Planning browser Back",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Planning browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Return to dashboard",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Dashboard to briefing",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Briefing browser Back",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Briefing browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Briefing Back again",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Dashboard to Characters tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Characters browser Back",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Characters browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Characters Back again",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Dashboard to Marketplace tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Marketplace browser Back",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Marketplace browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Marketplace Back again",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Open briefing for save",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Brief save returns to existing dashboard",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Single visible Back after save returns Home",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Direct project URL",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Refresh project URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "action": "Direct planning URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Home to dashboard",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Dashboard to Planning",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Planning browser Back",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Planning browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Return to dashboard",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Dashboard to briefing",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Briefing browser Back",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Briefing browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Briefing Back again",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Dashboard to Characters tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Characters browser Back",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Characters browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Characters Back again",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Dashboard to Marketplace tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Marketplace browser Back",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Marketplace browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Marketplace Back again",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Open briefing for save",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Brief save returns to existing dashboard",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Single visible Back after save returns Home",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Direct project URL",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Refresh project URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "action": "Direct planning URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Home to dashboard",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Dashboard to Planning",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Planning browser Back",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Planning browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Return to dashboard",
+      "before": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Dashboard to briefing",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Briefing browser Back",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Briefing browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Briefing Back again",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Dashboard to Characters tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Characters browser Back",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Characters browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/characters",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Characters Back again",
+      "before": "http://localhost:8081/characters",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Dashboard to Marketplace tab",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Marketplace browser Back",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Marketplace browser Forward",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/marketplace",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Marketplace Back again",
+      "before": "http://localhost:8081/marketplace",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Open briefing for save",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Brief save returns to existing dashboard",
+      "before": "http://localhost:8081/briefing?projectId=proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Single visible Back after save returns Home",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Direct project URL",
+      "before": "http://localhost:8081/",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Refresh project URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui",
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "action": "Direct planning URL",
+      "before": "http://localhost:8081/projects/proj-task04b-ui",
+      "after": "http://localhost:8081/projects/proj-task04b-ui/planning",
+      "pass": true
+    },
+    {
+      "action": "unknown project URL is unavailable, not another project",
+      "after": "http://localhost:8081/projects/proj-not-owned",
+      "pass": true
+    }
+  ],
+  "layouts": [
+    {
+      "screen": "dashboard",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "briefing",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "refreshed-project",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "briefing",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "refreshed-project",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "briefing",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "refreshed-project",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "briefing",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "refreshed-project",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "briefing",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "refreshed-project",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    },
+    {
+      "screen": "planning",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    },
+    {
+      "screen": "briefing",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    },
+    {
+      "screen": "refreshed-project",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    }
+  ],
+  "errors": [],
+  "interceptedRequests": [
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    },
+    {
+      "path": "/health",
+      "method": "GET"
+    }
+  ]
+}

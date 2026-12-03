@@ -1,0 +1,72 @@
+[
+  {
+    "folder": "Aalto_Wuthering Waves",
+    "photo": "IMG_6486.JPG",
+    "status": 200,
+    "method": "segmentation",
+    "wig_style": "long",
+    "confidence": "low",
+    "colors": [
+      "silver"
+    ]
+  },
+  {
+    "folder": "Aemeath_Wuthering Waves",
+    "photo": "IMG_6446.WEBP",
+    "status": 200,
+    "method": "segmentation",
+    "wig_style": "ponytail",
+    "confidence": "low",
+    "colors": [
+      "pink-light",
+      "pink-light"
+    ]
+  },
+  {
+    "folder": "Ahri - wild rift",
+    "photo": "IMG_6901.JPG",
+    "status": 200,
+    "method": "segmentation",
+    "wig_style": "pixie",
+    "confidence": "low",
+    "colors": [
+      "gray-dark",
+      "gray-dark"
+    ]
+  },
+  {
+    "folder": "Aira Shiratori_Dandadan",
+    "photo": "IMG_6861.JPG",
+    "status": 200,
+    "method": "segmentation",
+    "wig_style": "ponytail",
+    "confidence": "low",
+    "colors": [
+      "gray",
+      "gray-dark"
+    ]
+  },
+  {
+    "folder": "Akaza - demon slayer",
+    "photo": "att.Bmn5P_r0UteJHKbuwJ8Mh0L_0vV0zPm41FLbqc_k5f0.jpg",
+    "status": 200,
+    "method": "segmentation",
+    "wig_style": "bangs",
+    "confidence": "low",
+    "colors": [
+      "gray-dark",
+      "gray-dark"
+    ]
+  },
+  {
+    "folder": "Aki_Chainsaw Man",
+    "photo": "IMG_6796.JPG",
+    "status": 200,
+    "method": "segmentation",
+    "wig_style": "bangs",
+    "confidence": "low",
+    "colors": [
+      "gray-dark"
+    ]
+  }
+]

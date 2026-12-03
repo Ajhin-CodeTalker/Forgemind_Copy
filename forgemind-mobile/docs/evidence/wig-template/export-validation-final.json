@@ -1,0 +1,923 @@
+{
+  "pass": true,
+  "rows": [
+    {
+      "id": "bob",
+      "gender": "Female",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999747663736343,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 2.5331974029541016e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\bob-female-attempt-0.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\bob-female-attempt-0-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "bob",
+      "gender": "Female",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999747663736343,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 2.5331974029541016e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\bob-female-attempt-2.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\bob-female-attempt-2-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "bob",
+      "gender": "Male",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999948363751173,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 1.1920928955078125e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\bob-male-attempt-0.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\bob-male-attempt-0-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "bob",
+      "gender": "Male",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999948363751173,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 1.1920928955078125e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\bob-male-attempt-2.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\bob-male-attempt-2-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "long_straight",
+      "gender": "Female",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.00599976722151041,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 2.5331974029541016e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\long_straight-female-attempt-0.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\long_straight-female-attempt-0-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "long_straight",
+      "gender": "Female",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.00599976722151041,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 2.5331974029541016e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\long_straight-female-attempt-2.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\long_straight-female-attempt-2-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "long_straight",
+      "gender": "Male",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999948363751173,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 1.1920928955078125e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\long_straight-male-attempt-0.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\long_straight-male-attempt-0-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "long_straight",
+      "gender": "Male",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999948363751173,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 1.1920928955078125e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\long_straight-male-attempt-2.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\long_straight-male-attempt-2-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "ponytail",
+      "gender": "Female",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999754648655653,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 2.5331974029541016e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\ponytail-female-attempt-0.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\ponytail-female-attempt-0-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "ponytail",
+      "gender": "Female",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999748129397631,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 2.5331974029541016e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\ponytail-female-attempt-2.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\ponytail-female-attempt-2-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "ponytail",
+      "gender": "Male",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005649273749440908,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 1.1920928955078125e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\ponytail-male-attempt-0.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\ponytail-male-attempt-0-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "ponytail",
+      "gender": "Male",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005985321011394262,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 1.1920928955078125e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\ponytail-male-attempt-2.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\ponytail-male-attempt-2-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "spiky_short",
+      "gender": "Female",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.00599976722151041,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 2.682209014892578e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\spiky_short-female-attempt-0.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\spiky_short-female-attempt-0-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "spiky_short",
+      "gender": "Female",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.00599976722151041,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 2.384185791015625e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\spiky_short-female-attempt-2.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\spiky_short-female-attempt-2-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "spiky_short",
+      "gender": "Male",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999948363751173,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 1.1920928955078125e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\spiky_short-male-attempt-0.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\spiky_short-male-attempt-0-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "spiky_short",
+      "gender": "Male",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999941378831863,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 1.1920928955078125e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\spiky_short-male-attempt-2.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\spiky_short-male-attempt-2-export-check.json",
+      "status": "ready",
+      "source": "preset",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "template",
+      "gender": "Female",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.00599976722151041,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 2.5331974029541016e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\export\\template-female-attempt-2.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\template-female-attempt-2-export-check.json",
+      "status": "ready",
+      "source": "template",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    },
+    {
+      "id": "template",
+      "gender": "Male",
+      "tris": 7398,
+      "insideVerts": 0,
+      "minGap": 0.005999945104122162,
+      "sway": true,
+      "material": true,
+      "exported": true,
+      "bones": 0,
+      "bboxError": 1.1920928955078125e-7,
+      "layers": [
+        {
+          "name": "Wig_Back",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Cap",
+          "vertices": 520,
+          "swayMin": 0,
+          "swayMax": 0
+        },
+        {
+          "name": "Wig_Fringe",
+          "vertices": 528,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Mid",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        },
+        {
+          "name": "Wig_Top",
+          "vertices": 924,
+          "swayMin": 0,
+          "swayMax": 1
+        }
+      ],
+      "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\export\\template-male-attempt-2.glb",
+      "fitEvidence": "docs\\evidence\\wig-template\\template-male-attempt-2-export-check.json",
+      "status": "ready",
+      "source": "template",
+      "labelStatus": "draft",
+      "labels": "UNVERIFIED",
+      "appWired": false
+    }
+  ]
+}

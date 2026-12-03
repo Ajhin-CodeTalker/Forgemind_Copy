@@ -1,0 +1,73 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+expo-web.log
+expo-web.log.err
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env.*
+!.env.example
+
+# typescript
+*.tsbuildinfo
+
+# Compiled JavaScript output from TypeScript (should not be committed)
+# TypeScript sources in src/ are the source of truth
+src/types/*.js
+src/utils/*.js
+
+# Compiled output of the pure-logic test build (npm run test:pure)
+.purity-build/
+
+# generated native folders
+/ios
+/android
+
+# development server logs
+logs/
+
+# Expo web build output
+.expo-output-web/
+
+# Extraction verification bundles stay local; retain small evidence files only.
+/docs/evidence/extraction/web-bundle/
+/docs/evidence/extraction/android-bundle/
+
+# Local Python bytecode from asset pipeline tools.
+/tools/__pycache__/
+/tools/wigs/__pycache__/
+
+# TypeScript error logs
+.tsc-*.txt
+
+# Local verification export; retain test logs instead of generated bundles.
+.verification-web/

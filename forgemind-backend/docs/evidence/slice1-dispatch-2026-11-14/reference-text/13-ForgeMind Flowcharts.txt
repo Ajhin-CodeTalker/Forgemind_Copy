@@ -1,0 +1,430 @@
+PAGE 1
+How ForgeMind works
+AI-powered planning from idea to build
+Consent +
+Image/Text
+Analysis
+Confirm
+Project
+Context
+Build
+Approach +
+Task Plan
+AI Budget
+& Resource
+Plan
+Review Budget
+& Confirm
+Resources
+AI Character
+Builder &
+Scheduling
+My
+Projects
+PART 1
+Idea & Analysis
+Budget & Resources
+Sign In
+PART 2
+21
+22
+2
+2
+2
+5
+6
+7
+8
+1
+PAGE 2
+Master User Flow
+A clear end-to-end
+journey from project
+briefing to a living
+dashboard that stays
+in sync as your project
+evolves.
+User-approved
+changes update
+only affected
+components/
+tasks.
+Project Briefing
+Consent + Image/Text Analysis
+Consent given?
+6
+Confirm Project Context
+PART 1
+PART 2
+SHARED PROJECT CONTEXT
+PART 4
+BUILD APPROACH + TASK PLAN
+Dashboard
+Yes
+Marketplace trade
+completed to
+User Inventory and
+Shared Project Context
+Purple = User actions.
+Teal = AI actions.
+Amber = User decisions.
+Grey = Data / storage.
+Manual entry
+AI analyzes
+NEW
+No
+01
+7
+12
+13
+01
+3
+4
+8
+1
+2
+5
+PAGE 3
+AI Budget Guidance and
+Adaptive Re-planning
+AI proposes, user decides.
+Backend code calculates money.
+AI text never changes confirmed
+amounts.
+Unknown price = “Unknown”.
+XX.XX
+ Confirmed
+XX.XX
+XX.XX
+Remaining
+XX.XX
+AI Suggests Spending Ceiling per Part
+User Reviews and Adjusts
+Over Ceiling?
+AI Recomputes Budget +
+Shows 4 Options
+Raise Total
+Budget
+Choose
+Cheaper Option
+User Chooses Option
+Budget Context Updated
+Project Brief + Confirmed Pieces
+Purple = User actions.
+Grey = Data / storage.
+Amber = User decisions.
+Accept
+Overspend
+Teal = AI actions.
+Ceilings Saved
+User Logs Cost
+Update Totals
+Estimated
+Actual
+Rebalance
+Yes
+1
+PAGE 4
+Character Suggestion and
+Resource-Based Customization
+AI ranks the best matches
+from your library.
+Missing characters can be
+added with an optional
+upload and color proposal.
+See at a glance which
+pieces you own and
+which are missing.
+Customization uses fixed
+base bodies Type A or B with
+no size slider.
+Input Character Brief
+and Reference
+AI Ranks Library
+Character Matches
+Character in
+Library?
+User Selects Character
+and Resources
+AI Assemblies Character with
+Owned Resources
+User Reviews and
+Confirms Character
+User Uploads
+Character Image
+AI Proposes
+Color Options
+User Confirms
+Character
+Fixed base bodies: Type A and Type B. No
+size slider available.
+OWNED PIECES
+Purple = User actions.
+Teal = AI actions.
+Amber = User decisions.
+Grey = Data / storage.
+MISSING PIECES
+Yes
+No
+4
+5
+6
+1
+1
+2
+5
+6
+PAGE 5
+Attire Analysis and Materials Recommendation
+AI identifies pieces and suggests materials.
+You confirm, refine, and save.
+User Uploads Reference Image
+Consent Screen
+AI Detects Pieces
+User Confirms or Fixes Each Piece
+Exact Match Found?
+Approximated + User Decides Use
+Anyway or Skip
+Stop and Offer
+Manual Entry
+Show as matched
+AI Recommends Materials + Buy-or-
+Make Direction
+User Saves to Project
+Purple = User actions.
+Teal = AI actions.
+Amber = User decisions.
+Grey = Data / storage.
+Declined
+Yes
+No
+5a
+10
+2a
+1
+2
+6
+7
+3
+4
+1
+PAGE 6
+Build Approach and
+Dynamic Task Planning
+Plan is generated per
+project, not fixed.
+Saved Project data
+Includes brief, context,
+approach decisions,
+and plan history
+User Opens Planning
+AI Proposes Approach per Piece
+Buy / Commission
+Source from marketplace
+or commission a maker
+Make
+Craft in-house using
+own skills or tools
+User Confirms or Changes Each Choice
+AI Builds Phased Plan
+Creates task list with milestones and
+dependencies
+User Views Plan
+User Edits Tasks
+Add, remove, reorder, or adjust details
+AI Regenerates Affected Tasks
+Updates plan and dependencies
+Budget changes
+Inventory changes
+Deadline changes
+Trade completed
+affecting piece only
+Purple = User actions.
+Teal = AI actions.
+Amber = User decisions.
+Grey = Data / storage.
+NEW
+PAGE 7
+Human Control and Data Rules
+AI only suggests; user confirms results.
+Consent before sending any image or text.
+Fixed catalog data, computed reasoning.
+NEW
+Ownership moves only after
+both users confirm.
+Listing outside owned items:
+Trade or Both only, with seller consent
+form and notice to other users.
+Automatic listing
+block in marketplace.
+Holder identity check, listing
+screen, and appeal path apply to
+listings/trades.
+Purple = User actions.
+Amber = User decisions.
+Grey = Data / storage.
+Teal = AI actions.
+EXCEPTION
+NEW
+4
+2
+3
+5
+1
+PAGE 8
+Marketplace Listing and Seller Consent
+User Opens
+Create Listing
+Stop and
+verify identity first
+User Chooses
+Listing Type
+Sell/Trade/Both
+Pick from Inventory,
+auto fill details,
+item status = Listed
+Is the item
+in the user's
+inventory?
+No
+(Selly)
+Listing type
+includes
+Trade?
+I confirm I have the holder's consent
+to list this item.
+Automatic
+Listing Screen
+Passes?
+Listing Published
+Badge if not-owned
+with consent note
+Other user sees notice
+and ticks acknowledgement
+before offer
+Blocked, switch
+to Trade or Both
+Stop, nothing
+saved
+Blocked,
+holder appeal path
+Owned items list freely. Anything else needs consent and must be Trade or Both.
+No
+Holder-verified?
+Yes
+Yes
+Yes
+Seller Consent Form
+Ih
+User
+agrees?
+Holder name + Signature + Date
+Yes
+No
+Consent Saved
+Purple = User actions.
+Yes
+Teal = AI actions.
+Amber = User decisions.
+Grey = Data / storage.
+PAGE 9
+Trade Offer and Inventory Swap
+A confirmed trade swaps owned items between two inventories.
+Decline:
+Items unlocked,
+end
+Counter:
+Back to B picks
+items
+User A Reviews Offer:
+Accept/Counter/Decline
+Accept:
+Both users confirm
+final swap
+Both confirmed?
+One all-or-nothing transaction:
+items swap inventories;
+failure rolls back
+Ownership transfer saved, listing closed,
+items available under new owners
+User B Opens A's Listing
+User B Picks Items
+from own inventory
+Acknowledgement if listing not-owned
+Structured Offer Saved,
+B's items locked
+No swap,
+items stay locked
+Both users see
+updated inventories
+Affected parts
+re-plan (only
+affected piece)
+PROPOSED, to confirm
+If a listing includes not-owned items, the trade
+process verifies ownership at confirmation.
+Any not-owned items are removed from the swap
+and the remaining owned items proceed.
+Puple = User actions.
+Teal = AI actions.
+Amber = User decisions.
+Grey = Data / storage.
+USER B (OFFERER)
+USER A (LISTER)
+X
+Y
+Yes
+No
+PAGE 10
+What Updates When Something Changes
+Update only what is affected. Keep completed and unrelated work.
+NEWNEWNEW
+NEWNEWNEW
+Allocations, remaining amount, affected cost recommendations
+Component options and affected overall allocation
+Material needs, purchase recommendations, affected build approaches
+Related cost, sourcing, and construction tasks
+Tasks, dependencies, cost, schedule
+Both inventories, owned/missing status, approach, cost, related tasks of affected pieceBoth inventories, owned/missing status, approach, cost, related tasks of affected pieceBoth inventories, owned/missing status, approach, cost, related tasks of affected piece
+121212
+Do not regenerate everything. If unsure what changed, explain and ask the user first.
+1
+What changed?
+1
+What updates?
+2
+Total budget
+1
+1
+One component's budget
+2
+3
+Inventory
+4
+5
+Material or product
+5
+8
+Build approach
+6
+777
+DeadlineDeadlineDeadline
+777
+Task dates, durations, feasibility, buffer timeTask dates, durations, feasibility, buffer timeTask dates, durations, feasibility, buffer time
+888
+Task completionTask completionTask completion
+888
+Progress and dependent tasksProgress and dependent tasksProgress and dependent tasks
+NEWNEWNEW
+NEWNEWNEW
+999
+NEWNEWNEW
+NEWNEWNEW
+101010
+Item status (Available or Listed)Item status (Available or Listed)Item status (Available or Listed)
+111111
+Locked items return to Available, no inventory changeLocked items return to Available, no inventory changeLocked items return to Available, no inventory change
+Purple = User actions.Purple = User actions.Purple = User actions.
+Teal = AI actions.Teal = AI actions.Teal = AI actions.
+Amber = User decisions.Amber = User decisions.Amber = User decisions.
+Grey = Data / storage.Grey = Data / storage.Grey = Data / storage.

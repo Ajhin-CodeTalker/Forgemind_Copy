@@ -1,0 +1,44 @@
+[
+  {
+    "file": "src/screens/cosplayer/ProjectDashboardScreen.tsx",
+    "changed": true,
+    "beforeLines": 1025,
+    "afterLines": 1021
+  },
+  {
+    "file": "src/screens/cosplayer/ProjectPlanningScreen.tsx",
+    "changed": true,
+    "beforeLines": 84,
+    "afterLines": 84
+  },
+  {
+    "file": "src/components/DynamicPlanPanel.tsx",
+    "changed": true,
+    "beforeLines": 172,
+    "afterLines": 174
+  },
+  {
+    "file": "src/components/CostumeIntelligencePanel.tsx",
+    "changed": true,
+    "beforeLines": 124,
+    "afterLines": 139
+  },
+  {
+    "file": "src/components/ProposalHistoryPanel.tsx",
+    "changed": true,
+    "beforeLines": 108,
+    "afterLines": 108
+  },
+  {
+    "file": "src/utils/buildLabels.ts",
+    "changed": true,
+    "beforeLines": 10,
+    "afterLines": 10
+  },
+  {
+    "file": "src/types/referenceExtraction.ts",
+    "changed": true,
+    "beforeLines": 61,
+    "afterLines": 63
+  }
+]

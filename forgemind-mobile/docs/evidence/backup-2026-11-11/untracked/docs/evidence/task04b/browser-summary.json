@@ -1,0 +1,27 @@
+{
+  "fixture": true,
+  "layout_count": 42,
+  "layout_failures": [],
+  "interaction_results": [
+    {
+      "interaction": "manual components unlock, edit, add, remove, confirm with stable original ID and deletion history",
+      "pass": true
+    },
+    {
+      "interaction": "named image-free project creation and saved overview",
+      "pass": true
+    },
+    {
+      "interaction": "five existing navigation tabs remain accessible",
+      "pass": true
+    },
+    {
+      "interaction": "browser Back returns from Planning to overview",
+      "pass": false,
+      "overviewUrl": "http://localhost:8081/",
+      "planningUrl": "http://localhost:8081/",
+      "returnedUrl": "about:blank"
+    }
+  ],
+  "uncaught_browser_errors": []
+}

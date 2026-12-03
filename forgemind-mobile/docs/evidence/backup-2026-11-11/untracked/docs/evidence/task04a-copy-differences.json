@@ -1,0 +1,1012 @@
+{
+  "rows": {
+    "source_only": [],
+    "clone_only": []
+  },
+  "schema": {
+    "source_only": [
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "post_type",
+        "ordinal_position": 51,
+        "data_type": "character varying",
+        "is_nullable": "NO",
+        "column_default": "'sell'::character varying"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "budget",
+        "ordinal_position": 52,
+        "data_type": "numeric",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "rate",
+        "ordinal_position": 53,
+        "data_type": "numeric",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "rental_fee",
+        "ordinal_position": 54,
+        "data_type": "numeric",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "rental_period_days",
+        "ordinal_position": 55,
+        "data_type": "integer",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "deposit_note",
+        "ordinal_position": 56,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "trade_offered_item",
+        "ordinal_position": 57,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "trade_wanted_item",
+        "ordinal_position": 58,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "trade_estimated_value",
+        "ordinal_position": 59,
+        "data_type": "numeric",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "request_deadline",
+        "ordinal_position": 60,
+        "data_type": "date",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "handoff_method",
+        "ordinal_position": 61,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "open_to_trade",
+        "ordinal_position": 62,
+        "data_type": "boolean",
+        "is_nullable": "NO",
+        "column_default": "false"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "removed_at",
+        "ordinal_position": 63,
+        "data_type": "timestamp with time zone",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "removed_reason",
+        "ordinal_position": 64,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "screener_version",
+        "ordinal_position": 65,
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "column_default": "1"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "blocked_by_rescreen",
+        "ordinal_position": 66,
+        "data_type": "boolean",
+        "is_nullable": "NO",
+        "column_default": "false"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "item_id",
+        "ordinal_position": 68,
+        "data_type": "uuid",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "owned_attire",
+        "column_name": "slot",
+        "ordinal_position": 22,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "owned_attire",
+        "column_name": "reserved_trade_id",
+        "ordinal_position": 23,
+        "data_type": "uuid",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "owned_attire",
+        "column_name": "client_id",
+        "ordinal_position": 24,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "owned_attire",
+        "column_name": "version",
+        "ordinal_position": 25,
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "column_default": "1"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "owned_attire",
+        "column_name": "original_project_ref",
+        "ordinal_position": 26,
+        "data_type": "text",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "trades",
+        "column_name": "offer_id",
+        "ordinal_position": 16,
+        "data_type": "uuid",
+        "is_nullable": "YES",
+        "column_default": null
+      }
+    ],
+    "clone_only": [
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "post_type",
+        "ordinal_position": 19,
+        "data_type": "character varying",
+        "is_nullable": "NO",
+        "column_default": "'sell'::character varying"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "budget",
+        "ordinal_position": 20,
+        "data_type": "numeric",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "rate",
+        "ordinal_position": 21,
+        "data_type": "numeric",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "rental_fee",
+        "ordinal_position": 22,
+        "data_type": "numeric",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "rental_period_days",
+        "ordinal_position": 23,
+        "data_type": "integer",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "deposit_note",
+        "ordinal_position": 24,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "trade_offered_item",
+        "ordinal_position": 25,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "trade_wanted_item",
+        "ordinal_position": 26,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "trade_estimated_value",
+        "ordinal_position": 27,
+        "data_type": "numeric",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "request_deadline",
+        "ordinal_position": 28,
+        "data_type": "date",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "handoff_method",
+        "ordinal_position": 29,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "open_to_trade",
+        "ordinal_position": 30,
+        "data_type": "boolean",
+        "is_nullable": "NO",
+        "column_default": "false"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "removed_at",
+        "ordinal_position": 31,
+        "data_type": "timestamp with time zone",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "removed_reason",
+        "ordinal_position": 32,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "screener_version",
+        "ordinal_position": 33,
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "column_default": "1"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "blocked_by_rescreen",
+        "ordinal_position": 34,
+        "data_type": "boolean",
+        "is_nullable": "NO",
+        "column_default": "false"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "listings",
+        "column_name": "item_id",
+        "ordinal_position": 35,
+        "data_type": "uuid",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "owned_attire",
+        "column_name": "slot",
+        "ordinal_position": 20,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "owned_attire",
+        "column_name": "reserved_trade_id",
+        "ordinal_position": 21,
+        "data_type": "uuid",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "owned_attire",
+        "column_name": "client_id",
+        "ordinal_position": 22,
+        "data_type": "character varying",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "owned_attire",
+        "column_name": "version",
+        "ordinal_position": 23,
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "column_default": "1"
+      },
+      {
+        "table_schema": "public",
+        "table_name": "owned_attire",
+        "column_name": "original_project_ref",
+        "ordinal_position": 24,
+        "data_type": "text",
+        "is_nullable": "YES",
+        "column_default": null
+      },
+      {
+        "table_schema": "public",
+        "table_name": "trades",
+        "column_name": "offer_id",
+        "ordinal_position": 15,
+        "data_type": "uuid",
+        "is_nullable": "YES",
+        "column_default": null
+      }
+    ]
+  },
+  "constraints": {
+    "source_only": [
+      {
+        "relname": "app_settings",
+        "conname": "app_settings_scope_check",
+        "definition": "CHECK (((scope)::text = ANY ((ARRAY['global'::character varying, 'marketplace'::character varying, 'trades'::character varying, 'events'::character varying])::text[])))"
+      },
+      {
+        "relname": "audit_events",
+        "conname": "audit_events_action_check",
+        "definition": "CHECK (((action)::text = ANY ((ARRAY['create'::character varying, 'update'::character varying, 'delete'::character varying, 'access'::character varying, 'export'::character varying, 'verify'::character varying, 'confirm_buyer'::character varying, 'confirm_seller'::character varying, 'complete'::character varying])::text[])))"
+      },
+      {
+        "relname": "budget_line_items",
+        "conname": "budget_line_items_category_check",
+        "definition": "CHECK (((category)::text = ANY ((ARRAY['material'::character varying, 'labor'::character varying, 'tool'::character varying, 'other'::character varying])::text[])))"
+      },
+      {
+        "relname": "calendar_entries",
+        "conname": "calendar_entries_entry_type_check",
+        "definition": "CHECK (((entry_type)::text = ANY ((ARRAY['work_shift'::character varying, 'project_deadline'::character varying, 'event_date'::character varying, 'item_sale'::character varying, 'borrow_return'::character varying, 'meetup'::character varying, 'contest_date'::character varying, 'block_prevention'::character varying, 'other'::character varying])::text[])))"
+      },
+      {
+        "relname": "characters",
+        "conname": "characters_media_type_check",
+        "definition": "CHECK (((media_type)::text = ANY ((ARRAY['anime'::character varying, 'manga'::character varying, 'game'::character varying, 'movie'::character varying, 'original'::character varying, 'other'::character varying])::text[])))"
+      },
+      {
+        "relname": "chat_threads",
+        "conname": "chat_threads_closed_reason_check",
+        "definition": "CHECK (((closed_reason)::text = ANY ((ARRAY['closed_by_participant'::character varying, 'listing_unavailable'::character varying])::text[])))"
+      },
+      {
+        "relname": "chat_threads",
+        "conname": "chat_threads_thread_status_check",
+        "definition": "CHECK (((thread_status)::text = ANY ((ARRAY['open'::character varying, 'closed'::character varying])::text[])))"
+      },
+      {
+        "relname": "commitment_change_log",
+        "conname": "commitment_change_log_entity_type_check",
+        "definition": "CHECK (((entity_type)::text = ANY ((ARRAY['event'::character varying, 'logistics_entry'::character varying])::text[])))"
+      },
+      {
+        "relname": "components",
+        "conname": "components_component_type_check",
+        "definition": "CHECK (((component_type)::text = ANY ((ARRAY['wig'::character varying, 'top'::character varying, 'bottom'::character varying, 'shoes'::character varying, 'accessory'::character varying, 'armor'::character varying, 'weapon'::character varying, 'prop'::character varying, 'makeup'::character varying, 'other'::character varying])::text[])))"
+      },
+      {
+        "relname": "contest_opt_ins",
+        "conname": "contest_opt_ins_status_check",
+        "definition": "CHECK (((status)::text = ANY ((ARRAY['pending'::character varying, 'confirmed'::character varying, 'declined'::character varying])::text[])))"
+      },
+      {
+        "relname": "email_otp_requests",
+        "conname": "email_otp_requests_purpose_check",
+        "definition": "CHECK (((purpose)::text = ANY ((ARRAY['email_verification'::character varying, 'password_reset'::character varying])::text[])))"
+      },
+      {
+        "relname": "event_participant_applications",
+        "conname": "event_participant_applications_application_status_check",
+        "definition": "CHECK (((application_status)::text = ANY ((ARRAY['pending'::character varying, 'approved'::character varying, 'rejected'::character varying])::text[])))"
+      },
+      {
+        "relname": "events",
+        "conname": "events_status_check",
+        "definition": "CHECK (((status)::text = ANY ((ARRAY['draft'::character varying, 'confirmed'::character varying, 'cancelled'::character varying])::text[])))"
+      },
+      {
+        "relname": "guest_logistics",
+        "conname": "guest_logistics_parking_needs_check",
+        "definition": "CHECK (((parking_needs)::text = ANY ((ARRAY['none'::character varying, 'standard'::character varying, 'accessible'::character varying])::text[])))"
+      },
+      {
+        "relname": "guest_logistics",
+        "conname": "guest_logistics_participant_kind_check",
+        "definition": "CHECK (((participant_kind)::text = ANY ((ARRAY['confirmed_guest'::character varying, 'sponsor'::character varying, 'performer'::character varying])::text[])))"
+      },
+      {
+        "relname": "guest_logistics",
+        "conname": "guest_logistics_status_check",
+        "definition": "CHECK (((status)::text = ANY ((ARRAY['pending'::character varying, 'active'::character varying, 'withdrawn'::character varying])::text[])))"
+      },
+      {
+        "relname": "holder_verification_records",
+        "conname": "holder_verification_records_verification_status_check",
+        "definition": "CHECK (((verification_status)::text = ANY ((ARRAY['pending'::character varying, 'approved'::character varying, 'rejected'::character varying])::text[])))"
+      },
+      {
+        "relname": "inventory_item_history",
+        "conname": "inventory_item_history_reason_check",
+        "definition": "CHECK (((reason)::text = ANY ((ARRAY['created'::character varying, 'sale'::character varying, 'trade'::character varying, 'commission'::character varying])::text[])))"
+      },
+      {
+        "relname": "invite_meetup_participants",
+        "conname": "invite_meetup_participants_rsvp_status_check",
+        "definition": "CHECK (((rsvp_status)::text = ANY ((ARRAY['pending'::character varying, 'confirmed'::character varying, 'declined'::character varying])::text[])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_appeal_status_check",
+        "definition": "CHECK (((appeal_status)::text = ANY ((ARRAY['none'::character varying, 'pending'::character varying, 'upheld'::character varying, 'overturned'::character varying])::text[])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_condition_check",
+        "definition": "CHECK (((condition)::text = ANY ((ARRAY['new'::character varying, 'like_new'::character varying, 'good'::character varying, 'fair'::character varying, 'well_loved'::character varying])::text[])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_handoff_method_check",
+        "definition": "CHECK (((handoff_method)::text = ANY ((ARRAY['meetup'::character varying, 'courier'::character varying, 'either'::character varying])::text[])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_listing_status_check",
+        "definition": "CHECK (((listing_status)::text = ANY ((ARRAY['active'::character varying, 'sold'::character varying, 'cancelled'::character varying, 'blocked'::character varying])::text[])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_post_type_values",
+        "definition": "CHECK (((post_type)::text = ANY ((ARRAY['sell'::character varying, 'trade'::character varying, 'commission'::character varying])::text[]))) NOT VALID"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_price_outlier_check",
+        "definition": "CHECK (((price_outlier)::text = ANY ((ARRAY['above-typical'::character varying, 'below-typical'::character varying, 'within-range'::character varying, 'insufficient-data'::character varying])::text[])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_removed_reason_check",
+        "definition": "CHECK (((removed_reason)::text = ANY ((ARRAY['sold_elsewhere'::character varying, 'no_longer_available'::character varying, 'posted_by_mistake'::character varying, 'other'::character varying])::text[])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_screening_result_check",
+        "definition": "CHECK (((screening_result)::text = ANY ((ARRAY['passed'::character varying, 'blocked'::character varying])::text[])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_transaction_type_check",
+        "definition": "CHECK (((transaction_type)::text = ANY ((ARRAY['buy'::character varying, 'trade'::character varying, 'both'::character varying])::text[])))"
+      },
+      {
+        "relname": "meetup_members",
+        "conname": "meetup_members_rsvp_status_check",
+        "definition": "CHECK (((rsvp_status)::text = ANY ((ARRAY['going'::character varying, 'maybe'::character varying, 'declined'::character varying])::text[])))"
+      },
+      {
+        "relname": "owned_attire",
+        "conname": "owned_attire_auto_categorized_type_check",
+        "definition": "CHECK (((auto_categorized_type)::text = ANY ((ARRAY['wig'::character varying, 'clothing'::character varying, 'footwear'::character varying, 'accessory'::character varying, 'armor'::character varying, 'weapon'::character varying, 'prop'::character varying, 'fabric'::character varying, 'material'::character varying, 'other'::character varying])::text[])))"
+      },
+      {
+        "relname": "owned_attire",
+        "conname": "owned_attire_availability_status_check",
+        "definition": "CHECK (((availability_status)::text = ANY ((ARRAY['free'::character varying, 'committed'::character varying, 'reserved'::character varying])::text[])))"
+      },
+      {
+        "relname": "owned_attire",
+        "conname": "owned_attire_entry_language_check",
+        "definition": "CHECK (((entry_language)::text = ANY ((ARRAY['english'::character varying, 'taglish'::character varying])::text[])))"
+      },
+      {
+        "relname": "owned_attire",
+        "conname": "owned_attire_entry_method_check",
+        "definition": "CHECK (((entry_method)::text = ANY ((ARRAY['photo'::character varying, 'text'::character varying, 'voice'::character varying])::text[])))"
+      },
+      {
+        "relname": "owned_attire",
+        "conname": "owned_attire_flexibility_tag_check",
+        "definition": "CHECK (((flexibility_tag)::text = ANY ((ARRAY['restyle-willing'::character varying, 'dye-willing'::character varying, 'as-is-only'::character varying])::text[])))"
+      },
+      {
+        "relname": "projects",
+        "conname": "projects_stated_skill_level_check",
+        "definition": "CHECK (((stated_skill_level)::text = ANY ((ARRAY['beginner'::character varying, 'intermediate'::character varying, 'advanced'::character varying, 'expert'::character varying])::text[])))"
+      },
+      {
+        "relname": "projects",
+        "conname": "projects_status_check",
+        "definition": "CHECK (((status)::text = ANY ((ARRAY['planning'::character varying, 'in-progress'::character varying, 'completed'::character varying, 'abandoned'::character varying])::text[])))"
+      },
+      {
+        "relname": "public_event_listings",
+        "conname": "public_event_listings_status_check",
+        "definition": "CHECK (((status)::text = ANY ((ARRAY['pending'::character varying, 'approved'::character varying, 'rejected'::character varying])::text[])))"
+      },
+      {
+        "relname": "structured_offers",
+        "conname": "structured_offers_offer_type_check",
+        "definition": "CHECK (((offer_type)::text = ANY ((ARRAY['purchase'::character varying, 'trade'::character varying, 'commission'::character varying])::text[])))"
+      },
+      {
+        "relname": "structured_offers",
+        "conname": "structured_offers_trade_offered_condition_check",
+        "definition": "CHECK (((trade_offered_condition)::text = ANY ((ARRAY['new'::character varying, 'like_new'::character varying, 'good'::character varying, 'fair'::character varying, 'well_loved'::character varying])::text[])))"
+      },
+      {
+        "relname": "tasks",
+        "conname": "tasks_status_check",
+        "definition": "CHECK (((status)::text = ANY ((ARRAY['pending'::character varying, 'in-progress'::character varying, 'completed'::character varying, 'skipped'::character varying])::text[])))"
+      },
+      {
+        "relname": "trades",
+        "conname": "trades_state_check",
+        "definition": "CHECK (((state)::text = ANY ((ARRAY['proposed'::character varying, 'accepted'::character varying, 'completed'::character varying, 'declined'::character varying, 'cancelled'::character varying, 'expired'::character varying])::text[])))"
+      },
+      {
+        "relname": "trades",
+        "conname": "trades_type_check",
+        "definition": "CHECK (((type)::text = ANY ((ARRAY['swap'::character varying, 'sale'::character varying])::text[])))"
+      },
+      {
+        "relname": "transaction_milestones",
+        "conname": "transaction_milestones_milestone_status_check",
+        "definition": "CHECK (((milestone_status)::text = ANY ((ARRAY['pending'::character varying, 'confirmed'::character varying])::text[])))"
+      },
+      {
+        "relname": "transaction_milestones",
+        "conname": "transaction_milestones_milestone_type_check",
+        "definition": "CHECK (((milestone_type)::text = ANY ((ARRAY['payment-sent'::character varying, 'payment-received'::character varying, 'item-shipped'::character varying, 'item-received'::character varying, 'work-started'::character varying, 'work-completed'::character varying])::text[])))"
+      },
+      {
+        "relname": "user_marketplace_participant_types",
+        "conname": "user_marketplace_participant_types_participant_type_check",
+        "definition": "CHECK (((participant_type)::text = ANY ((ARRAY['buyer'::character varying, 'seller_individual'::character varying, 'commissioner'::character varying, 'rental_shop'::character varying])::text[])))"
+      },
+      {
+        "relname": "user_marketplace_participant_types",
+        "conname": "user_marketplace_participant_types_verification_status_check",
+        "definition": "CHECK (((verification_status)::text = ANY ((ARRAY['pending'::character varying, 'verified'::character varying, 'rejected'::character varying, 'revoked'::character varying])::text[])))"
+      },
+      {
+        "relname": "users",
+        "conname": "chk_seller_has_details",
+        "definition": "CHECK (((((marketplace_role)::text = ANY ((ARRAY['seller'::character varying, 'both'::character varying])::text[])) AND (seller_display_name IS NOT NULL) AND (payout_method_label IS NOT NULL) AND (payout_method_number IS NOT NULL)) OR ((marketplace_role)::text = 'buyer'::text) OR (marketplace_role IS NULL)))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_base_body_selection_check",
+        "definition": "CHECK (((base_body_selection)::text = ANY ((ARRAY['male'::character varying, 'female'::character varying])::text[])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_department_check",
+        "definition": "CHECK (((department)::text = ANY ((ARRAY['logistics'::character varying, 'programs'::character varying, 'sponsorship'::character varying, 'secretariat'::character varying, 'technical_production'::character varying, 'marketing'::character varying])::text[])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_department_verification_status_check",
+        "definition": "CHECK (((department_verification_status)::text = ANY ((ARRAY['pending'::character varying, 'approved'::character varying, 'rejected'::character varying])::text[])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_head_organizer_department_check",
+        "definition": "CHECK (((head_organizer_department)::text = ANY ((ARRAY['logistics'::character varying, 'programs'::character varying, 'sponsorship'::character varying, 'secretariat'::character varying, 'technical_production'::character varying, 'marketing'::character varying])::text[])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_marketplace_role_check",
+        "definition": "CHECK (((marketplace_role)::text = ANY ((ARRAY['buyer'::character varying, 'seller'::character varying, 'both'::character varying])::text[])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_organizer_role_check",
+        "definition": "CHECK (((organizer_role)::text = ANY ((ARRAY['head'::character varying, 'staff'::character varying])::text[])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_theme_preference_check",
+        "definition": "CHECK (((theme_preference)::text = ANY ((ARRAY['purple'::character varying, 'blue'::character varying, 'pink'::character varying, 'green'::character varying, 'orange'::character varying])::text[])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_verification_status_check",
+        "definition": "CHECK (((verification_status)::text = ANY ((ARRAY['not_submitted'::character varying, 'pending'::character varying, 'verified'::character varying, 'rejected'::character varying, 'revoked'::character varying])::text[])))"
+      },
+      {
+        "relname": "variants",
+        "conname": "variants_candidate_source_check",
+        "definition": "CHECK (((candidate_source)::text = ANY ((ARRAY['ai-flagged'::character varying, 'user-submitted'::character varying])::text[])))"
+      },
+      {
+        "relname": "variants",
+        "conname": "variants_origin_tag_check",
+        "definition": "CHECK (((origin_tag)::text = ANY ((ARRAY['canon'::character varying, 'fan-art-inspired'::character varying, 'user-original'::character varying])::text[])))"
+      },
+      {
+        "relname": "variants",
+        "conname": "variants_status_check",
+        "definition": "CHECK (((status)::text = ANY ((ARRAY['confirmed'::character varying, 'candidate'::character varying])::text[])))"
+      }
+    ],
+    "clone_only": [
+      {
+        "relname": "app_settings",
+        "conname": "app_settings_scope_check",
+        "definition": "CHECK (((scope)::text = ANY (ARRAY[('global'::character varying)::text, ('marketplace'::character varying)::text, ('trades'::character varying)::text, ('events'::character varying)::text])))"
+      },
+      {
+        "relname": "audit_events",
+        "conname": "audit_events_action_check",
+        "definition": "CHECK (((action)::text = ANY (ARRAY[('create'::character varying)::text, ('update'::character varying)::text, ('delete'::character varying)::text, ('access'::character varying)::text, ('export'::character varying)::text, ('verify'::character varying)::text, ('confirm_buyer'::character varying)::text, ('confirm_seller'::character varying)::text, ('complete'::character varying)::text])))"
+      },
+      {
+        "relname": "budget_line_items",
+        "conname": "budget_line_items_category_check",
+        "definition": "CHECK (((category)::text = ANY (ARRAY[('material'::character varying)::text, ('labor'::character varying)::text, ('tool'::character varying)::text, ('other'::character varying)::text])))"
+      },
+      {
+        "relname": "calendar_entries",
+        "conname": "calendar_entries_entry_type_check",
+        "definition": "CHECK (((entry_type)::text = ANY (ARRAY[('work_shift'::character varying)::text, ('project_deadline'::character varying)::text, ('event_date'::character varying)::text, ('item_sale'::character varying)::text, ('borrow_return'::character varying)::text, ('meetup'::character varying)::text, ('contest_date'::character varying)::text, ('block_prevention'::character varying)::text, ('other'::character varying)::text])))"
+      },
+      {
+        "relname": "characters",
+        "conname": "characters_media_type_check",
+        "definition": "CHECK (((media_type)::text = ANY (ARRAY[('anime'::character varying)::text, ('manga'::character varying)::text, ('game'::character varying)::text, ('movie'::character varying)::text, ('original'::character varying)::text, ('other'::character varying)::text])))"
+      },
+      {
+        "relname": "chat_threads",
+        "conname": "chat_threads_closed_reason_check",
+        "definition": "CHECK (((closed_reason)::text = ANY (ARRAY[('closed_by_participant'::character varying)::text, ('listing_unavailable'::character varying)::text])))"
+      },
+      {
+        "relname": "chat_threads",
+        "conname": "chat_threads_thread_status_check",
+        "definition": "CHECK (((thread_status)::text = ANY (ARRAY[('open'::character varying)::text, ('closed'::character varying)::text])))"
+      },
+      {
+        "relname": "commitment_change_log",
+        "conname": "commitment_change_log_entity_type_check",
+        "definition": "CHECK (((entity_type)::text = ANY (ARRAY[('event'::character varying)::text, ('logistics_entry'::character varying)::text])))"
+      },
+      {
+        "relname": "components",
+        "conname": "components_component_type_check",
+        "definition": "CHECK (((component_type)::text = ANY (ARRAY[('wig'::character varying)::text, ('top'::character varying)::text, ('bottom'::character varying)::text, ('shoes'::character varying)::text, ('accessory'::character varying)::text, ('armor'::character varying)::text, ('weapon'::character varying)::text, ('prop'::character varying)::text, ('makeup'::character varying)::text, ('other'::character varying)::text])))"
+      },
+      {
+        "relname": "contest_opt_ins",
+        "conname": "contest_opt_ins_status_check",
+        "definition": "CHECK (((status)::text = ANY (ARRAY[('pending'::character varying)::text, ('confirmed'::character varying)::text, ('declined'::character varying)::text])))"
+      },
+      {
+        "relname": "email_otp_requests",
+        "conname": "email_otp_requests_purpose_check",
+        "definition": "CHECK (((purpose)::text = ANY (ARRAY[('email_verification'::character varying)::text, ('password_reset'::character varying)::text])))"
+      },
+      {
+        "relname": "event_participant_applications",
+        "conname": "event_participant_applications_application_status_check",
+        "definition": "CHECK (((application_status)::text = ANY (ARRAY[('pending'::character varying)::text, ('approved'::character varying)::text, ('rejected'::character varying)::text])))"
+      },
+      {
+        "relname": "events",
+        "conname": "events_status_check",
+        "definition": "CHECK (((status)::text = ANY (ARRAY[('draft'::character varying)::text, ('confirmed'::character varying)::text, ('cancelled'::character varying)::text])))"
+      },
+      {
+        "relname": "guest_logistics",
+        "conname": "guest_logistics_parking_needs_check",
+        "definition": "CHECK (((parking_needs)::text = ANY (ARRAY[('none'::character varying)::text, ('standard'::character varying)::text, ('accessible'::character varying)::text])))"
+      },
+      {
+        "relname": "guest_logistics",
+        "conname": "guest_logistics_participant_kind_check",
+        "definition": "CHECK (((participant_kind)::text = ANY (ARRAY[('confirmed_guest'::character varying)::text, ('sponsor'::character varying)::text, ('performer'::character varying)::text])))"
+      },
+      {
+        "relname": "guest_logistics",
+        "conname": "guest_logistics_status_check",
+        "definition": "CHECK (((status)::text = ANY (ARRAY[('pending'::character varying)::text, ('active'::character varying)::text, ('withdrawn'::character varying)::text])))"
+      },
+      {
+        "relname": "holder_verification_records",
+        "conname": "holder_verification_records_verification_status_check",
+        "definition": "CHECK (((verification_status)::text = ANY (ARRAY[('pending'::character varying)::text, ('approved'::character varying)::text, ('rejected'::character varying)::text])))"
+      },
+      {
+        "relname": "inventory_item_history",
+        "conname": "inventory_item_history_reason_check",
+        "definition": "CHECK (((reason)::text = ANY (ARRAY[('created'::character varying)::text, ('sale'::character varying)::text, ('trade'::character varying)::text, ('commission'::character varying)::text])))"
+      },
+      {
+        "relname": "invite_meetup_participants",
+        "conname": "invite_meetup_participants_rsvp_status_check",
+        "definition": "CHECK (((rsvp_status)::text = ANY (ARRAY[('pending'::character varying)::text, ('confirmed'::character varying)::text, ('declined'::character varying)::text])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_appeal_status_check",
+        "definition": "CHECK (((appeal_status)::text = ANY (ARRAY[('none'::character varying)::text, ('pending'::character varying)::text, ('upheld'::character varying)::text, ('overturned'::character varying)::text])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_condition_check",
+        "definition": "CHECK (((condition)::text = ANY (ARRAY[('new'::character varying)::text, ('like_new'::character varying)::text, ('good'::character varying)::text, ('fair'::character varying)::text, ('well_loved'::character varying)::text])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_handoff_method_check",
+        "definition": "CHECK (((handoff_method)::text = ANY (ARRAY[('meetup'::character varying)::text, ('courier'::character varying)::text, ('either'::character varying)::text])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_listing_status_check",
+        "definition": "CHECK (((listing_status)::text = ANY (ARRAY[('active'::character varying)::text, ('sold'::character varying)::text, ('cancelled'::character varying)::text, ('blocked'::character varying)::text])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_post_type_values",
+        "definition": "CHECK (((post_type)::text = ANY (ARRAY[('sell'::character varying)::text, ('trade'::character varying)::text, ('commission'::character varying)::text]))) NOT VALID"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_price_outlier_check",
+        "definition": "CHECK (((price_outlier)::text = ANY (ARRAY[('above-typical'::character varying)::text, ('below-typical'::character varying)::text, ('within-range'::character varying)::text, ('insufficient-data'::character varying)::text])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_removed_reason_check",
+        "definition": "CHECK (((removed_reason)::text = ANY (ARRAY[('sold_elsewhere'::character varying)::text, ('no_longer_available'::character varying)::text, ('posted_by_mistake'::character varying)::text, ('other'::character varying)::text])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_screening_result_check",
+        "definition": "CHECK (((screening_result)::text = ANY (ARRAY[('passed'::character varying)::text, ('blocked'::character varying)::text])))"
+      },
+      {
+        "relname": "listings",
+        "conname": "listings_transaction_type_check",
+        "definition": "CHECK (((transaction_type)::text = ANY (ARRAY[('buy'::character varying)::text, ('trade'::character varying)::text, ('both'::character varying)::text])))"
+      },
+      {
+        "relname": "meetup_members",
+        "conname": "meetup_members_rsvp_status_check",
+        "definition": "CHECK (((rsvp_status)::text = ANY (ARRAY[('going'::character varying)::text, ('maybe'::character varying)::text, ('declined'::character varying)::text])))"
+      },
+      {
+        "relname": "owned_attire",
+        "conname": "owned_attire_auto_categorized_type_check",
+        "definition": "CHECK (((auto_categorized_type)::text = ANY (ARRAY[('wig'::character varying)::text, ('clothing'::character varying)::text, ('footwear'::character varying)::text, ('accessory'::character varying)::text, ('armor'::character varying)::text, ('weapon'::character varying)::text, ('prop'::character varying)::text, ('fabric'::character varying)::text, ('material'::character varying)::text, ('other'::character varying)::text])))"
+      },
+      {
+        "relname": "owned_attire",
+        "conname": "owned_attire_availability_status_check",
+        "definition": "CHECK (((availability_status)::text = ANY (ARRAY[('free'::character varying)::text, ('committed'::character varying)::text, ('reserved'::character varying)::text])))"
+      },
+      {
+        "relname": "owned_attire",
+        "conname": "owned_attire_entry_language_check",
+        "definition": "CHECK (((entry_language)::text = ANY (ARRAY[('english'::character varying)::text, ('taglish'::character varying)::text])))"
+      },
+      {
+        "relname": "owned_attire",
+        "conname": "owned_attire_entry_method_check",
+        "definition": "CHECK (((entry_method)::text = ANY (ARRAY[('photo'::character varying)::text, ('text'::character varying)::text, ('voice'::character varying)::text])))"
+      },
+      {
+        "relname": "owned_attire",
+        "conname": "owned_attire_flexibility_tag_check",
+        "definition": "CHECK (((flexibility_tag)::text = ANY (ARRAY[('restyle-willing'::character varying)::text, ('dye-willing'::character varying)::text, ('as-is-only'::character varying)::text])))"
+      },
+      {
+        "relname": "projects",
+        "conname": "projects_stated_skill_level_check",
+        "definition": "CHECK (((stated_skill_level)::text = ANY (ARRAY[('beginner'::character varying)::text, ('intermediate'::character varying)::text, ('advanced'::character varying)::text, ('expert'::character varying)::text])))"
+      },
+      {
+        "relname": "projects",
+        "conname": "projects_status_check",
+        "definition": "CHECK (((status)::text = ANY (ARRAY[('planning'::character varying)::text, ('in-progress'::character varying)::text, ('completed'::character varying)::text, ('abandoned'::character varying)::text])))"
+      },
+      {
+        "relname": "public_event_listings",
+        "conname": "public_event_listings_status_check",
+        "definition": "CHECK (((status)::text = ANY (ARRAY[('pending'::character varying)::text, ('approved'::character varying)::text, ('rejected'::character varying)::text])))"
+      },
+      {
+        "relname": "structured_offers",
+        "conname": "structured_offers_offer_type_check",
+        "definition": "CHECK (((offer_type)::text = ANY (ARRAY[('purchase'::character varying)::text, ('trade'::character varying)::text, ('commission'::character varying)::text])))"
+      },
+      {
+        "relname": "structured_offers",
+        "conname": "structured_offers_trade_offered_condition_check",
+        "definition": "CHECK (((trade_offered_condition)::text = ANY (ARRAY[('new'::character varying)::text, ('like_new'::character varying)::text, ('good'::character varying)::text, ('fair'::character varying)::text, ('well_loved'::character varying)::text])))"
+      },
+      {
+        "relname": "tasks",
+        "conname": "tasks_status_check",
+        "definition": "CHECK (((status)::text = ANY (ARRAY[('pending'::character varying)::text, ('in-progress'::character varying)::text, ('completed'::character varying)::text, ('skipped'::character varying)::text])))"
+      },
+      {
+        "relname": "trades",
+        "conname": "trades_state_check",
+        "definition": "CHECK (((state)::text = ANY (ARRAY[('proposed'::character varying)::text, ('accepted'::character varying)::text, ('completed'::character varying)::text, ('declined'::character varying)::text, ('cancelled'::character varying)::text, ('expired'::character varying)::text])))"
+      },
+      {
+        "relname": "trades",
+        "conname": "trades_type_check",
+        "definition": "CHECK (((type)::text = ANY (ARRAY[('swap'::character varying)::text, ('sale'::character varying)::text])))"
+      },
+      {
+        "relname": "transaction_milestones",
+        "conname": "transaction_milestones_milestone_status_check",
+        "definition": "CHECK (((milestone_status)::text = ANY (ARRAY[('pending'::character varying)::text, ('confirmed'::character varying)::text])))"
+      },
+      {
+        "relname": "transaction_milestones",
+        "conname": "transaction_milestones_milestone_type_check",
+        "definition": "CHECK (((milestone_type)::text = ANY (ARRAY[('payment-sent'::character varying)::text, ('payment-received'::character varying)::text, ('item-shipped'::character varying)::text, ('item-received'::character varying)::text, ('work-started'::character varying)::text, ('work-completed'::character varying)::text])))"
+      },
+      {
+        "relname": "user_marketplace_participant_types",
+        "conname": "user_marketplace_participant_types_participant_type_check",
+        "definition": "CHECK (((participant_type)::text = ANY (ARRAY[('buyer'::character varying)::text, ('seller_individual'::character varying)::text, ('commissioner'::character varying)::text, ('rental_shop'::character varying)::text])))"
+      },
+      {
+        "relname": "user_marketplace_participant_types",
+        "conname": "user_marketplace_participant_types_verification_status_check",
+        "definition": "CHECK (((verification_status)::text = ANY (ARRAY[('pending'::character varying)::text, ('verified'::character varying)::text, ('rejected'::character varying)::text, ('revoked'::character varying)::text])))"
+      },
+      {
+        "relname": "users",
+        "conname": "chk_seller_has_details",
+        "definition": "CHECK (((((marketplace_role)::text = ANY (ARRAY[('seller'::character varying)::text, ('both'::character varying)::text])) AND (seller_display_name IS NOT NULL) AND (payout_method_label IS NOT NULL) AND (payout_method_number IS NOT NULL)) OR ((marketplace_role)::text = 'buyer'::text) OR (marketplace_role IS NULL)))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_base_body_selection_check",
+        "definition": "CHECK (((base_body_selection)::text = ANY (ARRAY[('male'::character varying)::text, ('female'::character varying)::text])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_department_check",
+        "definition": "CHECK (((department)::text = ANY (ARRAY[('logistics'::character varying)::text, ('programs'::character varying)::text, ('sponsorship'::character varying)::text, ('secretariat'::character varying)::text, ('technical_production'::character varying)::text, ('marketing'::character varying)::text])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_department_verification_status_check",
+        "definition": "CHECK (((department_verification_status)::text = ANY (ARRAY[('pending'::character varying)::text, ('approved'::character varying)::text, ('rejected'::character varying)::text])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_head_organizer_department_check",
+        "definition": "CHECK (((head_organizer_department)::text = ANY (ARRAY[('logistics'::character varying)::text, ('programs'::character varying)::text, ('sponsorship'::character varying)::text, ('secretariat'::character varying)::text, ('technical_production'::character varying)::text, ('marketing'::character varying)::text])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_marketplace_role_check",
+        "definition": "CHECK (((marketplace_role)::text = ANY (ARRAY[('buyer'::character varying)::text, ('seller'::character varying)::text, ('both'::character varying)::text])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_organizer_role_check",
+        "definition": "CHECK (((organizer_role)::text = ANY (ARRAY[('head'::character varying)::text, ('staff'::character varying)::text])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_theme_preference_check",
+        "definition": "CHECK (((theme_preference)::text = ANY (ARRAY[('purple'::character varying)::text, ('blue'::character varying)::text, ('pink'::character varying)::text, ('green'::character varying)::text, ('orange'::character varying)::text])))"
+      },
+      {
+        "relname": "users",
+        "conname": "users_verification_status_check",
+        "definition": "CHECK (((verification_status)::text = ANY (ARRAY[('not_submitted'::character varying)::text, ('pending'::character varying)::text, ('verified'::character varying)::text, ('rejected'::character varying)::text, ('revoked'::character varying)::text])))"
+      },
+      {
+        "relname": "variants",
+        "conname": "variants_candidate_source_check",
+        "definition": "CHECK (((candidate_source)::text = ANY (ARRAY[('ai-flagged'::character varying)::text, ('user-submitted'::character varying)::text])))"
+      },
+      {
+        "relname": "variants",
+        "conname": "variants_origin_tag_check",
+        "definition": "CHECK (((origin_tag)::text = ANY (ARRAY[('canon'::character varying)::text, ('fan-art-inspired'::character varying)::text, ('user-original'::character varying)::text])))"
+      },
+      {
+        "relname": "variants",
+        "conname": "variants_status_check",
+        "definition": "CHECK (((status)::text = ANY (ARRAY[('confirmed'::character varying)::text, ('candidate'::character varying)::text])))"
+      }
+    ]
+  }
+}

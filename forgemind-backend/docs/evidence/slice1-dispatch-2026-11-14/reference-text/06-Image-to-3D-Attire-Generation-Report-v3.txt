@@ -1,0 +1,273 @@
+PAGE 1
+TECHNICAL FEASIBILITY & ARCHITECTURE SPECIFICATION (V3)
+Image-to-3D Full-Body Attire Generation System
+Automated zero-template 3D reconstruction from front and back user photos using free-tier multi-view AI APIs.
+1. Executive Summary & Core Concept
+This specification outlines an automated pipeline that scans user-uploaded full-body photographs and generates a
+complete, textured 3D model from head to toe. You do not need to sculpt, pre-build, or maintain any base 3D
+mannequins or clothing templates beforehand. When a user uploads their photos, the AI reconstructs both the 3D
+geometry and the outfit textures completely from scratch.
+How Zero-Template 3D Generation Works Automatically
+Builds the 3D Shape from Scratch: The AI analyzes body proportions, posture, hair, garments, and
+footwear across the uploaded angles to generate a brand-new 3D mesh from zero.
+Paints the Outfit Directly Onto the Mesh: It extracts the exact fabric colors, logos, folds, and patterns
+from the photos and wraps them as a UV texture over the generated geometry.
+Delivers a Ready-to-View Asset: Your backend receives a standalone .glb  3D model that can
+immediately be rendered in 360 degrees inside a web or mobile viewer.
+Important Architectural Characteristic: Unified Statue Mesh
+Because the AI generates the person and their attire together as one unified 3D mesh, the garments are
+fused to that specific user's body from the photo. Users cannot automatically swap a shirt onto a different 3D
+character unless you add a separate rigging or 3D garment-segmentation pipeline later.
+2. Project Requirements & User Flow
+End-to-End Automation: Users upload images into your frontend, and your backend handles API submission,
+polling, caching, and 3D file delivery automatically.
+Head-to-Toe Unified Reconstruction: Captures the entire subject—including tops, bottoms, outerwear, and
+shoes—in a single generation pass without manual 3D modeling.
+Dual-Angle Accuracy (Front & Back): Users upload both a front-facing image and a back-facing image to
+eliminate AI guesswork and accurately capture rear garment details.
+Free-Tier Testing & Demo Readiness: Uses APIs that provide programmatic API keys and free starter credits
+upon signup for live testing and demos without paid subscriptions.
+• 
+• 
+• 
+• 
+• 
+• 
+• 
+Image-to-3D Full-Body Attire Generation — Technical Specification v3 Page 1 of 7
+PAGE 2
+3. API Evaluation & Platform Comparison
+Meshy API (Evaluated & Ruled Out for Free Demo): While Meshy provides capable Image-to-3D, Multi-Image,
+and Retexture endpoints, Free accounts cannot generate or use external API keys—even across multiple
+accounts. Programmatic API access requires a paid Pro plan ($20/month base, or $10 for the first month).
+Consequently, the platforms below are recommended for your system.
+Platform / Model Free Tier & API Keys Front + Back Input Support Formats Best Use Case
+Tripo AI API
+multiview-to-
+model
+Yes. Free API keys +
+starter credits upon
+registration (~30 credits
+per textured generation).
+Yes. Accepts an array with
+explicit front  and back
+keys without forcing side-
+profile photos.
+GLB, FBX,
+OBJ,
+USDZ
+Best all-in-one
+API with optional
+built-in auto-
+rigging.
+Replicate
+tencent/
+hunyuan3d-2mv
+Yes. Free trial credits on
+signup with standard
+REST API keys.
+Yes. Accepts front_image
+and back_image  directly;
+side views remain optional.
+GLB Fast, open-
+source multi-
+view mesh &
+texture
+generation.
+fal.ai
+hunyuan3d/v2/
+multi-view
+Yes. Free starter credits
+for new accounts.
+Partial. Requires front , 
+back , and left  image
+URLs (3 views minimum).
+GLB High-speed
+inference if a
+3rd (side) photo
+is added.
+Hugging Face Spaces
+(ZeroGPU)
+100% Free via Python or
+JS Gradio Client.
+Yes. Public spaces running 
+Hunyuan3D-2mv  accept
+multi-angle inputs.
+GLB, OBJ Zero-cost
+prototyping
+when queue
+delays are
+acceptable.
+4. End-to-End System Architecture
+STEP 1: FRONTEND
+Dual-Photo Capture
+User uploads Front & Back
+full-body photos guided by
+an A-pose silhouette
+overlay.
+STEP 2: BACKEND
+Cache & Preprocess
+Backend hashes images
+(SHA-256) to reuse cached
+.glb  files and strips
+clutter backgrounds.
+STEP 3: AI ENGINE
+Multi-View 3D Scan
+Tripo AI or Hunyuan3D-2mv
+reconstructs the full-body
+mesh and maps front/back
+textures.
+STEP 4: DELIVERY
+Storage & 3D Viewer
+Backend saves .glb
+permanently and renders it
+in-browser via <model-
+viewer> .
+Upload Validation & Operational Risk Mitigations
+Preventing Arm-to-Torso Fusing: Instruct users to stand in a relaxed A-pose (arms slightly away from their
+sides) so sleeves do not merge into the torso or pants.
+Consistent Framing & Lighting: Include head-and-feet alignment markers on the upload screen so front and
+back shots match in scale, preventing warped waistlines or shoes.
+• 
+• 
+Image-to-3D Full-Body Attire Generation — Technical Specification v3 Page 2 of 7
+PAGE 3
+Preserving Free-Tier Credits: Compute a SHA-256 hash of the uploaded image pair before calling the 3D API.
+If the same demo photos are uploaded again, serve the cached .glb  immediately at zero credit cost.
+Asset Retention: Download and store the generated .glb  on your own server or cloud bucket (S3, Firebase,
+Supabase) immediately, as API provider URLs expire.
+• 
+• 
+Image-to-3D Full-Body Attire Generation — Technical Specification v3 Page 3 of 7
+PAGE 4
+5. Ready-to-Use Implementation Templates
+Option A: Node.js (Express) — Tripo AI Front + Back Multiview with SHA-256 Caching
+Image-to-3D Full-Body Attire Generation — Technical Specification v3 Page 4 of 7
+PAGE 5
+import express from 'express';
+import multer from 'multer';
+import crypto from 'crypto';
+import fs from 'fs';
+import path from 'path';
+const app = express();
+const upload = multer({ storage: multer.memoryStorage() });
+const TRIPO_API_KEY = process.env.TRIPO_API_KEY;
+const CACHE_DIR = './cached_models';
+fs.mkdirSync(CACHE_DIR, { recursive: true });
+app.use('/models', express.static(CACHE_DIR));
+async function uploadToTripo(buffer, filename, mimetype) {
+  const form = new FormData();
+  form.append('file', new Blob([buffer], { type: mimetype }), filename);
+  const res = await fetch('https://api.tripo3d.ai/v2/openapi/upload', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${TRIPO_API_KEY}` },
+    body: form
+  });
+  const json = await res.json();
+  return json.data.image_token;
+}
+app.post('/api/scan-attire', upload.fields([{ name: 'front' }, { name: 'back' }]), async (req, res) => 
+{
+  try {
+    const frontFile = req.files['front'][0];
+    const backFile = req.files['back'][0];
+    // 1. Check SHA-256 cache to preserve free-tier credits during demos
+    const hash = crypto.createHash('sha256')
+      .update(frontFile.buffer).update(backFile.buffer).digest('hex');
+    const localPath = path.join(CACHE_DIR, `${hash}.glb`);
+    if (fs.existsSync(localPath)) {
+      return res.json({ cached: true, modelUrl: `/models/${hash}.glb` });
+    }
+    // 2. Upload front and back images to Tripo
+    const [frontToken, backToken] = await Promise.all([
+      uploadToTripo(frontFile.buffer, frontFile.originalname, frontFile.mimetype),
+      uploadToTripo(backFile.buffer, backFile.originalname, backFile.mimetype)
+    ]);
+    // 3. Start multiview-to-model generation (front + back)
+    const taskRes = await fetch('https://api.tripo3d.ai/v2/openapi/task', {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${TRIPO_API_KEY}`,
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        type: 'multiview_to_model',
+        files: [
+          { type: 'jpg', file_token: frontToken },
+          { type: 'jpg', file_token: backToken }
+        ]
+      })
+    });
+    const { data: { task_id } } = await taskRes.json();
+Image-to-3D Full-Body Attire Generation — Technical Specification v3 Page 5 of 7
+PAGE 6
+    // 4. Poll until 3D generation finishes
+    let modelUrl = null;
+    while (!modelUrl) {
+      await new Promise(r => setTimeout(r, 4000));
+      const statusRes = await fetch(`https://api.tripo3d.ai/v2/openapi/task/${task_id}`, {
+        headers: { Authorization: `Bearer ${TRIPO_API_KEY}` }
+      });
+      const statusData = await statusRes.json();
+      if (statusData.data.status === 'success') {
+        modelUrl = statusData.data.output.pbr_model;
+      } else if (statusData.data.status === 'failed') {
+        throw new Error('Tripo 3D generation failed');
+      }
+    }
+    // 5. Save .glb locally before temporary URL expires
+    const glbBuffer = Buffer.from(await (await fetch(modelUrl)).arrayBuffer());
+    fs.writeFileSync(localPath, glbBuffer);
+    res.json({ cached: false, modelUrl: `/models/${hash}.glb` });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+app.listen(3000, () => console.log('Server running on http://localhost:3000'));
+Option B: Python (FastAPI) — Replicate Hunyuan3D-2mv Front + Back Endpoint
+Image-to-3D Full-Body Attire Generation — Technical Specification v3 Page 6 of 7
+PAGE 7
+import base64, hashlib, os, httpx, replicate
+from fastapi import FastAPI, UploadFile, File
+from fastapi.staticfiles import StaticFiles
+app = FastAPI()
+os.makedirs("cached_models", exist_ok=True)
+app.mount("/models", StaticFiles(directory="cached_models"), name="models")
+def to_data_uri(data: bytes, mime: str) -> str:
+    return f"data:{mime};base64,{base64.b64encode(data).decode('utf-8')}"
+@app.post("/api/scan-attire")
+async def scan_attire(front: UploadFile = File(...), back: UploadFile = File(...)):
+    front_bytes, back_bytes = await front.read(), await back.read()
+    digest = hashlib.sha256(front_bytes + back_bytes).hexdigest()
+    local_file = f"cached_models/{digest}.glb"
+    if os.path.exists(local_file):
+        return {"cached": True, "modelUrl": f"/models/{digest}.glb"}
+    output = replicate.run(
+        "tencent/hunyuan3d-2mv:latest",
+        input={
+            "front_image": to_data_uri(front_bytes, front.content_type),
+            "back_image": to_data_uri(back_bytes, back.content_type),
+            "steps": 30,
+            "guidance_scale": 5.5,
+            "octree_resolution": 256
+        }
+    )
+    glb_url = output["mesh"] if isinstance(output, dict) else str(output)
+    async with httpx.AsyncClient() as client:
+        resp = await client.get(glb_url)
+        with open(local_file, "wb") as f:
+            f.write(resp.content)
+    return {"cached": False, "modelUrl": f"/models/{digest}.glb"}
+Frontend: Interactive 360-Degree 3D Viewer (HTML + Google <model-viewer>)
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-
+viewer.min.js"></script>
+<model-viewer
+  id="attireViewer"
+  src="/models/your-generated-outfit.glb"
+  alt="Full-Body 3D Attire Scan"
+  camera-controls
+  auto-rotate
+  shadow-intensity="1"
+  style="width: 100%; height: 520px; background-color: #f8fafc; border-radius: 8px;">
+</model-viewer>
+Image-to-3D Full-Body Attire Generation — Technical Specification v3 Page 7 of 7

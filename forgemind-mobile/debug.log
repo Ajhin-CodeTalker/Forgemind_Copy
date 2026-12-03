@@ -1,0 +1,87 @@
+[1110/105246.259:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x5da400408e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/105246.308:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x5da400408e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/105246.313:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x5da400408e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/105246.328:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x5da400408e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/105947.258:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x42400422600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/105947.377:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x42400422600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/105947.446:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x42400422600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/105947.470:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x42400422600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/110240.820:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x15e400420e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110240.918:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x15e400420e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110240.983:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x15e400420e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110240.991:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x15e400420e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/110434.142:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1ee400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110434.215:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1ee400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110434.298:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1ee400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110434.306:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1ee400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/110650.817:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x7a0400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110650.872:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x7a0400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110650.932:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x7a0400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110650.948:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x7a0400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/110928.781:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4d4400420e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110928.843:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4d4400420e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110928.908:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4d4400420e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/110928.930:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4d4400420e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/111226.685:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x840041d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/111226.744:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x840041d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/111226.795:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x840041d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/111226.802:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x840041d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/111601.344:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x16ac0041d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/111601.506:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x16ac0041d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/111601.603:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x16ac0041d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/111601.613:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x16ac0041d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/112006.847:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1a2c063c4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/112006.916:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1a2c063c4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/112006.992:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1a2c063c4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/112007.002:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1a2c063c4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/112444.031:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x9e400425600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/112444.088:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x9e400425600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/112444.148:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x9e400425600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/112444.157:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x9e400425600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/113923.850:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x78ac01899800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/113923.895:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x78ac01899800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/113923.901:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x78ac01899800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/113923.916:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x78ac01899800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/114054.850:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x3044084ac000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/114054.910:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x3044084ac000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/114054.915:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x3044084ac000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/114054.928:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x3044084ac000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/114055.002:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4ec400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/114055.043:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4ec400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/114055.098:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4ec400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/114055.112:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4ec400427a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/194237.677:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x59f40041ea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/194237.722:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x59f40041ea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/194237.737:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x59f40041ea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/195000.142:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1dac00423200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/195000.178:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1dac00423200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/195000.184:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1dac00423200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/195000.199:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1dac00423200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/195149.507:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x756400426200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/195149.556:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x756400426200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/195149.566:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x756400426200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/195149.582:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x756400426200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/195323.796:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x708c061d8000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/195323.834:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x708c061d8000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/195323.841:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x708c061d8000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/195323.856:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x708c061d8000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/211501.156:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x6e2c00421a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/211501.225:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x6e2c00421a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/211501.237:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x6e2c00421a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/211501.257:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x6e2c00421a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1110/211540.742:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x71fc05df3000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/211540.816:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x71fc05df3000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/211540.827:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x71fc05df3000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1110/211540.849:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x71fc05df3000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1111/055349.218:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1c040198e200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1111/055349.282:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1c040198e200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1111/055349.293:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1c040198e200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1111/055349.310:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x1c040198e200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1111/055443.695:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x20bc00425000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1111/055443.734:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x20bc00425000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1111/055443.750:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x20bc00425000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1111/055443.765:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x20bc00425000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1111/055529.923:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4aec0192f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1111/055529.960:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4aec0192f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1111/055529.967:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4aec0192f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1111/055529.981:ERROR:gpu\command_buffer\service\gl_utils.cc:427] [.WebGL-0x4aec0192f600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)

@@ -1,0 +1,192 @@
+{
+  "boneGroups": {
+    "torso": ["pelvis", "spine_01", "spine_02", "spine_03", "clavicle.L", "clavicle.R"],
+    "head": ["neck", "head"],
+    "armL": ["upperarm.L", "forearm.L", "hand.L"],
+    "armR": ["upperarm.R", "forearm.R", "hand.R"],
+    "legL": ["thigh.L", "shin.L", "foot.L", "toe.L"],
+    "legR": ["thigh.R", "shin.R", "foot.R", "toe.R"]
+  },
+  "pieces": [
+    {
+      "id": "top",
+      "label": "Top",
+      "categories": ["top", "shirt", "clothing"],
+      "defaultAsset": "body-region",
+      "recolor": true,
+      "slot": "torso",
+      "groupDetails": {
+        "torso": ["pelvis", "spine_01", "spine_02", "spine_03", "clavicle.L", "clavicle.R", "thigh.L", "thigh.R"],
+        "armL": ["upperarm.L", "forearm.L", "hand.L"],
+        "armR": ["upperarm.R", "forearm.R", "hand.R"]
+      },
+      "yMin": { "landmark": "hip_y", "offset": 0.00 },
+      "yMax": { "landmark": "neck_y", "offset": 0.06 },
+      "clips": [
+        {
+          "groups": ["*"],
+          "landmark": "hip_y",
+          "offset": 0.00,
+          "keep": "above"
+        },
+        {
+          "groups": ["*"],
+          "landmark": "neck_y",
+          "offset": 0.06,
+          "keep": "below"
+        },
+        {
+          "groups": ["torso"],
+          "landmark": "hip_y",
+          "offset": 0.00,
+          "keep": "above"
+        }
+      ],
+      "offset_m": 0.008,
+      "defaultColor": "#3B82F6",
+      "defaultEnabled": true
+    },
+    {
+      "id": "bottom",
+      "label": "Bottom",
+      "categories": ["bottom", "pants", "skirt"],
+      "defaultAsset": "body-region",
+      "recolor": true,
+      "slot": "legs",
+      "groupDetails": {
+        "torso_lower": ["pelvis"],
+        "legL": ["thigh.L", "shin.L"],
+        "legR": ["thigh.R", "shin.R"]
+      },
+      "yMin": { "landmark": "ankle_y", "offset": 0.04 },
+      "yMax": { "landmark": "hip_y", "offset": 0.05 },
+      "clips": [
+        {
+          "groups": ["*"],
+          "landmark": "ankle_y",
+          "offset": 0.04,
+          "keep": "above"
+        },
+        {
+          "groups": ["*"],
+          "landmark": "hip_y",
+          "offset": 0.05,
+          "keep": "below"
+        }
+      ],
+      "offset_m": 0.005,
+      "defaultColor": "#1E293B",
+      "defaultEnabled": true
+    },
+    {
+      "id": "shoes",
+      "label": "Shoes",
+      "categories": ["footwear", "shoes", "boots"],
+      "defaultAsset": "body-region",
+      "recolor": true,
+      "slot": "feet",
+      "groupDetails": {
+        "legL_feet": ["foot.L", "toe.L"],
+        "legR_feet": ["foot.R", "toe.R"]
+      },
+      "yMin": { "landmark": "floor", "offset": 0 },
+      "yMax": { "landmark": "ankle_y", "offset": 0.05 },
+      "clips": [
+        {
+          "groups": ["*"],
+          "landmark": "floor",
+          "offset": 0,
+          "keep": "above"
+        },
+        {
+          "groups": ["*"],
+          "landmark": "ankle_y",
+          "offset": 0.05,
+          "keep": "below"
+        }
+      ],
+      "offset_m": 0.008,
+      "defaultColor": "#0F172A",
+      "defaultEnabled": true
+    },
+    {
+      "id": "gloves",
+      "label": "Gloves",
+      "categories": ["gloves"],
+      "itemKeywords": ["glove", "gloves", "gauntlet", "gauntlets"],
+      "keywordCategories": ["accessory", "other"],
+      "defaultAsset": "body-region",
+      "recolor": true,
+      "slot": "hands",
+      "groupDetails": {
+        "hand.L": ["hand.L"],
+        "hand.R": ["hand.R"]
+      },
+      "clips": [],
+      "offset_m": 0.005,
+      "defaultColor": "#1E293B",
+      "defaultEnabled": false
+    },
+    {
+      "id": "wig",
+      "label": "Wig",
+      "categories": ["wig"],
+      "defaultAsset": "body-region",
+      "recolor": true,
+      "slot": "head",
+      "selection": "band",
+      "groupDetails": {
+        "head_only": ["head"]
+      },
+      "yMin": { "landmark": "head_top_y", "offset": -0.18 },
+      "yMax": { "landmark": "head_top_y", "offset": 0.00 },
+      "clips": [
+        {
+          "groups": ["*"],
+          "landmark": "head_top_y",
+          "offset": -0.18,
+          "keep": "above"
+        },
+        {
+          "groups": ["*"],
+          "landmark": "head_top_y",
+          "offset": 0.00,
+          "keep": "below"
+        },
+        {
+          "groups": ["*"],
+          "landmark": "head_top_y",
+          "offset": -0.11,
+          "slope_z": 0.15,
+          "z_ref": "head_bone",
+          "keep": "above"
+        }
+      ],
+      "hairlineDrop": 0.02,
+      "offset_m": 0.015,
+      "defaultColor": "#4B5563",
+      "defaultEnabled": false
+    },
+    {
+      "id": "belt",
+      "supported": false,
+      "slot": "accessory",
+      "type": "torus",
+      "yPosition": { "landmark": "hip_y", "offset": 0.10 },
+      "tubeRadius": 0.012,
+      "defaultColor": "#92400E",
+      "defaultEnabled": false
+    }
+  ],
+  "notShownYet": ["Accessory", "Blindfold", "Ear cuff", "Prop accessory", "Belt"],
+  "colorPresets": [
+    "#FFFFFF",
+    "#000000",
+    "#EF4444",
+    "#3B82F6",
+    "#10B981",
+    "#F59E0B",
+    "#8B5CF6",
+    "#EC4899"
+  ]
+}

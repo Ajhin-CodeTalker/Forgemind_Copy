@@ -1,0 +1,260 @@
+{
+  "components": [
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "long",
+          "score": 24.63829
+        },
+        {
+          "label": "braid",
+          "score": 24.63107
+        },
+        {
+          "label": "ponytail",
+          "score": 24.51377
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#180906",
+          "palette_id": "black",
+          "share": 0.25006
+        },
+        {
+          "hex": "#2C1B18",
+          "palette_id": "black",
+          "share": 0.11404
+        },
+        {
+          "hex": "#523F3B",
+          "palette_id": "gray-dark",
+          "share": 0.09691
+        }
+      ],
+      "style": "long",
+      "type": "wig",
+      "warnings": [
+        "Accessory components may include props or effects. Please review."
+      ],
+      "zone": [
+        0.4625322997416021,
+        0.24612403100775193,
+        0.6692506459948321,
+        0.5387596899224806
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "crop-top",
+          "score": 25.68823
+        },
+        {
+          "label": "armor",
+          "score": 25.12794
+        },
+        {
+          "label": "blouse",
+          "score": 24.15311
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#190502",
+          "palette_id": "black",
+          "share": 0.06452
+        },
+        {
+          "hex": "#72302E",
+          "palette_id": "red-dark",
+          "share": 0.02807
+        },
+        {
+          "hex": "#480808",
+          "palette_id": "red-dark",
+          "share": 0.02717
+        }
+      ],
+      "style": "crop-top",
+      "type": "top",
+      "warnings": [
+        "Accessory components may include props or effects. Please review."
+      ],
+      "zone": [
+        0.35917312661498707,
+        0.29844961240310075,
+        0.5684754521963824,
+        0.5794573643410853
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "gauntlets",
+          "score": 23.77313
+        },
+        {
+          "label": "leather",
+          "score": 23.34434
+        },
+        {
+          "label": "fingerless",
+          "score": 22.79221
+        }
+      ],
+      "colors": [],
+      "style": "gauntlets",
+      "type": "gloves",
+      "warnings": [
+        "Accessory components may include props or effects. Please review.",
+        "Hand regions can include skin or nearby clothing. Please check.",
+        "Segmentation has no glove class; glove presence/color is not established. Please review manually.",
+        "Slot mask is missing or small; color/presence is uncertain.",
+        "No unmasked color pixels. Please check."
+      ],
+      "zone": [
+        0.2739018087855297,
+        0.5570542635658915,
+        0.7080103359173127,
+        0.719922480620155
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "tights",
+          "score": 28.56082
+        },
+        {
+          "label": "leggings",
+          "score": 28.20411
+        },
+        {
+          "label": "skirt",
+          "score": 28.05994
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#EBECF7",
+          "palette_id": "white",
+          "share": 0.13354
+        },
+        {
+          "hex": "#6C4C4A",
+          "palette_id": "gray-dark",
+          "share": 0.08657
+        },
+        {
+          "hex": "#F6F6FD",
+          "palette_id": "white",
+          "share": 0.07199
+        }
+      ],
+      "style": "tights",
+      "type": "bottom",
+      "warnings": [
+        "Accessory components may include props or effects. Please review."
+      ],
+      "zone": [
+        0.30749354005167956,
+        0.44573643410852715,
+        0.7002583979328165,
+        0.9593023255813954
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [
+        {
+          "label": "flats",
+          "score": 22.42728
+        },
+        {
+          "label": "armored-boots",
+          "score": 22.35324
+        },
+        {
+          "label": "loafers",
+          "score": 21.90374
+        }
+      ],
+      "colors": [
+        {
+          "hex": "#ECECF3",
+          "palette_id": "white",
+          "share": 0.10824
+        },
+        {
+          "hex": "#F4E8E2",
+          "palette_id": "white",
+          "share": 0.05176
+        },
+        {
+          "hex": "#4A413A",
+          "palette_id": "gray-dark",
+          "share": 0.04706
+        }
+      ],
+      "style": "flats",
+      "type": "shoes",
+      "warnings": [
+        "Accessory components may include props or effects. Please review."
+      ],
+      "zone": [
+        0.2739018087855297,
+        0.9224806201550387,
+        0.7080103359173127,
+        0.9864341085271318
+      ]
+    },
+    {
+      "band": "low",
+      "candidates": [],
+      "colors": [
+        {
+          "hex": "#9F5452",
+          "palette_id": "brown",
+          "share": 0.09217
+        },
+        {
+          "hex": "#B9827C",
+          "palette_id": "gray",
+          "share": 0.07373
+        },
+        {
+          "hex": "#B68276",
+          "palette_id": "tan",
+          "share": 0.07373
+        }
+      ],
+      "style": null,
+      "type": "accessory",
+      "warnings": [
+        "Accessory components may include props or effects. Please review.",
+        "No style vocabulary for accessory."
+      ],
+      "zone": [
+        0.35400516795865633,
+        0.5988372093023255,
+        0.3850129198966408,
+        0.6589147286821705
+      ]
+    }
+  ],
+  "image": {
+    "height": 516,
+    "width": 387
+  },
+  "method": "segmentation",
+  "mode": "full",
+  "schema_version": 1,
+  "warnings": [
+    "Accessory components may include props or effects. Please review."
+  ]
+}

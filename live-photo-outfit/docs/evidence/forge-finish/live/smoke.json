@@ -1,0 +1,211 @@
+{
+  "console": [],
+  "errors": [],
+  "results": [],
+  "url": "http://127.0.0.1:8097",
+  "fixture": "Declared cached account/inventory and confirmed review fixtures; no analysis service; external HTTP blocked.",
+  "canvasCount": 1,
+  "garments": [
+    {
+      "gender": "male",
+      "id": "accessory-gloves",
+      "status": "blocked",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "blocked",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Accessory_Gloves.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "bottom-longskirt",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Bottom_LongSkirt.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "bottom-pants",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Bottom_Pants.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "bottom-shorts",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Bottom_Shorts.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "bottom-skirt",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Bottom_Skirt.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "dress-long",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Dress_Long.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "footwear-boots",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Footwear_Boots.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "top-longsleeve",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Top_LongSleeve.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "top-tshirt",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Top_TShirt.json",
+      "errors": 0
+    },
+    {
+      "gender": "male",
+      "id": "top-tank",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/male-Top_Tank.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "accessory-gloves",
+      "status": "blocked",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "blocked",
+      "fitEvidence": "docs/evidence/forge-finish/fit/female-Accessory_Gloves.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "bottom-longskirt",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/female-Bottom_LongSkirt.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "bottom-pants",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/female-Bottom_Pants.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "bottom-shorts",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/female-Bottom_Shorts.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "bottom-skirt",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/female-Bottom_Skirt.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "dress-long",
+      "status": "blocked",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "blocked",
+      "fitEvidence": "docs/evidence/forge-finish/fit/female-Dress_Long.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "footwear-boots",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "measured-pass",
+      "fitEvidence": "docs/evidence/forge-finish/fit/female-Footwear_Boots.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "top-longsleeve",
+      "status": "blocked",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "blocked",
+      "fitEvidence": "docs/evidence/forge-finish/fit/female-Top_LongSleeve.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "top-tshirt",
+      "status": "blocked",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "blocked",
+      "fitEvidence": "docs/evidence/forge-finish/fit/female-Top_TShirt.json",
+      "errors": 0
+    },
+    {
+      "gender": "female",
+      "id": "top-tank",
+      "status": "blocked",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "blocked",
+      "fitEvidence": "docs/evidence/forge-finish/fit/female-Top_Tank.json",
+      "errors": 0
+    }
+  ],
+  "status": "OPENED_PROJECT"
+}

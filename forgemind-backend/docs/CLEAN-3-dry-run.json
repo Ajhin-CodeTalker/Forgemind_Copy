@@ -1,0 +1,1074 @@
+{
+  "guard": {
+    "host": "127.0.0.1",
+    "NODE_ENV": "development",
+    "database": "forgemind_dev"
+  },
+  "listings": [
+    {
+      "id": "090a9830-1484-44f3-bcc4-a98bf92547fb",
+      "item_id": "70744d2c-cfd3-40e9-b876-aa33735630f4",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "created_at": "2026-10-24T08:38:32.084Z",
+      "title": "Test Varchar Fix Item",
+      "description": "Testing awaiting_confirmation status",
+      "price": "999.99"
+    },
+    {
+      "id": "82d19e65-1d5e-4e98-8c88-0274985208dc",
+      "item_id": "567c2f02-d513-46b1-85a1-bb0bc672c903",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "created_at": "2026-10-24T08:39:05.373Z",
+      "title": "Test Varchar Fix Item",
+      "description": "Testing awaiting_confirmation status",
+      "price": "999.99"
+    },
+    {
+      "id": "51b3874c-774d-4393-8aae-3fc24ed42431",
+      "item_id": "5d58213f-acbb-4bd0-b1b3-4092ba3ffc95",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "created_at": "2026-10-24T08:39:43.797Z",
+      "title": "Test Varchar Fix Item",
+      "description": "Testing awaiting_confirmation status",
+      "price": "999.99"
+    },
+    {
+      "id": "12ce0e1f-648c-40f7-a889-9036f2e25cf6",
+      "item_id": "23685eeb-4498-49f7-b68b-5308ba0d8c1b",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "created_at": "2026-10-24T08:35:45.594Z",
+      "title": "Test Varchar Fix Item",
+      "description": "Testing awaiting_confirmation status",
+      "price": "999.99"
+    },
+    {
+      "id": "7d5091eb-e384-46fc-9d50-6f2b20a9414d",
+      "item_id": "6bd60830-17a8-4850-973f-a9949e650170",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "created_at": "2026-10-24T08:38:49.381Z",
+      "title": "Test Varchar Fix Item",
+      "description": "Testing awaiting_confirmation status",
+      "price": "999.99"
+    },
+    {
+      "id": "a9ab5be0-5fa1-47c4-98bd-d7aa0e58d18c",
+      "item_id": "0f088a55-8eac-4205-b3db-eaedd3d81bea",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "created_at": "2026-10-24T08:39:22.649Z",
+      "title": "Test Varchar Fix Item",
+      "description": "Testing awaiting_confirmation status",
+      "price": "999.99"
+    }
+  ],
+  "offers": [
+    {
+      "id": "ff5ec2f8-92b2-49b3-aa20-7dcc8d8a8709",
+      "listing_id": "12ce0e1f-648c-40f7-a889-9036f2e25cf6",
+      "owner_id": "26acf9d5-99d8-4c5c-a90f-d8802facbee7",
+      "status": "pending",
+      "other_item": null,
+      "committed_or_reserved": false
+    },
+    {
+      "id": "c6154ad7-535f-42dc-8339-234bf76502dd",
+      "listing_id": "090a9830-1484-44f3-bcc4-a98bf92547fb",
+      "owner_id": "26acf9d5-99d8-4c5c-a90f-d8802facbee7",
+      "status": "pending",
+      "other_item": null,
+      "committed_or_reserved": false
+    },
+    {
+      "id": "2efb764b-618d-4606-9180-2ef213543efd",
+      "listing_id": "7d5091eb-e384-46fc-9d50-6f2b20a9414d",
+      "owner_id": "26acf9d5-99d8-4c5c-a90f-d8802facbee7",
+      "status": "pending",
+      "other_item": null,
+      "committed_or_reserved": false
+    },
+    {
+      "id": "0e5b4f92-eecb-4d7b-b9a4-8d95607cd58e",
+      "listing_id": "82d19e65-1d5e-4e98-8c88-0274985208dc",
+      "owner_id": "26acf9d5-99d8-4c5c-a90f-d8802facbee7",
+      "status": "pending",
+      "other_item": null,
+      "committed_or_reserved": false
+    },
+    {
+      "id": "0b48daba-4a15-4eb4-8932-8d7b404aa44b",
+      "listing_id": "a9ab5be0-5fa1-47c4-98bd-d7aa0e58d18c",
+      "owner_id": "26acf9d5-99d8-4c5c-a90f-d8802facbee7",
+      "status": "pending",
+      "other_item": null,
+      "committed_or_reserved": false
+    },
+    {
+      "id": "04c492b3-2d9b-44cf-9e58-3bd524ea9e95",
+      "listing_id": "51b3874c-774d-4393-8aae-3fc24ed42431",
+      "owner_id": "26acf9d5-99d8-4c5c-a90f-d8802facbee7",
+      "status": "pending",
+      "other_item": null,
+      "committed_or_reserved": false
+    },
+    {
+      "id": "813671a0-4c76-4ee3-8be1-7681c450b2be",
+      "listing_id": "090a9830-1484-44f3-bcc4-a98bf92547fb",
+      "owner_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+      "status": "pending",
+      "other_item": null,
+      "committed_or_reserved": false
+    }
+  ],
+  "items": [
+    {
+      "id": "70744d2c-cfd3-40e9-b876-aa33735630f4",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "status": "free"
+    },
+    {
+      "id": "567c2f02-d513-46b1-85a1-bb0bc672c903",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "status": "free"
+    },
+    {
+      "id": "5d58213f-acbb-4bd0-b1b3-4092ba3ffc95",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "status": "free"
+    },
+    {
+      "id": "23685eeb-4498-49f7-b68b-5308ba0d8c1b",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "status": "free"
+    },
+    {
+      "id": "6bd60830-17a8-4850-973f-a9949e650170",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "status": "free"
+    },
+    {
+      "id": "0f088a55-8eac-4205-b3db-eaedd3d81bea",
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "status": "free"
+    }
+  ],
+  "refs": [
+    {
+      "table": "listings",
+      "id": "090a9830-1484-44f3-bcc4-a98bf92547fb",
+      "columns": [
+        "listing_id",
+        "item_id"
+      ]
+    },
+    {
+      "table": "listings",
+      "id": "82d19e65-1d5e-4e98-8c88-0274985208dc",
+      "columns": [
+        "listing_id",
+        "item_id"
+      ]
+    },
+    {
+      "table": "listings",
+      "id": "51b3874c-774d-4393-8aae-3fc24ed42431",
+      "columns": [
+        "listing_id",
+        "item_id"
+      ]
+    },
+    {
+      "table": "listings",
+      "id": "12ce0e1f-648c-40f7-a889-9036f2e25cf6",
+      "columns": [
+        "listing_id",
+        "item_id"
+      ]
+    },
+    {
+      "table": "listings",
+      "id": "7d5091eb-e384-46fc-9d50-6f2b20a9414d",
+      "columns": [
+        "listing_id",
+        "item_id"
+      ]
+    },
+    {
+      "table": "listings",
+      "id": "a9ab5be0-5fa1-47c4-98bd-d7aa0e58d18c",
+      "columns": [
+        "listing_id",
+        "item_id"
+      ]
+    },
+    {
+      "table": "owned_attire",
+      "id": "70744d2c-cfd3-40e9-b876-aa33735630f4",
+      "columns": [
+        "attire_id",
+        "notes"
+      ]
+    },
+    {
+      "table": "owned_attire",
+      "id": "567c2f02-d513-46b1-85a1-bb0bc672c903",
+      "columns": [
+        "attire_id",
+        "notes"
+      ]
+    },
+    {
+      "table": "owned_attire",
+      "id": "5d58213f-acbb-4bd0-b1b3-4092ba3ffc95",
+      "columns": [
+        "attire_id",
+        "notes"
+      ]
+    },
+    {
+      "table": "owned_attire",
+      "id": "23685eeb-4498-49f7-b68b-5308ba0d8c1b",
+      "columns": [
+        "attire_id",
+        "notes"
+      ]
+    },
+    {
+      "table": "owned_attire",
+      "id": "6bd60830-17a8-4850-973f-a9949e650170",
+      "columns": [
+        "attire_id",
+        "notes"
+      ]
+    },
+    {
+      "table": "owned_attire",
+      "id": "0f088a55-8eac-4205-b3db-eaedd3d81bea",
+      "columns": [
+        "attire_id",
+        "notes"
+      ]
+    },
+    {
+      "table": "structured_offers",
+      "id": "ff5ec2f8-92b2-49b3-aa20-7dcc8d8a8709",
+      "columns": [
+        "offer_id",
+        "listing_id"
+      ]
+    },
+    {
+      "table": "structured_offers",
+      "id": "c6154ad7-535f-42dc-8339-234bf76502dd",
+      "columns": [
+        "offer_id",
+        "listing_id"
+      ]
+    },
+    {
+      "table": "structured_offers",
+      "id": "2efb764b-618d-4606-9180-2ef213543efd",
+      "columns": [
+        "offer_id",
+        "listing_id"
+      ]
+    },
+    {
+      "table": "structured_offers",
+      "id": "0e5b4f92-eecb-4d7b-b9a4-8d95607cd58e",
+      "columns": [
+        "offer_id",
+        "listing_id"
+      ]
+    },
+    {
+      "table": "structured_offers",
+      "id": "0b48daba-4a15-4eb4-8932-8d7b404aa44b",
+      "columns": [
+        "offer_id",
+        "listing_id"
+      ]
+    },
+    {
+      "table": "structured_offers",
+      "id": "04c492b3-2d9b-44cf-9e58-3bd524ea9e95",
+      "columns": [
+        "offer_id",
+        "listing_id"
+      ]
+    },
+    {
+      "table": "structured_offers",
+      "id": "813671a0-4c76-4ee3-8be1-7681c450b2be",
+      "columns": [
+        "offer_id",
+        "listing_id"
+      ]
+    }
+  ],
+  "fks": [
+    {
+      "child": "sessions",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "characters",
+      "parent": "users",
+      "definition": "FOREIGN KEY (created_by_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "holder_verification_records",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "holder_verification_records",
+      "parent": "users",
+      "definition": "FOREIGN KEY (reviewed_by_holder_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "user_marketplace_participant_types",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "user_marketplace_participant_types",
+      "parent": "users",
+      "definition": "FOREIGN KEY (verified_by_holder_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "variants",
+      "parent": "characters",
+      "definition": "FOREIGN KEY (character_id) REFERENCES characters(character_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "variants",
+      "parent": "users",
+      "definition": "FOREIGN KEY (confirmed_by_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "variants",
+      "parent": "users",
+      "definition": "FOREIGN KEY (created_by_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "variant_components",
+      "parent": "variants",
+      "definition": "FOREIGN KEY (variant_id) REFERENCES variants(variant_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "variant_components",
+      "parent": "components",
+      "definition": "FOREIGN KEY (component_id) REFERENCES components(component_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "project_milestones",
+      "parent": "projects",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(project_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "owned_attire",
+      "parent": "projects",
+      "definition": "FOREIGN KEY (committed_to_project_id) REFERENCES projects(project_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "owned_attire",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "attire_usage_history",
+      "parent": "owned_attire",
+      "definition": "FOREIGN KEY (attire_id) REFERENCES owned_attire(attire_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "attire_usage_history",
+      "parent": "variants",
+      "definition": "FOREIGN KEY (variant_id) REFERENCES variants(variant_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "attire_usage_history",
+      "parent": "projects",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(project_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "projects",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "projects",
+      "parent": "characters",
+      "definition": "FOREIGN KEY (character_id) REFERENCES characters(character_id) ON DELETE RESTRICT"
+    },
+    {
+      "child": "projects",
+      "parent": "variants",
+      "definition": "FOREIGN KEY (variant_id) REFERENCES variants(variant_id) ON DELETE RESTRICT"
+    },
+    {
+      "child": "tasks",
+      "parent": "projects",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(project_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "budget_line_items",
+      "parent": "projects",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(project_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "listings",
+      "parent": "users",
+      "definition": "FOREIGN KEY (seller_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "listings",
+      "parent": "permitted_categories",
+      "definition": "FOREIGN KEY (category_id) REFERENCES permitted_categories(category_id)"
+    },
+    {
+      "child": "structured_offers",
+      "parent": "listings",
+      "definition": "FOREIGN KEY (listing_id) REFERENCES listings(listing_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "structured_offers",
+      "parent": "users",
+      "definition": "FOREIGN KEY (proposer_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "structured_offers",
+      "parent": "listings",
+      "definition": "FOREIGN KEY (offered_item_id) REFERENCES listings(listing_id)"
+    },
+    {
+      "child": "chat_threads",
+      "parent": "listings",
+      "definition": "FOREIGN KEY (listing_id) REFERENCES listings(listing_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "chat_threads",
+      "parent": "users",
+      "definition": "FOREIGN KEY (buyer_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "chat_threads",
+      "parent": "users",
+      "definition": "FOREIGN KEY (seller_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "chat_messages",
+      "parent": "chat_threads",
+      "definition": "FOREIGN KEY (thread_id) REFERENCES chat_threads(thread_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "chat_messages",
+      "parent": "users",
+      "definition": "FOREIGN KEY (sender_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "transaction_milestones",
+      "parent": "structured_offers",
+      "definition": "FOREIGN KEY (offer_id) REFERENCES structured_offers(offer_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "transaction_milestones",
+      "parent": "users",
+      "definition": "FOREIGN KEY (confirmed_by_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "portfolio_photos",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "guest_logistics",
+      "parent": "events",
+      "definition": "FOREIGN KEY (event_id) REFERENCES events(event_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "guest_logistics",
+      "parent": "event_participant_applications",
+      "definition": "FOREIGN KEY (source_application_id) REFERENCES event_participant_applications(application_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "guest_logistics",
+      "parent": "users",
+      "definition": "FOREIGN KEY (assigned_to_staff_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "events",
+      "parent": "users",
+      "definition": "FOREIGN KEY (organizer_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "guest_logistics",
+      "parent": "users",
+      "definition": "FOREIGN KEY (assigned_by_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "event_participant_applications",
+      "parent": "events",
+      "definition": "FOREIGN KEY (event_id) REFERENCES events(event_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "event_participant_applications",
+      "parent": "users",
+      "definition": "FOREIGN KEY (reviewed_by_organizer_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "group_meetups",
+      "parent": "events",
+      "definition": "FOREIGN KEY (event_id) REFERENCES events(event_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "meetup_members",
+      "parent": "group_meetups",
+      "definition": "FOREIGN KEY (meetup_id) REFERENCES group_meetups(meetup_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "contest_criteria",
+      "parent": "events",
+      "definition": "FOREIGN KEY (event_id) REFERENCES events(event_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "contest_opt_ins",
+      "parent": "events",
+      "definition": "FOREIGN KEY (event_id) REFERENCES events(event_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "contest_opt_ins",
+      "parent": "users",
+      "definition": "FOREIGN KEY (cosplayer_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "contest_opt_ins",
+      "parent": "contest_criteria",
+      "definition": "FOREIGN KEY (assigned_tier_id) REFERENCES contest_criteria(criterion_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "contest_opt_ins",
+      "parent": "users",
+      "definition": "FOREIGN KEY (confirmed_by_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "projects",
+      "parent": "events",
+      "definition": "FOREIGN KEY (linked_event_id) REFERENCES events(event_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "invite_meetups",
+      "parent": "users",
+      "definition": "FOREIGN KEY (creator_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "invite_meetup_participants",
+      "parent": "invite_meetups",
+      "definition": "FOREIGN KEY (meetup_id) REFERENCES invite_meetups(meetup_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "invite_meetup_participants",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "calendar_entries",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "calendar_entries",
+      "parent": "projects",
+      "definition": "FOREIGN KEY (related_project_id) REFERENCES projects(project_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "calendar_entries",
+      "parent": "events",
+      "definition": "FOREIGN KEY (related_event_id) REFERENCES events(event_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "diary_entries",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "diary_entries",
+      "parent": "projects",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(project_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "diary_entries",
+      "parent": "events",
+      "definition": "FOREIGN KEY (event_id) REFERENCES events(event_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "live_location_sessions",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "live_location_sessions",
+      "parent": "events",
+      "definition": "FOREIGN KEY (event_id) REFERENCES events(event_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "live_location_sessions",
+      "parent": "projects",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(project_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "audit_events",
+      "parent": "users",
+      "definition": "FOREIGN KEY (actor_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "user_notification_state",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "public_event_listings",
+      "parent": "users",
+      "definition": "FOREIGN KEY (submitted_by_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "public_event_listings",
+      "parent": "users",
+      "definition": "FOREIGN KEY (reviewed_by_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "users",
+      "parent": "users",
+      "definition": "FOREIGN KEY (verified_by_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "listing_photos",
+      "parent": "listings",
+      "definition": "FOREIGN KEY (listing_id) REFERENCES listings(listing_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "listing_photos",
+      "parent": "users",
+      "definition": "FOREIGN KEY (owner_user_id) REFERENCES users(user_id)"
+    },
+    {
+      "child": "trade_items",
+      "parent": "users",
+      "definition": "FOREIGN KEY (to_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "trade_events",
+      "parent": "trades",
+      "definition": "FOREIGN KEY (trade_id) REFERENCES trades(id) ON DELETE CASCADE"
+    },
+    {
+      "child": "trade_events",
+      "parent": "users",
+      "definition": "FOREIGN KEY (actor_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "owned_attire",
+      "parent": "trades",
+      "definition": "FOREIGN KEY (reserved_trade_id) REFERENCES trades(id) ON DELETE SET NULL"
+    },
+    {
+      "child": "offer_items",
+      "parent": "structured_offers",
+      "definition": "FOREIGN KEY (offer_id) REFERENCES structured_offers(offer_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "offer_items",
+      "parent": "owned_attire",
+      "definition": "FOREIGN KEY (item_id) REFERENCES owned_attire(attire_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "trades",
+      "parent": "structured_offers",
+      "definition": "FOREIGN KEY (offer_id) REFERENCES structured_offers(offer_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "marketplace_user_status",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "marketplace_strikes",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "chat_threads",
+      "parent": "users",
+      "definition": "FOREIGN KEY (closed_by_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "app_settings",
+      "parent": "users",
+      "definition": "FOREIGN KEY (updated_by) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "item_ownership_history",
+      "parent": "owned_attire",
+      "definition": "FOREIGN KEY (item_id) REFERENCES owned_attire(attire_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "item_ownership_history",
+      "parent": "users",
+      "definition": "FOREIGN KEY (from_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "item_ownership_history",
+      "parent": "users",
+      "definition": "FOREIGN KEY (to_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "trade_items",
+      "parent": "owned_attire",
+      "definition": "FOREIGN KEY (item_id) REFERENCES owned_attire(attire_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "trade_items",
+      "parent": "users",
+      "definition": "FOREIGN KEY (from_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "trades",
+      "parent": "listings",
+      "definition": "FOREIGN KEY (listing_id) REFERENCES listings(listing_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "trades",
+      "parent": "users",
+      "definition": "FOREIGN KEY (proposer_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "trades",
+      "parent": "users",
+      "definition": "FOREIGN KEY (recipient_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "trade_items",
+      "parent": "trades",
+      "definition": "FOREIGN KEY (trade_id) REFERENCES trades(id) ON DELETE CASCADE"
+    },
+    {
+      "child": "inventory_item_history",
+      "parent": "owned_attire",
+      "definition": "FOREIGN KEY (item_id) REFERENCES owned_attire(attire_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "inventory_item_history",
+      "parent": "users",
+      "definition": "FOREIGN KEY (from_user_id) REFERENCES users(user_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "inventory_item_history",
+      "parent": "users",
+      "definition": "FOREIGN KEY (to_user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "inventory_item_history",
+      "parent": "listings",
+      "definition": "FOREIGN KEY (listing_id) REFERENCES listings(listing_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "inventory_item_history",
+      "parent": "structured_offers",
+      "definition": "FOREIGN KEY (offer_id) REFERENCES structured_offers(offer_id) ON DELETE SET NULL"
+    },
+    {
+      "child": "listings",
+      "parent": "owned_attire",
+      "definition": "FOREIGN KEY (item_id) REFERENCES owned_attire(attire_id) ON DELETE RESTRICT"
+    },
+    {
+      "child": "outfit_corrections",
+      "parent": "users",
+      "definition": "FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE"
+    }
+  ],
+  "triggers": [],
+  "ambiguous": [
+    {
+      "id": "06d9da16-3f05-40e5-aba1-3fe8e0b0d7d2",
+      "name": null,
+      "owner_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": true,
+      "references": [
+        {
+          "table": "listings",
+          "id": "bcc1789e-cb67-4fef-88fc-fe14624e1294",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "10b78ada-daa0-41d4-bee9-ec9e627bda13",
+      "name": null,
+      "owner_id": "896f7feb-bde6-4f33-8a2a-4eb7e40647a6",
+      "created_at": "2026-10-26T00:00:31.273Z",
+      "has_image": true,
+      "references": [
+        {
+          "table": "inventory_item_history",
+          "id": "50437b61-6366-4b92-b37b-5cef7a348bbf",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "2571b270-1d9b-4553-9fd8-2da1817a8a35",
+      "name": null,
+      "owner_id": "896f7feb-bde6-4f33-8a2a-4eb7e40647a6",
+      "created_at": "2026-10-26T04:25:55.696Z",
+      "has_image": true,
+      "references": [
+        {
+          "table": "inventory_item_history",
+          "id": "9821cae6-4ec1-4ebf-910a-489626adf571",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "3f62fcaf-5128-4e0a-ac18-a3b156a5a9f8",
+      "name": null,
+      "owner_id": "af60be46-fcc1-484f-a08b-a07a504a7a29",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": false,
+      "references": [
+        {
+          "table": "listings",
+          "id": "99a2cd12-de19-4cb5-bb6a-1a602c6d6c5d",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "3f88d88b-791b-461a-9d91-a1bd00403161",
+      "name": null,
+      "owner_id": "291fa5a1-d801-576e-8b26-d76e01016836",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": false,
+      "references": [
+        {
+          "table": "listings",
+          "id": "dbf022b2-5c67-5429-9428-bd63e2091205",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "470de5a9-121c-449e-aeea-92c65d731fe1",
+      "name": null,
+      "owner_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": true,
+      "references": [
+        {
+          "table": "listings",
+          "id": "dc96ff7e-dce3-4221-a371-9185d8bccfac",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "5e86214c-fa1f-4ebd-a6d8-62d1c2b0eefe",
+      "name": null,
+      "owner_id": "05fef81e-f006-4936-9570-125f1acc5f6f",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": true,
+      "references": [
+        {
+          "table": "listings",
+          "id": "90fd9094-6adb-4ea9-9297-bbda90a2ae64",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "92a62237-03de-47bb-9027-0cf8daee45c4",
+      "name": null,
+      "owner_id": "38255f1d-df55-5b03-85b7-3699325bc140",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": false,
+      "references": [
+        {
+          "table": "listings",
+          "id": "28797ec6-b481-5942-8c70-2aa9738473ad",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "9407edb6-1d65-4995-be9c-03b3a0bb6a17",
+      "name": null,
+      "owner_id": "af60be46-fcc1-484f-a08b-a07a504a7a29",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": false,
+      "references": [
+        {
+          "table": "listings",
+          "id": "7b9f1c5e-b7d2-4ddb-b32e-fe43989340f9",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "99671a51-8314-47be-b84e-48cb442c0f62",
+      "name": null,
+      "owner_id": "27906419-2410-5711-b4c7-0700c19c646d",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": false,
+      "references": [
+        {
+          "table": "listings",
+          "id": "693ceef4-171a-5e7a-8faa-45c1cc313f1f",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "9d686e68-858f-4559-8a93-f08c7fd7e636",
+      "name": null,
+      "owner_id": "af60be46-fcc1-484f-a08b-a07a504a7a29",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": false,
+      "references": [
+        {
+          "table": "listings",
+          "id": "5c44a274-585d-49d4-82df-ce383f3f4268",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "b2aea865-a43c-497b-a05e-d9fa41274702",
+      "name": null,
+      "owner_id": "ed8248a2-23d8-45b7-99b3-0d8aee33d572",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": false,
+      "references": [
+        {
+          "table": "listings",
+          "id": "403f22e4-6861-4687-a8f6-d2935b77eb49",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "bd365631-0b34-58de-b2b7-c95e2424525e",
+      "name": null,
+      "owner_id": "899040d8-a10d-5c2f-b1f3-961806865dc1",
+      "created_at": "2026-07-15T10:00:00.000Z",
+      "has_image": true,
+      "references": [],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "e00dc72c-7ada-45ee-a90a-515b61afea39",
+      "name": null,
+      "owner_id": "27906419-2410-5711-b4c7-0700c19c646d",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": false,
+      "references": [
+        {
+          "table": "listings",
+          "id": "fe779fc3-a88c-5680-870e-3ba1b9084c4a",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "e4caff54-1e30-4f9a-9e16-bfe8635cece8",
+      "name": null,
+      "owner_id": "38255f1d-df55-5b03-85b7-3699325bc140",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": false,
+      "references": [
+        {
+          "table": "listings",
+          "id": "c9b012ac-f656-52c1-bbea-efead3e3615d",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "f753939f-6a03-4342-a027-cc2497962cee",
+      "name": null,
+      "owner_id": "896f7feb-bde6-4f33-8a2a-4eb7e40647a6",
+      "created_at": "2026-10-26T04:30:45.917Z",
+      "has_image": true,
+      "references": [
+        {
+          "table": "inventory_item_history",
+          "id": "851a03b1-f262-477c-be35-a6991595e487",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    },
+    {
+      "id": "fd5acc8f-da20-4d2b-b335-cbe271e0cffc",
+      "name": null,
+      "owner_id": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a",
+      "created_at": "2026-10-24T09:01:22.222Z",
+      "has_image": true,
+      "references": [
+        {
+          "table": "listings",
+          "id": "165589e3-4adc-4186-867b-ac43f27b277a",
+          "columns": [
+            "item_id"
+          ]
+        }
+      ],
+      "decision": "retain: THROWAWAY_ACCOUNTS=[]"
+    }
+  ],
+  "restored": []
+}

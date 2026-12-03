@@ -1,0 +1,7 @@
+{
+  "Top": { "slot": "top", "default": "LongSleeve", "variants": { "LongSleeve": { "sleeve": "long", "neckline": "crew" }, "TShirt": { "sleeve": "short", "neckline": "crew" }, "Tank": { "sleeve": "none", "neckline": "crew" } } },
+  "Bottom": { "slot": "bottom", "default": "Pants", "variants": { "Pants": { "shape": "fitted", "length": "ankle" }, "Shorts": { "shape": "fitted", "length": "shorts" }, "Skirt": { "shape": "skirt", "length": "knee" }, "LongSkirt": { "shape": "skirt", "length": "ankle" } } },
+  "Dress": { "slot": "top", "hidesSlots": ["bottom"], "variants": { "Long": {} } },
+  "Footwear": { "slot": "shoes", "default": "Boots", "variants": { "Boots": {} } },
+  "Accessory": { "slot": "gloves", "default": "Gloves", "variants": { "Gloves": {} } }
+}

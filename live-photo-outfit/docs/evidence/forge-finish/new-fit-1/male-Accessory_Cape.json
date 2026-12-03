@@ -1,0 +1,51 @@
+{
+  "gender": "male",
+  "file": "Accessory_Cape_Male.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Male\\Accessory_Cape_Male.glb",
+  "sha256": "139b50e31921665488ac2c7a9731082c9c6b1eb8c2e4335a7e5ded7fd15b8e5d",
+  "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+  "vertices": 6,
+  "inside": 0,
+  "minGapMM": 140.4257085385133,
+  "maxGapMM": 208.98361027450832,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 0,
+  "supportVertices": 6,
+  "supportRegionMinimumY": 0.798050582408905,
+  "floatPass": false,
+  "landmarkHeights": [
+    0.7979999999999999,
+    1.444
+  ],
+  "targetMin": 0.7979999999999999,
+  "targetMax": 1.444,
+  "bbox": {
+    "min": [
+      -0.46178075671195984,
+      0.798050582408905,
+      -0.21437789499759674
+    ],
+    "max": [
+      0.46178075671195984,
+      1.444091558456421,
+      -0.2083778977394104
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "top",
+    "mode": "cape",
+    "range": [
+      0.42,
+      0.76
+    ],
+    "widthFraction": 0.8,
+    "backGapMM": 30,
+    "maxGapMM": 400
+  },
+  "pass": false,
+  "status": "failed"
+}

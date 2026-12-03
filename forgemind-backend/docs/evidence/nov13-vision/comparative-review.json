@@ -1,0 +1,421 @@
+{
+  "reference": "expected-labels.json",
+  "reference_status": "OWNER_HUMAN_REVIEWED_HIGH_LEVEL",
+  "accuracy_improvement_claim": false,
+  "scoring_status": "Descriptive observations only; no aggregate accuracy or model superiority inferred.",
+  "historical_baseline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "simple_fixture": "Two HTTP 503 responses in recorded old-prompt diagnostic; no accepted output.",
+    "other_fixtures": "Not executed successfully; no historical recognition baseline available."
+  },
+  "fixtures": [
+    {
+      "name": "simple",
+      "expected": [
+        "wig",
+        "top",
+        "bottom",
+        "shoes"
+      ],
+      "uncertain_or_not_visible": [],
+      "ambiguity": null,
+      "attempts": [
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": true,
+          "validation": "accepted",
+          "error": null,
+          "elapsed_ms": 4968,
+          "manual_entry_offered": false
+        }
+      ],
+      "accepted_components": [
+        {
+          "name": "Solid Blue Tunic",
+          "category": "top",
+          "review_type": "top",
+          "color": "#1143c9",
+          "confidence": "high",
+          "uncertainties": [
+            "Whether it features long or short sleeves",
+            "Type of neckline",
+            "Back closure or side openings"
+          ]
+        },
+        {
+          "name": "Black Standard Trousers",
+          "category": "bottom",
+          "review_type": "bottom",
+          "color": "#111111",
+          "confidence": "high",
+          "uncertainties": [
+            "Whether they are part of a jumpsuit or separate trousers",
+            "Presence of side pockets or belt loops"
+          ]
+        },
+        {
+          "name": "Dark Charcoal Block Boots",
+          "category": "shoes",
+          "review_type": "shoes",
+          "color": "#1a1a1a",
+          "confidence": "high",
+          "uncertainties": [
+            "Specific boot style",
+            "Any visible lacing or buckles"
+          ]
+        },
+        {
+          "name": "Block-Style Short Blonde Hair",
+          "category": "wig",
+          "review_type": "wig",
+          "color": "#ffcc00",
+          "confidence": "high",
+          "uncertainties": [
+            "Length of the back of the hair"
+          ]
+        }
+      ],
+      "observations": {
+        "candidate_matches": [
+          "yellow wig/hair",
+          "blue top",
+          "black trousers",
+          "dark shoes/boots"
+        ],
+        "missed_high_level_features": [],
+        "ambiguities": [
+          "Specific boot/tunic style is not established by the block drawing."
+        ]
+      },
+      "status": "LIVE_OUTPUT_AVAILABLE_COMPARISON_INCOMPLETE"
+    },
+    {
+      "name": "layered",
+      "expected": [
+        "wig",
+        "outerwear",
+        "top",
+        "bottom",
+        "shoes"
+      ],
+      "uncertain_or_not_visible": [],
+      "ambiguity": "Green strips may be panels or separate neckwear; score separate garments only when distinguishable. Do not require a particular unverified layer construction.",
+      "attempts": [
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": false,
+          "validation": "no accepted response",
+          "error": "rate_limited",
+          "elapsed_ms": 127,
+          "manual_entry_offered": true
+        },
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": true,
+          "validation": "accepted",
+          "error": null,
+          "elapsed_ms": 1830,
+          "manual_entry_offered": false
+        }
+      ],
+      "accepted_components": [
+        {
+          "name": "Blunt-Cut Yellow Hair",
+          "category": "wig",
+          "review_type": "wig",
+          "color": "#FFC021",
+          "confidence": "high",
+          "uncertainties": [
+            "No underlying hair cap, mesh, or construction is visible in the artwork.",
+            "Artwork shows no hair texture or layering technology."
+          ]
+        }
+      ],
+      "observations": {
+        "candidate_matches": [
+          "yellow wig/hair"
+        ],
+        "missed_high_level_features": [
+          "visible layered outerwear",
+          "visible blue/white upper clothing",
+          "black trousers",
+          "footwear"
+        ],
+        "ambiguities": [
+          "Green strips may be panels or separate neckwear; score separate garments only when distinguishable. Do not require a particular unverified layer construction."
+        ]
+      },
+      "status": "LIVE_OUTPUT_AVAILABLE_COMPARISON_INCOMPLETE"
+    },
+    {
+      "name": "armor",
+      "expected": [
+        "armor",
+        "gloves",
+        "boots"
+      ],
+      "uncertain_or_not_visible": [],
+      "ambiguity": "Gray shoulder/chest/hand/lower-leg blocks represent the high-level armor/glove/boot expectations; original materials and protective function are not observable.",
+      "attempts": [
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": false,
+          "validation": "no accepted response",
+          "error": "rate_limited",
+          "elapsed_ms": 155,
+          "manual_entry_offered": true
+        },
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": false,
+          "validation": "no accepted response",
+          "error": "rate_limited",
+          "elapsed_ms": 129,
+          "manual_entry_offered": true
+        },
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": false,
+          "validation": "no accepted response",
+          "error": "unsupported_capability",
+          "elapsed_ms": 843,
+          "manual_entry_offered": true
+        }
+      ],
+      "accepted_components": [],
+      "observations": null,
+      "status": "BLOCKED_NO_ACCEPTED_LIVE_OUTPUT"
+    },
+    {
+      "name": "dress-accessories",
+      "expected": [
+        "dress",
+        "necklace",
+        "earrings",
+        "shoes"
+      ],
+      "uncertain_or_not_visible": [],
+      "ambiguity": "The yellow chest disc has no clearly drawn chain. Necklace versus brooch/badge is ambiguous; accept an explicitly uncertain ornament description and do not force a necklace.",
+      "attempts": [
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": false,
+          "validation": "no accepted response",
+          "error": "rate_limited",
+          "elapsed_ms": 138,
+          "manual_entry_offered": true
+        },
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": true,
+          "validation": "accepted",
+          "error": null,
+          "elapsed_ms": 6409,
+          "manual_entry_offered": false
+        }
+      ],
+      "accepted_components": [
+        {
+          "name": "Short Blonde Hair",
+          "category": "wig",
+          "review_type": "wig",
+          "color": "Gold Yellow",
+          "confidence": "high",
+          "uncertainties": [
+            "Specific hair parting is not visible",
+            "Whether the hair is a wig, extension, or a simple headband accessory"
+          ]
+        },
+        {
+          "name": "Round Yellow Earrings",
+          "category": "accessory",
+          "review_type": "accessory",
+          "color": "Gold Yellow",
+          "confidence": "high",
+          "uncertainties": [
+            "Whether these are earrings or decorative pin-attached ornaments",
+            "Exact depth or curvature of the items"
+          ]
+        },
+        {
+          "name": "Yellow Chest Brooch/Badge",
+          "category": "accessory",
+          "review_type": "accessory",
+          "color": "Gold Yellow",
+          "confidence": "high",
+          "uncertainties": [
+            "Whether it is an actual fastener/belt part or a decorative embroidery",
+            "Diameter of the piece compared to the body"
+          ]
+        },
+        {
+          "name": "Red Tunic",
+          "category": "dress/tunic",
+          "review_type": "top",
+          "color": "Crimson Red",
+          "confidence": "high",
+          "uncertainties": [
+            "Location of the main zipper or closure (back vs sides)",
+            "Thickness of the lining",
+            "Whether it is a two-piece set or a one-piece dress"
+          ]
+        },
+        {
+          "name": "Blue Long Sleeves/Overalls Straps",
+          "category": "accessory/sleeve",
+          "review_type": "accessory",
+          "color": "Royal Blue",
+          "confidence": "high",
+          "uncertainties": [
+            "Whether these are connected to the red tunic or are a separate vest/strap piece",
+            "How the piece is secured at the waist"
+          ]
+        },
+        {
+          "name": "Black Platform/Flat Shoes",
+          "category": "footwear",
+          "review_type": "shoes",
+          "color": "Black",
+          "confidence": "high",
+          "uncertainties": [
+            "Presence of a back heel or ankle strap",
+            "Material of the shoe (suede, leather, or mesh)"
+          ]
+        }
+      ],
+      "observations": {
+        "candidate_matches": [
+          "red dress/tunic silhouette",
+          "yellow earrings",
+          "dark shoes",
+          "yellow hair",
+          "blue sleeves",
+          "yellow chest ornament"
+        ],
+        "missed_high_level_features": [],
+        "ambiguities": [
+          "The yellow chest disc has no clearly drawn chain. Necklace versus brooch/badge is ambiguous; accept an explicitly uncertain ornament description and do not force a necklace.",
+          "Alternative sleeve/strap description is uncertain; the drawing does not establish overalls."
+        ]
+      },
+      "status": "LIVE_OUTPUT_AVAILABLE_COMPARISON_INCOMPLETE"
+    },
+    {
+      "name": "small-details",
+      "expected": [
+        "belt",
+        "bag",
+        "gloves",
+        "neckwear"
+      ],
+      "uncertain_or_not_visible": [],
+      "ambiguity": "Belt, bag outline, white hand blocks and red neck strip are separate only to the extent each can be distinguished at the supplied resolution.",
+      "attempts": [
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": false,
+          "validation": "no accepted response",
+          "error": "rate_limited",
+          "elapsed_ms": 139,
+          "manual_entry_offered": true
+        },
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": false,
+          "validation": "no accepted response",
+          "error": "rate_limited",
+          "elapsed_ms": 146,
+          "manual_entry_offered": true
+        }
+      ],
+      "accepted_components": [],
+      "observations": null,
+      "status": "BLOCKED_NO_ACCEPTED_LIVE_OUTPUT"
+    },
+    {
+      "name": "obstructed",
+      "expected": [
+        "visible upper garment"
+      ],
+      "uncertain_or_not_visible": [
+        "lower garments"
+      ],
+      "ambiguity": "The gray occluder is not a costume component; lower garments are not visible.",
+      "attempts": [
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": false,
+          "validation": "no accepted response",
+          "error": "rate_limited",
+          "elapsed_ms": 138,
+          "manual_entry_offered": true
+        }
+      ],
+      "accepted_components": [],
+      "observations": null,
+      "status": "BLOCKED_NO_ACCEPTED_LIVE_OUTPUT"
+    },
+    {
+      "name": "full-body",
+      "expected": [
+        "wig",
+        "top",
+        "bottom",
+        "boots",
+        "staff"
+      ],
+      "uncertain_or_not_visible": [],
+      "ambiguity": null,
+      "attempts": [
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": false,
+          "validation": "no accepted response",
+          "error": "rate_limited",
+          "elapsed_ms": 144,
+          "manual_entry_offered": true
+        }
+      ],
+      "accepted_components": [],
+      "observations": null,
+      "status": "BLOCKED_NO_ACCEPTED_LIVE_OUTPUT"
+    },
+    {
+      "name": "low-resolution",
+      "expected": [
+        "top",
+        "bottom",
+        "footwear"
+      ],
+      "uncertain_or_not_visible": [],
+      "ambiguity": "No required fine accessories, seam, closure, texture or construction details.",
+      "attempts": [
+        {
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "ok": false,
+          "validation": "no accepted response",
+          "error": "rate_limited",
+          "elapsed_ms": 159,
+          "manual_entry_offered": true
+        }
+      ],
+      "accepted_components": [],
+      "observations": null,
+      "status": "BLOCKED_NO_ACCEPTED_LIVE_OUTPUT"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "stage": "recon",
+  "preset": "preset_template.json",
+  "pathsConfig": "tools\\forge_paths.json",
+  "bodyConfig": "tools/forge_body_config.json",
+  "evidence": "docs/evidence/wig-template",
+  "names": {
+    "body": "Body",
+    "bone": "head",
+    "material": "Wig_Hair",
+    "weightGroup": "sway",
+    "cap": "Wig_Cap",
+    "root": "Wig_{preset}_V2_{gender}"
+  },
+  "material": {
+    "color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "roughness": 0.6
+  },
+  "gate": {
+    "trianglesMin": 3000,
+    "trianglesMax": 8000,
+    "minimumGap": 0.001,
+    "requiredLayers": [
+      "Wig_Cap",
+      "Wig_Back",
+      "Wig_Mid",
+      "Wig_Top",
+      "Wig_Fringe"
+    ],
+    "rayDirections": [
+      [
+        0.963,
+        0.241,
+        0.12
+      ],
+      [
+        -0.172,
+        0.936,
+        0.307
+      ],
+      [
+        0.193,
+        -0.283,
+        0.94
+      ]
+    ],
+    "rayEpsilon": 1e-05,
+    "swayTolerance": 1e-06,
+    "bboxMaxHeadWidths": 6
+  },
+  "mesh": {
+    "lengthSegments": 10,
+    "widthSegments": 2,
+    "capRings": 12,
+    "capSegments": 40,
+    "thickness": 0.0015,
+    "capOffset": 0.012,
+    "projectionGap": 0.006,
+    "capFrontPolar": 1.0,
+    "capBackPolar": 1.85,
+    "capSideburnPolar": 1.95,
+    "sideburnAzimuthWidth": 0.16,
+    "lengthPolarScale": 1.4,
+    "maxPolar": 2.15,
+    "hangScale": 0.45,
+    "ridge": 0.0018,
+    "centerPartSpread": 0.25,
+    "curlFrequency": 2,
+    "tipSoftPower": 0.65,
+    "bluntTipWidth": 0.8,
+    "sharpTipWidth": 0.008,
+    "roundTipPower": 0.35
+  },
+  "landmarks": {
+    "headWeightMinimum": 0.5,
+    "hairlineHeightFraction": 0.68,
+    "earHeightFraction": 0.43,
+    "jawHeightFraction": 0.06,
+    "frontAxis": [
+      0,
+      -1,
+      0
+    ],
+    "upAxis": [
+      0,
+      0,
+      1
+    ]
+  },
+  "render": {
+    "resolution": 512,
+    "samples": 16,
+    "background": [
+      0.15,
+      0.17,
+      0.2,
+      1
+    ],
+    "referenceColor": [
+      0.48,
+      0.53,
+      0.62,
+      0.3
+    ],
+    "views": {
+      "front": [
+        0,
+        -1,
+        0
+      ],
+      "side": [
+        1,
+        0,
+        0
+      ],
+      "back": [
+        0,
+        1,
+        0
+      ],
+      "left": [
+        -1,
+        0,
+        0
+      ]
+    }
+  }
+}

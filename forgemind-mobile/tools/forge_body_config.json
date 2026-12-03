@@ -1,0 +1,10 @@
+{
+  "sources": {
+    "Male": {"blend": "forgemind-ai/chracters_datasets/Male_3D_Model/3D_Model_Male_V2.blend", "text": "Script"},
+    "Female": {"blend": "forgemind-ai/chracters_datasets/Female_3D_Model/3D_Model_Female_V2_Verify_Tested_Working.blend", "text": "Gender & Stage"}
+  },
+  "tolerance": {"pose": 0.000001, "jointMetres": 0.00002, "matrix": 0.00001, "limbAngleDegrees": 8},
+  "restConvention": "Authored relaxed A stance: upper arms about 17 degrees from down, forearms about 20 degrees from down, straight downward legs with anatomical lateral spread. Not a horizontal T pose. Direction tolerances validate this coarse convention, not anatomical correctness of the hand-fitted skeleton.",
+  "expectedDirections": {"upperarm.L": [0.3,0,-0.954], "upperarm.R": [-0.3,0,-0.954], "forearm.L": [0.35,0,-0.937], "forearm.R": [-0.35,0,-0.937], "thigh.L": [0,0,-1], "thigh.R": [0,0,-1], "shin.L": [0,0,-1], "shin.R": [0,0,-1]},
+  "render": {"resolution": 640, "samples": 16, "bodyColor": [0.48,0.53,0.62,1], "background": [0.08,0.08,0.08,1]}
+}

@@ -1,0 +1,386 @@
+--- a/forgemind-backend/.env.example
++++ b/forgemind-backend/.env.example
+@@ -97,3 +97,9 @@
+ 
+ # Output path for the preview CORS verifier.
+ CORS_TEST_OUTPUT=
++
++# Strict AI billing defaults; unknown billing always fails closed.
++# Flags do not verify a free tier or grant per-request approval.
++AI_ALLOW_PAID_PROVIDERS=false
++AI_ALLOW_PAID_FALLBACK=false
++AI_PAID_REQUESTS_REQUIRE_APPROVAL=true
+--- a/forgemind-backend/src/ai/applicationProvider.ts
++++ b/forgemind-backend/src/ai/applicationProvider.ts
+@@ -1,5 +1,6 @@
+ import { configuredGeminiTransport, type GeminiTransport } from './geminiAdapter';
+ import { providerConfig } from './providerConfig';
++import { cloudTransport } from './dispatchPolicy';
+ 
+ /** Check the selected provider only. Constructing a transport never sends data. */
+ export function applicationTransport(env: NodeJS.ProcessEnv, injected?: GeminiTransport): GeminiTransport | undefined {
+@@ -7,7 +8,7 @@
+     const config = providerConfig(env, 'application');
+     if (config.provider === 'groq') {
+       if (!env.GROQ_API_KEY?.trim()) return undefined;
+-      return injected ?? ((url, init) => fetch(url, init));
++      return injected ?? cloudTransport(env);
+     }
+     if (env.FORGEMIND_VLM_ENABLED !== 'true' || !env.FORGEMIND_VLM_API_KEY?.trim()) return undefined;
+     return injected ?? configuredGeminiTransport(env);
+--- a/forgemind-backend/src/ai/geminiAdapter.ts
++++ b/forgemind-backend/src/ai/geminiAdapter.ts
+@@ -1,4 +1,5 @@
+ import config from './geminiConfig.json';
++import { cloudTransport } from './dispatchPolicy';
+ 
+ /** Sole source of the model identifier. Placeholder only; awaiting user tests. */
+ const candidate = config.candidates[config.activeCandidate as keyof typeof config.candidates];
+@@ -19,7 +20,7 @@
+ }
+ /** Merely constructs the transport. No request occurs until it is invoked. */
+ export function configuredGeminiTransport(env: NodeJS.ProcessEnv = process.env): GeminiTransport | undefined {
+-  return isVlmEnabled(env) ? (url, init) => fetch(url, init) : undefined;
++  return isVlmEnabled(env) ? cloudTransport(env) : undefined;
+ }
+ export type GeminiResult =
+   | { ok: true; data: unknown; attempts: number }
+--- a/forgemind-backend/src/ai/providerFactory.ts
++++ b/forgemind-backend/src/ai/providerFactory.ts
+@@ -1,4 +1,5 @@
+ import { providerConfig } from './providerConfig';
++import { cloudTransport } from './dispatchPolicy';
+ import { GeminiProvider } from './providers/geminiProvider';
+ import { GroqProvider } from './providers/groqProvider';
+ import type { GeminiTransport, GeminiCallState } from './geminiAdapter';
+@@ -9,11 +10,12 @@
+     // For offline tests, require explicit transport injection
+     if(options.purpose==='offline-test'&&!options.transport)throw Error('offline_transport_required');
+     // For application, use real fetch transport
+-    const transport=options.transport??(options.purpose==='application'?(url,init)=>fetch(url,init):undefined);
++    const transport=options.transport??(options.purpose==='application'?cloudTransport(env):undefined);
+     if(!transport)throw Error('groq_transport_missing');
+     // Select model based on whether image is present
+     const model=options.image?config.groqVisionModel:config.groqTextModel;
+     return new GroqProvider({apiKey:env.GROQ_API_KEY,model,transport,callState:options.callState});
+   }
+-  return new GeminiProvider({apiKey:env.FORGEMIND_VLM_API_KEY,transport:options.transport,callState:options.callState,sleep:options.sleep});
++  if(options.purpose==='offline-test'&&!options.transport)throw Error('offline_transport_required');
++  return new GeminiProvider({apiKey:env.FORGEMIND_VLM_API_KEY,transport:options.transport??cloudTransport(env),callState:options.callState,sleep:options.sleep});
+ }
+--- a/forgemind-backend/src/ai/providers/boundedTransport.ts
++++ b/forgemind-backend/src/ai/providers/boundedTransport.ts
+@@ -1,5 +1,6 @@
+ import type { GeminiTransport } from '../geminiAdapter';
+ import type { ProviderError } from './types';
++import { cloudTransport } from '../dispatchPolicy';
+ export class ProviderFailure extends Error { constructor(public readonly code: ProviderError) { super(code); } }
+ export const MAX_REQUEST_BYTES = 2 * 1024 * 1024, MAX_RESPONSE_BYTES = 512 * 1024;
+ export function boundedBody(value: unknown): string {
+@@ -8,7 +9,7 @@
+   return body;
+ }
+ /** Read streams before parsing. JSON-only legacy test doubles remain supported. */
+-export function boundedTransport(transport: GeminiTransport = (url,init) => fetch(url,init)): GeminiTransport {
++export function boundedTransport(transport: GeminiTransport = cloudTransport()): GeminiTransport {
+   return async (url,init) => {
+     if (Buffer.byteLength(init.body) > MAX_REQUEST_BYTES) throw new ProviderFailure('request_too_large');
+     const response = await transport(url,init);
+--- a/forgemind-ai/src/api.py
++++ b/forgemind-ai/src/api.py
+@@ -9,6 +9,7 @@
+ import json
+ import os
+ from pathlib import Path
++from dispatch_policy import assert_cloud_dispatch_allowed
+ 
+ app = Flask(__name__)
+ CORS(app)  # Enable CORS for React Native app
+@@ -704,6 +705,7 @@
+                 filename = audio_file.filename or 'audio.webm'
+                 
+                 # Call Whisper API
++                assert_cloud_dispatch_allowed()
+                 response = requests.post(
+                     'https://api.openai.com/v1/audio/transcriptions',
+                     headers={
+--- a/forgemind-ai/src/photo_categorizer.py
++++ b/forgemind-ai/src/photo_categorizer.py
+@@ -11,6 +11,7 @@
+ from PIL import Image
+ import numpy as np
+ from collections import Counter
++from dispatch_policy import assert_cloud_dispatch_allowed
+ 
+ 
+ # Category keywords for baseline categorization
+@@ -202,6 +203,7 @@
+ Return ONLY the JSON, no explanation."""
+     
+     try:
++        assert_cloud_dispatch_allowed()
+         response = requests.post(
+             'https://api.openai.com/v1/chat/completions',
+             headers={
+--- a/forgemind-ai/src/transcriber.py
++++ b/forgemind-ai/src/transcriber.py
+@@ -6,6 +6,7 @@
+ import os
+ import json
+ from typing import Dict, Optional
++from dispatch_policy import assert_cloud_dispatch_allowed
+ 
+ # Check for openai library
+ try:
+@@ -64,6 +65,7 @@
+                 # Whisper automatically detects language, but we can provide a hint
+                 lang_param = "en" if language == "en" else "tl"
+                 
++                assert_cloud_dispatch_allowed()
+                 response = openai.Audio.transcribe(
+                     model=self.model,
+                     file=audio_file,
+--- /dev/null
++++ b/forgemind-backend/src/ai/dispatchPolicy.ts
+@@ -0,0 +1,31 @@
++import type { GeminiTransport } from './geminiAdapter';
++
++export type BillingClass = 'free' | 'paid' | 'unknown';
++export function dispatchPolicy(env: NodeJS.ProcessEnv = process.env) {
++  return {
++    allowPaid: env.AI_ALLOW_PAID_PROVIDERS === 'true',
++    allowPaidFallback: env.AI_ALLOW_PAID_FALLBACK === 'true',
++    requireApproval: env.AI_PAID_REQUESTS_REQUIRE_APPROVAL !== 'false',
++  };
++}
++
++/** Server-owned classification only; keys, model names and request fields prove no billing tier.
++ * No deployed account/model has a verified free classification in Slice 1.
++ * Unknown remains blocked even if paid flags are enabled. No approval API is added here.
++ */
++export function assertDispatchAllowed(billing: BillingClass, env: NodeJS.ProcessEnv = process.env, fallback = false): void {
++  const policy = dispatchPolicy(env);
++  if (billing === 'free') return;
++  if (billing === 'unknown' || billing !== 'paid' || !policy.allowPaid ||
++      (fallback && !policy.allowPaidFallback) || policy.requireApproval) {
++    throw new Error('ai_dispatch_blocked');
++  }
++}
++
++/** Sole live cloud transport. Recheck at dispatch, including retries. Injected mocks bypass no live guard. */
++export function cloudTransport(env: NodeJS.ProcessEnv = process.env): GeminiTransport {
++  return async (url, init) => {
++    assertDispatchAllowed('unknown', env);
++    return fetch(url, { ...init, redirect: 'error' });
++  };
++}
+--- /dev/null
++++ b/forgemind-ai/src/dispatch_policy.py
+@@ -0,0 +1,24 @@
++"""Fail-closed cloud dispatch. No account/model has verified free billing in Slice 1.
++
++Keep this boundary independent of Flask, model libraries, and credentials.
++Environment flags alone cannot classify a provider as free or approve an unknown tier.
++"""
++import os
++
++
++def dispatch_policy(env=None):
++    env = os.environ if env is None else env
++    return {
++        "allow_paid": env.get("AI_ALLOW_PAID_PROVIDERS") == "true",
++        "allow_paid_fallback": env.get("AI_ALLOW_PAID_FALLBACK") == "true",
++        "require_approval": env.get("AI_PAID_REQUESTS_REQUIRE_APPROVAL") != "false",
++    }
++
++
++def assert_cloud_dispatch_allowed(billing="unknown", env=None, fallback=False):
++    policy = dispatch_policy(env)
++    if billing == "free":
++        return
++    if (billing != "paid" or not policy["allow_paid"] or
++            (fallback and not policy["allow_paid_fallback"]) or policy["require_approval"]):
++        raise RuntimeError("ai_dispatch_blocked")
+--- /dev/null
++++ b/forgemind-backend/tests/dispatch-policy.test.ts
+@@ -0,0 +1,58 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import { dispatchPolicy, assertDispatchAllowed, cloudTransport } from '../src/ai/dispatchPolicy';
++import { applicationTransport } from '../src/ai/applicationProvider';
++import { configuredGeminiTransport } from '../src/ai/geminiAdapter';
++import { createProvider } from '../src/ai/providerFactory';
++import { GeminiProvider } from '../src/ai/providers/geminiProvider';
++import { GroqProvider } from '../src/ai/providers/groqProvider';
++import { structuredPlanning } from '../src/ai/planningReasoning';
++
++const init = {method:'POST' as const,headers:{},body:'{}'};
++const request = {operation:'build_proposal' as const,prompt:'synthetic',input:{},schema:{type:'object',properties:{answer:{type:'string'}},required:['answer']},validate:(v:unknown)=>v,maxOutputTokens:64};
++test('strict defaults and malformed flags fail closed',()=>{
++  assert.deepEqual(dispatchPolicy({}),{allowPaid:false,allowPaidFallback:false,requireApproval:true});
++  for(const value of ['TRUE','1','yes','',' true ',undefined]) {
++    assert.throws(()=>assertDispatchAllowed('paid',{AI_ALLOW_PAID_PROVIDERS:value}),/ai_dispatch_blocked/);
++    assert.equal(dispatchPolicy({AI_PAID_REQUESTS_REQUIRE_APPROVAL:value}).requireApproval,true);
++  }
++});
++test('unknown billing cannot be enabled by flags; paid approval and fallback stay independent',()=>{
++  const env={AI_ALLOW_PAID_PROVIDERS:'true',AI_PAID_REQUESTS_REQUIRE_APPROVAL:'false'};
++  assert.throws(()=>assertDispatchAllowed('unknown',env),/ai_dispatch_blocked/);
++  assert.throws(()=>assertDispatchAllowed('paid',{...env,AI_PAID_REQUESTS_REQUIRE_APPROVAL:'true'}),/ai_dispatch_blocked/);
++  assert.throws(()=>assertDispatchAllowed('paid',env,true),/ai_dispatch_blocked/);
++  assert.doesNotThrow(()=>assertDispatchAllowed('free',{}));
++  assert.doesNotThrow(()=>assertDispatchAllowed('paid',{...env,AI_ALLOW_PAID_FALLBACK:'true'},true));
++});
++test('all live construction paths block before fetch, even with configured credentials and permissive flags',async()=>{
++  const original=globalThis.fetch;let calls=0;
++  globalThis.fetch=async()=>{calls++;throw Error('network sentinel');};
++  try {
++    const flags={AI_ALLOW_PAID_PROVIDERS:'true',AI_ALLOW_PAID_FALLBACK:'true',AI_PAID_REQUESTS_REQUIRE_APPROVAL:'false'};
++    const gemini={...flags,FORGEMIND_VLM_ENABLED:'true',FORGEMIND_VLM_API_KEY:'SYNTHETIC'};
++    const groq={...flags,FORGEMIND_AI_PROVIDER:'groq',FORGEMIND_GROQ_ENABLED:'true',GROQ_API_KEY:'SYNTHETIC'};
++    for(const transport of [cloudTransport({}),configuredGeminiTransport(gemini)!,applicationTransport(gemini)!,applicationTransport(groq)!]) {
++      for(let retry=0;retry<3;retry++)await assert.rejects(()=>transport('https://example.invalid',init),/ai_dispatch_blocked/);
++    }
++    for(const p of [createProvider({env:gemini,purpose:'application'}),createProvider({env:groq,purpose:'application'}),new GeminiProvider({apiKey:'SYNTHETIC',callState:{calls:0,busy:false}}),new GroqProvider({apiKey:'SYNTHETIC',model:'synthetic',callState:{calls:0,busy:false}})]) {
++      const result=await p.generateStructured(request);assert.equal(result.ok,false);
++      assert.ok(!JSON.stringify(result).includes('SYNTHETIC'));
++    }
++    for(const env of [gemini,groq]) {
++      const result=await structuredPlanning('dispatch-'+(env.FORGEMIND_VLM_ENABLED??'groq'),{},true,{prompt:request.prompt,schema:request.schema,validate:request.validate},{env:{...env,FORGEMIND_PLANNING_AI_ENABLED:'true'}});
++      assert.notEqual(result.status,'available');
++    }
++    assert.equal(calls,0);
++  } finally {globalThis.fetch=original;}
++});
++test('offline purpose requires an injected transport for either provider',()=>{
++  for(const env of [{},{FORGEMIND_AI_PROVIDER:'groq',FORGEMIND_GROQ_ENABLED:'true'}])assert.throws(()=>createProvider({env,purpose:'offline-test'}),/offline_transport_required/);
++});
++test('injected mock output still passes the existing validation path',async()=>{
++  let calls=0;
++  const p=createProvider({env:{FORGEMIND_VLM_API_KEY:'SYNTHETIC'},purpose:'offline-test',callState:{calls:0,busy:false},transport:async()=>{
++    calls++;return {status:200,headers:{get:()=>null},json:async()=>({candidates:[{finishReason:'STOP',content:{parts:[{text:'{"answer":"mock only"}'}]}}]})};
++  }});
++  assert.equal((await p.generateStructured(request)).ok,true);assert.equal(calls,1);
++});
+--- /dev/null
++++ b/forgemind-backend/tests/dispatch-no-network.cjs
+@@ -0,0 +1,22 @@
++// Preload for provider-only regression suites; any attempted network access fails the run.
++let attempts = 0;
++const deny = () => { attempts++; throw Error('offline_test_network_forbidden'); };
++globalThis.fetch = deny;
++require('node:http').request = deny;
++require('node:http').get = deny;
++require('node:https').request = deny;
++require('node:https').get = deny;
++const net = require('node:net');
++const connect = net.Socket.prototype.connect;
++net.Socket.prototype.connect = function (...args) {
++  const options = net._normalizeArgs(Array.isArray(args[0]) ? args[0] : args)[0];
++  // tsx uses a local named pipe for its loader. This is IPC, not a provider request.
++  if (typeof options.path === 'string' &&
++      (options.path.startsWith('\\\\.\\pipe\\') || options.path.startsWith('\\\\?\\pipe\\'))) {
++    return connect.apply(this, args);
++  }
++  return deny();
++};
++process.on('exit', () => {
++  if (attempts) { process.stderr.write(`Unexpected network attempts: ${attempts}\n`); process.exitCode = 1; }
++});
+--- /dev/null
++++ b/forgemind-backend/tests/test_dispatch_policy.py
+@@ -0,0 +1,94 @@
++"""Local-only Python dispatch tests. Load endpoint AST without booting models or Flask."""
++import ast
++import contextlib
++import io
++import os
++from pathlib import Path
++import sys
++import types
++import unittest
++from unittest.mock import patch, mock_open
++
++ROOT = Path(__file__).resolve().parents[2]
++sys.path.insert(0, str(ROOT / 'forgemind-ai/src'))
++from dispatch_policy import assert_cloud_dispatch_allowed, dispatch_policy
++
++
++def load_nodes(filename, names, namespace):
++    tree = ast.parse((ROOT / 'forgemind-ai/src' / filename).read_text(encoding='utf-8-sig'))
++    nodes = [n for n in tree.body if isinstance(n, (ast.FunctionDef, ast.ClassDef)) and n.name in names]
++    for node in nodes:
++        node.decorator_list = []
++    exec(compile(ast.Module(body=nodes, type_ignores=[]), filename, 'exec'), namespace)
++    return namespace
++
++
++class DispatchTests(unittest.TestCase):
++    def test_defaults(self):
++        self.assertEqual(dispatch_policy({}), dict(allow_paid=False, allow_paid_fallback=False, require_approval=True))
++        for value in ['TRUE', '1', 'yes', '', ' true ']:
++            with self.assertRaisesRegex(RuntimeError, 'ai_dispatch_blocked'):
++                assert_cloud_dispatch_allowed('paid', {'AI_ALLOW_PAID_PROVIDERS': value})
++
++    def test_unknown_cannot_be_enabled(self):
++        env = dict(AI_ALLOW_PAID_PROVIDERS='true', AI_ALLOW_PAID_FALLBACK='true', AI_PAID_REQUESTS_REQUIRE_APPROVAL='false')
++        for billing in ['unknown', 'invalid']:
++            with self.assertRaisesRegex(RuntimeError, 'ai_dispatch_blocked'):
++                assert_cloud_dispatch_allowed(billing, env)
++
++    def test_paid_approval_and_fallback_gates(self):
++        env = dict(AI_ALLOW_PAID_PROVIDERS='true')
++        with self.assertRaises(RuntimeError):
++            assert_cloud_dispatch_allowed('paid', env)
++        env['AI_PAID_REQUESTS_REQUIRE_APPROVAL'] = 'false'
++        with self.assertRaises(RuntimeError):
++            assert_cloud_dispatch_allowed('paid', env, fallback=True)
++        env['AI_ALLOW_PAID_FALLBACK'] = 'true'
++        assert_cloud_dispatch_allowed('paid', env, fallback=True)
++        assert_cloud_dispatch_allowed('free', {})
++
++    def test_photo_cloud_block_and_existing_baseline_fallback(self):
++        calls = []
++        fake_requests = types.SimpleNamespace(post=lambda *a, **k: calls.append(1))
++        ns = load_nodes('photo_categorizer.py', {'categorize_with_openai', 'PhotoCategorizer'}, {
++            'Dict': dict, 'os': os, 'assert_cloud_dispatch_allowed': assert_cloud_dispatch_allowed,
++            'baseline_categorization': lambda *a: {'source': 'baseline'},
++        })
++        with patch.dict(sys.modules, requests=fake_requests), patch.dict(os.environ, OPENAI_API_KEY='SYNTHETIC'), contextlib.redirect_stdout(io.StringIO()):
++            with self.assertRaisesRegex(RuntimeError, 'ai_dispatch_blocked'):
++                ns['categorize_with_openai'](b'synthetic', 'SYNTHETIC', 'synthetic')
++            self.assertEqual(ns['PhotoCategorizer']({}).categorize(b'synthetic')['source'], 'baseline')
++        self.assertEqual(calls, [])
++
++    def test_whisper_endpoint_blocked_with_controlled_error(self):
++        calls = []
++        fake_requests = types.SimpleNamespace(post=lambda *a, **k: calls.append(1), exceptions=types.SimpleNamespace(Timeout=TimeoutError))
++        ns = load_nodes('api.py', {'transcribe_audio'}, {
++            'request': types.SimpleNamespace(files={'audio': types.SimpleNamespace(filename='synthetic.webm', read=lambda: b'synthetic')}),
++            'jsonify': lambda value: value, 'os': os,
++            'load_ai_config': lambda: {}, 'assert_cloud_dispatch_allowed': assert_cloud_dispatch_allowed,
++        })
++        with patch.dict(sys.modules, requests=fake_requests), patch.dict(os.environ, OPENAI_API_KEY='SYNTHETIC'), contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
++            result, status = ns['transcribe_audio']()
++        self.assertEqual(status, 503)
++        self.assertEqual(result['error'], 'transcription_failed')
++        self.assertEqual(calls, [])
++        self.assertNotIn('SYNTHETIC', str(result))
++
++    def test_legacy_sdk_transcriber_blocked(self):
++        calls = []
++        fake_openai = types.SimpleNamespace(Audio=types.SimpleNamespace(transcribe=lambda **k: calls.append(1)))
++        ns = load_nodes('transcriber.py', {'VoiceTranscriber'}, {
++            'Dict': dict, 'openai': fake_openai, 'assert_cloud_dispatch_allowed': assert_cloud_dispatch_allowed,
++        })
++        instance = ns['VoiceTranscriber'].__new__(ns['VoiceTranscriber'])
++        instance.model = 'synthetic'
++        instance.fallback_enabled = True
++        with patch('builtins.open', mock_open(read_data=b'synthetic')), contextlib.redirect_stdout(io.StringIO()):
++            result = instance._transcribe_with_api('synthetic.wav', 'en')
++        self.assertEqual(result['source'], 'baseline')
++        self.assertEqual(calls, [])
++
++
++if __name__ == '__main__':
++    unittest.main()

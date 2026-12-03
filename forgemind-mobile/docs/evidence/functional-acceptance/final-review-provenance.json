@@ -1,0 +1,37 @@
+{
+  "confirmed": false,
+  "analysis_history": 1,
+  "components": [
+    {
+      "name": "Simple tunic",
+      "type": "top",
+      "source": "user",
+      "has_ai_details": false
+    },
+    {
+      "name": "Blue Tunic",
+      "type": "top",
+      "source": "user",
+      "has_ai_details": true
+    },
+    {
+      "name": "Black Trousers",
+      "type": "bottom",
+      "source": "user",
+      "has_ai_details": true
+    },
+    {
+      "name": "Black Boots",
+      "type": "shoes",
+      "source": "user",
+      "has_ai_details": true
+    },
+    {
+      "name": "Staff Prop",
+      "type": "accessory",
+      "source": "user",
+      "has_ai_details": true
+    }
+  ],
+  "scheduled_tasks": 6
+}

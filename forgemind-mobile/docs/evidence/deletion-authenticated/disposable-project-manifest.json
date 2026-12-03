@@ -1,0 +1,17 @@
+{
+  "run": "disposable-delete-1794546686641",
+  "fixtures": [
+    {
+      "alias": "disposable-delete-1794546686641-list",
+      "server_id": "ac3d5f3d-4592-4e37-9b10-fcecaff914d0",
+      "name": "DISPOSABLE deletion test list",
+      "owner": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a"
+    },
+    {
+      "alias": "disposable-delete-1794546686641-dashboard",
+      "server_id": "358340d9-923e-4eb5-a3d0-a7f6f92bf651",
+      "name": "DISPOSABLE deletion test dashboard",
+      "owner": "7d57647f-5a45-4d3c-b5b0-5143b3b9103a"
+    }
+  ]
+}

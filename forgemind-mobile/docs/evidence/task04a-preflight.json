@@ -1,0 +1,54 @@
+{
+  "status": "BLOCKED",
+  "reason": "Application role has no CREATEDB; no disposable clone/restore database is present. Backup/restore not demonstrated. No migration executed.",
+  "role": {
+    "current_user": "forgemind_app",
+    "version": "PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35228, 64-bit",
+    "rolcreatedb": false,
+    "rolsuper": false
+  },
+  "databases": [
+    {
+      "datname": "forgemind_dev",
+      "owner": "postgres",
+      "can_connect": true
+    },
+    {
+      "datname": "postgres",
+      "owner": "postgres",
+      "can_connect": true
+    }
+  ],
+  "existing_migrations": [
+    "001_domain_1_identity_auth.js",
+    "002_domain_2_holder_verification.js",
+    "003_domain_3_catalog.js",
+    "004_domain_4_marketplace_reference.js",
+    "005_domain_5_owned_attire.js",
+    "006_domain_6_projects.js",
+    "007_domain_7_marketplace_transactions.js",
+    "008_domain_8_events.js",
+    "009_domain_9_organizer_tools.js",
+    "010_domain_10_extras_cross_cutting.js",
+    "011_public_event_listings.js",
+    "012_verification_audit_columns.js",
+    "013_marketplace_registration_integrity.js",
+    "014_listing_post_types.js",
+    "015_marketplace_categories.js",
+    "016_three_listing_types.js",
+    "017_marketplace_strikes.js",
+    "018_listing_photos.js",
+    "019_extend_structured_offers.js",
+    "020_chat_display_snapshots.js",
+    "021_m1_trade_system.js",
+    "022_fix_021_rollback_order.js",
+    "023_offer_trade_bridge.js",
+    "024_marketplace_inventory.js",
+    "025_m2a_listing_inventory_link.js",
+    "026_offer_two_party_confirmation.js",
+    "027_widen_offer_status.js",
+    "028_backfill_listing_item_ids.js",
+    "029_outfit_corrections.js",
+    "030_planning_ledger.js"
+  ]
+}

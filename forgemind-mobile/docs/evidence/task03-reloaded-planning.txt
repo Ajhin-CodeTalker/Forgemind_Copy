@@ -1,0 +1,69 @@
+Planning
+Project 2026-11-09 - ₱5000
+Project information and task proposals
+This local project has no verified backend project UUID. Budget is linked on this device only.
+1 confirmed components · 0 owned resources · 1 tasks. Tools and quantities stay unknown unless supplied.
+Task03 cape · make
+Review task changes
+Reload project information
+Budget guidance
+typical guidance — ceilings use weighted budget rules, not price quotes. Costs remain unknown until you record spending.
+Allocations are suggestions for each confirmed component, not market prices. Owned means no new purchase, not verified inventory assignment.
+Plan total: PHP 5000.00. Changes affect this guidance plan; the original project brief stays as entered.
+Actual spending: PHP 1000.00. Remaining budget: PHP 4000.00. Unallocated reserve: PHP 1000.00.
+Review component allocation update
+Ceilings use the budget and confirmed owned slots at creation. Reload retrieves saved guidance.
+Task03 cape: spending ceiling PHP 4000.00
+Estimated cost: unknown. Confirmed price: PHP 1200.00. Actual spending: PHP 1000.00
+Set actual spending total
+Add expense
+Set confirmed price
+Set spending ceiling
+Add tool cost
+Add shipping cost
+Reload guidance
+Male
+Female
+Front
+Side
+Back
+Show reference look
+On
+3D pieces are simple colored shapes, not exact copies.
+Drag to rotate. Pinch to zoom.
+You have no items yet. Add some in My Items.
+Top
+From reference
+Choose
+Bottom
+Empty
+Choose
+Shoes
+Empty
+Choose
+Gloves
+Not detected
+Choose
+Not detected. Add from your items if the character wears them.
+Wig
+Empty
+Choose
+More tools
+⌄
+Not shown in 3D yet
+Accessory, Blindfold, Ear cuff, Prop accessory, Belt. These still count in the checklist and budget.
+
+
+Home
+
+
+Characters
+
+
+My Items
+
+
+Marketplace
+
+
+Profile

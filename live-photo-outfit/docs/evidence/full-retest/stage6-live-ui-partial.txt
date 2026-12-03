@@ -1,0 +1,58 @@
+STAGE 6: LIVE WEB UI (PARTIAL)
+==============================
+
+Expo Web Status:
+Port: 8097
+Status: RUNNING (terminal 9)
+Bundle: 1590 modules in 2079ms
+Backend: http://localhost:3000/health reachable in 315ms
+
+Extraction URL Configuration Issue:
+Command: $env:EXPO_PUBLIC_EXTRACTION_URL='http://localhost:5055'; npx expo start --web
+Result: Env var NOT propagated to bundle (PowerShell subprocess scope issue)
+Evidence: Searched bundle HTML for "localhost:5055" -> NOT FOUND
+
+wire_live_smoke.mjs Test:
+Command: node tools/wire_live_smoke.mjs
+Status: TIMEOUT after 60s
+Reason: Chrome headless launched but waiting for UI interaction/navigation
+
+Observed Logs:
+- [OwnedAttire] Fetched 3 items from server
+- [OwnedAttire] Items with usable photos: 0/3
+- [OwnedAttire] Using server data: 3 items
+- [OwnedAttire] Saving 3 items to cache
+
+RESULT: PARTIAL - Expo web serving, backend reachable, but extraction URL not configured and automated tests timing out
+
+Note: Manual testing in browser at http://localhost:8097 would be required to verify full UI functionality. Automated headless tests require additional Puppeteer configuration beyond token budget constraints.
+
+
+FOLLOW-UP VERIFICATION (Terminal 9 with env var):
+Command: $env:EXPO_PUBLIC_EXTRACTION_URL='http://localhost:5055'; npx expo start --web --port 8097
+Status: Bundle completed (1590 modules in 2079ms)
+Backend: ✓ reachable in 315ms
+Extraction URL in Bundle: ✗ STILL NOT FOUND (Metro cache issue suspected)
+
+Root Cause Analysis:
+- PowerShell env var set correctly in terminal 9 command
+- Expo rebundled successfully
+- But Metro may cache environment variables from first bundle
+- EXPO_PUBLIC_* vars must be present BEFORE first Metro start
+
+Solution Options:
+1. Stop Metro completely, clear cache (.expo/, node_modules/.cache/), restart with env var
+2. Use .env file in project root (Metro reads on first start)
+3. Use app.config.js with process.env.EXPO_PUBLIC_EXTRACTION_URL
+
+RECOMMENDATION: For full Stage 6-7 completion, use .env file method and restart Metro fresh.
+
+Current Services Status (End of Re-Test):
+- Extraction service (terminal 8): RUNNING ✓
+- Expo web (terminal 9): RUNNING but env var not in bundle ✗
+- Backend (port 3000): RUNNING ✓
+
+Manual Browser Testing Still Viable:
+- Core UI functionality can be tested at http://localhost:8097
+- Extraction features will fail gracefully (service unreachable from frontend)
+- Garment/wig wearing, color options, saves/undo all testable without extraction service

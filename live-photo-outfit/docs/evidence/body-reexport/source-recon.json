@@ -1,0 +1,148 @@
+[
+  {
+    "file": "forgemind-ai\\chracters_datasets\\Male_3D_Model\\3D_Model_Male_V2.blend",
+    "gender": "Male",
+    "objects": [
+      {
+        "name": "Accessory_Gloves",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "Body",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "Bottom_LongSkirt",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "Bottom_Pants",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "Bottom_Shorts",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "Bottom_Skirt",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "Dress_Long",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "FM_Armature",
+        "type": "ARMATURE",
+        "bones": 23
+      },
+      {
+        "name": "Footwear_Boots",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "Top_LongSleeve",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "Top_Tank",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "Top_TShirt",
+        "type": "MESH",
+        "bones": null
+      }
+    ],
+    "texts": [
+      {
+        "name": "Garment_Builder",
+        "length": 25938,
+        "rig_candidate": false
+      },
+      {
+        "name": "Script",
+        "length": 19874,
+        "rig_candidate": true
+      }
+    ]
+  },
+  {
+    "file": "forgemind-ai\\chracters_datasets\\Female_3D_Model\\3D_Model_Female_V2.blend",
+    "gender": "Female",
+    "objects": [
+      {
+        "name": "mesh_node",
+        "type": "MESH",
+        "bones": null
+      }
+    ],
+    "texts": []
+  },
+  {
+    "file": "forgemind-ai\\chracters_datasets\\Female_3D_Model\\3D_Model_Female_V2_Verify_Tested_Working.blend",
+    "gender": "Female",
+    "objects": [
+      {
+        "name": "Body",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "FM_Armature",
+        "type": "ARMATURE",
+        "bones": 23
+      },
+      {
+        "name": "Top_LongSleeve",
+        "type": "MESH",
+        "bones": null
+      }
+    ],
+    "texts": [
+      {
+        "name": "Gender & Stage",
+        "length": 19540,
+        "rig_candidate": true
+      },
+      {
+        "name": "Text",
+        "length": 8076,
+        "rig_candidate": false
+      }
+    ]
+  },
+  {
+    "file": "forgemind-ai\\chracters_datasets\\Female_3D_Model\\3D_Model_Female_V2_Bind.blend",
+    "gender": "Female",
+    "objects": [
+      {
+        "name": "Body",
+        "type": "MESH",
+        "bones": null
+      },
+      {
+        "name": "FM_Armature",
+        "type": "ARMATURE",
+        "bones": 23
+      }
+    ],
+    "texts": [
+      {
+        "name": "Gender & Stage",
+        "length": 19517,
+        "rig_candidate": true
+      }
+    ]
+  }
+]

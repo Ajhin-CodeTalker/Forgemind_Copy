@@ -1,0 +1,110 @@
+[
+  {
+    "gender": "male",
+    "name": "Accessory_Cape",
+    "attempt": 2,
+    "vertices": 4,
+    "faces": 2,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Male\\Accessory_Cape_Male.glb",
+    "draft": true
+  },
+  {
+    "gender": "male",
+    "name": "Accessory_HighCollar",
+    "attempt": 2,
+    "vertices": 96,
+    "faces": 39,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Male\\Accessory_HighCollar_Male.glb",
+    "draft": true
+  },
+  {
+    "gender": "male",
+    "name": "Bottom_Tights",
+    "attempt": 2,
+    "vertices": 4388,
+    "faces": 8601,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Male\\Bottom_Tights_Male.glb",
+    "draft": true
+  },
+  {
+    "gender": "male",
+    "name": "Footwear_LegWarmers",
+    "attempt": 2,
+    "vertices": 902,
+    "faces": 1668,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Male\\Footwear_LegWarmers_Male.glb",
+    "draft": true
+  },
+  {
+    "gender": "male",
+    "name": "Bottom_BaggyPants",
+    "attempt": 2,
+    "vertices": 4306,
+    "faces": 8442,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Male\\Bottom_BaggyPants_Male.glb",
+    "draft": true
+  },
+  {
+    "gender": "male",
+    "name": "Top_FlaredCoat",
+    "attempt": 2,
+    "vertices": 6675,
+    "faces": 13216,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Male\\Top_FlaredCoat_Male.glb",
+    "draft": true
+  },
+  {
+    "gender": "female",
+    "name": "Accessory_Cape",
+    "attempt": 2,
+    "vertices": 4,
+    "faces": 2,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Female\\Accessory_Cape_Female.glb",
+    "draft": true
+  },
+  {
+    "gender": "female",
+    "name": "Accessory_HighCollar",
+    "attempt": 2,
+    "vertices": 96,
+    "faces": 39,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Female\\Accessory_HighCollar_Female.glb",
+    "draft": true
+  },
+  {
+    "gender": "female",
+    "name": "Bottom_Tights",
+    "attempt": 2,
+    "vertices": 4210,
+    "faces": 8237,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Female\\Bottom_Tights_Female.glb",
+    "draft": true
+  },
+  {
+    "gender": "female",
+    "name": "Footwear_LegWarmers",
+    "attempt": 2,
+    "vertices": 922,
+    "faces": 1713,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Female\\Footwear_LegWarmers_Female.glb",
+    "draft": true
+  },
+  {
+    "gender": "female",
+    "name": "Bottom_BaggyPants",
+    "attempt": 2,
+    "vertices": 4125,
+    "faces": 8077,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Female\\Bottom_BaggyPants_Female.glb",
+    "draft": true
+  },
+  {
+    "gender": "female",
+    "name": "Top_FlaredCoat",
+    "attempt": 2,
+    "vertices": 6543,
+    "faces": 12982,
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-mobile\\..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Female\\Top_FlaredCoat_Female.glb",
+    "draft": true
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "gender": "female",
+  "file": "Top_FlaredCoat_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Female\\Top_FlaredCoat_Female.glb",
+  "sha256": "2707626931f6f6eb9e715d52e161ce15ac3a69d3cf56e28ef3ade44cde11d3f7",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 38944,
+  "inside": 2102,
+  "minGapMM": 0.003179049431713874,
+  "maxGapMM": 72.66586802102834,
+  "triangleCrossingPairs": 936,
+  "supportFraction": 0.8325544371405095,
+  "supportVertices": 38944,
+  "supportRegionMinimumY": 0.5691584944725037,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.57,
+    1.615
+  ],
+  "targetMin": 0.57,
+  "targetMax": 1.615,
+  "bbox": {
+    "min": [
+      -0.46645158529281616,
+      0.5691584944725037,
+      -0.18058013916015625
+    ],
+    "max": [
+      0.46647194027900696,
+      1.6183379888534546,
+      0.16941024363040924
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "top",
+    "mode": "coat",
+    "range": [
+      0.3,
+      0.85
+    ],
+    "flareMM": 70,
+    "maxGapMM": 160
+  },
+  "pass": false,
+  "status": "failed"
+}

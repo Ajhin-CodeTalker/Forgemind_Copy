@@ -1,0 +1,16 @@
+$ node --require ./tests/dispatch-no-network.cjs --import tsx tests/test_gemini_adapter.mts
+PASS 503 then 503 then success uses 2s and 4s backoff
+PASS 503 exhaustion returns sanitized service-busy after exactly two retries
+PASS 429 retries and honors Retry-After seconds
+PASS Retry-After HTTP date
+PASS invalid or shorter Retry-After preserves exponential minimum
+PASS other 4xx and 5xx never retry
+PASS network exception is sanitized and never retried
+PASS transport requires exact true and nonblank key
+PASS process cap counts every attempt and stops at ten
+PASS retry cannot exceed remaining process budget
+PASS concurrent call returns service_busy and lock releases
+PASS exceptions containing a synthetic key are sanitized without logging
+Passed: 12
+
+EXIT 0

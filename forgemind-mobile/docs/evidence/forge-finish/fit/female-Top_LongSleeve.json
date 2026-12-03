@@ -1,0 +1,51 @@
+{
+  "gender": "female",
+  "file": "Top_LongSleeve_Female.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\Female_Models\\Top_LongSleeve_Female.glb",
+  "sha256": "2b21a9e9021a2ba27726b6fc7e30a5a2d18eabacad0469bb8ee599d9d717f66e",
+  "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+  "vertices": 10618,
+  "inside": 0,
+  "minGapMM": 1.1019222455955802,
+  "maxGapMM": 27.832823325997477,
+  "triangleCrossingPairs": 52,
+  "supportFraction": 0.9980222264079864,
+  "supportVertices": 10618,
+  "supportRegionMinimumY": 0.954572856426239,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.94988,
+    1.65288,
+    0.97147,
+    0.97147
+  ],
+  "targetMin": 0.94988,
+  "targetMax": 1.65288,
+  "bbox": {
+    "min": [
+      -0.4206477701663971,
+      0.954572856426239,
+      -0.1755233258008957
+    ],
+    "max": [
+      0.4212033152580261,
+      1.613774061203003,
+      0.17318320274353027
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "pelvis",
+      "neck:tail",
+      "hand.L",
+      "hand.R"
+    ],
+    "maxGapMM": 80
+  },
+  "pass": false,
+  "status": "failed"
+}

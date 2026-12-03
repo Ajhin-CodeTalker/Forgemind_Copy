@@ -1,0 +1,726 @@
+{
+  "config": {
+    "repairGapMM": [
+      1.5,
+      2
+    ],
+    "supportBandFraction": 0.1,
+    "femaleRepairGapMM": [
+      4,
+      8
+    ],
+    "femaleRepairFamilies": [
+      "Dress_Long",
+      "Top_LongSleeve",
+      "Top_TShirt",
+      "Top_Tank"
+    ],
+    "rayDirections": [
+      [
+        0.963,
+        0.241,
+        0.12
+      ],
+      [
+        -0.172,
+        0.936,
+        0.307
+      ],
+      [
+        0.193,
+        -0.283,
+        0.94
+      ]
+    ],
+    "rayDeduplicateMetres": 1e-7,
+    "minimumGapMM": 1,
+    "supportGapMM": 25,
+    "minimumSupportFraction": 0.05,
+    "landmarkToleranceMM": 100,
+    "rules": {
+      "Accessory_Gloves": {
+        "landmarks": [
+          "hand.L:tail",
+          "hand.R:tail",
+          "forearm.L:head",
+          "forearm.R:head"
+        ],
+        "maxGapMM": 30
+      },
+      "Top_LongSleeve": {
+        "landmarks": [
+          "pelvis",
+          "neck:tail",
+          "hand.L",
+          "hand.R"
+        ],
+        "maxGapMM": 80
+      },
+      "Top_TShirt": {
+        "landmarks": [
+          "pelvis",
+          "neck:tail"
+        ],
+        "maxGapMM": 80
+      },
+      "Top_Tank": {
+        "landmarks": [
+          "pelvis",
+          "neck:tail"
+        ],
+        "maxGapMM": 80
+      },
+      "Bottom_Pants": {
+        "landmarks": [
+          "pelvis",
+          "foot.L",
+          "foot.R"
+        ],
+        "maxGapMM": 80
+      },
+      "Bottom_Shorts": {
+        "landmarks": [
+          "pelvis",
+          "shin.L",
+          "shin.R"
+        ],
+        "maxGapMM": 80
+      },
+      "Bottom_Skirt": {
+        "landmarks": [
+          "pelvis",
+          "shin.L",
+          "shin.R"
+        ],
+        "maxGapMM": 320,
+        "intentionalFlare": true
+      },
+      "Bottom_LongSkirt": {
+        "landmarks": [
+          "pelvis",
+          "foot.L",
+          "foot.R"
+        ],
+        "maxGapMM": 340,
+        "intentionalFlare": true
+      },
+      "Dress_Long": {
+        "landmarks": [
+          "neck:tail",
+          "foot.L",
+          "foot.R"
+        ],
+        "maxGapMM": 340,
+        "intentionalFlare": true
+      },
+      "Footwear_Boots": {
+        "landmarks": [
+          "floor",
+          "foot.L",
+          "shin.L:tail"
+        ],
+        "maxGapMM": 60,
+        "upperExtensionMM": 250
+      }
+    },
+    "thresholdRationale": "Conservative first calibration: >=1 mm clearance, >=5% vertices within 25 mm support, max gap 30-80 mm fitted pieces; skirts/dress allow 320-340 mm intentional flare. Landmark vertical bounds allow 100 mm. These geometric thresholds do not certify aesthetic quality; all metrics retained even on failure. Support for flared skirts measured only in upper 10% of mesh height (waistband), not across free hem. Top upper bound uses neck tail; gloves span forearm head to hand tail; boots permit configured 250 mm upper extension from ankle for shaft."
+  },
+  "rows": [
+    {
+      "gender": "male",
+      "file": "Accessory_Cape_Male.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Male\\Accessory_Cape_Male.glb",
+      "sha256": "139b50e31921665488ac2c7a9731082c9c6b1eb8c2e4335a7e5ded7fd15b8e5d",
+      "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+      "vertices": 6,
+      "inside": 0,
+      "minGapMM": 140.4257085385133,
+      "maxGapMM": 208.98361027450832,
+      "triangleCrossingPairs": 0,
+      "supportFraction": 0,
+      "supportVertices": 6,
+      "supportRegionMinimumY": 0.798050582408905,
+      "floatPass": false,
+      "landmarkHeights": [
+        0.7979999999999999,
+        1.444
+      ],
+      "targetMin": 0.7979999999999999,
+      "targetMax": 1.444,
+      "bbox": {
+        "min": [
+          -0.46178075671195984,
+          0.798050582408905,
+          -0.21437789499759674
+        ],
+        "max": [
+          0.46178075671195984,
+          1.444091558456421,
+          -0.2083778977394104
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "top",
+        "mode": "cape",
+        "range": [
+          0.42,
+          0.76
+        ],
+        "widthFraction": 0.8,
+        "backGapMM": 30,
+        "maxGapMM": 400
+      },
+      "pass": false,
+      "status": "failed"
+    },
+    {
+      "gender": "male",
+      "file": "Accessory_HighCollar_Male.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Male\\Accessory_HighCollar_Male.glb",
+      "sha256": "bfec5049120956b5006aeb7f4f8a536ebd8c5fd17227bc1be234b20f97141c15",
+      "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+      "vertices": 156,
+      "inside": 2,
+      "minGapMM": 0.007361572972385575,
+      "maxGapMM": 61.10190060143363,
+      "triangleCrossingPairs": 26,
+      "supportFraction": 0.5,
+      "supportVertices": 156,
+      "supportRegionMinimumY": 1.501095175743103,
+      "floatPass": true,
+      "landmarkHeights": [
+        1.501,
+        1.5959999999999999
+      ],
+      "targetMin": 1.501,
+      "targetMax": 1.5959999999999999,
+      "bbox": {
+        "min": [
+          -0.28192535042762756,
+          1.501095175743103,
+          -0.1821252405643463
+        ],
+        "max": [
+          0.28192535042762756,
+          1.59610116481781,
+          0.08282282948493958
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "top",
+        "mode": "collar",
+        "range": [
+          0.79,
+          0.84
+        ],
+        "maxGapMM": 80
+      },
+      "pass": false,
+      "status": "failed"
+    },
+    {
+      "gender": "male",
+      "file": "Bottom_BaggyPants_Male.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Male\\Bottom_BaggyPants_Male.glb",
+      "sha256": "a9638bb824648844885b9d85e61d6a3063045f294aa70bd0e0a0b15910957197",
+      "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+      "vertices": 25320,
+      "inside": 2722,
+      "minGapMM": 0.02112975251758909,
+      "maxGapMM": 40.999625266819955,
+      "triangleCrossingPairs": 1098,
+      "supportFraction": 0.3575434439178515,
+      "supportVertices": 25320,
+      "supportRegionMinimumY": 0.08613303303718567,
+      "floatPass": true,
+      "landmarkHeights": [
+        0.08549999999999999,
+        1.007
+      ],
+      "targetMin": 0.08549999999999999,
+      "targetMax": 1.007,
+      "bbox": {
+        "min": [
+          -0.48426690697669983,
+          0.08613303303718567,
+          -0.21205204725265503
+        ],
+        "max": [
+          0.4840458631515503,
+          1.0086756944656372,
+          0.16767436265945435
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "bottom",
+        "mode": "baggy",
+        "range": [
+          0.045,
+          0.53
+        ],
+        "volumeMM": 35,
+        "maxGapMM": 120
+      },
+      "pass": false,
+      "status": "failed"
+    },
+    {
+      "gender": "male",
+      "file": "Bottom_Tights_Male.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Male\\Bottom_Tights_Male.glb",
+      "sha256": "b6671f20d4a1e96256bc0629a36d9af88f56b572b01b0dab93bcd9c63585d40d",
+      "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+      "vertices": 25799,
+      "inside": 30,
+      "minGapMM": 0.08487605049675989,
+      "maxGapMM": 6.000235789166771,
+      "triangleCrossingPairs": 67,
+      "supportFraction": 1,
+      "supportVertices": 25799,
+      "supportRegionMinimumY": 0.06739839166402817,
+      "floatPass": true,
+      "landmarkHeights": [
+        0.0665,
+        1.007
+      ],
+      "targetMin": 0.0665,
+      "targetMax": 1.007,
+      "bbox": {
+        "min": [
+          -0.45009616017341614,
+          0.06739839166402817,
+          -0.177312433719635
+        ],
+        "max": [
+          0.4499031603336334,
+          1.0086756944656372,
+          0.1354442983865738
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "bottom",
+        "mode": "shell",
+        "range": [
+          0.035,
+          0.53
+        ],
+        "maxGapMM": 60
+      },
+      "pass": false,
+      "status": "failed"
+    },
+    {
+      "gender": "male",
+      "file": "Footwear_LegWarmers_Male.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Male\\Footwear_LegWarmers_Male.glb",
+      "sha256": "f093f40847249cd30e4af5128b05eda9ee808c646c5afd368b2d5eb61d18fca9",
+      "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+      "vertices": 5002,
+      "inside": 0,
+      "minGapMM": 5.893897215619738,
+      "maxGapMM": 6.000071184633952,
+      "triangleCrossingPairs": 0,
+      "supportFraction": 1,
+      "supportVertices": 5002,
+      "supportRegionMinimumY": 0.12429117411375046,
+      "floatPass": true,
+      "landmarkHeights": [
+        0.1235,
+        0.513
+      ],
+      "targetMin": 0.1235,
+      "targetMax": 0.513,
+      "bbox": {
+        "min": [
+          -0.25048160552978516,
+          0.12429117411375046,
+          -0.17527726292610168
+        ],
+        "max": [
+          0.25006866455078125,
+          0.5142302513122559,
+          0.04564393311738968
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "shoes",
+        "mode": "shell",
+        "range": [
+          0.065,
+          0.27
+        ],
+        "maxGapMM": 80
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "gender": "male",
+      "file": "Top_FlaredCoat_Male.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Male\\Top_FlaredCoat_Male.glb",
+      "sha256": "13c4eae101d677368e43c4389054f08fc71049fffffb779bff27ad07c961a8c0",
+      "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+      "vertices": 39646,
+      "inside": 2248,
+      "minGapMM": 0.0024704993946689387,
+      "maxGapMM": 74.71710342035466,
+      "triangleCrossingPairs": 870,
+      "supportFraction": 0.8049235736265954,
+      "supportVertices": 39646,
+      "supportRegionMinimumY": 0.5674852132797241,
+      "floatPass": true,
+      "landmarkHeights": [
+        0.57,
+        1.615
+      ],
+      "targetMin": 0.57,
+      "targetMax": 1.615,
+      "bbox": {
+        "min": [
+          -0.4794344902038574,
+          0.5674852132797241,
+          -0.18878088891506195
+        ],
+        "max": [
+          0.47884905338287354,
+          1.6192381381988525,
+          0.14988911151885986
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "top",
+        "mode": "coat",
+        "range": [
+          0.3,
+          0.85
+        ],
+        "flareMM": 70,
+        "maxGapMM": 160
+      },
+      "pass": false,
+      "status": "failed"
+    },
+    {
+      "gender": "female",
+      "file": "Accessory_Cape_Female.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Female\\Accessory_Cape_Female.glb",
+      "sha256": "2a911a9e29c36822b211d21c326bd34b48c59e3e5b28cfdb86825fc3118489b0",
+      "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+      "vertices": 6,
+      "inside": 0,
+      "minGapMM": 151.10265787631624,
+      "maxGapMM": 184.3357446451488,
+      "triangleCrossingPairs": 0,
+      "supportFraction": 0,
+      "supportVertices": 6,
+      "supportRegionMinimumY": 0.798000156879425,
+      "floatPass": false,
+      "landmarkHeights": [
+        0.7979999999999999,
+        1.444
+      ],
+      "targetMin": 0.7979999999999999,
+      "targetMax": 1.444,
+      "bbox": {
+        "min": [
+          -0.4503277540206909,
+          0.798000156879425,
+          -0.19918353855609894
+        ],
+        "max": [
+          0.4503277540206909,
+          1.444000244140625,
+          -0.1931835412979126
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "top",
+        "mode": "cape",
+        "range": [
+          0.42,
+          0.76
+        ],
+        "widthFraction": 0.8,
+        "backGapMM": 30,
+        "maxGapMM": 400
+      },
+      "pass": false,
+      "status": "failed"
+    },
+    {
+      "gender": "female",
+      "file": "Accessory_HighCollar_Female.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Female\\Accessory_HighCollar_Female.glb",
+      "sha256": "6123c286e5dacb18ffcee300fee9fe631b679fcd9ab9c58a90fdb92cfbfaabaa",
+      "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+      "vertices": 156,
+      "inside": 32,
+      "minGapMM": 1.1752097779591597,
+      "maxGapMM": 100.39119997171126,
+      "triangleCrossingPairs": 90,
+      "supportFraction": 0.32051282051282054,
+      "supportVertices": 156,
+      "supportRegionMinimumY": 1.5010002851486206,
+      "floatPass": false,
+      "landmarkHeights": [
+        1.501,
+        1.5959999999999999
+      ],
+      "targetMin": 1.501,
+      "targetMax": 1.5959999999999999,
+      "bbox": {
+        "min": [
+          -0.24065053462982178,
+          1.5010002851486206,
+          -0.14071562886238098
+        ],
+        "max": [
+          0.24065053462982178,
+          1.59600031375885,
+          0.08734183758497238
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "top",
+        "mode": "collar",
+        "range": [
+          0.79,
+          0.84
+        ],
+        "maxGapMM": 80
+      },
+      "pass": false,
+      "status": "failed"
+    },
+    {
+      "gender": "female",
+      "file": "Bottom_BaggyPants_Female.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Female\\Bottom_BaggyPants_Female.glb",
+      "sha256": "87ac8b30f090b0c4c7226ccf6aec1052b7ae709881d6a4f4d22bdbee99299441",
+      "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+      "vertices": 24225,
+      "inside": 2227,
+      "minGapMM": 0.035619377102020844,
+      "maxGapMM": 40.99993853348027,
+      "triangleCrossingPairs": 957,
+      "supportFraction": 0.33159958720330235,
+      "supportVertices": 24225,
+      "supportRegionMinimumY": 0.0874519795179367,
+      "floatPass": true,
+      "landmarkHeights": [
+        0.08549999999999999,
+        1.007
+      ],
+      "targetMin": 0.08549999999999999,
+      "targetMax": 1.007,
+      "bbox": {
+        "min": [
+          -0.4736036956310272,
+          0.0874519795179367,
+          -0.2040463387966156
+        ],
+        "max": [
+          0.4732344150543213,
+          1.0087546110153198,
+          0.13408109545707703
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "bottom",
+        "mode": "baggy",
+        "range": [
+          0.045,
+          0.53
+        ],
+        "volumeMM": 35,
+        "maxGapMM": 120
+      },
+      "pass": false,
+      "status": "failed"
+    },
+    {
+      "gender": "female",
+      "file": "Bottom_Tights_Female.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Female\\Bottom_Tights_Female.glb",
+      "sha256": "7b61fc668bbb7d3d42e1197c3baad3a85aae92b4405452f2931003af0c062234",
+      "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+      "vertices": 24707,
+      "inside": 45,
+      "minGapMM": 0.10162597518422706,
+      "maxGapMM": 6.000161136117909,
+      "triangleCrossingPairs": 125,
+      "supportFraction": 1,
+      "supportVertices": 24707,
+      "supportRegionMinimumY": 0.06781412661075592,
+      "floatPass": true,
+      "landmarkHeights": [
+        0.0665,
+        1.007
+      ],
+      "targetMin": 0.0665,
+      "targetMax": 1.007,
+      "bbox": {
+        "min": [
+          -0.43912822008132935,
+          0.06781412661075592,
+          -0.16916896402835846
+        ],
+        "max": [
+          0.4387504458427429,
+          1.0087546110153198,
+          0.10241132229566574
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "bottom",
+        "mode": "shell",
+        "range": [
+          0.035,
+          0.53
+        ],
+        "maxGapMM": 60
+      },
+      "pass": false,
+      "status": "failed"
+    },
+    {
+      "gender": "female",
+      "file": "Footwear_LegWarmers_Female.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Female\\Footwear_LegWarmers_Female.glb",
+      "sha256": "7892d13bb6640938ba3e997f43918c2f518c8292a7e6e189311141ba579bc758",
+      "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+      "vertices": 5139,
+      "inside": 0,
+      "minGapMM": 5.908287506161937,
+      "maxGapMM": 6.000079977040835,
+      "triangleCrossingPairs": 0,
+      "supportFraction": 1,
+      "supportVertices": 5139,
+      "supportRegionMinimumY": 0.12362832576036453,
+      "floatPass": true,
+      "landmarkHeights": [
+        0.1235,
+        0.513
+      ],
+      "targetMin": 0.1235,
+      "targetMax": 0.513,
+      "bbox": {
+        "min": [
+          -0.22456732392311096,
+          0.12362832576036453,
+          -0.1675090789794922
+        ],
+        "max": [
+          0.22495540976524353,
+          0.5144282579421997,
+          0.019367430359125137
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "shoes",
+        "mode": "shell",
+        "range": [
+          0.065,
+          0.27
+        ],
+        "maxGapMM": 80
+      },
+      "pass": true,
+      "status": "passed"
+    },
+    {
+      "gender": "female",
+      "file": "Top_FlaredCoat_Female.glb",
+      "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-1\\Female\\Top_FlaredCoat_Female.glb",
+      "sha256": "2707626931f6f6eb9e715d52e161ce15ac3a69d3cf56e28ef3ade44cde11d3f7",
+      "bodySHA256": "d9875a953d4805bf25bfb5fdd2dcdec4f94ff497471c1374ad4378926b8ff0ab",
+      "vertices": 38944,
+      "inside": 2102,
+      "minGapMM": 0.003179049431713874,
+      "maxGapMM": 72.66586802102834,
+      "triangleCrossingPairs": 936,
+      "supportFraction": 0.8325544371405095,
+      "supportVertices": 38944,
+      "supportRegionMinimumY": 0.5691584944725037,
+      "floatPass": true,
+      "landmarkHeights": [
+        0.57,
+        1.615
+      ],
+      "targetMin": 0.57,
+      "targetMax": 1.615,
+      "bbox": {
+        "min": [
+          -0.46645158529281616,
+          0.5691584944725037,
+          -0.18058013916015625
+        ],
+        "max": [
+          0.46647194027900696,
+          1.6183379888534546,
+          0.16941024363040924
+        ]
+      },
+      "lengthPass": true,
+      "centered": true,
+      "skins": 0,
+      "hasWeights": false,
+      "thresholds": {
+        "slot": "top",
+        "mode": "coat",
+        "range": [
+          0.3,
+          0.85
+        ],
+        "flareMM": 70,
+        "maxGapMM": 160
+      },
+      "pass": false,
+      "status": "failed"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+    "version": 1,
+    "status": "draft_requires_crafter_review",
+    "cost_basis": "Relative comparison only; no price or shopping claim.",
+    "materials": [
+        { "id": "cotton-twill", "name": "Cotton twill", "cues": ["matte", "structured", "folds"], "uses": ["top", "bottom", "outer"], "relative_cost": "medium", "craft_note": "Test drape and seam bulk on a sample before cutting." },
+        { "id": "canvas", "name": "Canvas", "cues": ["thick", "structured", "matte"], "uses": ["bottom", "outer", "accessory"], "relative_cost": "medium", "craft_note": "Check weight and mobility; heavy fabric may need reinforced seams." },
+        { "id": "cotton-blend", "name": "Cotton blend", "cues": ["matte", "soft", "folds"], "uses": ["top", "bottom", "dress", "outer"], "relative_cost": "low", "craft_note": "Fiber blends vary; check opacity, stretch and wash behavior." },
+        { "id": "stretch-knit", "name": "Stretch knit", "cues": ["stretch", "fitted", "soft"], "uses": ["top", "bottom", "dress", "legwear", "gloves"], "relative_cost": "medium", "craft_note": "Match stretch direction and recovery to the pattern; make a fit sample." },
+        { "id": "satin", "name": "Satin", "cues": ["sheen", "smooth", "drape"], "uses": ["top", "dress", "outer", "accessory"], "relative_cost": "medium", "craft_note": "Satin describes a weave, not a fiber; test shine and fraying in your lighting." },
+        { "id": "long-pile-faux-fur", "name": "Long-pile faux fur", "cues": ["shaggy", "long-fibers", "ragged"], "uses": ["waist", "outer", "accessory"], "relative_cost": "high", "craft_note": "Check pile direction and shedding; cut backing carefully and avoid breathing loose fibers." },
+        { "id": "short-pile-faux-fur", "name": "Short-pile faux fur", "cues": ["shaggy", "short-fibers", "soft"], "uses": ["waist", "legwear", "accessory"], "relative_cost": "medium", "craft_note": "Test cuff bulk and keep pile out of closures." },
+        { "id": "fringed-felt", "name": "Felt with fringed cuts", "cues": ["ragged", "short-fibers", "matte"], "uses": ["waist", "legwear", "accessory"], "relative_cost": "low", "craft_note": "A stylized substitute for fur; test tearing at the ends of the cuts." },
+        { "id": "eva-foam", "name": "EVA craft foam", "cues": ["rigid", "thick", "smooth"], "uses": ["footwear", "accessory", "outer"], "relative_cost": "low", "craft_note": "Decorative covers only; this is not protective armor or a load-bearing shoe sole." },
+        { "id": "fabric-straps", "name": "Fabric or cord straps", "cues": ["straps", "woven", "matte"], "uses": ["footwear", "waist", "accessory"], "relative_cost": "low", "craft_note": "For costume detailing; keep a secure commercial shoe base for walking." },
+        { "id": "synthetic-wig-fiber", "name": "Synthetic wig fiber", "cues": ["hair", "smooth", "long-fibers"], "uses": ["wig"], "relative_cost": "medium", "craft_note": "Heat tolerance depends on the product; follow its instructions and test a hidden strand." }
+    ]
+}

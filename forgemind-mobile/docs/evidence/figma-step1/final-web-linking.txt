@@ -1,0 +1,28 @@
+✔ installed React Navigation parses and round-trips / (14.5769ms)
+✔ installed React Navigation parses and round-trips /projects/proj-local-123 (2.2983ms)
+✔ installed React Navigation parses and round-trips /projects/proj-local-123/planning (0.2599ms)
+✔ installed React Navigation parses and round-trips /briefing?projectId=proj-local-123 (0.8357ms)
+✔ installed React Navigation parses and round-trips /projects/proj-local-123/components (0.2234ms)
+✔ installed React Navigation parses and round-trips /projects/new (0.1554ms)
+✔ installed React Navigation parses and round-trips /projects/create (0.1384ms)
+✔ installed React Navigation parses and round-trips /characters (3.5316ms)
+✔ installed React Navigation parses and round-trips /marketplace (5.633ms)
+✔ installed React Navigation parses and round-trips /items (2.0495ms)
+✔ installed React Navigation parses and round-trips /profile (6.9674ms)
+✔ opaque IDs remain exact strings, including encoded spaces and slash (0.3891ms)
+✔ direct project URLs include Home in navigation state without fabricating browser history (0.7518ms)
+✔ all registered ProjectStackNavigator screens remain linkable (0.4956ms)
+✔ all registered CharacterStackNavigator screens remain linkable (0.2469ms)
+✔ all registered OwnedItemStackNavigator screens remain linkable (0.2174ms)
+✔ all registered MarketplaceStackNavigator screens remain linkable (0.2885ms)
+✔ all registered ProfileStackNavigator screens remain linkable (0.1862ms)
+✔ all registered EventsStackNavigator screens remain linkable (0.1761ms)
+✔ all registered LogisticsStackNavigator screens remain linkable (0.1809ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 332.7237

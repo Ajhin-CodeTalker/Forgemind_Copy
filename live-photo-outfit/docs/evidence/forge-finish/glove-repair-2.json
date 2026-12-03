@@ -1,0 +1,18 @@
+[
+  {
+    "gender": "male",
+    "attempt": 2,
+    "gapMM": 2,
+    "moved": 95,
+    "onlyOriginallyInsideMoved": true,
+    "file": "..\\forgemind-ai\\models\\garments\\_fixed\\attempt-2\\Accessory_Gloves_Male.glb"
+  },
+  {
+    "gender": "female",
+    "attempt": 2,
+    "gapMM": 2,
+    "moved": 22,
+    "onlyOriginallyInsideMoved": true,
+    "file": "..\\forgemind-ai\\models\\garments\\_fixed\\attempt-2\\Accessory_Gloves_Female.glb"
+  }
+]

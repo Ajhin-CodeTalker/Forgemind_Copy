@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "provenance": "Engineering heuristics; inspected DEV only; no human-label calibration. HELD-OUT never used for tuning.",
+  "hair_erosion_pixels": 1,
+  "hair_chroma_min": 25,
+  "hair_chroma_area_min": 0.2,
+  "dedup_delta_e": 8,
+  "skin_delta_e": 15,
+  "luminance_trim_fraction": 0.1,
+  "enable_luminance_trim": false,
+  "light_top_mean_L": 78,
+  "light_top_percentile": 75,
+  "sock_light_L": 80,
+  "vertical_cluster_gap": 0.12,
+  "vertical_cluster_min_share": 0.1,
+  "cast_background_chroma": 20,
+  "cast_cosine_min": 0.85,
+  "cast_low_chroma_max": 28
+}

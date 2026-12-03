@@ -1,0 +1,26 @@
+[
+  {
+    "gender": "Male",
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Male_3D_Model\\Wig_Templates\\Wigs_V2\\Wigs_V2_Male_Final.blend",
+    "presetRoots": [
+      "Wig_Spiky_Short_V2_Male",
+      "Wig_Bob_V2_Male",
+      "Wig_Ponytail_V2_Male",
+      "Wig_Long_Straight_V2_Male"
+    ],
+    "templateVisible": true,
+    "referenceLocked": true
+  },
+  {
+    "gender": "Female",
+    "file": "C:\\Users\\Alord\\OneDrive\\Documents\\School\\MOR\\Concept\\ACCEPTED COSPLAY CONTENTS\\CosForge_System - Copy\\forgemind-ai\\chracters_datasets\\Female_3D_Model\\Wig_Templates\\Wigs_V2\\Wigs_V2_Female_Final.blend",
+    "presetRoots": [
+      "Wig_Spiky_Short_V2_Female",
+      "Wig_Bob_V2_Female",
+      "Wig_Ponytail_V2_Female",
+      "Wig_Long_Straight_V2_Female"
+    ],
+    "templateVisible": true,
+    "referenceLocked": true
+  }
+]

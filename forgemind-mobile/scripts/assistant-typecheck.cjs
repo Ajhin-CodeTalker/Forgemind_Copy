@@ -1,0 +1,11 @@
+const ts=require('typescript'),fs=require('node:fs');
+const config=ts.readConfigFile('tsconfig.json',ts.sys.readFile);
+config.config.include=['src/**/*.ts','src/**/*.tsx'];
+const parsed=ts.parseJsonConfigFileContent(config.config,ts.sys,process.cwd());
+const program=ts.createProgram(parsed.fileNames,{...parsed.options,noEmit:true});
+const diagnostics=ts.getPreEmitDiagnostics(program);
+const changed=['src/components/FloatingAssistant.tsx','src/components/AssistantFeedbackSettings.tsx','src/services/AssistantService.ts','src/utils/assistantDrafts.ts','src/constants/consentText.ts','src/contexts/ProjectsContext.tsx','src/screens/cosplayer/ProjectPlanningScreen.tsx','src/screens/cosplayer/ProjectDashboardScreen.tsx','src/screens/shared/ProfileScreen.tsx'];
+const entries=diagnostics.map(d=>({file:d.file?.fileName.replaceAll('\\','/').replace(process.cwd().replaceAll('\\','/')+'/',''),line:d.file&&d.start!==undefined?d.file.getLineAndCharacterOfPosition(d.start).line+1:null,message:ts.flattenDiagnosticMessageText(d.messageText,' ')}));
+const result={scope:'src only; no emitting build',totalErrors:entries.length,changedFileErrors:entries.filter(e=>changed.includes(e.file)),errors:entries};
+fs.writeFileSync('../docs/reports/assistant-src-typecheck.json',JSON.stringify(result,null,2));
+console.log(JSON.stringify({totalErrors:result.totalErrors,changedFileErrors:result.changedFileErrors}));process.exitCode=result.changedFileErrors.length?1:0;

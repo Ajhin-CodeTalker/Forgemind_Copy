@@ -1,0 +1,13 @@
+{
+  "selectionKey": "wigAsset",
+  "proceduralId": "procedural",
+  "materialName": "Wig_Hair",
+  "weightAttribute": "_sway",
+  "sway": {
+    "defaultOn": true,
+    "amplitudeMetres": 0.0015,
+    "speed": 1.4,
+    "damping": 7,
+    "axis": [1, 0, 0]
+  }
+}

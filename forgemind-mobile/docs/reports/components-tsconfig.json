@@ -1,0 +1,15 @@
+﻿{
+    "include":  [
+                    "../../App.tsx",
+                    "../../index.ts",
+                    "../../src/**/*.ts",
+                    "../../src/**/*.tsx"
+                ],
+    "exclude":  [
+                    "../../node_modules",
+                    "../../scripts",
+                    "../../src/utils/exifOrientation.ts",
+                    "../../src/utils/imageProcessing.ts"
+                ],
+    "extends":  "../../tsconfig.json"
+}

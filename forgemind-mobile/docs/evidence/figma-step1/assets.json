@@ -1,0 +1,232 @@
+[
+  {
+    "name": "armored-boots.svg",
+    "bytes": 2344,
+    "sha256": "a91b7c7a0d0567f5682cc3f06783aceb3e281a2e6df92a43e14f89596f60b9fc",
+    "geometry": {
+      "width": "35.89",
+      "height": "38.628",
+      "viewBox": "0 0 35.89 38.628"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "chevron-right-alt.svg",
+    "bytes": 244,
+    "sha256": "04d460ddefbfc1f37c913681011ae0f69d170d067c1529b67bebbc3aa705b2aa",
+    "geometry": {
+      "width": "118.4",
+      "height": "148",
+      "viewBox": "0 0 118.4 148"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "chevron-right.svg",
+    "bytes": 336,
+    "sha256": "1e0500eb12402ef562323d463c97209697030e05f1e84098cef9507f36bd5668",
+    "geometry": {
+      "width": "20",
+      "height": "20",
+      "viewBox": "0 0 20 20"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "completed-check.svg",
+    "bytes": 323,
+    "sha256": "bf594b42b4564dabf9e77b1bba5ace6b51d614ed3127e716b46d57e6503dc011",
+    "geometry": {
+      "width": "16",
+      "height": "16",
+      "viewBox": "0 0 16 16"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "folder-active.svg",
+    "bytes": 533,
+    "sha256": "fe4a0818dfcafb4a9bbf421a3cab4d2eeab105f575bf42603d1699948bb9dabb",
+    "geometry": {
+      "width": "22",
+      "height": "22",
+      "viewBox": "0 0 22 22"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "folder.svg",
+    "bytes": 533,
+    "sha256": "82d6abff666fda174bca46e7eb5f8cc551bf501fd706257dc886d170c09e2c93",
+    "geometry": {
+      "width": "22",
+      "height": "22",
+      "viewBox": "0 0 22 22"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "grid-active.svg",
+    "bytes": 1533,
+    "sha256": "d57567bf64a0451d111208405891037a961437c4b60a3da67e2571f1c3287921",
+    "geometry": {
+      "width": "22",
+      "height": "22",
+      "viewBox": "0 0 22 22"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "grid.svg",
+    "bytes": 1533,
+    "sha256": "91414ae5709ded4a1c141c88e3690420dddbf93d8c72831d000b46c56434187a",
+    "geometry": {
+      "width": "22",
+      "height": "22",
+      "viewBox": "0 0 22 22"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "headless-mannequin.svg",
+    "bytes": 1239,
+    "sha256": "6d265d07d259fbbe31948e478bcc700d7ad71791b80445fbb9e421f9defde5b4",
+    "geometry": {
+      "width": "58.46",
+      "height": "75.665",
+      "viewBox": "0 0 58.46 75.665"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "home-active.svg",
+    "bytes": 507,
+    "sha256": "069f5cdaaea3b56315145727b8c802296333dafb20a8656317f87c2ed884b8d2",
+    "geometry": {
+      "width": "22",
+      "height": "22",
+      "viewBox": "0 0 22 22"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "home.svg",
+    "bytes": 507,
+    "sha256": "3ed333a34b6430737b9189c5397f367522899614140cd4cc4e8a78d22e75f569",
+    "geometry": {
+      "width": "22",
+      "height": "22",
+      "viewBox": "0 0 22 22"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "indigo-cape.svg",
+    "bytes": 1131,
+    "sha256": "b5df56f4b75d23421584b17c8ffbbfc484a8e31c4cbf702611006426d5da6c0d",
+    "geometry": {
+      "width": "69.56",
+      "height": "100.085",
+      "viewBox": "0 0 69.56 100.085"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "INTER-LICENSE.txt",
+    "bytes": 4380,
+    "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "geometry": null,
+    "usage": "Inter redistribution license"
+  },
+  {
+    "name": "InterVariable.ttf",
+    "bytes": 879708,
+    "sha256": "4989b125924991b90d05b2d16e0e388c48f7d5bb8b30539bbf9c755278d0ccaf",
+    "geometry": null,
+    "usage": "src/theme/useComponentFont.ts"
+  },
+  {
+    "name": "navy-tunic.svg",
+    "bytes": 1084,
+    "sha256": "8f8138c1f98ccba0c2d90f11c760835d0cd10a1601d1cb1cf5417f9cd0330e74",
+    "geometry": {
+      "width": "48.84",
+      "height": "65.49",
+      "viewBox": "0 0 48.84 65.49"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "README.md",
+    "bytes": 980,
+    "sha256": "d192c058d0b6c8cffaeeb1a2b5f562c037c67cb1bd90b8c2c7ad71c0de5f0abc",
+    "geometry": null,
+    "usage": "Inter redistribution license"
+  },
+  {
+    "name": "segmented-breastplate.svg",
+    "bytes": 1820,
+    "sha256": "2fec975880d59ad836221655e5df457bac44f1dc81c160264f2dff4c1b5f9b74",
+    "geometry": {
+      "width": "27.7501",
+      "height": "39.035",
+      "viewBox": "0 0 27.7501 39.035"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "shoulder-armor.svg",
+    "bytes": 1701,
+    "sha256": "8dc87ded3b4eaa97ff837b5dbb41e9832cfef926fc70a82055f5bd6bdfd8e2b9",
+    "geometry": {
+      "width": "54.39",
+      "height": "20.1355",
+      "viewBox": "0 0 54.39 20.1355"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "silver-bracers.svg",
+    "bytes": 1344,
+    "sha256": "1cdf8999ea5bf576ec10efb8f2c9b639d253bf1275d9a0def9d56ab06a28f741",
+    "geometry": {
+      "width": "57.35",
+      "height": "20.72",
+      "viewBox": "0 0 57.35 20.72"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "user-active.svg",
+    "bytes": 812,
+    "sha256": "0d46c790396be85e70563e649572fc23d336b0817b891f7e983ee0504e6cf47b",
+    "geometry": {
+      "width": "22",
+      "height": "22",
+      "viewBox": "0 0 22 22"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "user.svg",
+    "bytes": 812,
+    "sha256": "1b17dd1dfc0d1705cdd1365fa9f6dd25b8580a6ac1ae83d45adbcffcaec5adfd",
+    "geometry": {
+      "width": "22",
+      "height": "22",
+      "viewBox": "0 0 22 22"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  },
+  {
+    "name": "waist-belt.svg",
+    "bytes": 729,
+    "sha256": "a67086301703ae52b7edb56c08615aea3f630b9e47cdd17a2f4bcd06ee9168c3",
+    "geometry": {
+      "width": "21.129",
+      "height": "8.65764",
+      "viewBox": "0 0 21.129 8.65764"
+    },
+    "usage": "Archived only; no production callsite in Step 1"
+  }
+]

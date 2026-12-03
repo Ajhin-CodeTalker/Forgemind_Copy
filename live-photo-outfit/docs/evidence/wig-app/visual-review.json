@@ -1,0 +1,17 @@
+{
+  "reviewDate": "2026-11-03",
+  "reviewMethod": "All six live-verified PNGs opened directly with view_image. All six original Luck JPGs opened directly with view_image.",
+  "liveWigs": {
+    "reviewed": ["bob-male", "long_straight-male", "template-male", "bob-female", "long_straight-female", "template-female"],
+    "observations": "Green tinted layered hair seated on scalp, no obvious front-view float; face remains visible. Repeated flat locks/root seams are first-draft limitations. Full-body screenshots are low-resolution fit observations, not triangle-crossing proof.",
+    "geometryEvidence": "docs/evidence/wig-template/export-validation-final.json",
+    "swayEvidence": "live-verified/smoke.json and runtime-wigs.json; subtle at full-body scale; cap/root weights zero"
+  },
+  "labels": {
+    "character": "Luck Voltia",
+    "referencesViewed": [1, 2, 3, 4, 5, 6],
+    "status": "UNVERIFIED",
+    "observations": "Spiky pointed locks, swept irregular forehead fringe; parting and numeric generator scales unclear. No rear view. No generation or VERIFIED edits."
+  },
+  "native": "UNTESTED"
+}

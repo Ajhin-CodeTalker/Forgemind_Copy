@@ -1,0 +1,37 @@
+{
+  "console": [
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "errors": [
+    "Could not load /assets/?unstable_path=.%2Fassets%2Fmodels%2Fgarments%2Fblender/Top_TShirt_Male.glb: Failed to fetch",
+    "Could not load /assets/?unstable_path=.%2Fassets%2Fmodels%2Fgarments%2Fblender/Top_TShirt_Male.glb: Failed to fetch"
+  ],
+  "results": [],
+  "url": "http://127.0.0.1:8097",
+  "fixture": "Declared cached account/inventory and confirmed review fixtures; no analysis service; external HTTP blocked.",
+  "canvasCount": 1,
+  "garments": [
+    {
+      "gender": "male",
+      "id": "top-tshirt",
+      "status": "ready",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "BLOCKED_NO_NEW_BODY",
+      "errors": 2
+    },
+    {
+      "gender": "female",
+      "id": "top-tshirt",
+      "status": "pending",
+      "uiSelectHideShow": "RAN",
+      "recolor": "INPUT_APPLIED_VISUAL_REVIEW_REQUIRED",
+      "fit": "BLOCKED_NO_NEW_BODY",
+      "errors": 2
+    }
+  ],
+  "forcedFailures": [
+    "http://127.0.0.1:8097/assets/?unstable_path=.%2Fassets%2Fmodels%2Fgarments%2Fblender/Top_TShirt_Male.glb"
+  ],
+  "status": "OPENED_PROJECT"
+}

@@ -1,0 +1,49 @@
+{
+  "gender": "male",
+  "file": "Accessory_HighCollar_Male.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\_new\\attempt-2\\Male\\Accessory_HighCollar_Male.glb",
+  "sha256": "34f52ad43b20ebb4fd235db16485bc80509d602cb080114ea11a66698d02999e",
+  "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+  "vertices": 156,
+  "inside": 0,
+  "minGapMM": 7.004258542684177,
+  "maxGapMM": 65.67951725502864,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 0.48717948717948717,
+  "supportVertices": 156,
+  "supportRegionMinimumY": 1.501095175743103,
+  "floatPass": true,
+  "landmarkHeights": [
+    1.501,
+    1.5959999999999999
+  ],
+  "targetMin": 1.501,
+  "targetMax": 1.5959999999999999,
+  "bbox": {
+    "min": [
+      -0.28920066356658936,
+      1.501095175743103,
+      -0.19015148282051086
+    ],
+    "max": [
+      0.28920066356658936,
+      1.59610116481781,
+      0.0897737517952919
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "slot": "top",
+    "mode": "collar",
+    "range": [
+      0.79,
+      0.84
+    ],
+    "maxGapMM": 80
+  },
+  "pass": true,
+  "status": "passed"
+}

@@ -1,0 +1,49 @@
+{
+  "gender": "male",
+  "file": "Bottom_Pants_Male.glb",
+  "source": "..\\forgemind-ai\\models\\garments\\Male_Model\\Bottom_Pants_Male.glb",
+  "sha256": "dcaeb71ec2a48921d8d873bc761bf81fec35f2984e9ffbd49d78677d54ff3e60",
+  "bodySHA256": "85dd8cfdd1c8d2e7717018e816b7c106710937d1cc02aab5cfba2a1743a218ec",
+  "vertices": 6644,
+  "inside": 0,
+  "minGapMM": 2.3637277241874304,
+  "maxGapMM": 33.99761620303475,
+  "triangleCrossingPairs": 0,
+  "supportFraction": 0.9233895243829019,
+  "supportVertices": 6644,
+  "supportRegionMinimumY": 0.08518310636281967,
+  "floatPass": true,
+  "landmarkHeights": [
+    0.94985,
+    0.0853,
+    0.0853
+  ],
+  "targetMin": 0.0853,
+  "targetMax": 0.94985,
+  "bbox": {
+    "min": [
+      -0.2534710466861725,
+      0.08518310636281967,
+      -0.19193290174007416
+    ],
+    "max": [
+      0.2538881003856659,
+      1.01473867893219,
+      0.14396829903125763
+    ]
+  },
+  "lengthPass": true,
+  "centered": true,
+  "skins": 0,
+  "hasWeights": false,
+  "thresholds": {
+    "landmarks": [
+      "pelvis",
+      "foot.L",
+      "foot.R"
+    ],
+    "maxGapMM": 80
+  },
+  "pass": true,
+  "status": "passed"
+}

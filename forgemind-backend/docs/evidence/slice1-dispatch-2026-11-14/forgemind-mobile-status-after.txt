@@ -1,0 +1,115 @@
+ M .gitignore
+ M CHANGELOG.md
+ M docs/evidence/core-ui/browser-results.json
+ M docs/evidence/core-ui/build-dark.png
+ M docs/evidence/core-ui/build-workspace.png
+ M docs/evidence/core-ui/core-attire-1366.png
+ M docs/evidence/core-ui/core-attire-390.png
+ M docs/evidence/core-ui/core-attire-802.png
+ M docs/evidence/core-ui/core-budget-390.png
+ M docs/evidence/core-ui/core-build-1366.png
+ M docs/evidence/core-ui/core-build-320.png
+ M docs/evidence/core-ui/core-build-390.png
+ M docs/evidence/core-ui/core-build-802.png
+ M docs/evidence/core-ui/core-character-320.png
+ M docs/evidence/core-ui/core-character-802.png
+ M docs/evidence/core-ui/last-screen.png
+ M docs/evidence/core-ui/last-screen.txt
+ M docs/evidence/core-ui/projects-1366.png
+ M docs/evidence/core-ui/projects-802.png
+ M docs/evidence/task07-batch02/six-piece-workflow.json
+ M scripts/core-ui-browser.cjs
+ M scripts/test-component-planning.mjs
+ M scripts/test-costume-analysis.mjs
+ M scripts/test-four-core-planning.mjs
+ M scripts/test-planning-briefs.mjs
+ M scripts/test-planning-popup.cjs
+ M scripts/test-proposal-history.mjs
+ M scripts/test-task06-feasibility.mjs
+ M src/components/BudgetGuidancePanel.tsx
+ M src/components/CharacterRecommendationsPanel.tsx
+ M src/components/CostumeIntelligencePanel.tsx
+ M src/components/DynamicPlanPanel.tsx
+ M src/components/MaterialsPlanningPanel.tsx
+ M src/components/OwnedOutfitPanel.tsx
+ M src/components/PhotoOutfitCard.tsx
+ M src/components/ProposalHistoryPanel.tsx
+ M src/contexts/ProjectsContext.tsx
+ M src/data/variantSpecifications.ts
+ M src/hooks/useProjectContext.ts
+ M src/navigation/ProjectChooserStackNavigator.tsx
+ M src/navigation/ProjectStackNavigator.tsx
+ M src/screens/cosplayer/AllProjectsScreen.tsx
+ M src/screens/cosplayer/CreateCharacterScreen.tsx
+ M src/screens/cosplayer/PlanningBriefScreen.tsx
+ M src/screens/cosplayer/ProjectDashboardScreen.tsx
+ M src/screens/cosplayer/ProjectPlanningScreen.tsx
+ M src/screens/cosplayer/ProjectsScreen.tsx
+ M src/screens/cosplayer/ReferenceReviewScreen.tsx
+ M src/services/AiProviderService.ts
+ M src/services/BudgetGuidanceService.ts
+ M src/services/CostumeAnalysisService.ts
+ M src/services/FrameworkLearningService.ts
+ M src/services/PlanningBriefService.ts
+ M src/types/planningBrief.ts
+ M src/types/projects.ts
+ M src/types/referenceExtraction.ts
+ M src/utils/budgetGuidance.ts
+ M src/utils/characterRecommendations.ts
+ M src/utils/componentPlanning.ts
+ M src/utils/componentResources.ts
+ M src/utils/costumeAnalysis.ts
+ M src/utils/costumeReview.ts
+ M src/utils/dynamicPlanning.ts
+ M src/utils/frameworkLearning.ts
+ M src/utils/planningBriefs.ts
+ M src/utils/projectChangeProposals.ts
+ M src/utils/referenceReviews.ts
+ M src/utils/sharedProjectContext.ts
+?? docs/evidence/deletion-authenticated/
+?? docs/evidence/four-core-completion/
+?? docs/evidence/functional-acceptance/
+?? docs/evidence/menu-session-image-flow/
+?? docs/evidence/nov13-deletion/
+?? docs/evidence/nov13-four-core/
+?? docs/evidence/project-menu-session-dashboard/
+?? docs/evidence/project-menu-session-list/
+?? docs/licenses/
+?? scripts/acceptance-action.js
+?? scripts/acceptance-step.cjs
+?? scripts/c1a-authenticated-server.cjs
+?? scripts/c1a-browser.cjs
+?? scripts/deletion-auth-window.cjs
+?? scripts/deletion-authenticated-browser.cjs
+?? scripts/final-ranking-browser-helpers.js
+?? scripts/four-core-browser.cjs
+?? scripts/gap-isolated-helpers.js
+?? scripts/gap-project-helpers.js
+?? scripts/menu-session-image-browser.cjs
+?? scripts/nov13-deletion-browser.cjs
+?? scripts/nov13-four-core-browser.cjs
+?? scripts/project-menu-browser.cjs
+?? scripts/serve-completion-web.cjs
+?? scripts/test-acceptance-gaps.mjs
+?? scripts/test-c1a-reference.mjs
+?? scripts/test-completion-regressions.mjs
+?? scripts/test-deletion-request.mjs
+?? scripts/test-final-ranking-evidence.mjs
+?? scripts/test-nov13-vision.mjs
+?? scripts/test-project-deletion.mjs
+?? src/components/ArtworkDeclaration.tsx
+?? src/components/ArtworkDeclaration.web.tsx
+?? src/components/CharacterImageDraft.tsx
+?? src/components/DeleteProjectAction.tsx
+?? src/components/MaterialCatalogReviewPanel.tsx
+?? src/components/ProjectActionIcon.tsx
+?? src/services/ConnectedContextService.ts
+?? src/services/ProjectDeletionService.ts
+?? src/services/ProjectRecoveryService.ts
+?? src/utils/connectedContext.ts
+?? src/utils/projectDeletion.ts
+?? src/utils/projectRecommendations.ts
+?? src/utils/projectRecovery.ts
+?? src/utils/referenceRecovery.ts
+?? src/utils/reviewedSchedule.ts
+?? src/utils/taskRevision.ts

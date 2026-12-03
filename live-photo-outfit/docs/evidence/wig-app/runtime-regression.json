@@ -1,0 +1,5 @@
+{
+  "assertions": 7,
+  "passed": 7,
+  "scope": "Manifest exclusion behavior: loaded, loading, blocked, pending, slot swap; gender readiness. No browser render claim."
+}

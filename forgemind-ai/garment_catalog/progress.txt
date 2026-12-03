@@ -1,0 +1,6 @@
+COMPLETE — ORIGINAL REVIEW AND VISIBILITY ADDENDUM
+202/202 characters rechecked; 21 addendum batches committed (20 x 10 plus 2).
+1092 images framed; 202 sheets reopened for addendum.
+201 original selected detail images previously opened; 11 supplementary detail images opened in addendum.
+Unseen slots use not_visible; source and confidence recorded per slot.
+0 unreadable files. Dataset read-only; no git, network or app-code changes.

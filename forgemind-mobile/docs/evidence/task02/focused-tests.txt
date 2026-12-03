@@ -1,0 +1,274 @@
+(node:1848) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/src/utils/budgetGuidance.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ pesos and centavos round trip, including odd amounts and safe integer rejection (2.3072ms)
+✔ skills and deadlines map to engine accepted values (6.6321ms)
+✔ nothing saves until confirm; cancel also saves nothing; repeated confirm is ignored (2.5236ms)
+✔ two projects with different budgets receive different real-engine ceilings and isolated links (2.5474ms)
+✔ only confirmed unambiguous Own slots are used; owned slots change ceilings (1.2798ms)
+✔ failed creation or mutation shows error and preserves prior state and storage (1.168ms)
+✔ real overspend options and each decision wait for confirmation and load new state (16.0254ms)
+✔ storage failure retains server plan and supports link retry without another creation (1.4626ms)
+✔ unreadable response is an error and does not replace the prior plan (0.8953ms)
+✔ service reuses stored Bearer authentication and relays backend error text in plain words (50.3584ms)
+✔ screen uses a shared card limit and modal confirmation for writes (2.4354ms)
+(node:23224) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/src/utils/budgetGuidance.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ budget UI sets totals, adds expenses and requires modal confirmation; repeated confirm sends once (137.0705ms)
+✔ new-project form keeps draft ID on failed save and navigates only after linked persistence (54.4009ms)
+✔ review wrapper reports failed confirmation and does not navigate (16.0903ms)
+✔ standalone briefing never captures an unrelated project with an undefined brief ID (98.6782ms)
+✔ editing a linked briefing preserves identity and project details, and missing brief exposes retry (76.3755ms)
+(node:3388) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/src/utils/planningBriefs.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ connected save creates separate IDs, reopens, edits same brief and preserves project/tasks/event (7.3101ms)
+✔ failed brief and project writes are retryable without duplicate briefs (1.9706ms)
+✔ missing/foreign brief and project identities fail without overwriting the project (0.959ms)
+✔ MAKE to BUY retains two completed tasks, archives affected unfinished tasks and keeps other work (2.163ms)
+✔ proposal rejection changes no tasks; acceptance is scoped; stale/tampered proposals fail (1.1839ms)
+✔ shared context assembles owned sources, excludes foreign rows and keeps unknowns explicit (1.7363ms)
+✔ add expense and set total remain distinct, exact and immutable (2.5778ms)
+✔ component allocation supports repeated types, owned items, tool/shipping costs and no invented prices (1.519ms)
+✔ component sync preserves recorded costs, refuses ambiguous legacy conversion and adapter keeps UUID separate (4.0744ms)
+✔ repository preserves history, rejects repeated expense versions and recovers owner-scoped creation (4.505ms)
+✔ actual router separates operations, validates amounts and enforces versions before writes (6.264ms)
+✔ lost budget response blocks replay and reload recovers creation without another write (1.008ms)
+✔ existing sourcing values and Bottom label; confirmed review only (0.3842ms)
+✔ fixed price ranges, owned zero, known and unknown materials (0.351ms)
+✔ generated tasks use existing Task fields, stable IDs, lead times, difficulty and due ordering (0.4191ms)
+✔ regeneration preserves manual tasks, other projects and user-controlled completion (0.4488ms)
+✔ countdown uses Manila calendar date; past, today, leap dates, missing and invalid dates (0.3936ms)
+✔ single readiness formula: average components, owned=1, task fraction, no tasks=0, rounded (0.5067ms)
+✔ budget estimates include accessories and owned zero, preserve manual budget/expenses on regeneration (0.5327ms)
+✔ budget edges: zero, unset, empty/all owned, spent greater than estimate, alternatives remaining (0.2923ms)
+✔ expense validation rejects empty names, zero, negatives, NaN, infinity; uses existing actual_amount (0.2193ms)
+✔ shopping phrases use closed vocabulary, exclude owned, unknown material is explicit, Bottom label (0.296ms)
+✔ event aggregate uses same component formula and preserves opt-in privacy threshold (0.3903ms)
+✔ web: no upload before choice (34.1613ms)
+✔ web: decline saves preference, enters manual, zero uploads (14.9905ms)
+✔ web: allow and fast double tap produce exactly one actual service POST (20.7232ms)
+✔ web: remembered allowed uploads once without asking (15.8449ms)
+✔ web: remembered declined stays manual with zero uploads (15.4335ms)
+✔ web: account A preference does not apply to B (29.8404ms)
+✔ web: preference survives new repository and session (41.4214ms)
+✔ web: reset to Ask shows consent again (33.0293ms)
+✔ web: failed preference save sends nothing (17.2371ms)
+✔ web: closed attempt cannot send or affect next account (43.0972ms)
+✔ android: no upload before choice (22.8468ms)
+✔ android: decline saves preference, enters manual, zero uploads (10.8476ms)
+✔ android: allow and fast double tap produce exactly one actual service POST (16.9649ms)
+✔ android: remembered allowed uploads once without asking (13.1881ms)
+✔ android: remembered declined stays manual with zero uploads (11.3893ms)
+✔ android: account A preference does not apply to B (15.3517ms)
+✔ android: preference survives new repository and session (15.3268ms)
+✔ android: reset to Ask shows consent again (15.382ms)
+✔ android: failed preference save sends nothing (6.7412ms)
+✔ android: closed attempt cannot send or affect next account (15.3163ms)
+✔ corrupt preference fails closed (8.6739ms)
+✔ expired screen attempt does not resume upload after choice storage resolves (7.8536ms)
+✔ consent modal scrolls body but keeps both action buttons outside scroll area (37.8268ms)
+✔ project without a brief link shows consent before missing-link error and offers manual entry (173.2307ms)
+(node:9820) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/src/utils/planningBriefs.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✖ delete removes only the selected brief, index entry, image, review and brief-scoped looks (27.8667ms)
+✖ deletion shares save queue and deleting the last brief leaves a readable empty index (1.5528ms)
+✖ failed delete restores brief data and allows retry (2.3564ms)
+✔ budget accepts zero and centavos and rejects partial or invalid numbers (0.5801ms)
+✔ brief requires all five inputs and a real date that has not passed (4.6867ms)
+✖ brief and reference survive reopening; records are isolated by account (1.3717ms)
+✔ updating a brief preserves identity and creation date without duplicates (1.0315ms)
+✔ concurrent saves do not overwrite each other (0.9665ms)
+✔ corrupt or unknown saved data fails visibly and is not overwritten (0.8071ms)
+✔ failed storage writes report failure and allow a subsequent retry (0.7529ms)
+✔ expired briefs remain readable but need a new target date before saving (0.3946ms)
+✔ FLOW-2: migrates old status="brief" to "brief_saved" (0.3688ms)
+✔ FLOW-2: migration is idempotent - safe to run twice (0.4122ms)
+✔ FLOW-2: accepts new status values character_chosen and look_confirmed (0.3839ms)
+✔ FLOW-2: save with project_id links brief to project (0.3084ms)
+✖ references use separate bounded entries and a failed list commit preserves the old brief (0.9127ms)
+(node:24200) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/src/utils/referenceReviews.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\Alord\OneDrive\Documents\School\MOR\Concept\ACCEPTED COSPLAY CONTENTS\CosForge_System - Copy\forgemind-mobile\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ confirmed components survive restart and remain isolated by account and brief (3.6044ms)
+✔ edits retain immutable AI values and every prior user value (1.5209ms)
+✔ failed writes preserve previous data; corrupt data cannot be silently replaced (1.4529ms)
+✔ only confirmed values become targets; plans never assign owned item IDs (2.0795ms)
+✔ deletion retains original component in audit history and removes its targets (0.6352ms)
+ℹ tests 84
+ℹ suites 0
+ℹ pass 79
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1414.3786
+
+✖ failing tests:
+
+test at scripts\test-planning-briefs.mjs:21:1
+✖ delete removes only the selected brief, index entry, image, review and brief-scoped looks (27.8667ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+  -     available_resources: undefined,
+  -     available_tools: undefined,
+        brief_id: 'brief-1794219651464-vwejrjda6cq',
+        budget: 5000,
+        character_name: 'Keep me',
+        created_at: '2026-11-09T10:20:51.464Z',
+  -     preferences: undefined,
+        reference_image: 'data:image/jpeg;base64,/9j/2Q==',
+        skill_level: 'intermediate',
+        status: 'brief_saved',
+        target_date: '2026-12-01',
+        updated_at: '2026-11-09T10:20:51.464Z'
+  
+      at TestContext.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-planning-briefs.mjs:37:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { character_name: 'Keep me', skill_level: 'intermediate', budget: 5000, target_date: '2026-12-01', brief_id: 'brief-1794219651464-vwejrjda6cq', status: 'brief_saved', created_at: '2026-11-09T10:20:51.464Z', updated_at: '2026-11-09T10:20:51.464Z', reference_image: 'data:image/jpeg;base64,/9j/2Q==' } ],
+    expected: [ { character_name: 'Keep me', reference_image: 'data:image/jpeg;base64,/9j/2Q==', skill_level: 'intermediate', budget: 5000, target_date: '2026-12-01', preferences: undefined, available_tools: undefined, available_resources: undefined, brief_id: 'brief-1794219651464-vwejrjda6cq', status: 'brief_saved', created_at: '2026-11-09T10:20:51.464Z', updated_at: '2026-11-09T10:20:51.464Z' } ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at scripts\test-planning-briefs.mjs:50:1
+✖ deletion shares save queue and deleting the last brief leaves a readable empty index (1.5528ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+  -     available_resources: undefined,
+  -     available_tools: undefined,
+        brief_id: 'brief-1794219651486-vj7gvyx2wts',
+        budget: 5000,
+        character_name: 'Second',
+        created_at: '2026-11-09T10:20:51.486Z',
+  -     preferences: undefined,
+        reference_image: 'data:image/jpeg;base64,/9j/2Q==',
+        skill_level: 'intermediate',
+        status: 'brief_saved',
+        target_date: '2026-12-01',
+        updated_at: '2026-11-09T10:20:51.486Z'
+  
+      at TestContext.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-planning-briefs.mjs:57:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { character_name: 'Second', skill_level: 'intermediate', budget: 5000, target_date: '2026-12-01', brief_id: 'brief-1794219651486-vj7gvyx2wts', status: 'brief_saved', created_at: '2026-11-09T10:20:51.486Z', updated_at: '2026-11-09T10:20:51.486Z', reference_image: 'data:image/jpeg;base64,/9j/2Q==' } ],
+    expected: [ { character_name: 'Second', reference_image: 'data:image/jpeg;base64,/9j/2Q==', skill_level: 'intermediate', budget: 5000, target_date: '2026-12-01', preferences: undefined, available_tools: undefined, available_resources: undefined, brief_id: 'brief-1794219651486-vj7gvyx2wts', status: 'brief_saved', created_at: '2026-11-09T10:20:51.486Z', updated_at: '2026-11-09T10:20:51.486Z' } ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at scripts\test-planning-briefs.mjs:62:1
+✖ failed delete restores brief data and allows retry (2.3564ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+  -     available_resources: undefined,
+  -     available_tools: undefined,
+        brief_id: 'brief-1794219651488-0k5j59ywhbs9',
+        budget: 5000,
+        character_name: 'Gojo — Season 2',
+        created_at: '2026-11-09T10:20:51.488Z',
+  -     preferences: undefined,
+        reference_image: 'data:image/jpeg;base64,/9j/2Q==',
+        skill_level: 'intermediate',
+        status: 'brief_saved',
+        target_date: '2026-12-01',
+        updated_at: '2026-11-09T10:20:51.488Z'
+  
+      at TestContext.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-planning-briefs.mjs:82:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { character_name: 'Gojo — Season 2', skill_level: 'intermediate', budget: 5000, target_date: '2026-12-01', brief_id: 'brief-1794219651488-0k5j59ywhbs9', status: 'brief_saved', created_at: '2026-11-09T10:20:51.488Z', updated_at: '2026-11-09T10:20:51.488Z', reference_image: 'data:image/jpeg;base64,/9j/2Q==' } ],
+    expected: [ { character_name: 'Gojo — Season 2', reference_image: 'data:image/jpeg;base64,/9j/2Q==', skill_level: 'intermediate', budget: 5000, target_date: '2026-12-01', preferences: undefined, available_tools: undefined, available_resources: undefined, brief_id: 'brief-1794219651488-0k5j59ywhbs9', status: 'brief_saved', created_at: '2026-11-09T10:20:51.488Z', updated_at: '2026-11-09T10:20:51.488Z' } ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at scripts\test-planning-briefs.mjs:111:1
+✖ brief and reference survive reopening; records are isolated by account (1.3717ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+  -     available_resources: undefined,
+  -     available_tools: undefined,
+        brief_id: 'brief-1794219651496-b3rbpwrhxjh',
+        budget: 5000,
+        character_name: 'Gojo — Season 2',
+        created_at: '2026-11-09T10:20:51.496Z',
+  -     preferences: undefined,
+        reference_image: 'data:image/jpeg;base64,/9j/2Q==',
+        skill_level: 'intermediate',
+        status: 'brief_saved',
+        target_date: '2026-12-01',
+        updated_at: '2026-11-09T10:20:51.496Z'
+  
+      at TestContext.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-planning-briefs.mjs:116:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { character_name: 'Gojo — Season 2', skill_level: 'intermediate', budget: 5000, target_date: '2026-12-01', brief_id: 'brief-1794219651496-b3rbpwrhxjh', status: 'brief_saved', created_at: '2026-11-09T10:20:51.496Z', updated_at: '2026-11-09T10:20:51.496Z', reference_image: 'data:image/jpeg;base64,/9j/2Q==' } ],
+    expected: [ { character_name: 'Gojo — Season 2', reference_image: 'data:image/jpeg;base64,/9j/2Q==', skill_level: 'intermediate', budget: 5000, target_date: '2026-12-01', preferences: undefined, available_tools: undefined, available_resources: undefined, brief_id: 'brief-1794219651496-b3rbpwrhxjh', status: 'brief_saved', created_at: '2026-11-09T10:20:51.496Z', updated_at: '2026-11-09T10:20:51.496Z' } ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at scripts\test-planning-briefs.mjs:257:1
+✖ references use separate bounded entries and a failed list commit preserves the old brief (0.9127ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      {
+  -     available_resources: undefined,
+  -     available_tools: undefined,
+        brief_id: 'brief-1794219651503-hptkx4jyj59',
+        budget: 5000,
+        character_name: 'Gojo — Season 2',
+        created_at: '2026-11-09T10:20:51.503Z',
+  -     preferences: undefined,
+        reference_image: 'data:image/jpeg;base64,/9j/2Q==',
+        skill_level: 'intermediate',
+        status: 'brief_saved',
+        target_date: '2026-12-01',
+        updated_at: '2026-11-09T10:20:51.503Z'
+  
+      at TestContext.<anonymous> (file:///C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED%20COSPLAY%20CONTENTS/CosForge_System%20-%20Copy/forgemind-mobile/scripts/test-planning-briefs.mjs:272:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ { character_name: 'Gojo — Season 2', skill_level: 'intermediate', budget: 5000, target_date: '2026-12-01', brief_id: 'brief-1794219651503-hptkx4jyj59', status: 'brief_saved', created_at: '2026-11-09T10:20:51.503Z', updated_at: '2026-11-09T10:20:51.503Z', reference_image: 'data:image/jpeg;base64,/9j/2Q==' } ],
+    expected: [ { character_name: 'Gojo — Season 2', reference_image: 'data:image/jpeg;base64,/9j/2Q==', skill_level: 'intermediate', budget: 5000, target_date: '2026-12-01', preferences: undefined, available_tools: undefined, available_resources: undefined, brief_id: 'brief-1794219651503-hptkx4jyj59', status: 'brief_saved', created_at: '2026-11-09T10:20:51.503Z', updated_at: '2026-11-09T10:20:51.503Z' } ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

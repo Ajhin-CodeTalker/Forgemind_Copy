@@ -1,0 +1,80 @@
+[
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/contexts/ChatContext.tsx",
+    "line": 89,
+    "code": 2769,
+    "message": "No overload matches this call.\n  Overload 1 of 3, '(initialValue: AppStateStatus): RefObject<AppStateStatus>', gave the following error.\n    Argument of type 'string | null | undefined' is not assignable to parameter of type 'AppStateStatus'.\n      Type 'undefined' is not assignable to type 'AppStateStatus'.\n  Overload 2 of 3, '(initialValue: AppStateStatus | null): RefObject<AppStateStatus | null>', gave the following error.\n    Argument of type 'string | null | undefined' is not assignable to parameter of type 'AppStateStatus | null'.\n      Type 'undefined' is not assignable to type 'AppStateStatus | null'.\n  Overload 3 of 3, '(initialValue: AppStateStatus | undefined): RefObject<AppStateStatus | undefined>', gave the following error.\n    Argument of type 'string | null | undefined' is not assignable to parameter of type 'AppStateStatus | undefined'.\n      Type 'null' is not assignable to type 'AppStateStatus | undefined'."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/cosplayer/ChatThreadScreen.tsx",
+    "line": 119,
+    "code": 2339,
+    "message": "Property 'scrollToEnd' does not exist on type '((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ Context: Context<...>; }>'."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/cosplayer/ChatThreadScreen.tsx",
+    "line": 272,
+    "code": 2322,
+    "message": "Type 'RefObject<(((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<...>) | null>' is not assignable to type 'Ref<ScrollViewInstance> | undefined'.\n  Type 'RefObject<(((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<...>) | null>' is not assignable to type 'RefObject<ScrollViewInstance | null>'.\n    Type '(((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ ...; }>) | null' is not assignable to type 'ScrollViewInstance | null'.\n      Type '((props: Omit<ScrollViewProps, \"ref\"> & { ref?: Ref<ScrollViewInstance> | undefined; }) => ReactNode) & Readonly<{ Context: Context<...>; }>' is not assignable to type 'ScrollViewInstance | null'."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/cosplayer/CreateListingScreen.tsx",
+    "line": 463,
+    "code": 2367,
+    "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/cosplayer/CreateListingScreen.tsx",
+    "line": 466,
+    "code": 2345,
+    "message": "Argument of type '\"commission\"' is not assignable to parameter of type 'SetStateAction<\"\" | TransactionType>'."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/cosplayer/CreateListingScreen.tsx",
+    "line": 474,
+    "code": 2367,
+    "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/cosplayer/CreateListingScreen.tsx",
+    "line": 478,
+    "code": 2367,
+    "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/cosplayer/CreateListingScreen.tsx",
+    "line": 484,
+    "code": 2367,
+    "message": "This comparison appears to be unintentional because the types '\"\" | TransactionType' and '\"commission\"' have no overlap."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/cosplayer/OwnedItemDetail.tsx",
+    "line": 187,
+    "code": 2345,
+    "message": "Argument of type 'string | null | undefined' is not assignable to parameter of type 'string | undefined'.\n  Type 'null' is not assignable to type 'string | undefined'."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/shared/ShareableCardScreen.tsx",
+    "line": 112,
+    "code": 2345,
+    "message": "Argument of type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to parameter of type 'CaptureTarget'.\n  Type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'RefObject<HostElement | Component<{}, {}, any> | null>'.\n    Type '((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null' is not assignable to type 'HostElement | Component<{}, {}, any> | null'.\n      Type '(props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode' is not assignable to type 'HostElement | Component<{}, {}, any> | null'."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/shared/ShareableCardScreen.tsx",
+    "line": 144,
+    "code": 2345,
+    "message": "Argument of type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to parameter of type 'CaptureTarget'.\n  Type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'RefObject<HostElement | Component<{}, {}, any> | null>'.\n    Type '((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null' is not assignable to type 'HostElement | Component<{}, {}, any> | null'.\n      Type '(props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode' is not assignable to type 'HostElement | Component<{}, {}, any> | null'."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/screens/shared/ShareableCardScreen.tsx",
+    "line": 230,
+    "code": 2322,
+    "message": "Type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'Ref<ReactNativeElement> | undefined'.\n  Type 'RefObject<((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null>' is not assignable to type 'RefObject<ReactNativeElement | null>'.\n    Type '((props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode) | null' is not assignable to type 'ReactNativeElement | null'.\n      Type '(props: Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeElement> | undefined; }) => ReactNode' is not assignable to type 'ReactNativeElement'."
+  },
+  {
+    "file": "C:/Users/Alord/OneDrive/Documents/School/MOR/Concept/ACCEPTED COSPLAY CONTENTS/CosForge_System - Copy/forgemind-mobile/src/utils/photoConsent.ts",
+    "line": 9,
+    "code": 5097,
+    "message": "An import path can only end with a '.ts' extension when 'allowImportingTsExtensions' is enabled."
+  }
+]

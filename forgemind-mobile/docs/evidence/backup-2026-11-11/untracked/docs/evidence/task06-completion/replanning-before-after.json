@@ -1,0 +1,266 @@
+{
+  "evidence_kind": "EXECUTED automated reconciliation fixture; provider result is a labeled test double, not live AI",
+  "before": [
+    {
+      "task_id": "sew",
+      "project_id": "proj-fixture",
+      "component_id": "coat",
+      "generated": true,
+      "task_description": "sew",
+      "task_order": 1,
+      "status": "pending",
+      "created_at": "2026-11-10",
+      "updated_at": "2026-11-10"
+    },
+    {
+      "task_id": "finished",
+      "project_id": "proj-fixture",
+      "component_id": "coat",
+      "generated": true,
+      "task_description": "finished",
+      "task_order": 1,
+      "status": "completed",
+      "created_at": "2026-11-10",
+      "updated_at": "2026-11-10"
+    },
+    {
+      "task_id": "manual",
+      "project_id": "proj-fixture",
+      "component_id": "coat",
+      "generated": false,
+      "task_description": "manual",
+      "task_order": 1,
+      "status": "pending",
+      "created_at": "2026-11-10",
+      "updated_at": "2026-11-10"
+    },
+    {
+      "task_id": "edited",
+      "project_id": "proj-fixture",
+      "component_id": "coat",
+      "generated": true,
+      "task_description": "edited",
+      "task_order": 1,
+      "status": "pending",
+      "created_at": "2026-11-10",
+      "updated_at": "2026-11-10",
+      "user_edited": true
+    },
+    {
+      "task_id": "wig-task",
+      "project_id": "proj-fixture",
+      "component_id": "wig",
+      "generated": true,
+      "task_description": "wig-task",
+      "task_order": 1,
+      "status": "pending",
+      "created_at": "2026-11-10",
+      "updated_at": "2026-11-10"
+    }
+  ],
+  "proposed": [
+    {
+      "task_id": "ai:proj-fixture:coat:source",
+      "previous": null,
+      "proposed": {
+        "task_id": "ai:proj-fixture:coat:source",
+        "project_id": "proj-fixture",
+        "component_id": "coat",
+        "generated": true,
+        "planning_source": "provider",
+        "planning_signature": "[{\"type\":\"top\",\"name\":\"coat\",\"colors\":[\"#000000\"],\"style\":\"\",\"material\":\"\",\"notes\":\"matte structured\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[],[],null,null,null,{\"component_id\":\"coat\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+        "phase": "sourcing",
+        "task_description": "TEST ONLY: source coat",
+        "task_order": 2,
+        "status": "pending",
+        "estimated_time_hours": 2,
+        "required_materials": [],
+        "required_tools": [],
+        "dependencies": [],
+        "due_date": null,
+        "priority": "normal",
+        "created_at": "2026-11-10T10:00:00Z",
+        "updated_at": "2026-11-10T10:00:00Z",
+        "history": []
+      }
+    },
+    {
+      "task_id": "ai:proj-fixture:coat:fit",
+      "previous": null,
+      "proposed": {
+        "task_id": "ai:proj-fixture:coat:fit",
+        "project_id": "proj-fixture",
+        "component_id": "coat",
+        "generated": true,
+        "planning_source": "provider",
+        "planning_signature": "[{\"type\":\"top\",\"name\":\"coat\",\"colors\":[\"#000000\"],\"style\":\"\",\"material\":\"\",\"notes\":\"matte structured\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[],[],null,null,null,{\"component_id\":\"coat\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+        "phase": "fitting",
+        "task_description": "TEST ONLY: inspect coat fit",
+        "task_order": 3,
+        "status": "pending",
+        "estimated_time_hours": 1,
+        "required_materials": [],
+        "required_tools": [],
+        "dependencies": [
+          "ai:proj-fixture:coat:source"
+        ],
+        "due_date": null,
+        "priority": "normal",
+        "created_at": "2026-11-10T10:00:00Z",
+        "updated_at": "2026-11-10T10:00:00Z",
+        "history": []
+      }
+    },
+    {
+      "task_id": "sew",
+      "previous": {
+        "task_id": "sew",
+        "project_id": "proj-fixture",
+        "component_id": "coat",
+        "generated": true,
+        "task_description": "sew",
+        "task_order": 1,
+        "status": "pending",
+        "created_at": "2026-11-10",
+        "updated_at": "2026-11-10"
+      },
+      "proposed": {
+        "task_id": "sew",
+        "project_id": "proj-fixture",
+        "component_id": "coat",
+        "generated": true,
+        "task_description": "sew",
+        "task_order": 1,
+        "status": "skipped",
+        "created_at": "2026-11-10",
+        "updated_at": "2026-11-10T10:00:00Z",
+        "superseded_at": "2026-11-10T10:00:00Z",
+        "superseded_reason": "Approved dynamic re-plan",
+        "history": [
+          {
+            "at": "2026-11-10T10:00:00Z",
+            "status": "pending",
+            "reason": "Superseded by reviewed plan"
+          }
+        ]
+      }
+    }
+  ],
+  "after": [
+    {
+      "task_id": "sew",
+      "project_id": "proj-fixture",
+      "component_id": "coat",
+      "generated": true,
+      "task_description": "sew",
+      "task_order": 1,
+      "status": "skipped",
+      "created_at": "2026-11-10",
+      "updated_at": "2026-11-10T10:00:00Z",
+      "superseded_at": "2026-11-10T10:00:00Z",
+      "superseded_reason": "Approved dynamic re-plan",
+      "history": [
+        {
+          "at": "2026-11-10T10:00:00Z",
+          "status": "pending",
+          "reason": "Superseded by reviewed plan"
+        }
+      ]
+    },
+    {
+      "task_id": "finished",
+      "project_id": "proj-fixture",
+      "component_id": "coat",
+      "generated": true,
+      "task_description": "finished",
+      "task_order": 1,
+      "status": "completed",
+      "created_at": "2026-11-10",
+      "updated_at": "2026-11-10"
+    },
+    {
+      "task_id": "manual",
+      "project_id": "proj-fixture",
+      "component_id": "coat",
+      "generated": false,
+      "task_description": "manual",
+      "task_order": 1,
+      "status": "pending",
+      "created_at": "2026-11-10",
+      "updated_at": "2026-11-10"
+    },
+    {
+      "task_id": "edited",
+      "project_id": "proj-fixture",
+      "component_id": "coat",
+      "generated": true,
+      "task_description": "edited",
+      "task_order": 1,
+      "status": "pending",
+      "created_at": "2026-11-10",
+      "updated_at": "2026-11-10",
+      "user_edited": true
+    },
+    {
+      "task_id": "wig-task",
+      "project_id": "proj-fixture",
+      "component_id": "wig",
+      "generated": true,
+      "task_description": "wig-task",
+      "task_order": 1,
+      "status": "pending",
+      "created_at": "2026-11-10",
+      "updated_at": "2026-11-10"
+    },
+    {
+      "task_id": "ai:proj-fixture:coat:source",
+      "project_id": "proj-fixture",
+      "component_id": "coat",
+      "generated": true,
+      "planning_source": "provider",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"coat\",\"colors\":[\"#000000\"],\"style\":\"\",\"material\":\"\",\"notes\":\"matte structured\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[],[],null,null,null,{\"component_id\":\"coat\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "phase": "sourcing",
+      "task_description": "TEST ONLY: source coat",
+      "task_order": 2,
+      "status": "pending",
+      "estimated_time_hours": 2,
+      "required_materials": [],
+      "required_tools": [],
+      "dependencies": [],
+      "due_date": null,
+      "priority": "normal",
+      "created_at": "2026-11-10T10:00:00Z",
+      "updated_at": "2026-11-10T10:00:00Z",
+      "history": []
+    },
+    {
+      "task_id": "ai:proj-fixture:coat:fit",
+      "project_id": "proj-fixture",
+      "component_id": "coat",
+      "generated": true,
+      "planning_source": "provider",
+      "planning_signature": "[{\"type\":\"top\",\"name\":\"coat\",\"colors\":[\"#000000\"],\"style\":\"\",\"material\":\"\",\"notes\":\"matte structured\",\"plan\":\"make\"},\"beginner\",\"2026-12-20\",5000,[],[],null,null,null,{\"component_id\":\"coat\",\"selected_material\":null,\"method\":\"evidence_and_candidates\",\"ownership\":\"missing_or_unknown\",\"candidates\":[],\"quantity_sufficient\":null,\"fit_confirmed\":false,\"tools\":[],\"note\":\"Suitability is user-reviewed evidence. Missing measurements/quantities stay unknown; changed requirements or inventory invalidate old observations.\"},[]]",
+      "phase": "fitting",
+      "task_description": "TEST ONLY: inspect coat fit",
+      "task_order": 3,
+      "status": "pending",
+      "estimated_time_hours": 1,
+      "required_materials": [],
+      "required_tools": [],
+      "dependencies": [
+        "ai:proj-fixture:coat:source"
+      ],
+      "due_date": null,
+      "priority": "normal",
+      "created_at": "2026-11-10T10:00:00Z",
+      "updated_at": "2026-11-10T10:00:00Z",
+      "history": []
+    }
+  ],
+  "preserved_ids": [
+    "finished",
+    "manual",
+    "edited",
+    "wig-task"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "console": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "errors": [],
+  "results": [],
+  "url": "http://127.0.0.1:8097",
+  "fixture": "Declared cached account/inventory and confirmed review fixtures; no analysis service; external HTTP blocked.",
+  "wigs": [
+    {
+      "id": "bob-male",
+      "forcedFailure": true,
+      "fallbackCanvas": true,
+      "state": {
+        "wigs": [],
+        "fallbacks": [
+          {
+            "vertices": 1464,
+            "visible": true,
+            "vertexColors": false
+          }
+        ],
+        "canvas": true
+      }
+    },
+    {
+      "id": "long_straight-male",
+      "forcedFailure": true,
+      "fallbackCanvas": true,
+      "state": {
+        "wigs": [],
+        "fallbacks": [
+          {
+            "vertices": 1464,
+            "visible": true,
+            "vertexColors": false
+          }
+        ],
+        "canvas": true
+      }
+    },
+    {
+      "id": "template-male",
+      "forcedFailure": true,
+      "fallbackCanvas": true,
+      "state": {
+        "wigs": [],
+        "fallbacks": [
+          {
+            "vertices": 1464,
+            "visible": true,
+            "vertexColors": false
+          }
+        ],
+        "canvas": true
+      }
+    },
+    {
+      "id": "bob-female",
+      "forcedFailure": true,
+      "fallbackCanvas": true,
+      "state": {
+        "wigs": [],
+        "fallbacks": [
+          {
+            "vertices": 1563,
+            "visible": true,
+            "vertexColors": false
+          }
+        ],
+        "canvas": true
+      }
+    },
+    {
+      "id": "long_straight-female",
+      "forcedFailure": true,
+      "fallbackCanvas": true,
+      "state": {
+        "wigs": [],
+        "fallbacks": [
+          {
+            "vertices": 1563,
+            "visible": true,
+            "vertexColors": false
+          }
+        ],
+        "canvas": true
+      }
+    },
+    {
+      "id": "template-female",
+      "forcedFailure": true,
+      "fallbackCanvas": true,
+      "state": {
+        "wigs": [],
+        "fallbacks": [
+          {
+            "vertices": 1563,
+            "visible": true,
+            "vertexColors": false
+          }
+        ],
+        "canvas": true
+      }
+    }
+  ],
+  "blockedNotSelectable": true,
+  "forcedFailures": [
+    "http://127.0.0.1:8097/assets/?unstable_path=.%2Fassets%2Fmodels%2Fwigs/bob-male-6a2ef39acee5.glb",
+    "http://127.0.0.1:8097/assets/?unstable_path=.%2Fassets%2Fmodels%2Fwigs/long_straight-male-10b6f61b32b6.glb",
+    "http://127.0.0.1:8097/assets/?unstable_path=.%2Fassets%2Fmodels%2Fwigs/template-male-dad0c490bdb6.glb",
+    "http://127.0.0.1:8097/assets/?unstable_path=.%2Fassets%2Fmodels%2Fwigs/template-female-198771924318.glb",
+    "http://127.0.0.1:8097/assets/?unstable_path=.%2Fassets%2Fmodels%2Fwigs/bob-female-64ed7db974cf.glb",
+    "http://127.0.0.1:8097/assets/?unstable_path=.%2Fassets%2Fmodels%2Fwigs/long_straight-female-bf0b996ddcaf.glb"
+  ],
+  "status": "PASS",
+  "browserNetworkErrors": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "appConsoleErrors": []
+}

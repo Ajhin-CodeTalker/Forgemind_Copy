@@ -1,0 +1,54 @@
+{
+  "fixture": true,
+  "results": [
+    {
+      "screen": "dashboard",
+      "width": 320,
+      "viewport": 320,
+      "documentWidth": 320,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 360,
+      "viewport": 360,
+      "documentWidth": 360,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 375,
+      "viewport": 375,
+      "documentWidth": 375,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 390,
+      "viewport": 390,
+      "documentWidth": 390,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 768,
+      "viewport": 768,
+      "documentWidth": 768,
+      "overflow": []
+    },
+    {
+      "screen": "dashboard",
+      "width": 1366,
+      "viewport": 1366,
+      "documentWidth": 1366,
+      "overflow": []
+    }
+  ],
+  "errors": [],
+  "interceptedRequests": [
+    {
+      "path": "/health",
+      "method": "GET"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "at": "2026-11-13T04:34:17.155Z",
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "db": "ok",
+      "vlmKeyConfigured": true,
+      "vlmEnabled": true,
+      "aiProvider": "groq"
+    }
+  },
+  {
+    "at": "2026-11-13T04:34:17.162Z",
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 404,
+    "body": {
+      "error": "not_found",
+      "message": "No such endpoint"
+    }
+  },
+  {
+    "at": "2026-11-13T04:34:17.174Z",
+    "method": "DELETE",
+    "path": "/project-context/disposable-route-probe",
+    "status": 404,
+    "body": {
+      "error": "not_found",
+      "message": "No such endpoint"
+    }
+  },
+  {
+    "at": "2026-11-13T04:34:41.313Z",
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "db": "ok",
+      "vlmKeyConfigured": true,
+      "vlmEnabled": true,
+      "aiProvider": "groq"
+    }
+  },
+  {
+    "at": "2026-11-13T04:34:41.321Z",
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 404,
+    "body": {
+      "error": "not_found",
+      "message": "No such endpoint"
+    }
+  },
+  {
+    "at": "2026-11-13T04:34:41.328Z",
+    "method": "DELETE",
+    "path": "/project-context/disposable-route-probe",
+    "status": 404,
+    "body": {
+      "error": "not_found",
+      "message": "No such endpoint"
+    }
+  },
+  {
+    "at": "2026-11-13T04:37:59.549Z",
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "db": "ok",
+      "vlmKeyConfigured": true,
+      "vlmEnabled": true,
+      "aiProvider": "groq",
+      "photoProvider": "gemini"
+    }
+  },
+  {
+    "at": "2026-11-13T04:37:59.560Z",
+    "method": "GET",
+    "path": "/project-context/deleted/list",
+    "status": 401,
+    "body": {
+      "error": "invalid_session",
+      "message": "Missing, unknown, or expired session"
+    }
+  },
+  {
+    "at": "2026-11-13T04:37:59.594Z",
+    "method": "DELETE",
+    "path": "/project-context/disposable-route-probe",
+    "status": 401,
+    "body": {
+      "error": "invalid_session",
+      "message": "Missing, unknown, or expired session"
+    }
+  }
+]

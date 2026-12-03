@@ -1,0 +1,16 @@
+{
+  "base": "../forgemind-ai",
+  "datasets": "../forgemind-ai/datasets",
+  "bodyRoots": {"male": "../forgemind-ai/chracters_datasets/Male_3D_Model", "female": "../forgemind-ai/chracters_datasets/Female_3D_Model"},
+  "garmentSources": {"male": "../forgemind-ai/models/garments/Male_Model", "female": "../forgemind-ai/models/garments/Female_Models"},
+  "garmentWorking": {"male": "../forgemind-ai/chracters_datasets/Male_3D_Model/Working_Models_Updated", "female": "../forgemind-ai/chracters_datasets/Female_3D_Model/Copy_Working_Body_Parts"},
+  "garmentFixed": "../forgemind-ai/models/garments/_fixed",
+  "garmentNew": "../forgemind-ai/models/garments/_new",
+  "wigReferences": {"male": "../forgemind-ai/chracters_datasets/Male_3D_Model/Wig_Templates", "female": "../forgemind-ai/chracters_datasets/Female_3D_Model/Wig_Templates"},
+  "wigOutputs": {"male": "../forgemind-ai/chracters_datasets/Male_3D_Model/Wig_Templates/Wigs_V2", "female": "../forgemind-ai/chracters_datasets/Female_3D_Model/Wig_Templates/Wigs_V2"},
+  "wigShared": "../forgemind-ai/chracters_datasets/Wigs_V2_Shared",
+  "wigReferenceFallback": "../forgemind-ai/models/wigs/V2/reference",
+  "appBodies": "assets/models",
+  "appGarments": "assets/models/garments/blender",
+  "evidence": "docs/evidence/forge-finish"
+}
